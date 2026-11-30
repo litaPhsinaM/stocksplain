@@ -1,0 +1,108 @@
+{
+ "id": "marketplace-ff3de53c4e",
+ "source_id": "marketplace",
+ "source_name": "Marketplace",
+ "kind": "podcast",
+ "title": "How to advertise to agentic AI",
+ "url": "https://www.marketplace.org/episode/2026/11/27/how-to-advertise-to-agentic-ai",
+ "media_url": "https://pscrb.fm/rss/p/mgln.ai/e/5/dts.podtrac.com/redirect.mp3/tracking.swap.fm/track/VnCzW2iO9G8z4eDWfXCd/play.publicradio.org/podcast/o/marketplace/pm/2026/11/27/pm_20261127_PM_PODCAST_64.mp3?awCollectionId=mkp-MKP-PM&awEpisodeId=01M8AHX3294WDVV91DE6T3NKD8",
+ "published": "2026-11-27",
+ "duration": 1537,
+ "digest_date": "2026-11-30",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "Inflation and interest rate outlook",
+   "New round of tariffs",
+   "Jensen Huang's return to Nvidia",
+   "AI agents in holiday shopping",
+   "Career changes and Christmas tree farming",
+   "Market performance update",
+   "DOGE cuts impact Alaskan beach cleanup"
+  ],
+  "headline": "Inflation persists as AI agents reshape retail; tariffs loom over 2027",
+  "tldr": "Economic indicators show inflation remains above the Federal Reserve's target, driven by persistent factors like tariffs and AI-related costs. Meanwhile, the rise of AI shopping agents is forcing retailers to rethink advertising strategies, as bots replace human eyeballs in the digital marketplace.",
+  "key_points": [
+   {
+    "point": "Underlying inflation is at 3.2%, remaining above the Federal Reserve's 2% target.",
+    "why_it_matters": "Persistent inflation suggests the Federal Reserve may continue raising interest rates, impacting borrowing costs for consumers and businesses."
+   },
+   {
+    "point": "New tariffs on 16 countries are being implemented, with corporate leaders expecting price increases for consumers by 2027.",
+    "why_it_matters": "Tariffs act as a tax on imports, which businesses often pass on to consumers, potentially fueling further inflation."
+   },
+   {
+    "point": "AI shopping agents are changing how ads are consumed, as bots\u2014rather than humans\u2014are increasingly viewing products.",
+    "why_it_matters": "Retailers rely on high-margin advertising to drive revenue; if bots ignore emotional ads, companies must shift to transactional, price-based bidding models."
+   },
+   {
+    "point": "The Department of Government Efficiency (DOGE) cut funding for an EPA project, causing previously approved grants for Alaskan beach cleanup to vanish.",
+    "why_it_matters": "Government budget shifts can have immediate, tangible impacts on environmental projects and local economies, even when funding was previously authorized by Congress."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "3.2%",
+    "context": "The current underlying inflation rate, excluding food and gasoline, which remains above the Fed's 2% target."
+   },
+   {
+    "figure": "150%",
+    "context": "The increase in the use of AI to find shopping deals on Thanksgiving compared to last year."
+   },
+   {
+    "figure": "50,774",
+    "context": "The closing value of the Dow Jones Industrial Average after a 1.2% gain."
+   },
+   {
+    "figure": "4.93%",
+    "context": "The yield on the 10-year T-note as of the latest market update."
+   }
+  ],
+  "lesson": "When technology or policy changes the way a market functions\u2014such as AI agents replacing human shoppers or tariffs altering supply chains\u2014businesses must shift from emotional branding to transactional efficiency to maintain margins.",
+  "opinions_and_predictions": [
+   "Greg Ip (Wall Street Journal) expects the Federal Reserve will continue raising interest rates due to persistent inflation.",
+   "Greg Ip (Wall Street Journal) believes the new tariffs will exacerbate existing inflation problems.",
+   "Jordan Holman (New York Times) notes that corporate executives expect consumer prices to rise in 2027 due to the new round of tariffs.",
+   "Katherine Black (Retail Consultant) predicts that ads targeting AI bots will need to be more transactional and less emotional than those targeting humans.",
+   "Andrew Lipsman (Independent Analyst) suggests that while AI agents may reduce human ad impressions, the remaining human engagements will be higher-intent and more valuable."
+  ],
+  "tickers": [
+   "Nvidia (NVDA)",
+   "Anthropic",
+   "Walmart (WMT)",
+   "Amazon (AMZN)"
+  ],
+  "glossary": [
+   {
+    "term": "AI Agent",
+    "definition": "Software that can perform tasks or make decisions on behalf of a user, such as searching for deals and making purchases.",
+    "example": "Meta's Muse is an AI agent that can hunt for deals and buy products for a consumer."
+   },
+   {
+    "term": "Tariff",
+    "definition": "A tax imposed by a government on goods imported from other countries.",
+    "example": "The U.S. imposed new tariffs on 16 countries, which may lead to higher prices for domestic consumers."
+   },
+   {
+    "term": "Yield",
+    "definition": "The income return on an investment, usually expressed as an annual percentage.",
+    "example": "The yield on the 10-year T-note rose to 4.93%."
+   },
+   {
+    "term": "Digital Twin",
+    "definition": "A virtual representation of an object or system that can be used to simulate or analyze real-world scenarios.",
+    "example": "A consumer might use a digital twin to scan for all possible holiday deals across the internet."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "inflation",
+   "ai",
+   "tariffs",
+   "retail"
+  ],
+  "quality_note": "The source features professional journalists and analysts providing context on economic policy and market trends, though some claims regarding future price impacts are speculative.",
+  "worth_reading": true
+ }
+}

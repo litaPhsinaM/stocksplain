@@ -8,6 +8,9 @@
  "60/40 portfolio": {
   "topic": "stocks"
  },
+ "8-k": {
+  "topic": "companies"
+ },
  "aaa games": {
   "topic": "other"
  },
@@ -89,6 +92,9 @@
  "backtest": {
   "topic": "trading"
  },
+ "baked in": {
+  "topic": "trading"
+ },
  "balance sheet": {
   "topic": "companies"
  },
@@ -166,6 +172,9 @@
  "capitulation": {
   "topic": "trading"
  },
+ "captive bolt pistol": {
+  "topic": "other"
+ },
  "capx": {
   "topic": "companies",
   "same_as": "capex"
@@ -176,11 +185,17 @@
  "cash flow positive": {
   "topic": "companies"
  },
+ "chaebol": {
+  "topic": "companies"
+ },
  "cheapflation": {
   "topic": "economy"
  },
  "china hawks": {
   "topic": "policy"
+ },
+ "churn rate": {
+  "topic": "companies"
  },
  "circular financing": {
   "topic": "companies"
@@ -292,6 +307,9 @@
   "topic": "economy",
   "same_as": "consumer price index (cpi)"
  },
+ "creative destruction": {
+  "topic": "economy"
+ },
  "credit default swap (cds)": {
   "topic": "bonds"
  },
@@ -343,6 +361,9 @@
  "digital distribution": {
   "topic": "tech"
  },
+ "digital twin": {
+  "topic": "tech"
+ },
  "disaggregate": {
   "topic": "other"
  },
@@ -380,8 +401,14 @@
  "dual use": {
   "topic": "policy"
  },
+ "dual-class shareholder structure": {
+  "topic": "companies"
+ },
  "dual-class stock": {
   "topic": "stocks"
+ },
+ "due process": {
+  "topic": "policy"
  },
  "durable goods": {
   "topic": "economy"
@@ -437,6 +464,9 @@
  "event-driven": {
   "topic": "trading"
  },
+ "eviscerated": {
+  "topic": "other"
+ },
  "evolutionary scale models (esm)": {
   "topic": "tech"
  },
@@ -485,6 +515,9 @@
  },
  "fiat currency": {
   "topic": "economy"
+ },
+ "fiduciary": {
+  "topic": "personal"
  },
  "fiduciary duty": {
   "topic": "personal"
@@ -550,6 +583,9 @@
  },
  "fully diluted market capitalization": {
   "topic": "stocks"
+ },
+ "fungible": {
+  "topic": "crypto"
  },
  "gaap": {
   "topic": "companies"
@@ -732,6 +768,9 @@
  "interoperability": {
   "topic": "tech"
  },
+ "invasive species": {
+  "topic": "other"
+ },
  "investing": {
   "topic": "stocks"
  },
@@ -800,6 +839,9 @@
  },
  "liquidity": {
   "topic": "trading"
+ },
+ "llm": {
+  "topic": "tech"
  },
  "load board": {
   "topic": "energy"
@@ -1060,6 +1102,9 @@
  "ppi (producer price index)": {
   "topic": "economy"
  },
+ "pre-roll/mid-roll": {
+  "topic": "tech"
+ },
  "prediction market": {
   "topic": "trading"
  },
@@ -1125,6 +1170,9 @@
  },
  "pure play": {
   "topic": "stocks"
+ },
+ "put option": {
+  "topic": "trading"
  },
  "quit rate": {
   "topic": "economy"
@@ -1219,6 +1267,9 @@
  "rule of law": {
   "topic": "policy"
  },
+ "run of network": {
+  "topic": "tech"
+ },
  "s&p 500": {
   "topic": "stocks"
  },
@@ -1249,6 +1300,10 @@
  },
  "seigniorage": {
   "topic": "economy"
+ },
+ "semiconductor": {
+  "topic": "tech",
+  "same_as": "semiconductors"
  },
  "semiconductors": {
   "topic": "tech"
@@ -1322,6 +1377,9 @@
  "sovereignty": {
   "topic": "policy"
  },
+ "special immigrant visa": {
+  "topic": "policy"
+ },
  "sponsored content": {
   "topic": "tech"
  },
@@ -1333,6 +1391,9 @@
  },
  "standard deviation": {
   "topic": "trading"
+ },
+ "state capitalism": {
+  "topic": "economy"
  },
  "step-up basis": {
   "topic": "policy"
@@ -1387,6 +1448,9 @@
   "topic": "bonds"
  },
  "technical debt": {
+  "topic": "tech"
+ },
+ "technocope": {
   "topic": "tech"
  },
  "teu": {

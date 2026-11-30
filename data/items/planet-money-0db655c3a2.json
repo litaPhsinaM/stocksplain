@@ -1,0 +1,105 @@
+{
+ "id": "planet-money-0db655c3a2",
+ "source_id": "planet-money",
+ "source_name": "Planet Money",
+ "kind": "podcast",
+ "title": "The economics of podcasting and NPR+",
+ "url": "https://www.npr.org/2026/11/27/nx-s1-6053171/the-economics-of-podcasting-and-npr",
+ "media_url": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/0e664c82-59be-42a0-a5df-6a001ae5216e/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=0e664c82-59be-42a0-a5df-6a001ae5216e&feed=hvWWWzRv&t=podcast&e=nx-s1-6053171&p=510289&d=1451&size=23220602",
+ "published": "2026-11-27",
+ "duration": 1451,
+ "digest_date": "2026-11-30",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "NPR Plus subscription model",
+   "NPR Plus economics and revenue",
+   "Podcast advertising and audience targeting",
+   "NPR guest ethics and remuneration"
+  ],
+  "headline": "The economics of NPR Plus and the shift in public media funding",
+  "tldr": "NPR is transitioning from single-show subscriptions to a bundled NPR Plus model to improve value and reduce administrative costs. The shift aims to address declining donation rates in digital media and counter the impact of highly targeted advertising on mass-market content.",
+  "key_points": [
+   {
+    "point": "NPR Plus is a bundle of all podcasts offering sponsor-free listening and bonus content, replacing individual show subscriptions.",
+    "why_it_matters": "Bundling reduces the hidden costs of maintaining separate subscription programs while offering listeners better value."
+   },
+   {
+    "point": "Donation rates are significantly lower for podcasts (fewer than 2%) compared to traditional radio (fewer than 10%).",
+    "why_it_matters": "As audiences move to digital platforms, public media must work harder to maintain consistent funding levels from a similar-sized audience."
+   },
+   {
+    "point": "Subscription revenue is fungible and supports the entire public radio network, regardless of which show drives the enrollment.",
+    "why_it_matters": "Understanding that funds are shared helps clarify how NPR operates as a bottom-up network rather than a collection of independent entities."
+   },
+   {
+    "point": "Highly targeted advertising makes specific audience segments less valuable to advertisers, potentially creating a market failure for mass-market media.",
+    "why_it_matters": "This trend threatens the viability of broad-audience shows, necessitating a shift toward direct listener support to maintain public service goals."
+   },
+   {
+    "point": "NPR maintains a strict policy of not paying sources or guests for appearances.",
+    "why_it_matters": "This policy is intended to prevent financial incentives from compromising the honesty or integrity of the information provided."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "10%",
+    "context": "The percentage of radio listeners who currently donate to their local station."
+   },
+   {
+    "figure": "2%",
+    "context": "The percentage of podcast listeners who currently support NPR through subscriptions."
+   },
+   {
+    "figure": "$17 million",
+    "context": "The total lifetime value driven back into the public radio system by subscription products."
+   },
+   {
+    "figure": "30%",
+    "context": "The cut Apple takes from the first year of an enrollment made through Apple Podcasts."
+   }
+  ],
+  "lesson": "When digital advertising becomes hyper-targeted, mass-market content faces a revenue squeeze because advertisers pay premiums only for specific demographics, forcing media organizations to pivot toward direct-to-consumer subscription models to maintain their mission.",
+  "opinions_and_predictions": [
+   "Alex Goldmark (Planet Money) believes the trend of hyper-targeted advertising is a market failure in providing media to the American public.",
+   "Alex Goldmark (Planet Money) thinks the shift toward direct audience support is necessary to keep shows free and serve the entire audience."
+  ],
+  "tickers": [],
+  "glossary": [
+   {
+    "term": "Churn rate",
+    "definition": "The percentage of subscribers who stop their subscription over a given period.",
+    "example": "Lita Maritz monitors both voluntary and involuntary churn to improve program retention."
+   },
+   {
+    "term": "Pre-roll/Mid-roll",
+    "definition": "Sponsor messages played before (pre-roll) or during (mid-roll) a podcast episode.",
+    "example": "Listeners hear these ads unless they subscribe to a sponsor-free tier."
+   },
+   {
+    "term": "Run of network",
+    "definition": "An advertising strategy where a sponsor's ads are placed across every podcast in a network rather than on a single show.",
+    "example": "Some sponsors choose run of network to reach the entire NPR audience during a specific week."
+   },
+   {
+    "term": "Fungible",
+    "definition": "A quality where one unit is interchangeable with another, meaning money from any source can be used for any expense.",
+    "example": "NPR treats subscription revenue as fungible, meaning it supports the whole system rather than just the show that generated the sign-up."
+   },
+   {
+    "term": "Baked in",
+    "definition": "Advertising spots that are permanently included in the final audio file of an episode rather than being inserted dynamically.",
+    "example": "Supporters may still hear baked-in ads during major fundraising drives."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "media economics",
+   "subscription models",
+   "digital advertising"
+  ],
+  "quality_note": "The source features an executive producer and a director of subscription growth discussing internal business models; claims regarding revenue and strategy are based on their direct experience.",
+  "worth_reading": true
+ }
+}

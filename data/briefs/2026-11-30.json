@@ -1,0 +1,39 @@
+{
+ "date": "2026-11-30",
+ "big_picture": "Today's news covers the political and governance crisis at Nvidia, the impact of persistent inflation and new tariffs, and the evolving business models in media and food production. These stories highlight how political influence and shifting market dynamics are reshaping corporate and consumer behavior.",
+ "themes": [
+  {
+   "title": "Nvidia's governance and political influence",
+   "explanation": "Nvidia's board reinstated CEO Jensen Huang 11 days after his resignation, following direct intervention by President Trump. This move has sparked intense scrutiny over the board's lack of independence, the use of dual-class stock structures to consolidate power, and concerns that the company is benefiting from a 'political put' that distorts market discipline.",
+   "item_ids": [
+    "odd-lots-e23860455f",
+    "prof-g-markets-d83619d2a9",
+    "patrick-boyle-d781bad7b5",
+    "prof-g-markets-0fb0e5b91c"
+   ]
+  },
+  {
+   "title": "Inflation, tariffs, and consumer shifts",
+   "explanation": "Underlying inflation remains at 3.2%, above the Fed's 2% target, with new tariffs on 16 countries expected to drive further price increases by 2027. Retailers are responding to these costs and the rise of AI shopping agents by shifting from emotional branding to transactional efficiency, while consumers are increasingly using substitution strategies to manage grocery budgets.",
+   "item_ids": [
+    "marketplace-ff3de53c4e",
+    "marketplace-6a63b47bb0"
+   ]
+  },
+  {
+   "title": "Media and niche business model pivots",
+   "explanation": "NPR is moving to a bundled 'NPR Plus' subscription model to counter declining donation rates and the market failure of hyper-targeted advertising for mass-market content. Similarly, Maui Nui Venison is navigating the tension between commercial success and ecological goals by harvesting invasive axis deer for the premium meat market.",
+   "item_ids": [
+    "planet-money-0db655c3a2",
+    "indicator-182ba12991"
+   ]
+  }
+ ],
+ "concept_of_the_day": {
+  "concept": "Dual-class stock structure",
+  "explanation": "A dual-class structure involves issuing two or more classes of shares with different voting rights, typically giving founders or insiders super-voting power compared to public shareholders. This mechanism allows management to maintain control over corporate decisions even if they own a minority of the company's total equity. In the case of Nvidia, this structure has been highlighted as a factor that can shield leadership from board oversight and shareholder accountability, potentially leading to governance failures."
+ },
+ "watch_for": [
+  "Consumer price increases due to new tariffs expected by 2027"
+ ]
+}

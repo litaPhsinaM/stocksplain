@@ -1,0 +1,88 @@
+{
+ "id": "indicator-182ba12991",
+ "source_id": "indicator",
+ "source_name": "The Indicator from Planet Money",
+ "kind": "podcast",
+ "title": "The Killing of an Invasive Deer",
+ "url": "https://www.npr.org/2026/11/30/nx-s1-6054930/the-killing-of-an-invasive-deer",
+ "media_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/1f305ee3-77ae-400c-9559-1dbdc3d43268/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=1f305ee3-77ae-400c-9559-1dbdc3d43268&feed=IFy3imsg&t=podcast&e=nx-s1-6054930&p=510325&d=513&size=8219672",
+ "published": "2026-11-30",
+ "duration": 513,
+ "digest_date": "2026-11-30",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "Protein craze and venison market",
+   "Maui Nui Venison commercial hunting",
+   "History of deer in Hawaii",
+   "Operational challenges and USDA rules",
+   "Business model and eradication dilemma"
+  ],
+  "headline": "Maui Nui Venison turns invasive deer into premium food",
+  "tldr": "Maui Nui Venison harvests invasive axis deer in Hawaii to sell as premium, wild-caught meat. The company faces a unique business tension: its success depends on maintaining a population of a species that is officially considered a destructive ecological threat.",
+  "key_points": [
+   {
+    "point": "Axis deer were introduced to Hawaii after World War II and have no natural predators, causing their population to grow by 20% to 30% annually.",
+    "why_it_matters": "Unchecked population growth of invasive species destroys local agriculture and native ecosystems, creating a need for population control."
+   },
+   {
+    "point": "Maui Nui Venison operates under strict USDA regulations, requiring immediate, humane field slaughter to process wild deer into commercial meat.",
+    "why_it_matters": "Regulatory compliance is essential for selling meat across state lines, but field processing is logistically difficult and physically demanding."
+   },
+   {
+    "point": "The company sells its venison at a premium price, charging $79 for a 12-pack of jerky sticks, roughly double the cost of farmed venison.",
+    "why_it_matters": "Marketing wild-caught meat as a premium, healthy product allows the company to offset the high costs of specialized hunting and processing."
+   },
+   {
+    "point": "CEO Jake Muise acknowledges that complete eradication of the deer would end the company's business model.",
+    "why_it_matters": "This creates a conflict between the ecological goal of removing an invasive species and the commercial goal of sustaining a supply chain."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "20% to 30%",
+    "context": "The annual growth rate of the axis deer population on Maui."
+   },
+   {
+    "figure": "$79",
+    "context": "The retail price for a 12-pack of wild venison jerky sticks."
+   },
+   {
+    "figure": "10%",
+    "context": "The portion of harvested meat that the company donates to the local community for free."
+   }
+  ],
+  "lesson": "When a business model relies on harvesting a resource that is also an environmental nuisance, the company's long-term survival may depend on managing the resource rather than eliminating it, creating a misalignment between commercial interests and ecological restoration.",
+  "opinions_and_predictions": [
+   "Jake Muise (CEO, Maui Nui Venison) believes that the axis deer has value to the community as a food source, despite its status as an ecological disaster.",
+   "Jake Muise (CEO, Maui Nui Venison) argues that wild-harvested animals are healthier because they choose their own diet compared to farmed livestock."
+  ],
+  "tickers": [],
+  "glossary": [
+   {
+    "term": "Invasive species",
+    "definition": "An organism that is not native to a specific location and causes harm to the environment, economy, or human health.",
+    "example": "The axis deer in Hawaii are considered invasive because they destroy local agriculture."
+   },
+   {
+    "term": "Eviscerated",
+    "definition": "The process of removing the internal organs from a carcass.",
+    "example": "Maui Nui must eviscerate the deer shortly after shooting to meet USDA food safety standards."
+   },
+   {
+    "term": "Captive bolt pistol",
+    "definition": "A tool used in slaughterhouses to render an animal unconscious instantly by firing a metal bolt into the skull.",
+    "example": "While slaughterhouses use captive bolt pistols, field hunters use precise gunshots to achieve the same result."
+   }
+  ],
+  "level": "beginner",
+  "topics": [
+   "business models",
+   "agriculture",
+   "sustainability"
+  ],
+  "quality_note": "The report features interviews with the company CEO and on-the-ground observations by the reporter, though the health claims regarding the meat are presented as marketing testimonials rather than verified data.",
+  "worth_reading": true
+ }
+}
