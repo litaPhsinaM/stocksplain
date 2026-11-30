@@ -166,3 +166,34 @@ jobs:
         run: |
           if [ "$(TZ=America/New_York date +%-H)" -ge 12 ]; then echo "Midday run: the email went out this morning."; exit 0; fi
           python -m digest.email_daily
+
+  # The owner's status email: what readers see now, what went wrong (in plain words) and how many people came.
+  # Runs even when an earlier job failed, so a broken run is reported too. Goes to OWNER_EMAIL, else the SMTP_USER inbox.
+  report:
+    needs: [digest, deploy, email]
+    if: ${{ always() && needs.digest.outputs.ran == 'yes' && inputs.dry_run != true }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    continue-on-error: true
+    permissions:
+      contents: read
+      actions: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q "psycopg[binary]"
+      - name: Send the status email
+        env:
+          SUPABASE_DB_URL: ${{ secrets.SUPABASE_DB_URL }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          OWNER_EMAIL: ${{ secrets.OWNER_EMAIL }}
+          GITHUB_TOKEN: ${{ github.token }}
+          RESULT_DIGEST: ${{ needs.digest.result }}
+          RESULT_DEPLOY: ${{ needs.deploy.result }}
+          RESULT_EMAIL: ${{ needs.email.result }}
+        run: python -m digest.status_email

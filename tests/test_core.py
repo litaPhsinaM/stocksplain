@@ -304,3 +304,17 @@ def test_after_one_full_outage_later_jobs_dont_wait_again(monkeypatch):
         with pytest.raises(RuntimeError):
             S._gemini_call(["x"], cfg, lambda r: r, models=["m"])
     assert slept == [20, 60, 120]   # the full backoff happened once, not twice
+
+
+def test_status_email_explains_problems_in_plain_words(tmp_path, monkeypatch):
+    import json
+    from digest import status_email as S
+    (tmp_path / "runlog").mkdir()
+    (tmp_path / "runlog" / "2026-11-30-am.json").write_text(json.dumps({"steps": ["episodes"], "episodes_failed": [
+        {"episode": "Pod: Ep 1", "why": "no Gemini model answered: 503 UNAVAILABLE"}]}))
+    monkeypatch.setattr(S, "DATA", tmp_path)
+    monkeypatch.setattr(S, "published", lambda d: {"episodes": 3, "sources": 2, "top": ["A"], "hot_updated": None,
+                                                   "brief": True, "quiz": True, "audio": False})
+    m = S.compose("2026-11-30", "am", {"digest": "failure"}, None, None)
+    assert m["subject"].startswith(("⚠️", "❌")) and "Morning run" in m["subject"]
+    assert "Google's AI (Gemini)" in m["text"] and "didn't finish" in m["text"] and "Audio: MISSING" in m["text"]

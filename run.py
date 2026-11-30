@@ -24,6 +24,7 @@ ROOT = Path(__file__).parent
 DATA = ROOT / "data"
 ITEMS, BRIEFS, TRANSCRIPTS, MARKET = DATA / "items", DATA / "briefs", DATA / "transcripts", DATA / "market"
 HOT, QUIZ, AUDIO, ECON = DATA / "hot", DATA / "quiz", DATA / "audio", DATA / "econ"
+RUNLOG = DATA / "runlog"  # what each run did and what went wrong, for the owner's status email (digest/status_email.py)
 HOT_EARLIER = DATA / "hot_earlier"  # the morning's top stories, kept when the midday update replaces them
 STATE = DATA / "state.json"
 
@@ -130,6 +131,25 @@ def redo(ids: list[str], today: str):
     for date in sorted({r["digest_date"] for r in records}):
         write_brief(date)
     build.build(ROOT)
+
+
+_runlog: dict = {}
+
+
+def runlog(key: str, value, today: str | None = None):
+    """Record one fact about this run (appended to a list) and save the file straight away, so even a run that is
+    stopped halfway (time limit) leaves an account of what it got done."""
+    if today:
+        _runlog.setdefault("date", today)
+        _runlog.setdefault("edition", edition())
+        _runlog.setdefault("started", dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"))
+    if not _runlog.get("date"):
+        return
+    _runlog.setdefault(key, []).append(value)
+    _runlog["backups"] = dict(summarize.backup_uses)
+    _runlog["gemini_down"] = summarize._gemini_outage
+    RUNLOG.mkdir(parents=True, exist_ok=True)
+    (RUNLOG / f"{_runlog['date']}-{_runlog['edition']}.json").write_text(json.dumps(_runlog, indent=1))
 
 
 def edition() -> str:
@@ -379,44 +399,53 @@ def main():
                 continue
             if args.max_minutes and (dt.datetime.now() - started).total_seconds() > args.max_minutes * 60:
                 print(f"    (out of time, leaving for the next run: {item.title})")
+                runlog("episodes_left", f"{src['name']}: {item.title}", today)
                 continue
             try:
                 process(item, today)
                 state["seen"][item.id] = "done"
                 new_count += 1
+                runlog("episodes_done", f"{src['name']}: {item.title}", today)
             except Exception as e:
                 print(f"    ! failed (will retry next run): {e}")
+                runlog("episodes_failed", {"episode": f"{src['name']}: {item.title}", "why": " ".join(str(e).split())[:160]}, today)
                 traceback.print_exc(limit=2)
             save_state(state)
 
     if args.dry_run:
         return
+    runlog("steps", "episodes", today)
     # Also after a run that saved episodes but died before the brief (e.g. Gemini down), so a rerun finishes the day.
     if new_count or not (BRIEFS / f"{today}.json").exists():
         try:
             write_brief(today)
         except Exception as e:  # never lose the hot topics, prices, quiz and site over one failed step
             print(f"! daily brief failed (a rerun will retry it): {e}")
+            runlog("problems", {"step": "daily brief", "why": " ".join(str(e).split())[:160]}, today)
     try:
         write_hot(today, cfg)
     except Exception as e:
         print(f"! hot topics failed: {e}")
+        runlog("problems", {"step": "top stories", "why": " ".join(str(e).split())[:160]}, today)
     try:
         write_market(today, cfg)
     except Exception as e:  # prices are a nice-to-have; never block the digest
         print(f"! market snapshot failed: {e}")
+        runlog("problems", {"step": "market prices", "why": " ".join(str(e).split())[:160]}, today)
     write_econ(today)
     write_glossary_meta()
     try:
         write_extras(today)
     except Exception as e:
         print(f"! quiz/audio failed: {e}")
+        runlog("problems", {"step": "quiz and audio", "why": " ".join(str(e).split())[:160]}, today)
     if not args.no_score:  # the cloud job scores in its own optional step, so a slow Gemini can't fail the day
         try:
             from digest import claims
             claims.resolve()
         except Exception as e:
             print(f"! scoring forecasts failed: {e}")
+    runlog("steps", "finished")
     build.build(ROOT)
 
 

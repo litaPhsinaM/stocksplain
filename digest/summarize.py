@@ -361,6 +361,7 @@ def _with_deadline(fn, seconds: float):
     return box["ok"]
 
 
+backup_uses = {"Groq": 0, "Claude": 0}  # jobs a backup AI wrote in this run (for the owner's status email)
 _gemini_outage = False  # set once every model has failed through a full backoff in this run
 
 
@@ -494,6 +495,7 @@ def _groq_generate(prompt: str, schema):
     text = text.translate({0x202F: " ", 0x00A0: " ", 0x2011: "-", 0x2010: "-"})
     out = _validate_dropping_bad_items(schema, text)
     last_model = GROQ_MODEL
+    backup_uses["Groq"] += 1
     return out
 
 
@@ -515,6 +517,7 @@ def _claude_generate(prompt: str, schema):
     if resp.stop_reason != "end_turn" or resp.parsed_output is None:
         raise RuntimeError(f"Claude gave no usable answer ({resp.stop_reason})")
     last_model = CLAUDE_MODEL
+    backup_uses["Claude"] += 1
     return resp.parsed_output
 
 
