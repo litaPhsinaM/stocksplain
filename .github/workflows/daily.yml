@@ -186,6 +186,9 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -q "psycopg[binary]"
+      - name: Tell search engines about today's pages (IndexNow)
+        continue-on-error: true
+        run: pip install -q jinja2 pyyaml pydantic && python scripts/indexnow.py
       - name: Send the status email
         env:
           SUPABASE_DB_URL: ${{ secrets.SUPABASE_DB_URL }}

@@ -187,6 +187,9 @@ def _arch_stats(root: Path, data: Path, items: list, hots: dict) -> dict:
     }
 
 
+INDEXNOW_KEY = "1152f40067903c9af5c11a5d69d3dfd9"  # public by design (served at /<key>.txt)
+
+
 def build(root: Path):
     # Build into a temporary folder and swap it in at the end, so the live site is never half-built,
     # and a failed build leaves the previous site untouched.
@@ -240,6 +243,11 @@ def build(root: Path):
         t["seen"] = sorted({s["id"]: s for s in t.get("seen", [])}.values(), key=lambda s: s["date"], reverse=True)
     glossary = sorted(glossary.values(), key=lambda t: t["term"].lower().lstrip("'\"("))
     finance = [t for t in glossary if t["topic"] != "other" and len(t["definition"]) > 40]
+    used = set()  # each finance word gets its own page, glossary/<word>.html (rendered further down)
+    for t in finance:
+        page = (_slug(t["term"]) or "term")[:70] + ".html"
+        if page not in used:
+            used.add(page); t["page"] = page
     word_of_day = finance[dt.date.today().toordinal() % len(finance)] if finance else None
     glossary_topics = [{"key": k, "label": label, "emoji": e, "n": sum(t["topic"] == k for t in glossary)}
                        for k, label, e, _ in glossary_meta.TOPICS if any(t["topic"] == k for t in glossary)]
@@ -377,6 +385,14 @@ def build(root: Path):
     for i, l in enumerate(lessons):  # one indexable page per lesson
         render("lesson.html", f"lessons/{l['slug']}.html", "../", l=l, total=len(lessons), all=lessons,
                next=lessons[i + 1] if i + 1 < len(lessons) else None)
+    # One page per finance word ("What is a P/E ratio?"): what people actually search for, and what AI answers quote.
+    for t in finance:
+        if not t.get("page"):
+            continue
+        related = [r for r in finance if r["topic"] == t["topic"] and r is not t and r.get("page")]
+        related = related[(sum(map(ord, t["term"])) % max(1, len(related))):][:8] or related[:8]
+        render("term.html", f"glossary/{t['page']}", "../", t=t, related=related, n_terms=len(glossary))
+
     # One shareable page per story, with its own link-preview image (recent days only; older pages use the site's).
     newest = dates[0] if dates else None
     cutoff = (dt.date.today() - dt.timedelta(days=share.IMAGE_DAYS)).isoformat()
@@ -413,7 +429,30 @@ def build(root: Path):
         f'<meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url={rel}">'
         f'<script>location.replace("{rel}")</script><p>Opening the Stocksplain Android download… '
         f'<a href="{rel}">Tap here if nothing happens</a>.</p>')
-    (out / "robots.txt").write_text(f"User-agent: *\nDisallow: /admin.html\nSitemap: {site_url}sitemap.xml\n")
+    # Google News sitemap: the last two days' story pages (what Google News and "Top stories" pick up quickly).
+    from xml.sax.saxutils import escape as xesc
+    recent = [s for s in stories if s["date"] >= (dt.date.today() - dt.timedelta(days=2)).isoformat()]
+    news = "".join(f"<url><loc>{site_url}{s['path']}</loc><news:news><news:publication><news:name>Stocksplain</news:name>"
+                   f"<news:language>en</news:language></news:publication><news:publication_date>{s['date']}</news:publication_date>"
+                   f"<news:title>{xesc(s['title'])}</news:title></news:news></url>" for s in recent)
+    (out / "sitemap-news.xml").write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+                                          f'xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">{news}</urlset>\n')
+    (out / "robots.txt").write_text(f"User-agent: *\nDisallow: /admin.html\nSitemap: {site_url}sitemap.xml\n"
+                                    f"Sitemap: {site_url}sitemap-news.xml\n")
+    # IndexNow: proves we own the site, so scripts/indexnow.py can tell Bing (which feeds ChatGPT search, Copilot and
+    # DuckDuckGo), Yandex and others about new pages the minute they're published.
+    (out / f"{INDEXNOW_KEY}.txt").write_text(INDEXNOW_KEY)
+    # llms.txt: a plain map of the site for AI assistants and AI search.
+    (out / "llms.txt").write_text(
+        "# Stocksplain\n\n> Free investing education: every weekday, 15 finance podcasts and 27 newsrooms are summarized in "
+        "plain English for beginners, with every number checked against its source. Education, not financial advice.\n\n"
+        f"- [Today's market news explained]({site_url}): top stories, podcast summaries, quiz, audio briefing\n"
+        f"- [Archive of every day]({site_url}archive.html)\n"
+        f"- [Free beginner investing course]({site_url}learn.html): {len(lessons)} lessons\n"
+        f"- [Investing glossary]({site_url}glossary.html): finance terms in plain English\n"
+        f"- [Pundit scorecard]({site_url}scorecard.html): how podcast forecasts turned out\n"
+        f"- [Sources]({site_url}sources.html) and [About]({site_url}about.html)\n\n## Latest stories\n\n"
+        + "".join(f"- [{s['title']}]({site_url}{s['path']}): {s['text'][:160]}\n" for s in stories[:15]))
     (out / "search.json").write_text(json.dumps(_search_index(items, hots, glossary, markets), separators=(",", ":")))
     old = root / "site.old"
     if old.exists():

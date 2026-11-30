@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+{% set active = 'glossary' %}
+{% block title %}What is {{ t.term }}? Meaning in Plain English · Stocksplain{% endblock %}
+{% block description %}{{ t.definition|truncate(160, false, '…') }}{% endblock %}
+{% block og_type %}article{% endblock %}
+{% block jsonld %}<script type="application/ld+json">{{ {
+  "@context": "https://schema.org", "@type": "DefinedTerm", "name": t.term, "description": t.definition, "url": canonical,
+  "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "Stocksplain investing glossary", "url": site_url ~ "glossary.html"}
+}|tojson }}</script>
+<script type="application/ld+json">{{ {
+  "@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is " ~ t.term ~ "?",
+  "acceptedAnswer": {"@type": "Answer", "text": t.definition ~ (" For example: " ~ t.example if t.example else "")}}]
+}|tojson }}</script>{% endblock %}
+{% block content %}
+<nav class="crumbs small muted" aria-label="Breadcrumb"><a href="{{ prefix }}glossary.html">Glossary</a> › {{ t.topic_label }}</nav>
+<article class="card story-page">
+  <div class="eyebrow">{{ t.topic_emoji }} {{ t.topic_label }} · Investing glossary</div>
+  <h1>What is {{ t.term }}?</h1>
+  {% if t.aka %}<p class="muted small">Also written: {{ t.aka|join(', ') }}</p>{% endif %}
+  <p class="lede">{{ t.definition }}</p>
+  {% if t.example %}<div class="lesson"><div class="eyebrow">Example</div><p>{{ t.example }}</p></div>{% endif %}
+
+  {% if t.seen %}<h2>{{ t.term }} in the news</h2>
+  <p class="muted small">Where this word came up in the podcasts and stories we explained:</p>
+  <ul class="sp-more">{% for s in t.seen[:6] %}
+    <li><a href="{{ prefix }}days/{{ s.date }}.html#{{ s.id }}"><span class="muted small">{{ s.date }}</span>{{ s.title }}</a></li>
+  {% endfor %}</ul>{% endif %}
+
+  {% if t.lessons %}<h2>Learn it properly</h2>
+  <ul class="sp-more">{% for l in t.lessons[:3] %}
+    <li><a href="{{ prefix }}learn.html#{{ l.id }}"><span class="muted small">Free lesson</span>{{ l.title }}</a></li>
+  {% endfor %}</ul>{% endif %}
+
+  {% if related %}<h2>Related words</h2>
+  <p class="sp-related">{% for r in related %}<a class="sp-pill" href="{{ prefix }}glossary/{{ r.page }}">{{ r.term }}</a>{% endfor %}</p>{% endif %}
+  <p class="asof">Education, not financial advice.</p>
+</article>
+<section class="card sp-next">
+  <h2>Learn investing in 5 minutes a day</h2>
+  <p class="muted">Stocksplain explains today's market news in plain English, with a quiz and free beginner lessons. No account needed.</p>
+  <div class="sp-cta"><a class="btn" href="{{ prefix }}index.html?ref=glossary">See today's stories →</a><a class="btn ghost" href="{{ prefix }}glossary.html">All {{ n_terms }} words</a></div>
+</section>
+{% endblock %}

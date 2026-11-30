@@ -43,7 +43,7 @@
   <div class="dict-cols">
   {% for t in group %}
   <article class="gterm" id="{{ t.term|slug }}" data-topic="{{ t.topic }}">
-    <h3><span class="gt-word">{{ t.term }}</span> <span class="gt-topic t-{{ t.topic }}">{{ t.topic_label }}</span></h3>
+    <h3><span class="gt-word">{% if t.page %}<a href="glossary/{{ t.page }}">{{ t.term }}</a>{% else %}{{ t.term }}{% endif %}</span> <span class="gt-topic t-{{ t.topic }}">{{ t.topic_label }}</span></h3>
     {% if t.aka %}<p class="gt-aka">also written: {{ t.aka|join(', ') }}</p>{% endif %}
     <p class="gt-def">{{ t.definition }}</p>
     {% if t.example %}<p class="ex">e.g. {{ t.example }}</p>{% endif %}
