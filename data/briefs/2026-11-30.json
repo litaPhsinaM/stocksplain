@@ -1,39 +1,52 @@
 {
  "date": "2026-11-30",
- "big_picture": "Today's news covers the political and governance crisis at Nvidia, the impact of persistent inflation and new tariffs, and the evolving business models in media and food production. These stories highlight how political influence and shifting market dynamics are reshaping corporate and consumer behavior.",
+ "big_picture": "Nvidia's board faces intense scrutiny and political backlash following the controversial reinstatement of CEO Jensen Huang. Meanwhile, markets are adjusting to persistent inflation, new tariffs, and the rise of 24-hour trading.",
  "themes": [
   {
-   "title": "Nvidia's governance and political influence",
-   "explanation": "Nvidia's board reinstated CEO Jensen Huang 11 days after his resignation, following direct intervention by President Trump. This move has sparked intense scrutiny over the board's lack of independence, the use of dual-class stock structures to consolidate power, and concerns that the company is benefiting from a 'political put' that distorts market discipline.",
+   "title": "Nvidia's governance crisis and political influence",
+   "explanation": "Nvidia's board reinstated CEO Jensen Huang 11 days after his resignation, following direct intervention from President Trump. This move has sparked widespread criticism regarding the board's lack of independence, potential corruption, and the risks of 'political capitalism' where corporate leadership is shielded by government officials rather than market discipline.",
    "item_ids": [
     "odd-lots-e23860455f",
     "prof-g-markets-d83619d2a9",
     "patrick-boyle-d781bad7b5",
-    "prof-g-markets-0fb0e5b91c"
+    "prof-g-markets-0fb0e5b91c",
+    "bloomberg-surveillance-aa37b34598",
+    "bloomberg-surveillance-32b91eebf5"
    ]
   },
   {
-   "title": "Inflation, tariffs, and consumer shifts",
-   "explanation": "Underlying inflation remains at 3.2%, above the Fed's 2% target, with new tariffs on 16 countries expected to drive further price increases by 2027. Retailers are responding to these costs and the rise of AI shopping agents by shifting from emotional branding to transactional efficiency, while consumers are increasingly using substitution strategies to manage grocery budgets.",
+   "title": "Economic shifts: Inflation, tariffs, and consumer behavior",
+   "explanation": "Underlying inflation remains at 3.2%, above the Fed's 2% target, with new tariffs expected to drive further price increases by 2027. Consumers are adjusting to these costs through substitution, such as buying cheaper food staples, while retailers are shifting from emotional branding to price-based bidding as AI shopping bots replace human eyeballs.",
    "item_ids": [
     "marketplace-ff3de53c4e",
-    "marketplace-6a63b47bb0"
+    "marketplace-6a63b47bb0",
+    "bloomberg-surveillance-32b91eebf5"
    ]
   },
   {
-   "title": "Media and niche business model pivots",
-   "explanation": "NPR is moving to a bundled 'NPR Plus' subscription model to counter declining donation rates and the market failure of hyper-targeted advertising for mass-market content. Similarly, Maui Nui Venison is navigating the tension between commercial success and ecological goals by harvesting invasive axis deer for the premium meat market.",
+   "title": "Financial innovation and structural market changes",
+   "explanation": "Retiring baby boomers are driving demand for buffer ETFs that offer downside protection, while major exchanges prepare to launch 24-hour trading on December 6th. Additionally, NPR is shifting to a bundled subscription model to address the revenue squeeze caused by hyper-targeted advertising.",
    "item_ids": [
+    "animal-spirits-c8c58fd283",
     "planet-money-0db655c3a2",
+    "bloomberg-surveillance-aa37b34598"
+   ]
+  },
+  {
+   "title": "Corporate and ecological business models",
+   "explanation": "Elon Musk is exploring a potential $3 trillion merger between Tesla and SpaceX, raising concerns about key-person risk. Separately, Maui Nui Venison faces a unique business tension where its commercial success depends on the continued existence of an invasive species it is tasked with harvesting.",
+   "item_ids": [
+    "wsj-whats-news-6fdd9718e6",
     "indicator-182ba12991"
    ]
   }
  ],
  "concept_of_the_day": {
-  "concept": "Dual-class stock structure",
-  "explanation": "A dual-class structure involves issuing two or more classes of shares with different voting rights, typically giving founders or insiders super-voting power compared to public shareholders. This mechanism allows management to maintain control over corporate decisions even if they own a minority of the company's total equity. In the case of Nvidia, this structure has been highlighted as a factor that can shield leadership from board oversight and shareholder accountability, potentially leading to governance failures."
+  "concept": "Key-person risk",
+  "explanation": "Key-person risk occurs when a company's success, valuation, or strategic direction is disproportionately tied to the actions or reputation of a single individual. In the case of the potential Tesla-SpaceX merger, the company's value is heavily dependent on Elon Musk, meaning any scandal or decision involving him directly impacts the stock price. Boards typically use independent committees to mitigate this risk, ensuring that major corporate decisions are made in the interest of shareholders rather than the personal desires of the leader. When this oversight fails, as seen in the Nvidia scandal, the company becomes vulnerable to the leader's personal legal and reputational liabilities."
  },
  "watch_for": [
-  "Consumer price increases due to new tariffs expected by 2027"
+  "December 6th: Major exchanges launch overnight trading sessions",
+  "2027: Expected consumer price increases due to new tariffs"
  ]
 }

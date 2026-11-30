@@ -1,0 +1,111 @@
+{
+ "id": "wsj-whats-news-6fdd9718e6",
+ "source_id": "wsj-whats-news",
+ "source_name": "WSJ What's News",
+ "kind": "podcast",
+ "title": "SpaceX and Tesla Near $3 Trillion Mega-Merger",
+ "url": "https://www.wsj.com/podcasts/whats-news",
+ "media_url": "https://dowjones.simplecastaudio.com/3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b/episodes/4da0d017-0e79-4b8f-8753-7dff10019081/audio/128/default.mp3?aid=rss_feed&awCollectionId=3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b&awEpisodeId=4da0d017-0e79-4b8f-8753-7dff10019081&feed=BA5QWI2p",
+ "published": "2026-11-30",
+ "duration": 829,
+ "digest_date": "2026-11-30",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "SpaceX and Tesla potential merger",
+   "Global market sell-off and AI stocks",
+   "World Liberty Financial token crash",
+   "Nvidia CEO congressional briefing",
+   "Spanish election results",
+   "Chernobyl radiation containment risks",
+   "China second-hand luxury market growth"
+  ],
+  "headline": "SpaceX and Tesla explore $3 trillion merger; Spanish voters oust socialist government",
+  "tldr": "Elon Musk is negotiating a potential merger between SpaceX and Tesla to consolidate his companies, while global markets face volatility and political shifts in Spain. Meanwhile, Nvidia's CEO faces congressional scrutiny, and Ukraine struggles to maintain the Chernobyl nuclear site amid ongoing war.",
+  "key_points": [
+   {
+    "point": "SpaceX and Tesla are in talks for a potential merger that could create a $3 trillion entity, with a possible premium of at least 20% for Tesla shareholders.",
+    "why_it_matters": "A deal of this scale would be one of the largest corporate tie-ups ever, significantly altering the structure of two major tech companies."
+   },
+   {
+    "point": "World Liberty Financial, a crypto project linked to the Trump family, saw its token crash over 50% after selling Ether holdings to pay down debt.",
+    "why_it_matters": "The event caused the project's stablecoin to briefly lose its dollar peg, highlighting the volatility and liquidity risks inherent in niche crypto assets."
+   },
+   {
+    "point": "Spain's conservative Popular Party won the most seats in a recent election, signaling a shift away from the socialist government as voters prioritized housing and immigration.",
+    "why_it_matters": "The potential coalition with the far-right Vox party marks a significant political realignment in a major European economy."
+   },
+   {
+    "point": "Chernobyl's safe confinement structure requires repairs by 2030 to prevent radiation leaks, but war-related electronic jamming and safety risks are hindering maintenance.",
+    "why_it_matters": "The degradation of nuclear containment infrastructure poses a long-term environmental and health risk in a conflict zone."
+   },
+   {
+    "point": "China's second-hand luxury market is growing rapidly, exceeding $4 billion last year, as younger consumers shift toward more rational spending habits.",
+    "why_it_matters": "This shift indicates a change in consumer sentiment in a key luxury market, forcing brands to adapt to resale trends."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "$3 trillion",
+    "context": "The combined market value of SpaceX and Tesla."
+   },
+   {
+    "figure": "40%",
+    "context": "The decline in South Korea's KOSPI index since June."
+   },
+   {
+    "figure": "94 cents",
+    "context": "The low point reached by the World Liberty stablecoin after it lost its dollar peg."
+   },
+   {
+    "figure": "$4 billion",
+    "context": "The estimated size of China's second-hand luxury sector last year."
+   }
+  ],
+  "lesson": "When a company's value is tied to one leader, the stock reacts to that person's risks (key-person risk); boards reduce it with independent committees to ensure negotiations serve shareholders rather than the leader's personal interests.",
+  "opinions_and_predictions": [
+   "Ben Dummett (WSJ) believes there is a good chance the SpaceX-Tesla deal could be announced as soon as the end of this year or early in 2027.",
+   "Ben Dummett (WSJ) suggests it is naive to think directors negotiating the merger are not influenced by Elon Musk's desires.",
+   "Ben Dummett (WSJ) assumes that even if Musk lacks formal voting control, he will own enough of the combined company to de facto control it.",
+   "Allison Hoe (APac consumer strategist) predicts that the winners in the Chinese luxury market will be brands that participate in the resale sector."
+  ],
+  "tickers": [
+   "Tesla (TSLA)",
+   "Nvidia (NVDA)",
+   "Samsung",
+   "SK Hynix"
+  ],
+  "glossary": [
+   {
+    "term": "Share swap",
+    "definition": "A transaction where one company acquires another by exchanging its own shares for the shares of the target company.",
+    "example": "SpaceX may offer its shares in exchange for Tesla shares to complete the merger."
+   },
+   {
+    "term": "Stablecoin",
+    "definition": "A type of cryptocurrency designed to have a stable value, usually pegged to a fiat currency like the US dollar.",
+    "example": "World Liberty's USD1 stablecoin is intended to stay at $1 but briefly dropped to 94 cents."
+   },
+   {
+    "term": "Liquidation risk",
+    "definition": "The risk that an asset must be sold quickly at a lower price to meet debt obligations or cash needs.",
+    "example": "World Liberty sold its Ether holdings to reduce the risk of being forced to liquidate assets during a market downturn."
+   },
+   {
+    "term": "Dollar peg",
+    "definition": "A policy or mechanism where a currency or asset is maintained at a fixed value relative to the US dollar.",
+    "example": "The USD1 stablecoin lost its dollar peg when it fell below $1."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "mergers and acquisitions",
+   "geopolitics",
+   "crypto",
+   "consumer trends"
+  ],
+  "quality_note": "The report relies on interviews with journalists and analysts, providing a mix of factual reporting on corporate and political events alongside expert commentary.",
+  "worth_reading": true
+ }
+}

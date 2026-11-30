@@ -1,135 +1,167 @@
 {
  "date": "2026-11-30",
- "edition": "am",
- "updated": "5:45 am ET",
+ "edition": "pm",
+ "updated": "12:35 pm ET",
  "topics": [
   {
-   "title": "Spain's conservative and far-right parties win snap election",
-   "explanation": "The conservative People's Party and the far-right Vox party secured a parliamentary majority in Spain's snap election, ending eight years of Socialist rule under Prime Minister Pedro S\u00e1nchez. The result is expected to shift the country's political direction and potentially align it more closely with the US administration.",
-   "why_it_matters": "Political shifts in major European economies can influence regional policy, bond market sentiment, and trade relations, with investors already noting potential gains for Spanish banks and property stocks.",
-   "tickers": [],
-   "beat": "policy",
-   "headline_ids": [
-    "hb9521c3d",
-    "ha4ed9db2",
-    "h6129b579",
-    "h157b7e45",
-    "hcc7e41f3"
-   ]
-  },
-  {
-   "title": "Nvidia CEO Jensen Huang to testify before US Congress",
-   "explanation": "Nvidia CEO Jensen Huang is scheduled to testify before both houses of Congress this week in closed-door sessions. Lawmakers are expected to question him on various issues, including national security concerns related to the company's AI chip business.",
-   "why_it_matters": "As a central figure in the AI trade, regulatory and legislative scrutiny of Nvidia's leadership and operations can significantly impact investor sentiment toward the broader semiconductor and AI sectors.",
+   "title": "Nvidia CEO Jensen Huang faces congressional hearings",
+   "explanation": "Nvidia CEO Jensen Huang is set to testify before Congress this week regarding national security, the economy, and his company's ties to China. Lawmakers are expected to grill him on chip smuggling concerns and his reported personal connections to a suspected Chinese spy.",
+   "why_it_matters": "As a central player in the AI hardware industry, Nvidia's regulatory and political challenges could significantly impact the broader AI trade and semiconductor market sentiment.",
    "tickers": [
     "NVDA"
    ],
    "beat": "tech",
    "headline_ids": [
-    "h1686515c",
-    "hf5dcc855",
     "hdc2ee63d",
-    "h5e8e5649",
-    "h56e3abc6"
+    "hdb4a2b4d",
+    "h0c198184",
+    "h1686515c",
+    "h77a141c0"
    ]
   },
   {
-   "title": "Oil prices face monthly decline amid OPEC+ deadlock and export recovery",
-   "explanation": "Crude oil prices are on track for a monthly loss in November, ending a four-month winning streak as increased exports from the Middle East raise concerns about a potential global supply glut. Additionally, OPEC+ members remain deadlocked over production quotas, failing to reach an agreement on future targets.",
-   "why_it_matters": "Oil price volatility impacts global inflation, energy costs for consumers, and the profitability of energy-dependent industries, making OPEC+ production decisions a key indicator for market stability.",
+   "title": "Anthropic delays AI model training to prioritize safety",
+   "explanation": "Anthropic has delayed the pretraining of its next AI model by at least six weeks to address safety and self-improvement concerns. CEO Dario Amodei is also calling for new legislation to empower the government to pause development of advanced AI systems.",
+   "why_it_matters": "This move highlights the growing tension between rapid AI innovation and the industry's push for safety guardrails, which could influence future regulatory frameworks for all AI developers.",
+   "tickers": [],
+   "beat": "tech",
+   "headline_ids": [
+    "hf0510b51",
+    "hda1a479a",
+    "hc4b2cdef",
+    "hf835f19e",
+    "haa35b240"
+   ]
+  },
+  {
+   "title": "Spain's right-wing parties win general election",
+   "explanation": "Spain's conservative parties secured a victory in the snap election, ousting Prime Minister Pedro S\u00e1nchez. The result is expected to shift the country's political direction and potentially improve relations with the Trump administration.",
+   "why_it_matters": "Political shifts in major European economies can influence regional fiscal policies, trade relations, and market stability for investors with exposure to Spanish assets.",
+   "tickers": [],
+   "beat": "policy",
+   "headline_ids": [
+    "hb9521c3d",
+    "hccee2678",
+    "h15d8570e",
+    "ha4ed9db2",
+    "h26cf2b84"
+   ]
+  },
+  {
+   "title": "OPEC+ fails to reach agreement on production quotas",
+   "explanation": "OPEC+ members remain deadlocked over production targets, with Iraq demanding a higher quota despite Saudi opposition. Meanwhile, oil prices are heading for a monthly decline as markets weigh supply surpluses against ongoing Middle East tensions.",
+   "why_it_matters": "Disagreements within OPEC+ can lead to increased volatility in global oil prices, which directly impacts energy costs and inflation expectations for the global economy.",
    "tickers": [],
    "beat": "energy",
    "headline_ids": [
+    "h518cebf8",
+    "h9cfad775",
     "h9049df80",
-    "h71cddb4c",
-    "hd84fa9ad",
-    "hf6c0554e"
+    "haf04fae3",
+    "hd84fa9ad"
    ]
   },
   {
-   "title": "India's economy maintains strong growth as central bank weighs rate hikes",
-   "explanation": "India's economy grew by 7.9% in the second quarter, exceeding estimates and maintaining strong momentum. This robust performance is giving the Reserve Bank of India (RBI) room to consider further interest rate increases to combat persistent inflation.",
-   "why_it_matters": "Strong economic data in major emerging markets often attracts foreign investment, but aggressive interest rate hikes to curb inflation can also increase borrowing costs and impact local equity and bond markets.",
-   "tickers": [],
-   "beat": "economy",
-   "headline_ids": [
-    "h7bb6537c",
-    "h07fe9803",
-    "h76958e62",
-    "he66f03e8"
-   ]
-  },
-  {
-   "title": "Amazon launches AI-powered workplace apps to compete with Microsoft",
-   "explanation": "Amazon has announced new AI-powered word processing and spreadsheet applications designed to challenge Microsoft's dominance in the workplace software market. This move comes as Microsoft's Azure cloud platform continues to gain ground on Amazon Web Services.",
-   "why_it_matters": "Competition between tech giants in the AI-integrated software space is a major driver of innovation and market share shifts, directly impacting the long-term growth outlook for these companies.",
+   "title": "Amazon expands AI-powered productivity tools",
+   "explanation": "Amazon Web Services has launched a suite of AI-native productivity apps, including Docs, Sheets, and Slides, to compete directly with Microsoft and Google. This follows the company's broader push into agentic AI workspace solutions.",
+   "why_it_matters": "Amazon's entry into the productivity software market intensifies the competition for enterprise AI dominance, potentially challenging the market share of established tech incumbents.",
    "tickers": [
-    "AMZN",
-    "MSFT"
+    "AMZN"
    ],
    "beat": "tech",
    "headline_ids": [
+    "h4535914a",
     "hbcd62739",
-    "h54984ae0"
+    "hd65e0127"
    ]
   },
   {
-   "title": "Dangote Refinery completes record-breaking IPO in Africa",
-   "explanation": "The Dangote Petroleum Refinery and Petrochemicals FZE successfully raised $2.04 billion in Africa's largest initial public offering to date. The listing is expected to serve as a template for other African companies seeking to tap capital markets to finance large-scale industrial growth.",
-   "why_it_matters": "Successful large-scale listings in emerging markets provide a blueprint for financing infrastructure and industrial projects, signaling potential new opportunities for international investors in the region.",
-   "tickers": [],
+   "title": "Summit Therapeutics lung cancer drug succeeds in trial",
+   "explanation": "Shares of Summit Therapeutics surged after its lung cancer therapy outperformed Merck's Keytruda in a late-stage clinical trial. The positive results boost the company's prospects in the competitive oncology market.",
+   "why_it_matters": "Success in late-stage clinical trials for blockbuster drug categories can drive significant short-term stock volatility and reshape competitive dynamics in the pharmaceutical sector.",
+   "tickers": [
+    "SMMT",
+    "MRK"
+   ],
    "beat": "markets",
    "headline_ids": [
-    "h60da18e0",
-    "heb6af14b"
+    "hd5b0cac2",
+    "h2bff699c"
    ]
   }
  ],
  "headlines": {
-  "h7bb6537c": {
-   "id": "h7bb6537c",
-   "source": "CNBC",
-   "beat": "markets",
-   "title": "India\u2019s economy expands 7.9% in the second quarter, beating estimates",
-   "blurb": "A strong economic growth print would give India's central bank more room to tighten the monetary policy to curb rising inflation.",
-   "url": "https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html",
-   "published": "2026-11-30T10:37"
+  "h4535914a": {
+   "id": "h4535914a",
+   "source": "Bloomberg Technology",
+   "beat": "tech",
+   "title": "Amazon desaf\u00eda a Nvidia con sus chips de inteligencia artificial",
+   "blurb": "Diez minutos despu\u00e9s de comenzar la conferencia de resultados de Amazon.com Inc. el mes pasado, el director ejecutivo, Andy Jassy, confirm\u00f3 algo que \u00e9l y otros ejecutivos hasta entonces solo hab\u00edan insinuado: el gigante de la computaci\u00f3n en la nube est\u00e1 lanzando un negocio\u2026",
+   "url": "https://www.bloomberg.com/news/features/2026-11-30/amazon-desafia-a-nvidia-con-sus-chips-de-inteligencia-artificial",
+   "published": "2026-11-30T17:24"
   },
-  "h07fe9803": {
-   "id": "h07fe9803",
-   "source": "Bloomberg Economics",
-   "beat": "economy",
-   "title": "India Economy Powers Ahead as RBI Prepares to Raise Rates",
-   "blurb": "India\u2019s economy maintained its strong momentum last quarter as domestic demand and private investment held up, giving the central bank room to keep raising interest rates to curb persistent inflation.",
-   "url": "https://www.bloomberg.com/news/articles/2026-11-30/india-economy-powers-ahead-as-rbi-prepares-to-raise-rates-again",
-   "published": "2026-11-30T10:30"
+  "hf0510b51": {
+   "id": "hf0510b51",
+   "source": "Ars Technica",
+   "beat": "tech",
+   "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
+   "blurb": "And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.\"",
+   "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+   "published": "2026-11-30T17:22"
   },
-  "h1686515c": {
-   "id": "h1686515c",
-   "source": "BBC Business",
+  "hdc2ee63d": {
+   "id": "hdc2ee63d",
+   "source": "CNBC Tech",
+   "beat": "tech",
+   "title": "Jensen Huang faces Congress this week. The embattled CEO is in for a rough ride",
+   "blurb": "Now that Jensen Huang has been reinstated as Nvidia CEO at President Donald Trump's urging, he likely faces an even more hostile Congress.",
+   "url": "https://www.cnbc.com/2026/11/30/jensen-huang-congress-hearings-nvidia-china.html",
+   "published": "2026-11-30T16:50"
+  },
+  "hda1a479a": {
+   "id": "hda1a479a",
+   "source": "The Guardian Business",
    "beat": "world",
-   "title": "Did Nvidia's boss threaten national security? Questions Jensen Huang must answer",
-   "blurb": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.",
-   "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-11-30T10:17"
+   "title": "Anthropic delays next AI model to work on safety and security, as stock markets head for worst month since March\u2013 as it happened",
+   "blurb": "Rolling coverage of the latest economic and financial news Now here\u2019s a thing, Scottish Mortgage, the FTSE-100 listed investment trust, appears to be the victim of a false, fraudulent, statement to the stock market. The Company notes two fraudulent announcements published today,\u2026",
+   "url": "https://www.theguardian.com/business/live/2026/nov/30/stock-markets-worst-month-since-march-tech-stocks-nasdaq-ftse100-latest-news-updates",
+   "published": "2026-11-30T16:13"
+  },
+  "hd5b0cac2": {
+   "id": "hd5b0cac2",
+   "source": "Bloomberg Technology",
+   "beat": "tech",
+   "title": "Summit's Cancer Drug Tops Keytruda in Late Trial",
+   "blurb": "Summit Therapeutics Inc. shares jumped after its next-generation lung cancer therapy outperformed Merck & Co.\u2019s blockbuster Keytruda in a closely watched study, boosting prospects for a medicine invented in China that could supercharge the race to dominate global drug discovery.\u2026",
+   "url": "https://www.bloomberg.com/news/videos/2026-11-30/summit-s-cancer-drug-tops-keytruda-in-late-trial-video",
+   "published": "2026-11-30T17:21"
+  },
+  "hdb4a2b4d": {
+   "id": "hdb4a2b4d",
+   "source": "Bloomberg Politics",
+   "beat": "policy",
+   "title": "Nvidia's Huang Heads to Congress this Week",
+   "blurb": "Jensen Huang\u2019s high-stakes hearings this week will be two of the most charged congressional events of the year. Facing questions about national security, the economy, AI, Chinese spying, and multiple affairs, the notoriously demanding CEO will be on the other side of some very\u2026",
+   "url": "https://www.bloomberg.com/news/videos/2026-11-30/nvidia-s-huang-heads-to-congress-this-week-video",
+   "published": "2026-11-30T16:19"
   },
   "hbcd62739": {
    "id": "hbcd62739",
-   "source": "CNBC Tech",
-   "beat": "tech",
+   "source": "CNBC",
+   "beat": "markets",
    "title": "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft",
    "blurb": "Amazon announces alternatives to Microsoft's Word, Excel and PowerPoint as Microsoft's Azure has gained ground on Amazon Web Services.",
    "url": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html",
-   "published": "2026-11-30T08:01"
+   "published": "2026-11-30T17:16"
   },
-  "hf5dcc855": {
-   "id": "hf5dcc855",
-   "source": "NPR Politics",
-   "beat": "policy",
-   "title": "Politics chat: Is a new era of bipartisanship dawning in Congress?",
-   "blurb": "Nvidia's CEO Jensen Huang faces tough questions from lawmakers this week. And will some Republicans back Democrats who want to blunt President Trump's tariffs?",
-   "url": "https://www.npr.org/2026/11/29/nx-s1-6053857/politics-chat-is-a-new-era-of-bipartisanship-dawning-in-congress",
-   "published": "2026-11-29T13:06"
+  "h0c198184": {
+   "id": "h0c198184",
+   "source": "The Guardian Business",
+   "beat": "world",
+   "title": "Nvidia\u2019s Jensen Huang to face House questioning after affair with alleged Chinese spy",
+   "blurb": "Nvidia CEO to answer questions from three House panels about chip smuggling to China, among other related topics Jensen Huang , the recently reinstated CEO of Nvidia , is set to face questions from lawmakers this week about his ties to a woman who is suspected of being a Chinese\u2026",
+   "url": "https://www.theguardian.com/technology/2026/nov/30/nvidia-jensen-huang-house-panels",
+   "published": "2026-11-30T11:00"
   },
   "hb9521c3d": {
    "id": "hb9521c3d",
@@ -140,14 +172,113 @@
    "url": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html",
    "published": "2026-11-29T22:26"
   },
-  "ha4ed9db2": {
-   "id": "ha4ed9db2",
+  "hc4b2cdef": {
+   "id": "hc4b2cdef",
    "source": "CNBC",
    "beat": "markets",
-   "title": "S\u00e1nchez's defeat puts Spain on course for a rightward shift \u2014 and a reset with Trump",
-   "blurb": "Spain\u2019s election toppled S\u00e1nchez, a leading leftist and vocal Trump critic, drawing cheers from right-wing leaders including Trump.",
-   "url": "https://www.cnbc.com/2026/11/30/spain-election-feijoo-sanchez.html",
-   "published": "2026-11-30T10:31"
+   "title": "Anthropic delays next AI model pretraining until January, Amodei says in new safety post",
+   "blurb": "Anthropic CEO Dario Amodei published an essay outlining five principles that could serve as a basis for potential AI legislation.",
+   "url": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html",
+   "published": "2026-11-30T17:10"
+  },
+  "h1686515c": {
+   "id": "h1686515c",
+   "source": "BBC Business",
+   "beat": "world",
+   "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+   "blurb": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.",
+   "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-11-30T10:17"
+  },
+  "hccee2678": {
+   "id": "hccee2678",
+   "source": "NPR Politics",
+   "beat": "policy",
+   "title": "Spain's conservative party wins election. And, Congress has 2 weeks to avoid shutdown",
+   "blurb": "Spain's current prime minister conceded shortly after polls closed and called Alberto N\u00fa\u00f1ez Feij\u00f3o to congratulate him. And, Congress returns with less than two weeks to avoid a government shutdown.",
+   "url": "https://www.npr.org/2026/11/30/g-s1-156164/up-first-newsletter-congress-spain-elections-holiday-shopping",
+   "published": "2026-11-30T12:20"
+  },
+  "h77a141c0": {
+   "id": "h77a141c0",
+   "source": "CNBC Tech",
+   "beat": "tech",
+   "title": "Tech on a tear but Nvidia CEO testimony looms over the AI trade",
+   "blurb": "Jensen Huang prepares to face a series of congressional hearings.",
+   "url": "https://www.cnbc.com/2026/11/30/tech-on-a-tear-but-nvidia-ceo-testimony-looms-over-the-ai-trade.html",
+   "published": "2026-11-30T11:54"
+  },
+  "h518cebf8": {
+   "id": "h518cebf8",
+   "source": "CNBC",
+   "beat": "markets",
+   "title": "Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving",
+   "blurb": "There have been growing questions about OPEC's stability and cohesion after the United Arab Emirates, previously a core member, exited the group in May.",
+   "url": "https://www.cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html",
+   "published": "2026-11-30T16:50"
+  },
+  "h9cfad775": {
+   "id": "h9cfad775",
+   "source": "OilPrice.com",
+   "beat": "energy",
+   "title": "Iraq Weighs Freezing OPEC Membership After Saudi Snub",
+   "blurb": "Iraq's government is weighing whether to freeze its OPEC membership or walk away from the group entirely, after a dispute with Saudi Arabia over an assessment of Iraq's production capacity, three people familiar with the matter told Reuters on Monday. Baghdad favors suspension,\u2026",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/Iraq-Weighs-Freezing-OPEC-Membership-After-Saudi-Snub.html",
+   "published": "2026-11-30T15:30"
+  },
+  "hf835f19e": {
+   "id": "hf835f19e",
+   "source": "TechCrunch",
+   "beat": "tech",
+   "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+   "blurb": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
+   "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+   "published": "2026-11-30T15:59"
+  },
+  "haa35b240": {
+   "id": "haa35b240",
+   "source": "Financial Times",
+   "beat": "world",
+   "title": "Anthropic delays next model launch to improve safety",
+   "blurb": "Chief executive Dario Amodei says work will be pushed back \u2018at least\u2019 six weeks",
+   "url": "https://www.ft.com/content/834ac613-74c9-411c-b8a8-5c7ad8e27c73?syn-25a6b1a6=1",
+   "published": "2026-11-30T15:02"
+  },
+  "haf04fae3": {
+   "id": "haf04fae3",
+   "source": "OilPrice.com",
+   "beat": "energy",
+   "title": "Iraq Seeks 5.9 Million Bpd Oil Production Capacity in OPEC Deals",
+   "blurb": "OPEC\u2019s second-largest producer, Iraq, is in talks with the cartel to have its oil production capacity raised to 5.9 million barrels per day (bpd), Reuters quoted Iraq\u2019s deputy prime minister in charge of energy affairs, Mohsen al-Mandalawi, as saying on Monday. OPEC and the\u2026",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/Iraq-Seeks-59-Million-Bpd-Oil-Production-Capacity-in-OPEC-Deals.html",
+   "published": "2026-11-30T12:30"
+  },
+  "h26cf2b84": {
+   "id": "h26cf2b84",
+   "source": "Bloomberg Politics",
+   "beat": "policy",
+   "title": "Spain's S\u00e1nchez Resigns as Socialist Party Leader",
+   "blurb": "Spanish Prime Minister Pedro S\u00e1nchez resigned as the leader of the Socialist Party after suffering a resounding defeat in Sunday\u2019s general election. (Source: Socialist Party via Associated Press)",
+   "url": "https://www.bloomberg.com/news/videos/2026-11-30/spain-s-sanchez-resigns-as-socialist-party-leader-video",
+   "published": "2026-11-30T13:00"
+  },
+  "h2bff699c": {
+   "id": "h2bff699c",
+   "source": "CNBC",
+   "beat": "markets",
+   "title": "Summit shares soar more than 70% after lung cancer drug cuts risk of disease progression in late-stage trial",
+   "blurb": "Summit shares surged more than 70% in premarket trading, weeks after the FDA declined to approve ivonescimab for a different group of lung cancer patients.",
+   "url": "https://www.cnbc.com/2026/11/30/summits-lung-cancer-drug-cuts-risk-of-disease-progression.html",
+   "published": "2026-11-30T15:17"
+  },
+  "hd84fa9ad": {
+   "id": "hd84fa9ad",
+   "source": "CNBC",
+   "beat": "markets",
+   "title": "Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting",
+   "blurb": "Brent and WTI edged higher Monday but were on track to fall about 20% in November, ending a four-month run of monthly gains.",
+   "url": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html",
+   "published": "2026-11-30T14:40"
   },
   "h9049df80": {
    "id": "h9049df80",
@@ -158,243 +289,144 @@
    "url": "https://oilprice.com/Energy/Energy-General/OPEC-Deadlocked-as-Iraq-Demands-Higher-Oil-Production-Quota.html",
    "published": "2026-11-30T06:35"
   },
-  "hdc2ee63d": {
-   "id": "hdc2ee63d",
-   "source": "CNBC",
-   "beat": "markets",
-   "title": "Jensen Huang faces Congress this week. The embattled CEO is in for a rough ride",
-   "blurb": "Now that Jensen Huang has been reinstated as Nvidia CEO at President Donald Trump's urging, he likely faces an even more hostile Congress.",
-   "url": "https://www.cnbc.com/2026/11/30/jensen-huang-congress-hearings-nvidia-china.html",
-   "published": "2026-11-30T10:30"
-  },
-  "h5e8e5649": {
-   "id": "h5e8e5649",
-   "source": "The Verge",
-   "beat": "tech",
-   "title": "Jensen Huang scheduled to testify before Congress this week",
-   "blurb": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different\u2026",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
-   "published": "2026-11-29T21:43"
-  },
-  "h54984ae0": {
-   "id": "h54984ae0",
-   "source": "Bloomberg Technology",
-   "beat": "tech",
-   "title": "Amazon Challenges Microsoft With Document, Spreadsheet Apps",
-   "blurb": "Amazon.com Inc. is taking another swing at workplace applications, with AI-powered word processing and spreadsheet apps that will compete head-to-head with offerings from Seattle-area rival Microsoft Corp.",
-   "url": "https://www.bloomberg.com/news/articles/2026-11-30/amazon-challenges-microsoft-with-document-spreadsheet-apps",
-   "published": "2026-11-30T08:01"
-  },
-  "h71cddb4c": {
-   "id": "h71cddb4c",
-   "source": "OilPrice.com",
-   "beat": "energy",
-   "title": "Oil Prices Head for Monthly Loss Despite Escalating Middle East Tensions",
-   "blurb": "Crude oil prices were set for a monthly loss despite a recent rebound that followed an extended decline caused by forecasts of a glut. At the time of writing, Brent crude was trading at $96.31 per barrel, with West Texas Intermediate at $84.14 per barrel. Both were up from lows\u2026",
-   "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Head-for-Monthly-Loss-Despite-Escalating-Middle-East-Tensions.html",
-   "published": "2026-11-30T06:30"
-  },
-  "h76958e62": {
-   "id": "h76958e62",
-   "source": "Bloomberg Markets",
-   "beat": "markets",
-   "title": "Bond Yields Surge in India as Bets Grow on Larger RBI Rate Hike",
-   "blurb": "India\u2019s 10-year bond yield climbed to a two-week high on growing expectations for the central bank to deliver a bigger-than-expected interest rate increase to tame inflation.",
-   "url": "https://www.bloomberg.com/news/articles/2026-11-30/bond-yields-surge-in-india-as-bets-grow-on-larger-rbi-rate-hike",
-   "published": "2026-11-30T09:13"
-  },
-  "h6129b579": {
-   "id": "h6129b579",
-   "source": "Financial Times",
-   "beat": "world",
-   "title": "Spain\u2019s far right wins chance to govern as S\u00e1nchez is defeated",
-   "blurb": "Populist Vox and conservative People\u2019s Party secure parliamentary majority in election that ends eight years of Socialist rule",
-   "url": "https://www.ft.com/content/4d9460a0-1c97-4ee4-9785-5375c8b4d70d?syn-25a6b1a6=1",
-   "published": "2026-11-30T08:09"
-  },
-  "hd84fa9ad": {
-   "id": "hd84fa9ad",
-   "source": "CNBC",
-   "beat": "markets",
-   "title": "Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting",
-   "blurb": "Brent and WTI edged higher Monday but were on track to fall about 20% in November, ending a four-month run of monthly gains.",
-   "url": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html",
-   "published": "2026-11-30T10:12"
-  },
-  "hcc7e41f3": {
-   "id": "hcc7e41f3",
-   "source": "WSJ Markets",
-   "beat": "markets",
-   "title": "Spain\u2019s Banks, Property, Data-Center Stocks to Gain From Election Results",
-   "blurb": "Banks, REITs and developers and companies linked to data centers were the main stock-market winners from Spain\u2019s elections.",
-   "url": "https://www.wsj.com/finance/stocks/nikkei-rises-1-5-led-by-chip-stocks-27f714ce?mod=rss_markets_main",
-   "published": "2026-11-30T09:01"
-  },
-  "h56e3abc6": {
-   "id": "h56e3abc6",
-   "source": "CNBC",
-   "beat": "markets",
-   "title": "What Jensen Huang tells Congress is pivotal for the AI trade. Here's what's ahead",
-   "blurb": "The Nvidia CEO is heading to Washington.",
-   "url": "https://www.cnbc.com/2026/11/29/stock-market-next-week-outlook-for-nov-30-dec-4-2026.html",
-   "published": "2026-11-30T09:50"
-  },
-  "h157b7e45": {
-   "id": "h157b7e45",
+  "h15d8570e": {
+   "id": "h15d8570e",
    "source": "Bloomberg Politics",
    "beat": "policy",
-   "title": "Spanish Election: S\u00e1nchez Defeated By Conservatives & Far-Right",
-   "blurb": "Bloomberg Daybreak Europe is your essential morning viewing to stay ahead. Live from Brussels, we set the agenda for your day, catching you up with overnight markets news from the US and Asia. And we'll tell you what matters for investors in Europe, giving you insight before\u2026",
-   "url": "https://www.bloomberg.com/news/videos/2026-11-30/daybreak-europe-11-30-2026-video",
-   "published": "2026-11-30T07:49"
+   "title": "Spain\u2019s Right-Wing Parties Win Election, Ousting S\u00e1nchez",
+   "blurb": "Spain\u2019s right-wing parties are poised to form a new government after Prime Minister Pedro S\u00e1nchez\u2019s decisive defeat in the country\u2019s snap election. Oliver Crook explains. (Source: Bloomberg)",
+   "url": "https://www.bloomberg.com/news/videos/2026-11-30/spain-s-right-wing-parties-win-election-ousting-sanchez-video",
+   "published": "2026-11-30T11:36"
   },
-  "h60da18e0": {
-   "id": "h60da18e0",
-   "source": "Bloomberg Technology",
-   "beat": "tech",
-   "title": "Record Dangote Refinery IPO Offers Blueprint for Africa Listings",
-   "blurb": "The listing of billionaire Aliko Dangote\u2019s mega oil refinery on Tuesday is set to provide a template for companies seeking to tap the continent\u2019s wealth to finance growth.",
-   "url": "https://www.bloomberg.com/news/articles/2026-11-30/record-dangote-refinery-ipo-offers-blueprint-for-africa-listings",
-   "published": "2026-11-30T01:30"
-  },
-  "he66f03e8": {
-   "id": "he66f03e8",
-   "source": "Bloomberg Economics",
-   "beat": "economy",
-   "title": "India Growth Seen Near 8% Again With More Rate Hikes Ahead",
-   "blurb": "India\u2019s economy is set to deliver another quarter of near-8% growth, extending a run of strong expansion that faces a test from rising interest rates and persistent inflation.",
-   "url": "https://www.bloomberg.com/news/articles/2026-11-30/india-growth-seen-near-8-again-with-more-rate-hikes-ahead",
-   "published": "2026-11-30T01:00"
-  },
-  "hf6c0554e": {
-   "id": "hf6c0554e",
-   "source": "Bloomberg Markets",
-   "beat": "markets",
-   "title": "Latest Oil Market News and Analysis for Nov. 30",
-   "blurb": "Oil headed for its first monthly drop since June as a continued recovery in Middle East exports raised the possibility of a global supply glut.",
-   "url": "https://www.bloomberg.com/news/articles/2026-11-29/latest-oil-market-news-and-analysis-for-nov-30",
-   "published": "2026-11-29T23:08"
-  },
-  "heb6af14b": {
-   "id": "heb6af14b",
-   "source": "Bloomberg Technology",
-   "beat": "tech",
-   "title": "Dangote Refinery Raises $2.04 Billion in Africa\u2019s Biggest IPO",
-   "blurb": "Almost 3.7 million investors sought shares in Africa\u2019s biggest initial public offering to date, prompting Dangote Petroleum Refinery and Petrochemicals FZE to expand the deal by 30% and raise 2.798 trillion naira ($2.04 billion) for the continent\u2019s largest refinery.",
-   "url": "https://www.bloomberg.com/news/articles/2026-11-29/dangote-refinery-raises-2-04-billion-in-africa-s-biggest-ipo",
-   "published": "2026-11-29T23:00"
-  }
- },
- "latest": [
-  {
-   "id": "h83b34ed1",
-   "source": "Bloomberg Markets",
-   "beat": "markets",
-   "title": "Feij\u00f3o se encamina a gobernar Espa\u00f1a tras victoria de PP y Vox",
-   "blurb": "La derecha espa\u00f1ola logra una contundente victoria: PP y Vox suman 186 esca\u00f1os, superan la mayor\u00eda absoluta y dejan a Alberto N\u00fa\u00f1ez Feij\u00f3o encaminado a formar el pr\u00f3ximo gobierno. (Source: Bloomberg)",
-   "url": "https://www.bloomberg.com/news/videos/2026-11-30/feijoo-se-encamina-a-gobernar-espana-tras-victoria-de-pp-y-vox",
-   "published": "2026-11-30T10:45"
-  },
-  {
-   "id": "h7bb6537c",
-   "source": "CNBC",
-   "beat": "markets",
-   "title": "India\u2019s economy expands 7.9% in the second quarter, beating estimates",
-   "blurb": "A strong economic growth print would give India's central bank more room to tighten the monetary policy to curb rising inflation.",
-   "url": "https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html",
-   "published": "2026-11-30T10:37"
-  },
-  {
-   "id": "h6576c78d",
-   "source": "The Verge",
-   "beat": "tech",
-   "title": "US county court is now paper-only following cybersecurity incident",
-   "blurb": "The Cook County Circuit Court clerk's office is temporarily switching to paper-only operations after a cybersecurity incident knocked its case management system offline. The move to manually process \"all case types\" is in effect from Monday November 30th, according to a notice\u2026",
-   "url": "https://www.theverge.com/tech/1046182/cyberattack-cook-county-court-paper-only-filings",
-   "published": "2026-11-30T10:35"
-  },
-  {
-   "id": "h6e5e5aea",
-   "source": "Bloomberg Politics",
-   "beat": "policy",
-   "title": "Senegal\u2019s Faye Leaves Snap Election on Table in Budget Standoff",
-   "blurb": "Senegalese President Bassirou Diomaye Faye played down the prospect of dissolving parliament but stopped short of ruling it out, amid an impasse with lawmakers who\u2019ve blocked the government\u2019s budget plans.",
-   "url": "https://www.bloomberg.com/news/articles/2026-11-30/senegal-s-faye-leaves-snap-election-on-table-in-budget-standoff",
-   "published": "2026-11-30T10:35"
-  },
-  {
-   "id": "hc4b8e0c2",
-   "source": "CNBC",
-   "beat": "markets",
-   "title": "United Fidelity Bank shut in biggest U.S. bank failure in 2 years, First Citizens buys assets",
-   "blurb": "United Fidelity Bank was closed by U.S. regulators on Friday, with First Citizens Bank buying the lender's assets.",
-   "url": "https://www.cnbc.com/2026/11/28/united-fidelity-bank-seized-in-biggest-us-bank-failure-since-2024.html",
-   "published": "2026-11-30T10:32"
-  },
-  {
+  "ha4ed9db2": {
    "id": "ha4ed9db2",
    "source": "CNBC",
    "beat": "markets",
    "title": "S\u00e1nchez's defeat puts Spain on course for a rightward shift \u2014 and a reset with Trump",
    "blurb": "Spain\u2019s election toppled S\u00e1nchez, a leading leftist and vocal Trump critic, drawing cheers from right-wing leaders including Trump.",
    "url": "https://www.cnbc.com/2026/11/30/spain-election-feijoo-sanchez.html",
-   "published": "2026-11-30T10:31"
+   "published": "2026-11-30T12:22"
   },
+  "hd65e0127": {
+   "id": "hd65e0127",
+   "source": "TechCrunch",
+   "beat": "tech",
+   "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+   "blurb": "Microsoft and Google now have a new rival in the productivity space: On Monday, Amazon Web Services (AWS) announced updates to its agentic AI workspace, AWS Quick, that brings a new set of AI-powered productivity apps. The company is rolling out Quick Docs, Quick Sheets, and\u2026",
+   "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+   "published": "2026-11-30T13:47"
+  }
+ },
+ "latest": [
   {
-   "id": "h27876bbc",
-   "source": "Financial Times",
-   "beat": "world",
-   "title": "US tech stocks set to rise at end of bruising month",
-   "blurb": "November has been marked by volatile trading as conviction in AI trade comes under strain",
-   "url": "https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a?syn-25a6b1a6=1",
-   "published": "2026-11-30T10:31"
-  },
-  {
-   "id": "hdc2ee63d",
+   "id": "h1b176015",
    "source": "CNBC",
    "beat": "markets",
-   "title": "Jensen Huang faces Congress this week. The embattled CEO is in for a rough ride",
-   "blurb": "Now that Jensen Huang has been reinstated as Nvidia CEO at President Donald Trump's urging, he likely faces an even more hostile Congress.",
-   "url": "https://www.cnbc.com/2026/11/30/jensen-huang-congress-hearings-nvidia-china.html",
-   "published": "2026-11-30T10:30"
+   "title": "Stocks making the biggest moves Monday: Anthropic, CrowdStrike, Netlist, Bath & Body Works and more",
+   "blurb": "Follow along as CNBC highlights the big stock market moves of the day.",
+   "url": "https://www.cnbc.com/2026/11/30/stocks-moving-the-most-today-live-updates.html",
+   "published": "2026-11-30T17:34"
   },
   {
-   "id": "h670281f3",
+   "id": "h0267ccc4",
    "source": "WSJ Markets",
    "beat": "markets",
-   "title": "Private Equity Ate Up the Accounting Industry. Now It\u2019s Circling Big Law.",
-   "blurb": "Legal firms remain one of the last untapped white-collar areas for PE takeovers.",
-   "url": "https://www.wsj.com/finance/investing/private-equity-ate-up-the-accounting-industry-now-its-circling-big-law-80d75361?mod=rss_markets_main",
-   "published": "2026-11-30T10:30"
+   "title": "Financial Services Roundup: Market Talk",
+   "blurb": "Find insight on Bitcoin ETFs, Metro Bank Holdings and more in the latest Market Talks covering Financial Services.",
+   "url": "https://www.wsj.com/business/financial-services-roundup-market-talk-801854e9?mod=rss_markets_main",
+   "published": "2026-11-30T17:32"
   },
   {
-   "id": "hd697263d",
+   "id": "h8ebb5af5",
    "source": "WSJ Markets",
    "beat": "markets",
-   "title": "The Dot-Com Crash Was Good for Housing Stocks. Investors Are Betting on a Repeat.",
-   "blurb": "Shares in home builders are rallying as a rush into bonds puts downward pressure on mortgage rates.",
-   "url": "https://www.wsj.com/finance/stocks/the-dot-com-crash-was-good-for-housing-stocks-investors-are-betting-on-a-repeat-015cb2bf?mod=rss_markets_main",
-   "published": "2026-11-30T10:30"
+   "title": "Basic Materials Roundup: Market Talk",
+   "blurb": "Find insight on AkzoNobel, Anglo American, Antofagasta and more in the latest Market Talks covering Basic Materials.",
+   "url": "https://www.wsj.com/business/basic-materials-roundup-market-talk-2095c935?mod=rss_markets_main",
+   "published": "2026-11-30T17:31"
   },
   {
-   "id": "h07fe9803",
-   "source": "Bloomberg Economics",
-   "beat": "economy",
-   "title": "India Economy Powers Ahead as RBI Prepares to Raise Rates",
-   "blurb": "India\u2019s economy maintained its strong momentum last quarter as domestic demand and private investment held up, giving the central bank room to keep raising interest rates to curb persistent inflation.",
-   "url": "https://www.bloomberg.com/news/articles/2026-11-30/india-economy-powers-ahead-as-rbi-prepares-to-raise-rates-again",
-   "published": "2026-11-30T10:30"
+   "id": "ha1f65a3b",
+   "source": "MarketWatch",
+   "beat": "markets",
+   "title": "My wealthy brother and I split a $6,000 bill to host our parents for Christmas 50/50. Is that fair?",
+   "blurb": "\u201cMy costs last year came to $3,000, and they went straight onto my credit card.\u201d",
+   "url": "https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories",
+   "published": "2026-11-30T17:30"
   },
   {
-   "id": "hd598b886",
+   "id": "h3ba8cc95",
+   "source": "OilPrice.com",
+   "beat": "energy",
+   "title": "Niger Strips China\u2019s CNPC of Undeveloped Oil Fields",
+   "blurb": "Niger will strip China National Petroleum Corporation of undeveloped oil fields in the Agadem block and penalize two of its subsidiaries, which the military government accuses of failing to return more than $5 billion in oil export earnings to Nigerien banks. Foreign Minister\u2026",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/Niger-Strips-Chinas-CNPC-of-Undeveloped-Oil-Fields.html",
+   "published": "2026-11-30T17:30"
+  },
+  {
+   "id": "h0d2d1a34",
+   "source": "CNBC",
+   "beat": "markets",
+   "title": "Nasdaq rises led by Tesla and Anthropic, building on last week\u2019s tech comeback: Live updates",
+   "blurb": "Monday's trading action saw technology names continue to gain some ground following a strong week for investors.",
+   "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html",
+   "published": "2026-11-30T17:28"
+  },
+  {
+   "id": "h2bd4e64f",
+   "source": "TechCrunch",
+   "beat": "tech",
+   "title": "UK says cyberattack on welfare department was \u2018AI-enabled\u2019",
+   "blurb": "British prime minister Andy Burnham told lawmakers that the hack targeting the U.K. welfare department was a \"serious incident.\"",
+   "url": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/",
+   "published": "2026-11-30T17:28"
+  },
+  {
+   "id": "h9d92b48e",
+   "source": "WSJ Markets",
+   "beat": "markets",
+   "title": "Tech, Media & Telecom Roundup: Market Talk",
+   "blurb": "Find insight on Marvell Technology, tech export controls and more in the latest Market Talks covering Technology, Media and Telecom.",
+   "url": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-19f6bd7e?mod=rss_markets_main",
+   "published": "2026-11-30T17:26"
+  },
+  {
+   "id": "h2d75fd7d",
+   "source": "WSJ Markets",
+   "beat": "markets",
+   "title": "Auto & Transport Roundup: Market Talk",
+   "blurb": "Find insight on Bumi Armada, CaoCao, MISC and more in the latest Market Talks covering Auto and Transport.",
+   "url": "https://www.wsj.com/business/auto-transport-roundup-market-talk-699c49f1?mod=rss_markets_main",
+   "published": "2026-11-30T17:26"
+  },
+  {
+   "id": "h7d463e98",
+   "source": "MarketWatch",
+   "beat": "markets",
+   "title": "How copper cables became a multibillion-dollar battleground for the future of AI",
+   "blurb": "Marvell and Credo have made very different bets on chip connectivity within data centers.",
+   "url": "https://www.marketwatch.com/story/how-copper-cables-became-a-multibillion-dollar-battleground-for-the-future-of-ai-81bdec7f?mod=mw_rss_topstories",
+   "published": "2026-11-30T17:26"
+  },
+  {
+   "id": "h2a38ee8d",
+   "source": "CNBC Markets",
+   "beat": "markets",
+   "title": "Costco has returned more than 700% in the past 10 years. Mike Khouw is buying it into next week's earnings",
+   "blurb": "Costco shares are historically expensive as they head into earnings. But options are comparatively cheap.",
+   "url": "https://www.cnbc.com/2026/11/30/costco-has-returned-more-than-700percent-in-the-past-10-years-mike-khouw-is-buying-it.html",
+   "published": "2026-11-30T17:24"
+  },
+  {
+   "id": "h4535914a",
    "source": "Bloomberg Technology",
    "beat": "tech",
-   "title": "Principal's Shah Says Keep AI Exposure, Brace for Volatility",
-   "blurb": "Seema Shah, chief global strategist at Principal Asset Management, says she favors an overweight stance on US equities, even as concerns about hawkish Federal Reserve policy and uncertainty over the returns from AI investment persist into 2027. \"You want to lean into the parts\u2026",
-   "url": "https://www.bloomberg.com/news/videos/2026-11-30/principal-s-shah-keep-ai-exposure-brace-for-volatility-video",
-   "published": "2026-11-30T10:23"
+   "title": "Amazon desaf\u00eda a Nvidia con sus chips de inteligencia artificial",
+   "blurb": "Diez minutos despu\u00e9s de comenzar la conferencia de resultados de Amazon.com Inc. el mes pasado, el director ejecutivo, Andy Jassy, confirm\u00f3 algo que \u00e9l y otros ejecutivos hasta entonces solo hab\u00edan insinuado: el gigante de la computaci\u00f3n en la nube est\u00e1 lanzando un negocio\u2026",
+   "url": "https://www.bloomberg.com/news/features/2026-11-30/amazon-desafia-a-nvidia-con-sus-chips-de-inteligencia-artificial",
+   "published": "2026-11-30T17:24"
   }
  ],
  "feeds": 27,
- "scanned": 168
+ "scanned": 205
 }

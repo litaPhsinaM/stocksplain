@@ -1,0 +1,92 @@
+{
+ "id": "animal-spirits-c8c58fd283",
+ "source_id": "animal-spirits",
+ "source_name": "Animal Spirits",
+ "kind": "podcast",
+ "title": "Talk Your Book: From Bonds to Buffers",
+ "url": "https://pdst.fm/e/mgln.ai/e/309/traffic.megaphone.fm/TCP2024206929.mp3",
+ "media_url": "https://pdst.fm/e/mgln.ai/e/309/traffic.megaphone.fm/TCP2024206929.mp3",
+ "published": "2026-11-30",
+ "duration": 1755,
+ "digest_date": "2026-11-30",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "Innovator ETFs and buffer strategies",
+   "The rise of structured products",
+   "Demographics driving demand for stability",
+   "The evolution of the buffer ETF market",
+   "Advisor education and product adoption"
+  ],
+  "headline": "Innovator ETFs and the rise of structured products",
+  "tldr": "As baby boomers retire, they are increasingly seeking stability, income, and downside protection. This shift has driven the growth of structured products like buffer ETFs, which offer a way to manage market risk while providing defined outcomes.",
+  "key_points": [
+   {
+    "point": "Buffer ETFs provide a way for investors to limit downside risk while maintaining exposure to market gains.",
+    "why_it_matters": "They offer a middle ground between stocks and bonds, appealing to those who want to avoid the full impact of market volatility."
+   },
+   {
+    "point": "The market for structured products has grown significantly, driven by a large cohort of retiring baby boomers.",
+    "why_it_matters": "This demographic shift creates a structural demand for investment products that prioritize income and capital preservation over pure growth."
+   },
+   {
+    "point": "The 2019 SEC rule change (6c-11) made it easier and more efficient to bring structured products to market as ETFs.",
+    "why_it_matters": "Regulatory changes often act as catalysts for financial innovation, allowing new investment vehicles to reach a broader audience."
+   },
+   {
+    "point": "Advisors are increasingly using structured products to build portfolios that offer downside protection without sacrificing all upside potential.",
+    "why_it_matters": "This allows for more tailored risk management strategies, helping clients navigate uncertain market environments."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "70M+",
+    "context": "The number of baby boomers currently entering retirement, driving demand for stable income products."
+   },
+   {
+    "figure": "30%",
+    "context": "The typical coupon barrier or downside protection level offered by many buffer ETFs."
+   }
+  ],
+  "lesson": "When market conditions change, such as when bonds no longer provide adequate income or protection, demand shifts toward products that offer defined outcomes and risk mitigation, demonstrating that financial innovation often follows the specific needs of a large, aging demographic.",
+  "opinions_and_predictions": [
+   "Andrew Nelson (Innovator ETFs) believes the growth of buffer ETFs is a result of the maturation of the marketplace and the increased awareness of these products by advisors.",
+   "Andrew Nelson (Innovator ETFs) predicts that the income space will continue to evolve, with more products designed to provide income with built-in protection."
+  ],
+  "tickers": [
+   "Innovator ETFs"
+  ],
+  "glossary": [
+   {
+    "term": "Buffer ETF",
+    "definition": "An exchange-traded fund that uses options to provide a specific level of protection against market losses while capping potential gains.",
+    "example": "A buffer ETF might protect against the first 10% of losses in a given year."
+   },
+   {
+    "term": "Structured Product",
+    "definition": "A pre-packaged investment strategy based on a single security, a basket of securities, options, or indices.",
+    "example": "Buffer ETFs are a type of structured product that makes these strategies accessible to retail investors."
+   },
+   {
+    "term": "Autocallable",
+    "definition": "A feature of some structured products that automatically redeems the investment if the underlying asset hits a certain price level, often providing a fixed return.",
+    "example": "An autocallable note might pay out and close if the S&P 500 stays above a certain level for a set period."
+   },
+   {
+    "term": "Downside Protection",
+    "definition": "Features or strategies designed to reduce the impact of a decline in the value of an investment.",
+    "example": "Buffer ETFs provide downside protection by absorbing a portion of market losses."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "etfs",
+   "retirement planning",
+   "structured products",
+   "market volatility"
+  ],
+  "quality_note": "The source features an executive from the company being discussed, providing insight into their product strategy and market observations, though it is inherently promotional.",
+  "worth_reading": true
+ }
+}

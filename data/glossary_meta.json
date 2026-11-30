@@ -80,6 +80,12 @@
  "assisted living": {
   "topic": "other"
  },
+ "ats (alternative trading system)": {
+  "topic": "trading"
+ },
+ "autocallable": {
+  "topic": "stocks"
+ },
  "backers": {
   "topic": "companies"
  },
@@ -136,11 +142,17 @@
  "bond": {
   "topic": "bonds"
  },
+ "bond ladder": {
+  "topic": "bonds"
+ },
  "bond market": {
   "topic": "bonds"
  },
  "breakout / false breakout": {
   "topic": "trading"
+ },
+ "buffer etf": {
+  "topic": "stocks"
  },
  "bull case": {
   "topic": "stocks"
@@ -253,6 +265,9 @@
  },
  "concentration risk": {
   "topic": "stocks"
+ },
+ "consolidated volume": {
+  "topic": "trading"
  },
  "consolidation": {
   "topic": "trading"
@@ -367,6 +382,9 @@
  "disaggregate": {
   "topic": "other"
  },
+ "disinflation": {
+  "topic": "economy"
+ },
  "diversification": {
   "topic": "stocks"
  },
@@ -382,11 +400,17 @@
  "diy investor": {
   "topic": "personal"
  },
+ "dollar peg": {
+  "topic": "economy"
+ },
  "dollar-cost averaging": {
   "topic": "personal"
  },
  "dow jones industrial average": {
   "topic": "stocks"
+ },
+ "downside protection": {
+  "topic": "trading"
  },
  "drawdown": {
   "topic": "trading"
@@ -837,6 +861,9 @@
  "limit order": {
   "topic": "trading"
  },
+ "liquidation risk": {
+  "topic": "trading"
+ },
  "liquidity": {
   "topic": "trading"
  },
@@ -1186,6 +1213,9 @@
  "real gdp": {
   "topic": "economy"
  },
+ "real pce (personal consumption expenditures)": {
+  "topic": "economy"
+ },
  "real return": {
   "topic": "personal"
  },
@@ -1200,6 +1230,9 @@
  },
  "recipiency rate": {
   "topic": "economy"
+ },
+ "reconciliation bill": {
+  "topic": "policy"
  },
  "redlining": {
   "topic": "banking"
@@ -1320,6 +1353,9 @@
  "share lock-up": {
   "topic": "stocks"
  },
+ "share swap": {
+  "topic": "companies"
+ },
  "shareholder": {
   "topic": "stocks"
  },
@@ -1397,6 +1433,10 @@
  },
  "step-up basis": {
   "topic": "policy"
+ },
+ "structured product": {
+  "topic": "stocks",
+  "same_as": "structured products"
  },
  "structured products": {
   "topic": "bonds"

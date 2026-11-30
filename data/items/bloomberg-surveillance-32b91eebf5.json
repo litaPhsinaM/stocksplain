@@ -1,0 +1,105 @@
+{
+ "id": "bloomberg-surveillance-32b91eebf5",
+ "source_id": "bloomberg-surveillance",
+ "source_name": "Bloomberg Surveillance",
+ "kind": "podcast",
+ "title": "Bloomberg Surveillance TV: November 30th, 2026",
+ "url": "https://omny.fm/shows/bloomberg-surveillance/bloomberg-surveillance-tv-november-30th-2026",
+ "media_url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8e704079-ca57-4eac-9741-ae27003e2b7f/48c3b2aa-e77d-4249-a4c6-b512011d64ba/audio.mp3?utm_source=Podcast&in_playlist=9739700c-72c3-4176-ae55-ae27003e2b96",
+ "published": "2026-11-30",
+ "duration": 1463,
+ "digest_date": "2026-11-30",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "Market outlook and AI-related capital expenditure",
+   "Consumer spending and economic indicators",
+   "US bond market and Federal Reserve policy",
+   "Nvidia and US-China chip export controls"
+  ],
+  "headline": "Bob Michele on AI capital expenditure and the Federal Reserve's policy path",
+  "tldr": "Bob Michele (JPMorgan Asset Management) discusses the outlook for 2027, highlighting the need for strong earnings to justify high expectations. He notes that AI-related capital expenditure and consumer spending are critical factors, while the Federal Reserve remains constrained by inflation and employment data.",
+  "key_points": [
+   {
+    "point": "Bob Michele (JPMorgan Asset Management) argues that strong corporate earnings are necessary to sustain current market valuations through 2027.",
+    "why_it_matters": "High market expectations depend on companies delivering significant profit growth, which may be challenged by rising costs."
+   },
+   {
+    "point": "Companies are facing a combination of rising capital expenditure (CapEx) for AI and falling stock prices, which creates hesitation regarding future investment.",
+    "why_it_matters": "This dynamic can lead to a slowdown in corporate spending, potentially impacting economic growth."
+   },
+   {
+    "point": "Real Personal Consumption Expenditures (PCE) contracted in October, suggesting that consumers are beginning to reduce spending.",
+    "why_it_matters": "Consumer spending is a major driver of the US economy; a decline could signal a broader economic slowdown."
+   },
+   {
+    "point": "The Federal Reserve is constrained by inflation and the unemployment rate, limiting its ability to shift policy quickly.",
+    "why_it_matters": "Market expectations for rapid policy shifts may be unrealistic given the current economic data."
+   },
+   {
+    "point": "Lawmakers are investigating Nvidia regarding potential chip smuggling and Chinese espionage, which could impact future export controls.",
+    "why_it_matters": "Geopolitical tensions and regulatory scrutiny create uncertainty for companies operating in the semiconductor sector."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "2%",
+    "context": "The current GDP growth rate, which is considered stable by Wall Street."
+   },
+   {
+    "figure": "100%",
+    "context": "The annual growth rate of AI-related capital expenditure that is currently being priced into the market."
+   },
+   {
+    "figure": "4.70%",
+    "context": "The current yield on the two-year US Treasury note."
+   },
+   {
+    "figure": "4.90%",
+    "context": "The current yield on the ten-year US Treasury note."
+   }
+  ],
+  "lesson": "When market valuations are driven by high expectations for future growth, any sign of a slowdown in underlying fundamentals\u2014such as capital expenditure or consumer spending\u2014can lead to increased volatility and a re-evaluation of stock prices.",
+  "opinions_and_predictions": [
+   "Bob Michele (JPMorgan Asset Management) predicts that AI-related capital expenditure growth of 100% per year is unsustainable.",
+   "Bob Michele (JPMorgan Asset Management) believes the Federal Reserve is currently handcuffed by the data on inflation and unemployment.",
+   "John Lee (Vipera Group) thinks the Nvidia scandal has fundamentally changed the China-related narrative in Congress."
+  ],
+  "tickers": [
+   "Nvidia (NVDA)",
+   "JPMorgan Chase (JPM)"
+  ],
+  "glossary": [
+   {
+    "term": "CapEx (Capital Expenditure)",
+    "definition": "Money a company spends to buy, maintain, or improve its fixed assets, such as buildings, vehicles, or equipment.",
+    "example": "Companies are increasing their CapEx to invest in AI infrastructure."
+   },
+   {
+    "term": "Disinflation",
+    "definition": "A temporary slowing of the pace of price inflation.",
+    "example": "The market is currently observing some disinflation in the economy."
+   },
+   {
+    "term": "Real PCE (Personal Consumption Expenditures)",
+    "definition": "A measure of the changes in the prices of goods and services purchased by consumers, adjusted for inflation.",
+    "example": "The contraction in real PCE in October indicates that consumers are spending less."
+   },
+   {
+    "term": "Spread",
+    "definition": "The difference in yield between two different types of bonds, often used to gauge market risk.",
+    "example": "Rising spreads reflect the increased financing costs for companies supporting AI trade."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "market outlook",
+   "federal reserve",
+   "ai stocks",
+   "consumer spending"
+  ],
+  "quality_note": "The source features professional analysts and reporters discussing market trends; claims are based on economic data and observed market behavior.",
+  "worth_reading": true
+ }
+}
