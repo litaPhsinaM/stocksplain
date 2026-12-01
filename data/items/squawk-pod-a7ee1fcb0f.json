@@ -1,0 +1,81 @@
+{
+ "id": "squawk-pod-a7ee1fcb0f",
+ "source_id": "squawk-pod",
+ "source_name": "Squawk Pod (CNBC)",
+ "kind": "podcast",
+ "title": "Jensen Huang on the Hill: Part 1 12/1/26",
+ "url": "https://www.cnbc.com",
+ "media_url": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/2abef7ca-625f-4c74-9157-968d7da67c81/episodes/95bb62a0-cb93-4fac-900f-a0729ef9526a/audio/128/default.mp3?aid=rss_feed&awCollectionId=2abef7ca-625f-4c74-9157-968d7da67c81&awEpisodeId=95bb62a0-cb93-4fac-900f-a0729ef9526a&feed=VHAcgaw_",
+ "published": "2026-12-01",
+ "duration": 2660,
+ "digest_date": "2026-12-01",
+ "backend": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "summary": {
+  "segments": [
+   "Jensen Huang congressional testimony preview",
+   "Nvidia China contracts and business tests",
+   "Robin Hood weekend stock trading plans",
+   "Interview with Rep"
+  ],
+  "headline": "Nvidia CEO Jensen Huang testifies before Congress amid export control probe",
+  "tldr": "Nvidia CEO Jensen Huang faced questioning in a closed-door congressional hearing regarding advanced chip exports to China and his ties to a suspected Chinese spy. Meanwhile, Nvidia's business faces new tests from higher financing costs, and Robin Hood prepares to launch weekend stock trading.",
+  "key_points": [
+   {
+    "point": "Nvidia CEO Jensen Huang testified before four congressional leaders in a closed-door hearing regarding advanced chip exports.",
+    "why_it_matters": "The investigation explores whether Nvidia and the executive branch failed to properly enforce export controls on sensitive technology destined for China."
+   },
+   {
+    "point": "Mega Speed recorded over $13 billion in contracts for Nvidia hardware subject to US export controls, according to Reuters reports.",
+    "why_it_matters": "The firm was once controlled by Alice Huang, a suspected Chinese spy with whom Huang admitted having an affair, raising questions about chip diversion."
+   },
+   {
+    "point": "Nvidia's business is facing new tests including unused servers and lower chip rental rates due to higher financing costs and US crackdowns.",
+    "why_it_matters": "Cloud providers are scrambling to replace Chinese business, putting pressure on demand for high-end hardware."
+   },
+   {
+    "point": "Robin Hood is partnering with Bruce Markets to allow users to trade stocks from Friday evenings through Monday mornings starting in January.",
+    "why_it_matters": "Expanding into weekend trading introduces new operational paradigms and potential volatility outside traditional market hours."
+   },
+   {
+    "point": "Representative Gregory Meeks stated that the investigation focuses on Nvidia preventing chip diversion and the administration enforcing export laws without favoritism.",
+    "why_it_matters": "It highlights lawmakers' concerns that the administration may have overlooked rules or removed strict prior regulations regarding chip sales."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "$13 billion",
+    "context": "Value of contracts recorded by Mega Speed for Nvidia hardware subject to US export controls on China."
+   }
+  ],
+  "lesson": "When a company's executive leadership becomes entangled in geopolitical or personal scandals involving key markets, regulatory scrutiny and export restrictions can intensify, threatening both supply chains and compliance.",
+  "opinions_and_predictions": [
+   "Representative Gregory Meeks believes that the administration either looked the other way or opened the door for chips to be sold into China.",
+   "Joe Kernen thinks that the situation involving Jensen Huang is not going to go away and will be pursued by the incoming Congress in six weeks."
+  ],
+  "tickers": [
+   "Nvidia (NVDA)"
+  ],
+  "glossary": [
+   {
+    "term": "export controls",
+    "definition": "Government rules and laws that regulate the shipment of sensitive goods, technologies, or data to other countries for national security reasons.",
+    "example": "U.S. export controls restrict the sale of advanced Nvidia AI chips to China."
+   },
+   {
+    "term": "alternative trading system",
+    "definition": "A dark pool or non-exchange trading venue that matches buy and sell orders outside of traditional stock exchanges.",
+    "example": "Robin Hood is partnering with alternative trading system Bruce Markets to offer weekend trading."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "export controls",
+   "ai stocks",
+   "regulation",
+   "stock trading"
+  ],
+  "quality_note": "The source features a mix of news reporting, commentary from financial anchors, and a direct interview with a member of Congress, combining verified reporting from outlets like Reuters with political commentary and speculation.",
+  "worth_reading": true
+ }
+}

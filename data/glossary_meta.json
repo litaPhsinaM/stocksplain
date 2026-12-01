@@ -53,6 +53,10 @@
  "all-stock deal": {
   "topic": "companies"
  },
+ "alternative trading system": {
+  "topic": "trading",
+  "same_as": "ats (alternative trading system)"
+ },
  "amortization": {
   "topic": "banking"
  },
@@ -337,8 +341,16 @@
  "credit default swap (cds)": {
   "topic": "bonds"
  },
+ "credit default swaps": {
+  "topic": "trading",
+  "same_as": "credit default swap (cds)"
+ },
  "credit spread": {
   "topic": "bonds"
+ },
+ "credit spreads": {
+  "topic": "bonds",
+  "same_as": "credit spread"
  },
  "cuda": {
   "topic": "tech"
@@ -452,6 +464,9 @@
  },
  "durable goods": {
   "topic": "economy"
+ },
+ "duration": {
+  "topic": "bonds"
  },
  "earnings": {
   "topic": "companies"
@@ -682,6 +697,9 @@
  },
  "guidance": {
   "topic": "companies"
+ },
+ "h1b visa": {
+  "topic": "policy"
  },
  "hacker": {
   "topic": "tech"
@@ -1463,6 +1481,9 @@
  "step-up basis": {
   "topic": "policy"
  },
+ "strait of hormuz": {
+  "topic": "energy"
+ },
  "structured product": {
   "topic": "stocks",
   "same_as": "structured products"
@@ -1524,6 +1545,9 @@
  },
  "tenure": {
   "topic": "other"
+ },
+ "term premium": {
+  "topic": "bonds"
  },
  "teu": {
   "topic": "energy"

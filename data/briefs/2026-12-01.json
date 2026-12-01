@@ -1,37 +1,43 @@
 {
  "date": "2026-12-01",
- "big_picture": "Today's news covers significant regulatory and security scrutiny facing major tech firms like Nvidia and SpaceX. Additionally, global markets are reacting to shifting commodity flows, stagnant labor data, and evolving consumer spending patterns.",
+ "big_picture": "Nvidia's CEO Jensen Huang is facing congressional scrutiny over chip exports to China and internal governance concerns. Meanwhile, global markets are navigating trade shifts in copper, labor shortages in Cuba, and a cooling trend in speculative assets like Bitcoin.",
  "themes": [
   {
-   "title": "Nvidia faces leadership and security scrutiny",
-   "explanation": "Nvidia is considering a board overhaul to address governance concerns, while CEO Jensen Huang prepares for congressional testimony regarding reports that restricted Blackwell processors reached Chinese data centers. These events highlight the company's struggle to manage internal controls and national security compliance.",
+   "title": "Nvidia faces leadership and regulatory crisis",
+   "explanation": "Nvidia is under intense pressure as CEO Jensen Huang prepares for congressional hearings regarding alleged chip smuggling to China and his personal ties to a suspected spy. The company is also considering a board overhaul to address governance gaps and is struggling with export control compliance and shifting demand for its hardware.",
    "item_ids": [
     "prof-g-markets-e62a2cc34d",
+    "wsj-whats-news-0dda645de6",
+    "squawk-pod-a7ee1fcb0f",
     "squawk-pod-123ef87fc1"
    ]
   },
   {
-   "title": "Global commodity and economic shifts",
-   "explanation": "Metals traders are shipping copper from the U.S. to China to exploit price disparities caused by high Chinese demand for infrastructure. Meanwhile, OPEC has delayed production quota decisions until 2027, and Bitcoin has dropped 25% in November amid rising interest rates and regulatory fears.",
+   "title": "Global trade and commodity shifts",
+   "explanation": "Metals traders are moving copper from the U.S. to China to exploit price disparities caused by high Chinese demand. Simultaneously, OPEC has delayed production decisions amid internal conflict, and shipping bottlenecks in the Strait of Hormuz are keeping energy prices elevated.",
    "item_ids": [
     "wsj-whats-news-23a1850e20",
     "marketplace-bc3fe9588e"
    ]
   },
   {
-   "title": "Corporate business models and political influence",
-   "explanation": "Entertainment and gaming companies are shifting revenue models, such as using microtransactions to offset rising development costs and amortization to manage production expenses. Simultaneously, billionaires spent $300 million to defeat a California wealth tax, and voters rejected 44 out of 45 local data center ballot measures.",
+   "title": "Corporate and economic headwinds",
+   "explanation": "U.S. immigration policy changes are disrupting corporate hiring at firms like Boeing, while high interest rates are cooling speculative interest in Bitcoin. Additionally, entertainment companies are shifting business models toward subscription and microtransaction-based revenue to offset rising production costs.",
    "item_ids": [
+    "wsj-whats-news-0dda645de6",
+    "marketplace-bc3fe9588e",
     "indicator-dcbe641efc"
    ]
   }
  ],
  "concept_of_the_day": {
   "concept": "Arbitrage",
-  "explanation": "Arbitrage is the practice of taking advantage of a price difference between two or more markets to profit from the imbalance. In today's news, metals traders are shipping copper from the U.S. to China because Chinese demand has driven prices higher there than in the U.S. market. By moving the physical commodity to where it is valued more highly, traders capitalize on the regional supply-demand gap. This process continues until the price disparity between the two regions is eliminated."
+  "explanation": "Arbitrage is the practice of simultaneously buying and selling the same asset in different markets to profit from a temporary price difference. In today's news, metals traders are shipping copper from the U.S. to China because Chinese infrastructure and EV demand have driven prices higher there than in the U.S. market. This movement of goods continues until the supply-demand imbalance is corrected and prices realign across regions. It demonstrates how global trade participants act to eliminate artificial price disparities created by regional policy or demand shifts."
  },
  "watch_for": [
-  "Jensen Huang congressional testimony before House committees and Senate Banking Committee",
-  "OPEC production quota meeting scheduled for June 2027"
+  "Jensen Huang congressional testimony: closed-door House hearings and public Senate Banking Committee hearing",
+  "OPEC production quota meeting: June 2027",
+  "Robin Hood weekend stock trading launch: January",
+  "Cyprus natural gas exports: beginning of 2028"
  ]
 }

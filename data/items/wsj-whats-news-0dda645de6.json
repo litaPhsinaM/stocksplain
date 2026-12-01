@@ -1,0 +1,101 @@
+{
+ "id": "wsj-whats-news-0dda645de6",
+ "source_id": "wsj-whats-news",
+ "source_name": "WSJ What's News",
+ "kind": "podcast",
+ "title": "How Visa Crackdowns Are Hitting Boeing, Tech and Healthcare",
+ "url": "https://www.wsj.com/podcasts/whats-news",
+ "media_url": "https://dowjones.simplecastaudio.com/3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b/episodes/c6e97b1a-f674-4518-885b-b603bf31a67b/audio/128/default.mp3?aid=rss_feed&awCollectionId=3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b&awEpisodeId=c6e97b1a-f674-4518-885b-b603bf31a67b&feed=BA5QWI2p",
+ "published": "2026-12-01",
+ "duration": 883,
+ "digest_date": "2026-12-01",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "Nvidia CEO faces congressional scrutiny",
+   "Senate Democrats hold secret leadership vote",
+   "Execution of Nidal Hasan halted",
+   "Iran targets Strait of Hormuz tugboats",
+   "Global inflation and interest rate outlook",
+   "South Korea exports top $1 trillion",
+   "US immigration crackdown impacts white-collar hiring"
+  ],
+  "headline": "Nvidia CEO faces congressional probe; US immigration crackdown hits corporate hiring",
+  "tldr": "Nvidia's CEO is under fire from lawmakers over China chip exports and political ties. Meanwhile, new US immigration policies are complicating hiring for companies like Boeing and rural hospitals, while global shipping and inflation concerns persist.",
+  "key_points": [
+   {
+    "point": "Nvidia CEO Jensen Huang faces closed-door hearings regarding alleged chip smuggling to China and his relationship with President Trump.",
+    "why_it_matters": "Regulatory and political scrutiny can create significant operational and reputational risks for major technology companies."
+   },
+   {
+    "point": "The Trump administration is implementing stricter immigration policies, including a proposed $100,000 fee for H1B visas.",
+    "why_it_matters": "These changes disrupt the talent pipeline for US companies and universities, potentially forcing businesses to alter recruitment strategies."
+   },
+   {
+    "point": "Boeing is experiencing sales delays because foreign airline executives and pilots struggle to obtain US visas for training and deal-making.",
+    "why_it_matters": "Visa restrictions can create competitive disadvantages, as international clients may shift to non-US alternatives like Airbus."
+   },
+   {
+    "point": "Iran is targeting tugboats in the Strait of Hormuz, causing shipping bottlenecks and keeping energy prices elevated.",
+    "why_it_matters": "Disruptions to critical maritime infrastructure directly impact global energy supply chains and contribute to persistent inflation."
+   },
+   {
+    "point": "South Korea's annual exports surpassed $1 trillion, driven by a tripling of semiconductor exports for AI data centers.",
+    "why_it_matters": "The surge highlights the massive global demand for AI-related hardware, benefiting major memory chip manufacturers."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "3.7%",
+    "context": "European consumer prices rose by this amount last month, exceeding the 2% target."
+   },
+   {
+    "figure": "$1T",
+    "context": "South Korea's annual exports reached this milestone for the first time."
+   },
+   {
+    "figure": "85,000",
+    "context": "The annual cap on the number of H1B visas available to foreign workers."
+   }
+  ],
+  "lesson": "When government policy changes the cost or availability of essential inputs\u2014such as specialized labor or global trade routes\u2014businesses face operational bottlenecks that can shift market share to international competitors.",
+  "opinions_and_predictions": [
+   "Amrith Ramkumar (WSJ) suggests this week's hearings may be a precursor to more aggressive scrutiny from Democrats in the coming months.",
+   "Senator Chris Van Hollen argues that Senate rules are archaic and that the majority leader should not be able to block bipartisan legislation.",
+   "Michelle Bowman (WSJ) notes that while some H1B visa practices involve fraud, the current crackdown is broad and affects legitimate talent needs."
+  ],
+  "tickers": [
+   "Nvidia (NVDA)",
+   "Boeing (BA)",
+   "Samsung",
+   "SK Hynix"
+  ],
+  "glossary": [
+   {
+    "term": "H1B visa",
+    "definition": "A US visa that allows companies to employ foreign workers in specialized occupations that require theoretical or technical expertise.",
+    "example": "Tech companies use H1B visas to hire engineers from abroad when domestic talent is insufficient."
+   },
+   {
+    "term": "Export controls",
+    "definition": "Government-imposed restrictions on the shipment of specific goods or technologies to foreign countries for national security or foreign policy reasons.",
+    "example": "Nvidia is adjusting its compliance to meet new rules regarding chip exports to China."
+   },
+   {
+    "term": "Strait of Hormuz",
+    "definition": "A vital shipping lane between the Persian Gulf and the Gulf of Oman, essential for global oil transport.",
+    "example": "Attacks on tugboats in the Strait of Hormuz are causing shipping delays and rising energy costs."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "geopolitics",
+   "tech regulation",
+   "immigration policy",
+   "global trade"
+  ],
+  "quality_note": "The report combines factual summaries of congressional activity and economic data with expert reporter analysis on immigration policy impacts.",
+  "worth_reading": true
+ }
+}

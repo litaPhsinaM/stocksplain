@@ -1,185 +1,262 @@
 {
  "date": "2026-12-01",
- "edition": "am",
- "updated": "5:40 am ET",
+ "edition": "pm",
+ "updated": "12:36 pm ET",
  "topics": [
   {
-   "title": "Nvidia CEO Jensen Huang faces congressional scrutiny",
-   "explanation": "Nvidia CEO Jensen Huang is set to testify before U.S. House and Senate committees regarding the company's export controls and allegations of chip diversion to China. The hearings follow a period of turmoil for the company, including reports of an affair between Huang and an alleged Chinese spy, and come as the Trump administration reportedly weighs taking an equity stake in the chipmaker.",
-   "why_it_matters": "As a central player in the AI hardware market, Nvidia's regulatory and political challenges could significantly impact its stock performance and the broader AI-driven tech sector.",
+   "title": "Nvidia CEO Jensen Huang testifies before Congress",
+   "explanation": "Nvidia CEO Jensen Huang is appearing before congressional committees for closed-door sessions regarding his relationship with an alleged Chinese intelligence asset and concerns over the diversion of Nvidia's AI chips to China. Huang has denied sharing sensitive information and defended the company's export compliance, while lawmakers continue to scrutinize the company's China strategy.",
+   "why_it_matters": "As a central player in the AI hardware market, Nvidia's regulatory and geopolitical standing directly impacts its ability to operate in key markets and maintain its valuation.",
    "tickers": [
     "NVDA"
    ],
-   "beat": "tech",
+   "beat": "markets",
    "headline_ids": [
-    "h61895f1f",
-    "heff7b10b",
-    "h0c198184",
-    "h8b1d833c",
-    "h83424536"
+    "h7ff263fc",
+    "h507d5373",
+    "hbe7d988c",
+    "h5a6d3676",
+    "hb65fd7b2"
    ]
   },
   {
-   "title": "Eurozone inflation cools, but ECB rate hikes remain likely",
-   "explanation": "Eurozone inflation eased to 3.7% in November, marking the first decline in five months, though it remains well above the European Central Bank's 2% target. Despite the cooling data, economists and officials suggest the ECB is unlikely to be deterred from further interest rate hikes to combat persistent price pressures.",
-   "why_it_matters": "Central bank interest rate decisions directly influence borrowing costs and economic growth, which are key drivers for bond yields and currency valuations.",
+   "title": "US job openings rise to highest level in over two years",
+   "explanation": "US job openings increased to 7.74 million in October, the highest level since May 2024, while layoffs decreased. This data suggests that demand for labor remains strong at the start of the fourth quarter, despite broader economic concerns.",
+   "why_it_matters": "Strong labor market data can influence Federal Reserve interest rate decisions, as policymakers monitor employment levels to gauge economic health and inflation pressure.",
    "tickers": [],
    "beat": "economy",
    "headline_ids": [
-    "hc41db6b5",
-    "h281df4a6",
-    "h6e6c1a16",
-    "hc79762b3"
+    "h537595b3",
+    "h3fa66f0b",
+    "h7e7d819f"
    ]
   },
   {
-   "title": "Tesla and SpaceX merger talks face investor scrutiny",
-   "explanation": "Reports indicate that Tesla and SpaceX may be nearing a merger, a potential deal that has sparked significant interest and debate among analysts. While some firms suggest the move could be a positive catalyst for Tesla shares, others highlight the significant hurdles such a complex integration would face.",
-   "why_it_matters": "A merger between two of Elon Musk's most prominent companies would be a massive event for shareholders, potentially altering the risk profile and growth trajectory of Tesla.",
+   "title": "Ford to cease vehicle production in Germany",
+   "explanation": "Ford plans to end car production at its Cologne plant by mid-2028, resulting in the loss of approximately 2,300 jobs. The company cited intense competition from Chinese manufacturers and a slowing transition to electric vehicles as primary reasons for the closure.",
+   "why_it_matters": "This move highlights the significant operational challenges and restructuring costs legacy automakers face as they navigate the global shift toward electric vehicles and increased international competition.",
    "tickers": [
-    "TSLA"
+    "F"
    ],
-   "beat": "markets",
+   "beat": "world",
    "headline_ids": [
-    "hfc642e26",
-    "h6ea92db0",
-    "h205d5ac1"
+    "ha156ca07",
+    "h5f6ac45c",
+    "h9693f657",
+    "h5d05aef0"
    ]
   },
   {
-   "title": "Anthropic research highlights potential encryption vulnerabilities",
-   "explanation": "AI startup Anthropic has identified a theoretical method to solve complex mathematical problems used in modern encryption. While the company and experts emphasize that there is no immediate risk to current security systems, the findings have raised concerns among regulators and cryptographers about the long-term implications of AI on digital security.",
-   "why_it_matters": "The intersection of AI and cybersecurity is a critical area for investors, as breakthroughs in this field could disrupt the infrastructure that protects global financial and personal data.",
+   "title": "Meta launches $299 Muse Charm AI gadget",
+   "explanation": "Meta has released its new $299 AI-focused hardware device, the Muse Charm, which is now available for order through the Muse app. The gadget, described as an AI-focused device with a screen, is intended to function as a personal AI agent.",
+   "why_it_matters": "This launch represents Meta's attempt to expand its AI ecosystem beyond software and social platforms into dedicated consumer hardware.",
+   "tickers": [
+    "META"
+   ],
+   "beat": "tech",
+   "headline_ids": [
+    "he1c1b76b",
+    "hec1f55cd"
+   ]
+  },
+  {
+   "title": "Chuck Schumer re-elected as Senate Majority Leader",
+   "explanation": "Senate Democrats have re-elected Chuck Schumer as their majority leader, rejecting a challenge from progressive Senator Chris Van Hollen. Schumer will continue to lead the party as they prepare for the upcoming legislative session.",
+   "why_it_matters": "Leadership stability in the Senate is crucial for investors as it dictates the legislative agenda, including potential changes to taxes, regulation, and government spending.",
+   "tickers": [],
+   "beat": "policy",
+   "headline_ids": [
+    "h7471d87a",
+    "he4dce4c6",
+    "hc4335091",
+    "h9ed6e8a6",
+    "h74e3be38"
+   ]
+  },
+  {
+   "title": "Anthropic reports theoretical encryption vulnerabilities",
+   "explanation": "Anthropic's AI model, Claude, has identified theoretical flaws in certain advanced cybersecurity and encryption protocols. While the company stated there is no immediate threat to current systems, the discovery has raised concerns about the future of online security.",
+   "why_it_matters": "The intersection of AI capabilities and cybersecurity is a growing area of concern for investors, as AI could potentially be used to exploit or strengthen digital infrastructure.",
    "tickers": [],
    "beat": "tech",
    "headline_ids": [
-    "h65d0deb8",
+    "h6d79ff74",
     "h0cc2de19",
-    "hb7f685ed",
-    "hf55ed90e"
-   ]
-  },
-  {
-   "title": "Oil markets face volatility amid Middle East tensions and supply concerns",
-   "explanation": "Crude oil prices have climbed as Iran intensifies attacks on tankers in the Strait of Hormuz, raising fears of export disruptions. Simultaneously, analysts are warning of a potential massive oil surplus by 2027 due to rising supply from the Middle East and Americas, which could force OPEC+ to adjust production quotas.",
-   "why_it_matters": "Energy prices are a primary driver of global inflation and corporate costs, making oil market stability a key concern for investors across all sectors.",
-   "tickers": [],
-   "beat": "energy",
-   "headline_ids": [
-    "hd7d6d2ce",
-    "h63f0510f",
-    "hd84fa9ad"
+    "hb7f685ed"
    ]
   }
  ],
  "headlines": {
-  "hc41db6b5": {
-   "id": "hc41db6b5",
-   "source": "CNBC",
-   "beat": "markets",
-   "title": "Euro zone inflation eases from three-year high \u2014 but rate hike still looms",
-   "blurb": "Europe has been hit hard by an energy price shock tied to the Iran war and the ongoing Russia-Ukraine war.",
-   "url": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
-   "published": "2026-12-01T10:36"
+  "he1c1b76b": {
+   "id": "he1c1b76b",
+   "source": "The Verge",
+   "beat": "tech",
+   "title": "Muse Charm launches this week, and it goes on sale today",
+   "blurb": "Meta has revealed that its Muse Charm AI gadget costs $299 and that you can order one right now by asking your Muse AI agent. The Muse Charm is a tiny gadget with a screen that resembles something like an AI-focused Tamagotchi. The idea is that you use the gadget to chat with\u2026",
+   "url": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
+   "published": "2026-12-01T17:34"
   },
-  "h281df4a6": {
-   "id": "h281df4a6",
-   "source": "WSJ Markets",
-   "beat": "markets",
-   "title": "Eurozone Bond Yields, Euro Show Subdued Reaction to Inflation Data",
-   "blurb": "Eurozone government bond yields and the euro-dollar exchange rate remained higher, showing little reaction after eurozone inflation data came in lower than expected.",
-   "url": "https://www.wsj.com/finance/modest-long-duration-in-u-s-treasurys-favored-5cd4c6c3?mod=rss_markets_main",
-   "published": "2026-12-01T10:33"
-  },
-  "h6e6c1a16": {
-   "id": "h6e6c1a16",
-   "source": "Bloomberg Economics",
-   "beat": "economy",
-   "title": "Euro-Zone Inflation Slows for the First Time in Five Months",
-   "blurb": "Euro-area inflation cooled for the first time in five months but probably remained too high to deter the European Central Bank from raising interest rates further.",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-01/euro-zone-inflation-slows-for-the-first-time-in-five-months",
-   "published": "2026-12-01T10:04"
-  },
-  "hc79762b3": {
-   "id": "hc79762b3",
-   "source": "Financial Times",
-   "beat": "world",
-   "title": "Eurozone inflation eases to 3.7% in November",
-   "blurb": "Consumer price growth remains far above the ECB\u2019s 2% target",
-   "url": "https://www.ft.com/content/70330e23-e499-40bc-abcd-ab54a93b3128?syn-25a6b1a6=1",
-   "published": "2026-12-01T10:03"
-  },
-  "hd7d6d2ce": {
-   "id": "hd7d6d2ce",
-   "source": "OilPrice.com",
-   "beat": "energy",
-   "title": "Rystad Warns of Massive 5 Million Bpd Oil Glut in 2027",
-   "blurb": "The oil market faces such a significant surplus next year that the OPEC+ group may end up cutting collective supply, according to consultancy Rystad Energy. Rising supply from the Middle East and from the Americas amid reduced demand due to this year\u2019s high prices could tip the\u2026",
-   "url": "https://oilprice.com/Latest-Energy-News/World-News/Rystad-Warns-of-Massive-5-Million-Bpd-Oil-Glut-in-2027.html",
-   "published": "2026-12-01T10:00"
-  },
-  "hd84fa9ad": {
-   "id": "hd84fa9ad",
-   "source": "CNBC Energy",
-   "beat": "energy",
-   "title": "U.S. crude oil posts biggest monthly loss since March 2020",
-   "blurb": "Brent and WTI are on track to fall sharply in November, ending a four-month run of monthly gains.",
-   "url": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html",
-   "published": "2026-11-30T20:13"
-  },
-  "heff7b10b": {
-   "id": "heff7b10b",
+  "hec1f55cd": {
+   "id": "hec1f55cd",
    "source": "Bloomberg Technology",
    "beat": "tech",
-   "title": "Trump Administration Weighs Taking Nvidia Stake, Semafor Says",
-   "blurb": "US President Donald Trump has floated the possibility of the government taking an equity stake in chipmaker Nvidia Corp., a little over a year after making a similar move with rival Intel Corp., Semafor reported.",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-01/trump-administration-weighs-taking-nvidia-stake",
-   "published": "2026-12-01T10:21"
+   "title": "Meta Muse Charm Review: $299 AI Gadget Is Poised to Rival Smartphone",
+   "blurb": "New $299 gadget goes on sale via the Muse app, launches in stores Thursday.",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-01/meta-muse-charm-review-299-ai-gadget-is-poised-to-rival-smartphone",
+   "published": "2026-12-01T17:31"
   },
-  "h61895f1f": {
-   "id": "h61895f1f",
-   "source": "NPR Politics",
-   "beat": "policy",
-   "title": "Nvidia CEO Jensen Huang's week on Capitol Hill kicks off with closed-door hearing",
-   "blurb": "The newly reinstated Nvidia CEO is set to testify to House and Senate committees this week, setting up a likely lengthy series of investigations into how the company's top AI chips ended up in China.",
-   "url": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings",
-   "published": "2026-12-01T10:00"
-  },
-  "hfc642e26": {
-   "id": "hfc642e26",
-   "source": "CNBC Markets",
-   "beat": "markets",
-   "title": "Tesla-SpaceX merger talks: 3 key questions for investors",
-   "blurb": "Tesla and SpaceX may be closing in on a merger, but a deal faces tall hurdles. Here's what investors need to know.",
-   "url": "https://www.cnbc.com/2026/11/30/tesla-spacex-merger-investors.html",
-   "published": "2026-11-30T20:27"
-  },
-  "h65d0deb8": {
-   "id": "h65d0deb8",
+  "h7ff263fc": {
+   "id": "h7ff263fc",
    "source": "Financial Times",
    "beat": "world",
-   "title": "Anthropic discovers theoretical way to solve complex maths used in encryption",
-   "blurb": "AI start-up\u2019s announcement sparks security concerns from global cryptographers",
-   "url": "https://www.ft.com/content/525a1f3d-6348-4b15-8f0f-d36919c108e7?syn-25a6b1a6=1",
-   "published": "2026-12-01T08:36"
+   "title": "Huang says he did not give sensitive information to suspected Chinese spy",
+   "blurb": "Nvidia chief to tell US Congress he did not believe the woman he had an affair with was an intelligence asset",
+   "url": "https://www.ft.com/content/b13343d9-0394-4a01-b904-4ac3cb0236a7?syn-25a6b1a6=1",
+   "published": "2026-12-01T17:20"
   },
-  "h0c198184": {
-   "id": "h0c198184",
+  "h507d5373": {
+   "id": "h507d5373",
    "source": "The Guardian Business",
    "beat": "world",
-   "title": "Nvidia\u2019s Jensen Huang to face House questioning after affair with alleged Chinese spy",
-   "blurb": "Nvidia CEO to answer questions from three House panels about chip smuggling to China, among other related topics Jensen Huang , the recently reinstated CEO of Nvidia , is set to face questions from lawmakers this week about his ties to a woman who is suspected of being a Chinese\u2026",
-   "url": "https://www.theguardian.com/technology/2026/nov/30/nvidia-jensen-huang-house-panels",
-   "published": "2026-11-30T11:00"
+   "title": "House leaders question Jensen Huang over affair with alleged Chinese spy",
+   "blurb": "Revelations of romantic affair with Alice Huang raise concerns that China may have intercepted Nvidia chips US politics \u2013 live updates Jensen Huang , the CEO of Nvidia , is appearing before two congressional committees on Tuesday in closed-door sessions where he is expected to\u2026",
+   "url": "https://www.theguardian.com/technology/2026/dec/01/jensen-huang-house-questioning-over-chinese-spy-affair",
+   "published": "2026-12-01T16:46"
   },
-  "h63f0510f": {
-   "id": "h63f0510f",
-   "source": "OilPrice.com",
-   "beat": "energy",
-   "title": "Oil Prices Climb as Iran Intensifies Attacks on Tankers",
-   "blurb": "Crude oil prices moved higher today as Iran stepped up attacks on tankers in the Strait of Hormuz, deepening fears of an extended export disruption. At the time of writing, Brent crude was trading at $91.91 per barrel, and West Texas Intermediate was changing hands for $83.70\u2026",
-   "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Climb-as-Iran-Intensifies-Attacks-on-Tankers.html",
-   "published": "2026-12-01T06:00"
+  "h7471d87a": {
+   "id": "h7471d87a",
+   "source": "NPR Politics",
+   "beat": "policy",
+   "title": "Senate Dems to pick majority leader. And, SCOTUS to weigh gun law case",
+   "blurb": "Sen. Chuck Schumer has more public support than Sen. Chris Van Hollen ahead of today's secret ballot vote. And, SCOTUS weighs a case on states' rights regarding decisions on semi-automatic weapons.",
+   "url": "https://www.npr.org/2026/12/01/g-s1-156305/up-first-newsletter-senate-democrats-schumer-van-hollen-jensen-huang-faa-gun-control",
+   "published": "2026-12-01T12:12"
+  },
+  "hbe7d988c": {
+   "id": "hbe7d988c",
+   "source": "Bloomberg Technology",
+   "beat": "tech",
+   "title": "Huang Says He Gave No Sensitive Info to Alleged Chinese Spy",
+   "blurb": "Nvidia Corp. Chief Executive Officer Jensen Huang told lawmakers that he does not believe he provided sensitive information to an alleged Chinese spy at a closed-door hearing on Tuesday. Ed Ludlow joined \"Open Interest\" from Capitol Hill. (Source: Bloomberg)",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-01/ed-ludlow-nvidia",
+   "published": "2026-12-01T17:30"
+  },
+  "he4dce4c6": {
+   "id": "he4dce4c6",
+   "source": "Financial Times",
+   "beat": "world",
+   "title": "Democrats re-elect Chuck Schumer as US Senate leader",
+   "blurb": "New York senator sees off challenge from party\u2019s progressive wing",
+   "url": "https://www.ft.com/content/d39bc5b5-da8e-4fad-9876-1d940b36f434?syn-25a6b1a6=1",
+   "published": "2026-12-01T16:27"
+  },
+  "hc4335091": {
+   "id": "hc4335091",
+   "source": "Bloomberg Politics",
+   "beat": "policy",
+   "title": "Schumer Elected Senate Majority Leader, Beating Progressive (Full Remarks)",
+   "blurb": "Senate Democrats reelected Chuck Schumer their leader, rejecting progressive challenger Chris Van Hollen of Maryland. Schumer spoke, alongside Van Hollen, after the vote on Tuesday. (Source: Bloomberg)",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-01/schumer-elected-senate-majority-leader-full-remarks-video",
+   "published": "2026-12-01T17:15"
+  },
+  "h5a6d3676": {
+   "id": "h5a6d3676",
+   "source": "BBC Business",
+   "beat": "world",
+   "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+   "blurb": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
+   "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-01T17:00"
+  },
+  "ha156ca07": {
+   "id": "ha156ca07",
+   "source": "The Guardian Business",
+   "beat": "world",
+   "title": "Ford to end car production in Germany after nearly a century",
+   "blurb": "US carmaker to shut Cologne plant with loss of 2,300 jobs amid Chinese competition and slowing EV transition Ford is to end a 100-year history of producing cars in Germany with the closure of its Cologne plan that used to produce the Ford Fiesta. The US carmaker had cut back\u2026",
+   "url": "https://www.theguardian.com/business/2026/dec/01/ford-end-german-car-production-cologne-plant-jobs",
+   "published": "2026-12-01T12:52"
+  },
+  "hb65fd7b2": {
+   "id": "hb65fd7b2",
+   "source": "CNBC Tech",
+   "beat": "tech",
+   "title": "Democrats slam House intelligence panel leadership's exclusion from Huang interview",
+   "blurb": "Nvidia CEO Jensen Huang and company general counsel Tim Teter are due for transcribed interviews before House panels this week.",
+   "url": "https://www.cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html",
+   "published": "2026-12-01T15:09"
+  },
+  "h6d79ff74": {
+   "id": "h6d79ff74",
+   "source": "Bloomberg Technology",
+   "beat": "tech",
+   "title": "Anthropic Discovers Flaws in Some Encryption Used To Protect Sensitive Data",
+   "blurb": "Anthropic says its Claude AI model discovered flaws in some advanced cybersecurity protocols \u2014 but no imminent threat was identified. Amy Thomson explains what it means for the systems that protect everything from sensitive messages to bank accounts. (Source: Bloomberg)",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-01/anthropic-discovers-flaws-in-some-encryption-video",
+   "published": "2026-12-01T17:13"
+  },
+  "h537595b3": {
+   "id": "h537595b3",
+   "source": "Bloomberg Economics",
+   "beat": "economy",
+   "title": "US Job Openings Rise to Highest Since 2024, Layoffs Drop",
+   "blurb": "US job openings rose in October to the highest in more than two years and layoffs fell, pointing to stronger demand for workers at the start of the fourth quarter.",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-01/us-job-openings-rise-to-highest-in-more-than-two-years",
+   "published": "2026-12-01T15:02"
+  },
+  "h3fa66f0b": {
+   "id": "h3fa66f0b",
+   "source": "CNBC",
+   "beat": "markets",
+   "title": "Job openings rose in October to highest level in more than two years",
+   "blurb": "Available positions rose to 7.74 million, up by 214,000 from September to reach their highest since May 2024.",
+   "url": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html",
+   "published": "2026-12-01T17:01"
+  },
+  "h5f6ac45c": {
+   "id": "h5f6ac45c",
+   "source": "BBC Business",
+   "beat": "world",
+   "title": "Ford to end car production in Germany after more than 100 years",
+   "blurb": "The carmaker plans to stop making cars at its factory in Cologne, because it cannot see a way to make the site profitable.",
+   "url": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-01T13:54"
+  },
+  "h9ed6e8a6": {
+   "id": "h9ed6e8a6",
+   "source": "NPR Politics",
+   "beat": "policy",
+   "title": "Senate Democrats pick Chuck Schumer to serve as majority leader",
+   "blurb": "The New York Democrat beat back a challenge from Maryland Sen. Chris Van Hollen. The victory keeps Schumer in the top Democratic post in the Senate, a job he has held since 2017.",
+   "url": "https://www.npr.org/2026/12/01/nx-s1-6058069/democrats-majority-leader-vote-chuck-schumer-chris-van-hollen",
+   "published": "2026-12-01T10:00"
+  },
+  "h74e3be38": {
+   "id": "h74e3be38",
+   "source": "Bloomberg Politics",
+   "beat": "policy",
+   "title": "New York's Schumer Elected Next Senate Majority Leader",
+   "blurb": "Senator Chuck Schumer will lead Democrats next year when they take control of the chamber. He defeated Maryland Democrat Chris Van Hollen. Josh Wingrove reports on \"Bloomberg Open Interest.\" (Source: Bloomberg)",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-01/new-york-s-schumer-elected-next-senate-majority-leader-video",
+   "published": "2026-12-01T16:40"
+  },
+  "h9693f657": {
+   "id": "h9693f657",
+   "source": "Financial Times",
+   "beat": "world",
+   "title": "Ford to end German car production after 100-year history",
+   "blurb": "US carmaker will stop making cars in Cologne from mid-2028, leading to loss of 2,300 jobs",
+   "url": "https://www.ft.com/content/0501d9c4-5182-4808-adec-1938ec5d5586?syn-25a6b1a6=1",
+   "published": "2026-12-01T11:58"
+  },
+  "h7e7d819f": {
+   "id": "h7e7d819f",
+   "source": "MarketWatch",
+   "beat": "markets",
+   "title": "Job openings hit 2\u00bd-year high. Is hiring also on the upswing?",
+   "blurb": "The U.S. labor market is by no means great, but companies are posting more job openings, and they are adding new employees at the fastest pace in a few years.",
+   "url": "https://www.marketwatch.com/story/job-openings-hit-2-year-high-is-hiring-also-on-the-upswing-bd25232d?mod=mw_rss_topstories",
+   "published": "2026-12-01T15:45"
   },
   "h0cc2de19": {
    "id": "h0cc2de19",
@@ -199,162 +276,126 @@
    "url": "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption",
    "published": "2026-11-30T20:10"
   },
-  "hf55ed90e": {
-   "id": "hf55ed90e",
+  "h5d05aef0": {
+   "id": "h5d05aef0",
    "source": "CNBC",
    "beat": "markets",
-   "title": "Anthropic says cryptography standards are vulnerable, but it poses no immediate threat",
-   "blurb": "Anthropic AI-driven research found a theoretical quantum-computing shortcut affecting math behind two U.S. post-quantum cryptography standards.",
-   "url": "https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html",
-   "published": "2026-12-01T08:30"
-  },
-  "h8b1d833c": {
-   "id": "h8b1d833c",
-   "source": "Bloomberg Politics",
-   "beat": "policy",
-   "title": "Huang to Answer Questions on Ties to Alleged Spy, Trump",
-   "blurb": "Nvidia\u2019s Jensen Huang heads to Congress today, as lawmakers examine the conduct by the chipmaker and its CEO. Republicans and Democrats are demanding answers following revelations of Huang\u2019s secret affair with an alleged Chinese spy. They are also focusing on whether the company\u2026",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-01/huang-to-answer-questions-on-ties-to-alleged-spy-trump-video",
-   "published": "2026-12-01T07:13"
-  },
-  "h83424536": {
-   "id": "h83424536",
-   "source": "TechCrunch",
-   "beat": "tech",
-   "title": "Nvidia is reportedly considering \u2018sweeping changes\u2019 to its board following the Jensen Huang crisis",
-   "blurb": "The chipmaker's reported decision to make big changes to its board takes place in the wake of the scandal involving its CEO and Alice Huang, a woman accused of being a Chinese spy.",
-   "url": "https://techcrunch.com/2026/11/30/nvidia-is-reportedly-considering-sweeping-changes-to-its-board-following-the-jensen-huang-crisis/",
-   "published": "2026-11-30T20:59"
-  },
-  "h6ea92db0": {
-   "id": "h6ea92db0",
-   "source": "WSJ Markets",
-   "beat": "markets",
-   "title": "SpaceX and Tesla Get Closer to a Merger",
-   "blurb": "Plus, tech stocks rally and equities rise",
-   "url": "https://www.wsj.com/finance/stocks/spacex-and-tesla-get-closer-to-a-merger-84f1449e?mod=rss_markets_main",
-   "published": "2026-11-30T21:28"
-  },
-  "h205d5ac1": {
-   "id": "h205d5ac1",
-   "source": "CNBC Markets",
-   "beat": "markets",
-   "title": "A potential SpaceX merger makes Tesla a buy, says CLSA",
-   "blurb": "Tesla could notch strong share growth as it prepares for a potential merger with SpaceX, per CLSA.",
-   "url": "https://www.cnbc.com/2026/11/30/tesla-spacex-merger-clsa-upgrade.html",
-   "published": "2026-11-30T12:25"
+   "title": "Ford to end vehicle production in Germany, take up to $2.2 billion in charges",
+   "blurb": "About 2,300 jobs will be impacted when vehicle production ends at the Cologne Niehl plant, which produces two electric vehicles for Ford.",
+   "url": "https://www.cnbc.com/2026/12/01/ford-vehicle-production-germany-charges.html",
+   "published": "2026-12-01T15:07"
   }
  },
  "latest": [
   {
-   "id": "hc41db6b5",
+   "id": "h84355362",
    "source": "CNBC",
    "beat": "markets",
-   "title": "Euro zone inflation eases from three-year high \u2014 but rate hike still looms",
-   "blurb": "Europe has been hit hard by an energy price shock tied to the Iran war and the ongoing Russia-Ukraine war.",
-   "url": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
-   "published": "2026-12-01T10:36"
+   "title": "Stocks making the biggest moves Tuesday: Infleqtion, Hut 8, Robinhood, Nvidia & more",
+   "blurb": "Follow along as CNBC highlights the big stock market moves of the day.",
+   "url": "https://www.cnbc.com/2026/12/01/stocks-moving-the-most-today-live-updates.html",
+   "published": "2026-12-01T17:34"
   },
   {
-   "id": "h281df4a6",
-   "source": "WSJ Markets",
-   "beat": "markets",
-   "title": "Eurozone Bond Yields, Euro Show Subdued Reaction to Inflation Data",
-   "blurb": "Eurozone government bond yields and the euro-dollar exchange rate remained higher, showing little reaction after eurozone inflation data came in lower than expected.",
-   "url": "https://www.wsj.com/finance/modest-long-duration-in-u-s-treasurys-favored-5cd4c6c3?mod=rss_markets_main",
-   "published": "2026-12-01T10:33"
+   "id": "he1c1b76b",
+   "source": "The Verge",
+   "beat": "tech",
+   "title": "Muse Charm launches this week, and it goes on sale today",
+   "blurb": "Meta has revealed that its Muse Charm AI gadget costs $299 and that you can order one right now by asking your Muse AI agent. The Muse Charm is a tiny gadget with a screen that resembles something like an AI-focused Tamagotchi. The idea is that you use the gadget to chat with\u2026",
+   "url": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
+   "published": "2026-12-01T17:34"
   },
   {
-   "id": "h97eb50be",
-   "source": "WSJ Markets",
-   "beat": "markets",
-   "title": "The Bond Market Is Flashing a New Warning on AI",
-   "blurb": "Seemingly calm credit markets are concealing underlying troubles.",
-   "url": "https://www.wsj.com/finance/investing/the-bond-market-is-flashing-a-new-warning-on-ai-dc4572d0?mod=rss_markets_main",
-   "published": "2026-12-01T10:30"
+   "id": "hf2549ba1",
+   "source": "Ars Technica",
+   "beat": "tech",
+   "title": "MAHA mom and RFK Jr. ally named as acting FDA head after Trump's pick flamed out",
+   "blurb": "Sara Brenner has experience at the FDA but shares Kennedy's anti-vaccine views.",
+   "url": "https://arstechnica.com/health/2026/12/maha-mom-and-rfk-jr-ally-named-as-acting-fda-head-after-trumps-pick-flamed-out/",
+   "published": "2026-12-01T17:32"
   },
   {
-   "id": "h42c55945",
+   "id": "hec1f55cd",
    "source": "Bloomberg Technology",
    "beat": "tech",
-   "title": "Market Is Overpricing Fed Tightening, HSBC Says",
-   "blurb": "Janet Henry, global chief economist at HSBC, discusses US and European economic growth prospects and the outlook for Federal Reserve Policy. \u201cI think the market is pricing in a little bit too much tightening for the Fed,\u201d Henry tells Bloomberg Television. (Source: Bloomberg)",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-01/market-is-overpricing-fed-tightening-hsbc-says-video",
-   "published": "2026-12-01T10:27"
+   "title": "Meta Muse Charm Review: $299 AI Gadget Is Poised to Rival Smartphone",
+   "blurb": "New $299 gadget goes on sale via the Muse app, launches in stores Thursday.",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-01/meta-muse-charm-review-299-ai-gadget-is-poised-to-rival-smartphone",
+   "published": "2026-12-01T17:31"
   },
   {
-   "id": "h74aa6cd7",
+   "id": "hbe7d988c",
+   "source": "Bloomberg Technology",
+   "beat": "tech",
+   "title": "Huang Says He Gave No Sensitive Info to Alleged Chinese Spy",
+   "blurb": "Nvidia Corp. Chief Executive Officer Jensen Huang told lawmakers that he does not believe he provided sensitive information to an alleged Chinese spy at a closed-door hearing on Tuesday. Ed Ludlow joined \"Open Interest\" from Capitol Hill. (Source: Bloomberg)",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-01/ed-ludlow-nvidia",
+   "published": "2026-12-01T17:30"
+  },
+  {
+   "id": "h8a8274b0",
+   "source": "OilPrice.com",
+   "beat": "energy",
+   "title": "Iraq Asks Oil Majors For More Despite OPEC Fight",
+   "blurb": "Iraq wants foreign oil companies to help it pump more crude, and it's promising to clear the obstacles standing in their way. But there's a problem Baghdad can't clear with a ministerial directive: OPEC disagrees with Iraq about how much crude it can produce. Deputy Prime\u2026",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/Iraq-Asks-Oil-Majors-For-More-Despite-OPEC-Fight.html",
+   "published": "2026-12-01T17:30"
+  },
+  {
+   "id": "ha055450e",
    "source": "WSJ Markets",
    "beat": "markets",
-   "title": "Veolia Buys Majority Stake in China\u2019s N-Tech in $218 Million Deal",
-   "blurb": "The acquisition allows the French company to expand its water-technology business in Asia.",
-   "url": "https://www.wsj.com/business/deals/veolia-buys-majority-stake-in-chinas-n-tech-in-218-million-deal-9d1ee45b?mod=rss_markets_main",
-   "published": "2026-12-01T10:25"
+   "title": "Health Care Roundup: Market Talk",
+   "blurb": "Find insight on Novartis, Ramsay Health Care and more in the latest Market Talks covering the health care sector.",
+   "url": "https://www.wsj.com/business/health-care-roundup-market-talk-55ce3fa7?mod=rss_markets_main",
+   "published": "2026-12-01T17:29"
   },
   {
-   "id": "h1e1be0b6",
-   "source": "BBC Business",
+   "id": "h3a768527",
+   "source": "CNBC Markets",
+   "beat": "markets",
+   "title": "Tesla\u2019s next big move could be higher. Here\u2019s what the charts say",
+   "blurb": "Tesla shares are showing signs of a potential breakout ahead of the annual shareholder meeting.",
+   "url": "https://www.cnbc.com/2026/12/01/ka.html",
+   "published": "2026-12-01T17:25"
+  },
+  {
+   "id": "h7ff263fc",
+   "source": "Financial Times",
    "beat": "world",
-   "title": "How Nvidia became a money-making machine worth trillions",
-   "blurb": "In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down its spectacular rise.",
-   "url": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-01T10:22"
+   "title": "Huang says he did not give sensitive information to suspected Chinese spy",
+   "blurb": "Nvidia chief to tell US Congress he did not believe the woman he had an affair with was an intelligence asset",
+   "url": "https://www.ft.com/content/b13343d9-0394-4a01-b904-4ac3cb0236a7?syn-25a6b1a6=1",
+   "published": "2026-12-01T17:20"
   },
   {
-   "id": "heff7b10b",
-   "source": "Bloomberg Technology",
-   "beat": "tech",
-   "title": "Trump Administration Weighs Taking Nvidia Stake, Semafor Says",
-   "blurb": "US President Donald Trump has floated the possibility of the government taking an equity stake in chipmaker Nvidia Corp., a little over a year after making a similar move with rival Intel Corp., Semafor reported.",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-01/trump-administration-weighs-taking-nvidia-stake",
-   "published": "2026-12-01T10:21"
+   "id": "h9b0509e5",
+   "source": "Bloomberg Politics",
+   "beat": "policy",
+   "title": "Supreme Court Divided on Seizure of Plane in Alaska Beer Clash",
+   "blurb": "The US Supreme Court seemed headed for an unusual divide over Alaska\u2019s effort to seize the airplane of a pilot who was convicted of attempting to transport a passenger\u2019s beer into a tiny Alaskan village where alcohol is banned.",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-01/supreme-court-divided-on-seizure-of-plane-in-alaska-beer-clash",
+   "published": "2026-12-01T17:19"
   },
   {
-   "id": "he36721b6",
-   "source": "CNBC",
-   "beat": "markets",
-   "title": "S&P 500 bear market, AI defeats inflation? A fund manager's most 'outrageous' 2027 predictions",
-   "blurb": "From U.S. President Donald Trump resigning to humans not being allowed to drive on the road, Saxo Bank laid out its most outrageous 2027 predictions on Monday.",
-   "url": "https://www.cnbc.com/2026/12/01/saxo-outrageous-2027-predictions.html",
-   "published": "2026-12-01T10:15"
-  },
-  {
-   "id": "h58b4fca3",
-   "source": "MarketWatch",
-   "beat": "markets",
-   "title": "\u2018We lawyered up\u2019: My sister emptied my parents\u2019 $1.8 million estate. Here\u2019s how she did it.",
-   "blurb": "\u201cShe had unmonitored access to their entire estate but denied taking anything.\u201d",
-   "url": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
-   "published": "2026-12-01T10:15"
-  },
-  {
-   "id": "ha3564bd9",
-   "source": "WSJ Markets",
-   "beat": "markets",
-   "title": "Stock Futures Hold on to Gains as Nvidia CEO Readies for Congress",
-   "blurb": "U.S. stocks were set to start December in the green, holding on to gains from a strong session Monday as investors eyed the first appearance of Nvidia CEO Jensen Huang on Capitol Hill.",
-   "url": "https://www.wsj.com/finance/stocks/stock-futures-hold-on-to-gains-as-nvidia-ceo-readies-for-congress-d8c80e62?mod=rss_markets_main",
-   "published": "2026-12-01T10:06"
-  },
-  {
-   "id": "h668fc760",
+   "id": "h0dbbb3d9",
    "source": "Bloomberg Markets",
    "beat": "markets",
-   "title": "Memory Selloff Gives Investors a Shot at Market\u2019s High Flyers",
-   "blurb": "Memory and storage companies started the year as the hottest stocks in the market. But after a massive second-half selloff, some Wall Street pros are thinking there\u2019s an attractive opening to get in on these erstwhile high-flyers before they take off again.",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-01/memory-selloff-gives-investors-a-shot-at-market-s-high-flyers",
-   "published": "2026-12-01T10:04"
+   "title": "Fed May Need 20% Stock Drop to Worry: T. Rowe's Uruci",
+   "blurb": "Blerina Uruci, chief US economist at T. Rowe Price, says a stock-market correction of roughly 20% could erase the wealth effect supporting consumer spending and raise concerns for the Fed. She warns that fading economic tailwinds could leave growth vulnerable in 2027, even as\u2026",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-01/fed-may-need-20-stock-drop-to-worry-t-rowe-s-uruci-video",
+   "published": "2026-12-01T17:18"
   },
   {
-   "id": "h6e6c1a16",
-   "source": "Bloomberg Economics",
-   "beat": "economy",
-   "title": "Euro-Zone Inflation Slows for the First Time in Five Months",
-   "blurb": "Euro-area inflation cooled for the first time in five months but probably remained too high to deter the European Central Bank from raising interest rates further.",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-01/euro-zone-inflation-slows-for-the-first-time-in-five-months",
-   "published": "2026-12-01T10:04"
+   "id": "hfd5625b9",
+   "source": "Bloomberg Markets",
+   "beat": "markets",
+   "title": "Aliko Dangote Says \u2018We Have Much More Coming\u2019",
+   "blurb": "Aliko Dangote, founder and president of Dangote Group and Africa's richest man, says his company has ambitious plans to expand following the launch of Dangote Petroleum Refinery and Petrochemicals \u2014 Africa's biggest IPO to date. He said the firm aims to boost refining capacity\u2026",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-01/aliko-dangote-says-we-have-much-more-coming-video",
+   "published": "2026-12-01T17:16"
   }
  ],
  "feeds": 27,
- "scanned": 242
+ "scanned": 258
 }
