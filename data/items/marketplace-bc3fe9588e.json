@@ -1,0 +1,101 @@
+{
+ "id": "marketplace-bc3fe9588e",
+ "source_id": "marketplace",
+ "source_name": "Marketplace",
+ "kind": "podcast",
+ "title": "Bitcoin plunges to four-year low",
+ "url": "https://www.marketplace.org/episode/2026/11/30/bitcoin-plunges-to-fouryear-low",
+ "media_url": "https://pscrb.fm/rss/p/mgln.ai/e/5/dts.podtrac.com/redirect.mp3/tracking.swap.fm/track/VnCzW2iO9G8z4eDWfXCd/play.publicradio.org/podcast/o/marketplace/pm/2026/11/30/pm_20261130_PM_Podcast_64.mp3?awCollectionId=mkp-MKP-PM&awEpisodeId=01M8Q2CH4EFD4Y3TMPF8QDHATA",
+ "published": "2026-11-30",
+ "duration": 1534,
+ "digest_date": "2026-12-01",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "OPEC delays oil production decision",
+   "Labor market trends and job reports",
+   "Bitcoin hits four-year low",
+   "Holiday baking support hotlines"
+  ],
+  "headline": "OPEC delays output decision; Bitcoin hits four-year low",
+  "tldr": "OPEC has postponed decisions on oil production quotas until next year amid internal disagreements. Meanwhile, Bitcoin has experienced its worst month in over four years due to concerns over AI security, regulatory shifts, and rising interest rates.",
+  "key_points": [
+   {
+    "point": "OPEC delayed its production quota meeting until June 2027 due to internal conflicts and member threats to leave.",
+    "why_it_matters": "The cartel's inability to coordinate production suggests a weakening influence on global oil prices."
+   },
+   {
+    "point": "Refining capacity is a major bottleneck, with 50 attacks on refineries reported in the last 40 days.",
+    "why_it_matters": "Even with sufficient crude oil, limited refining capacity could lead to shortages of gasoline, diesel, and jet fuel."
+   },
+   {
+    "point": "The labor market remains stagnant, with job growth data showing small fluctuations around a zero-growth mean.",
+    "why_it_matters": "Economists are monitoring whether recent job gains will persist or be revised downward by the Bureau of Labor Statistics."
+   },
+   {
+    "point": "Bitcoin fell below $58,000, down 25% in November, amid fears that AI could eventually hack the network.",
+    "why_it_matters": "The decline reflects a loss of status for crypto as speculative interest shifts toward other assets and regulatory scrutiny increases."
+   },
+   {
+    "point": "Rising interest rates have made traditional, lower-risk investments more attractive compared to speculative assets like cryptocurrency.",
+    "why_it_matters": "Higher yields on bonds reduce the incentive for investors to seek returns in volatile, unregulated markets."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "-25%",
+    "context": "The decline in Bitcoin's value from the beginning of November."
+   },
+   {
+    "figure": "165,000",
+    "context": "The number of jobs added in the previous month according to the latest report."
+   },
+   {
+    "figure": "$6.3 billion",
+    "context": "The amount lost in a recent hack of the crypto exchange Binance."
+   }
+  ],
+  "lesson": "When interest rates rise, the opportunity cost of holding speculative assets increases because safer investments like bonds offer higher yields, drawing capital away from riskier markets.",
+  "opinions_and_predictions": [
+   "Tom Kloza (Gulf Oil) believes OPEC is a weakened cartel with limited power to influence prices currently.",
+   "Tom Kloza predicts gas prices will turn violently higher in 2027 unless a recession occurs.",
+   "Katherine Anne Edwards (economist) notes that a strong labor market gives the Fed more room to raise interest rates to control inflation.",
+   "Gil Luria (D.A. Davidson) suggests that the era of loose crypto regulation may be ending with a new Congress."
+  ],
+  "tickers": [
+   "Binance"
+  ],
+  "glossary": [
+   {
+    "term": "Cartel",
+    "definition": "A group of independent producers who collude to limit supply and control prices.",
+    "example": "OPEC acts as a cartel to influence global oil production levels."
+   },
+   {
+    "term": "Refining capacity",
+    "definition": "The ability of industrial facilities to process raw crude oil into usable products like gasoline and diesel.",
+    "example": "Attacks on refineries have reduced the global capacity to turn crude into fuel."
+   },
+   {
+    "term": "Yield",
+    "definition": "The income return on an investment, usually expressed as an annual percentage.",
+    "example": "As interest rates rise, the yield on bonds becomes more attractive to investors."
+   },
+   {
+    "term": "Speculative assets",
+    "definition": "Investments with high risk and high potential for price volatility, often lacking underlying cash flow.",
+    "example": "Cryptocurrency is often categorized as a speculative asset compared to traditional bonds."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "energy",
+   "labor market",
+   "cryptocurrency",
+   "interest rates"
+  ],
+  "quality_note": "The source features expert analysis from economists and energy advisors, though some predictions about future oil prices are speculative.",
+  "worth_reading": true
+ }
+}

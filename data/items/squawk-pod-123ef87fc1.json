@@ -1,0 +1,97 @@
+{
+ "id": "squawk-pod-123ef87fc1",
+ "source_id": "squawk-pod",
+ "source_name": "Squawk Pod (CNBC)",
+ "kind": "podcast",
+ "title": "Antony Blinken, Starlink in Iran, & Tommy Mottola 11/30/26",
+ "url": "https://www.cnbc.com",
+ "media_url": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/2abef7ca-625f-4c74-9157-968d7da67c81/episodes/3a370fdf-a15b-4c8c-852d-38e478290e0e/audio/128/default.mp3?aid=rss_feed&awCollectionId=2abef7ca-625f-4c74-9157-968d7da67c81&awEpisodeId=3a370fdf-a15b-4c8c-852d-38e478290e0e&feed=VHAcgaw_",
+ "published": "2026-11-30",
+ "duration": 2224,
+ "digest_date": "2026-12-01",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "Market performance update",
+   "Nvidia CEO faces Congress",
+   "Starlink in Iran controversy",
+   "Black Friday retail spending",
+   "Music mogul Tommy Mottola interview"
+  ],
+  "headline": "Nvidia CEO faces Congress; Starlink faces Iran scrutiny",
+  "tldr": "Nvidia CEO Jensen Huang is set to testify before Congress regarding chip exports to China amid national security concerns. Meanwhile, SpaceX is denying reports that Iranian forces used Starlink to target U.S. troops.",
+  "key_points": [
+   {
+    "point": "Nvidia CEO Jensen Huang will face three House committees and the Senate Banking Committee this week to discuss China's access to Nvidia chips.",
+    "why_it_matters": "Congressional scrutiny regarding whether Nvidia followed the letter of export laws could impact the company's operations and future regulatory environment."
+   },
+   {
+    "point": "SpaceX denied a Washington Post report alleging that Iranian forces used Starlink terminals to attack U.S. troops.",
+    "why_it_matters": "The incident highlights the difficulty of managing dual-use technology in conflict zones where the service is also a vital information lifeline for citizens."
+   },
+   {
+    "point": "Adobe Analytics reported U.S. online Black Friday spending rose 11% to $13.1 billion.",
+    "why_it_matters": "Consumer spending data provides a critical pulse on the health of the retail sector and the broader economy heading into the holiday season."
+   },
+   {
+    "point": "Former Secretary of State Antony Blinken emphasized the need for companies like SpaceX and Nvidia to implement strict 'know your customer' protocols.",
+    "why_it_matters": "As tech companies become essential infrastructure, they face increasing pressure to balance global accessibility with national security requirements."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "11%",
+    "context": "The increase in U.S. online spending on Black Friday compared to last year."
+   },
+   {
+    "figure": "$13.1B",
+    "context": "The total amount of U.S. online spending recorded on Black Friday."
+   },
+   {
+    "figure": "5.8%",
+    "context": "The increase in U.S. retail sales on Black Friday, excluding gas and autos, according to Mastercard."
+   },
+   {
+    "figure": "6.7%",
+    "context": "The gain in the Nasdaq index over the previous week."
+   }
+  ],
+  "lesson": "When a company's technology becomes critical infrastructure, the firm faces heightened regulatory risk and the challenge of preventing its products from being diverted for unintended, harmful uses.",
+  "opinions_and_predictions": [
+   "President Trump believes Jensen Huang is the greatest leader in the computing industry and that Nvidia would not be the same company without him.",
+   "Antony Blinken hopes for a collaborative, rather than adversarial, approach between technology companies and the U.S. government regarding national security.",
+   "Tommy Mottola notes that live performances have become the primary source of income for the music industry."
+  ],
+  "tickers": [
+   "Nvidia (NVDA)",
+   "Mastercard (MA)"
+  ],
+  "glossary": [
+   {
+    "term": "Know your customer (KYC)",
+    "definition": "A mandatory process for businesses to verify the identity of their clients to prevent fraud and illegal activities.",
+    "example": "Blinken suggested Starlink needs better protocols to know who is purchasing their terminals."
+   },
+   {
+    "term": "Dual-use technology",
+    "definition": "Technology that has both civilian and military applications.",
+    "example": "Starlink is used by Iranian citizens for information but allegedly by forces for military targeting."
+   },
+   {
+    "term": "Export controls",
+    "definition": "Government regulations that restrict the shipment of certain goods or technologies to specific countries for national security reasons.",
+    "example": "The U.S. government imposed controls on the highest-end chips to keep them out of China."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "geopolitics",
+   "tech regulation",
+   "retail",
+   "semiconductors"
+  ],
+  "quality_note": "The source features interviews with a former Secretary of State and a music industry executive, alongside market reporting; claims regarding Starlink and Nvidia are presented as ongoing news stories and political debates.",
+  "worth_reading": true
+ }
+}

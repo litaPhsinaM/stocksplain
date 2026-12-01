@@ -1,0 +1,107 @@
+{
+ "id": "indicator-dcbe641efc",
+ "source_id": "indicator",
+ "source_name": "The Indicator from Planet Money",
+ "kind": "podcast",
+ "title": "Data center backlash, GTA VI, and an econ teacher from Jersey",
+ "url": "https://www.npr.org/2026/12/01/nx-s1-6059392/data-center-backlash-gta-vi-and-an-econ-teacher-from-jersey",
+ "media_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/4d9f4b27-d336-46b9-83ac-ca3551abd33f/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=4d9f4b27-d336-46b9-83ac-ca3551abd33f&feed=IFy3imsg&t=podcast&e=nx-s1-6059392&p=510325&d=599&size=9598916",
+ "published": "2026-12-01",
+ "duration": 599,
+ "digest_date": "2026-12-01",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "Streaming sitcom economics",
+   "C-shaped economy trends",
+   "Crisis PR minimization strategy",
+   "Data center ballot measures",
+   "California wealth tax opposition",
+   "Video game development costs"
+  ],
+  "headline": "Data center ballot backlash and the economics of streaming and gaming",
+  "tldr": "This episode features an economics teacher competing in a quiz covering recent economic topics. The discussion highlights how data center growth faces local opposition, how corporations manage crises and taxes, and the shifting business models in entertainment and gaming.",
+  "key_points": [
+   {
+    "point": "Voters rejected data center expansion in 44 out of 45 ballot measures.",
+    "why_it_matters": "Local community resistance to infrastructure projects can create significant regulatory hurdles for AI-driven growth."
+   },
+   {
+    "point": "Billionaires spent $300 million to defeat a California wealth tax proposal.",
+    "why_it_matters": "High-net-worth individuals can effectively deploy capital to influence policy and avoid substantial long-term tax liabilities."
+   },
+   {
+    "point": "Streaming services favor hour-long dramas over sitcoms because dramas travel better internationally.",
+    "why_it_matters": "Global distribution preferences are fundamentally altering the types of content produced for television."
+   },
+   {
+    "point": "Game studios use microtransactions to offset development costs that have outpaced inflation.",
+    "why_it_matters": "Companies are shifting revenue models from one-time sales to ongoing virtual economies to maintain profitability."
+   },
+   {
+    "point": "Amortization allows studios to spread high upfront production costs across many episodes to lower the per-episode expense.",
+    "why_it_matters": "Understanding how fixed costs are allocated helps explain why streaming models with shorter seasons are more expensive to produce."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "44 out of 45",
+    "context": "The number of ballot measures where voters chose to restrict data centers."
+   },
+   {
+    "figure": "$300 million",
+    "context": "The amount spent by billionaires to defeat a California wealth tax proposal."
+   },
+   {
+    "figure": "$1 billion",
+    "context": "The estimated production cost for the video game Grand Theft Auto 6."
+   },
+   {
+    "figure": "2%",
+    "context": "The approximate annual inflation rate for video game prices since 2013."
+   }
+  ],
+  "lesson": "When production costs for a product rise faster than consumer prices, companies shift to alternative revenue streams like microtransactions or subscription models to maintain margins.",
+  "opinions_and_predictions": [
+   "Timothy Coombes (Crisis PR expert) believes that downplaying a crisis (minimization) prolongs financial damage for a company.",
+   "Timothy Coombes (Crisis PR expert) suggests that prioritizing public safety and victims helps a company's stock price recover faster."
+  ],
+  "tickers": [
+   "Chipotle",
+   "Taco Bell",
+   "Google"
+  ],
+  "glossary": [
+   {
+    "term": "Amortization",
+    "definition": "The process of spreading the cost of an intangible or fixed asset over its useful life.",
+    "example": "A studio spreads a $3 million set cost over 22 episodes to reduce the cost per episode."
+   },
+   {
+    "term": "Minimization",
+    "definition": "A public relations strategy that attempts to make a crisis or problem appear smaller than it is.",
+    "example": "Downplaying a foodborne illness outbreak instead of addressing it directly."
+   },
+   {
+    "term": "Microtransactions",
+    "definition": "Small digital purchases made within a game or app for virtual items or currency.",
+    "example": "Buying in-game currency to save time or show off status in a video game."
+   },
+   {
+    "term": "K-shaped economy",
+    "definition": "An economic scenario where different sectors or groups recover at vastly different rates.",
+    "example": "The wealthy prospering while lower-wage earners struggle."
+   }
+  ],
+  "level": "beginner",
+  "topics": [
+   "economics",
+   "tech",
+   "gaming",
+   "policy"
+  ],
+  "quality_note": "The content is an educational quiz show featuring a teacher and journalists; facts are attributed to experts or polling firms, though the format is lighthearted.",
+  "worth_reading": true
+ }
+}

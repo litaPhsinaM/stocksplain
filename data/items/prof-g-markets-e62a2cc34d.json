@@ -1,0 +1,93 @@
+{
+ "id": "prof-g-markets-e62a2cc34d",
+ "source_id": "prof-g-markets",
+ "source_name": "Prof G Markets",
+ "kind": "podcast",
+ "title": "Nvidia Is About To Clean House \u2014 Is Jensen Huang Safe?",
+ "url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP9735200337.mp3",
+ "media_url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP9735200337.mp3",
+ "published": "2026-12-01",
+ "duration": 1900,
+ "digest_date": "2026-12-01",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "Market performance update",
+   "Nvidia board shakeup",
+   "Jensen Huang congressional testimony",
+   "Nvidia export control scandal"
+  ],
+  "headline": "Nvidia board faces overhaul; Jensen Huang set for congressional testimony",
+  "tldr": "Nvidia is reportedly considering replacing long-tenured board members following the controversial reinstatement of CEO Jensen Huang. Meanwhile, new reports indicate that restricted Nvidia chips reached Chinese data centers, adding pressure as Huang prepares to testify before Congress.",
+  "key_points": [
+   {
+    "point": "Nvidia is weighing sweeping changes to its board, which currently averages 15 years of tenure.",
+    "why_it_matters": "A board with long-tenured members and recent flip-flopping on leadership decisions suggests a lack of effective oversight over the company and its CEO."
+   },
+   {
+    "point": "Nvidia is introducing three new senior oversight roles reporting directly to the CEO and searching for its first-ever chief compliance officer.",
+    "why_it_matters": "The late addition of these roles highlights significant gaps in the company's internal controls, especially given its critical role in national security."
+   },
+   {
+    "point": "Bloomberg reported that Nvidia's Blackwell processors reached a Chinese data center linked to Alice Huang and Mega Speed.",
+    "why_it_matters": "This confirms that restricted advanced technology bypassed export controls, escalating the national security concerns surrounding the company."
+   },
+   {
+    "point": "Jensen Huang is scheduled to testify behind closed doors before House committees and in a public hearing before the Senate Banking Committee.",
+    "why_it_matters": "These hearings will provide official scrutiny into the leadership crisis and the alleged security lapses involving the company's technology."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "15 years",
+    "context": "The average tenure of Nvidia's current board members, which is double the S&P 500 average."
+   },
+   {
+    "figure": "2%",
+    "context": "The rise in Nvidia's share price ahead of Jensen Huang's scheduled testimony."
+   }
+  ],
+  "lesson": "When a board of directors fails to maintain independence or shows inconsistent decision-making, it signals a breakdown in corporate governance that often leads to external pressure and structural reorganization.",
+  "opinions_and_predictions": [
+   "Rohan Deswami (Semafor) believes the potential board shakeup is a mix of necessary corporate housekeeping and a move by Jensen Huang to remove directors perceived as disloyal.",
+   "Rohan Deswami (Semafor) characterizes the presidential intervention in Nvidia's board decision-making as 'insane'.",
+   "Ed Elson (Host) views the recent reports of restricted chips reaching China as 'bad news all around' for the company."
+  ],
+  "tickers": [
+   "Nvidia (NVDA)",
+   "Tesla (TSLA)",
+   "SpaceX"
+  ],
+  "glossary": [
+   {
+    "term": "Board of directors",
+    "definition": "A group of people elected to represent shareholders and oversee the management and strategic direction of a company.",
+    "example": "Nvidia is considering replacing some of its long-tenured directors."
+   },
+   {
+    "term": "Export control",
+    "definition": "Government regulations that restrict the transfer of sensitive technology or goods to foreign countries for national security reasons.",
+    "example": "Nvidia is overhauling its measures after chips were found in a Chinese data center."
+   },
+   {
+    "term": "Compliance officer",
+    "definition": "A senior executive responsible for ensuring a company follows all relevant laws, regulations, and internal policies.",
+    "example": "Nvidia is searching for its first-ever chief compliance officer."
+   },
+   {
+    "term": "Tenure",
+    "definition": "The length of time a person has held a specific position or role.",
+    "example": "Nvidia's directors have an average tenure of 15 years."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "corporate governance",
+   "semiconductors",
+   "national security"
+  ],
+  "quality_note": "The source features a business reporter providing analysis based on reported news, though the discussion includes speculative interpretations of corporate motives.",
+  "worth_reading": true
+ }
+}

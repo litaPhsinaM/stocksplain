@@ -1242,5 +1242,41 @@
   "target": null,
   "deadline": "2027-06-30",
   "status": "open"
+ },
+ {
+  "id": "squawk-pod-123ef87fc1-0",
+  "item_id": "squawk-pod-123ef87fc1",
+  "source": "Squawk Pod (CNBC)",
+  "episode": "Antony Blinken, Starlink in Iran, & Tommy Mottola 11/30/26",
+  "url": "https://www.cnbc.com",
+  "said_on": "2026-11-30",
+  "speaker": "Joe Kernen",
+  "role": "CNBC host",
+  "quote": "I was thinking, wow, 7100, that could still be a horrible call by the end of the year.",
+  "claim": "The S&P 500 index will be at 7100 by the end of the year.",
+  "kind": "below",
+  "subject": "S&P 500",
+  "symbol": "^GSPC",
+  "target": 7100.0,
+  "deadline": "2026-12-31",
+  "status": "open"
+ },
+ {
+  "id": "marketplace-bc3fe9588e-0",
+  "item_id": "marketplace-bc3fe9588e",
+  "source": "Marketplace",
+  "episode": "Bitcoin plunges to four-year low",
+  "url": "https://www.marketplace.org/episode/2026/11/30/bitcoin-plunges-to-fouryear-low",
+  "said_on": "2026-11-30",
+  "speaker": "Tom Kloza",
+  "role": "chief energy advisor for Gulf Oil",
+  "quote": "You'll probably see lower gas prices and even lower diesel and heating oil. But it's going to change violently and turn violently in 2027.",
+  "claim": "Gasoline, diesel, and heating oil prices will rise significantly in 2027.",
+  "kind": "other",
+  "subject": "gasoline, diesel, and heating oil prices",
+  "symbol": null,
+  "target": null,
+  "deadline": "2027-12-31",
+  "status": "open"
  }
 ]

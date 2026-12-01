@@ -53,6 +53,9 @@
  "all-stock deal": {
   "topic": "companies"
  },
+ "amortization": {
+  "topic": "banking"
+ },
  "amortize": {
   "topic": "banking"
  },
@@ -194,6 +197,9 @@
  "career and technical education": {
   "topic": "other"
  },
+ "cartel": {
+  "topic": "energy"
+ },
  "cash flow positive": {
   "topic": "companies"
  },
@@ -253,6 +259,9 @@
  },
  "comparable store sales": {
   "topic": "companies"
+ },
+ "compliance officer": {
+  "topic": "policy"
  },
  "composting": {
   "topic": "other"
@@ -367,6 +376,9 @@
  "defensive briefing": {
   "topic": "other"
  },
+ "demilitarization": {
+  "topic": "other"
+ },
  "derisking": {
   "topic": "trading"
  },
@@ -430,6 +442,10 @@
  },
  "dual-class stock": {
   "topic": "stocks"
+ },
+ "dual-use technology": {
+  "topic": "tech",
+  "same_as": "dual use"
  },
  "due process": {
   "topic": "policy"
@@ -516,6 +532,10 @@
  },
  "expense ratio": {
   "topic": "stocks"
+ },
+ "export control": {
+  "topic": "policy",
+  "same_as": "export controls"
  },
  "export control laws": {
   "topic": "policy",
@@ -610,6 +630,9 @@
  },
  "fungible": {
   "topic": "crypto"
+ },
+ "futures": {
+  "topic": "trading"
  },
  "gaap": {
   "topic": "companies"
@@ -945,6 +968,9 @@
  },
  "midstream": {
   "topic": "energy"
+ },
+ "minimization": {
+  "topic": "other"
  },
  "moat": {
   "topic": "companies"
@@ -1416,6 +1442,9 @@
  "special immigrant visa": {
   "topic": "policy"
  },
+ "speculative assets": {
+  "topic": "stocks"
+ },
  "sponsored content": {
   "topic": "tech"
  },
@@ -1492,6 +1521,9 @@
  },
  "technocope": {
   "topic": "tech"
+ },
+ "tenure": {
+  "topic": "other"
  },
  "teu": {
   "topic": "energy"

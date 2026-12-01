@@ -1,0 +1,100 @@
+{
+ "id": "wsj-whats-news-23a1850e20",
+ "source_id": "wsj-whats-news",
+ "source_name": "WSJ What's News",
+ "kind": "podcast",
+ "title": "A Mass Exodus Is Making Cuba\u2019s Economic Crisis Even Worse",
+ "url": "https://www.wsj.com/podcasts/whats-news",
+ "media_url": "https://dowjones.simplecastaudio.com/3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b/episodes/70a86eb8-9d8f-4c87-962b-4a3fd905bb0d/audio/128/default.mp3?aid=rss_feed&awCollectionId=3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b&awEpisodeId=70a86eb8-9d8f-4c87-962b-4a3fd905bb0d&feed=BA5QWI2p",
+ "published": "2026-11-30",
+ "duration": 748,
+ "digest_date": "2026-12-01",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "Anthropic CEO calls for AI speed limits",
+   "AI and tech stocks rebound",
+   "US copper exports to China surge",
+   "Israel to allow international force in Gaza",
+   "Rodrigo Duterte trial at ICC",
+   "Mass exodus of young people from Cuba"
+  ],
+  "headline": "Anthropic CEO seeks AI regulation; US copper flows to China amid trade shifts",
+  "tldr": "Anthropic's CEO is calling for AI development speed limits while tech stocks rebound. Meanwhile, metals traders are shipping copper from the US to China to capitalize on price disparities, and Cuba faces a severe economic crisis driven by a mass exodus of its young, educated workforce.",
+  "key_points": [
+   {
+    "point": "Anthropic CEO Dario Amade proposed legislation for AI speed limits and paused training on the company's latest model for six weeks.",
+    "why_it_matters": "Regulatory proposals from major AI players signal a shift toward formalizing safety standards in the rapidly evolving artificial intelligence sector."
+   },
+   {
+    "point": "Metals traders are exporting copper from the US to China because Chinese demand for EVs and infrastructure has driven prices there higher than in the US.",
+    "why_it_matters": "Global commodity flows often shift rapidly based on regional supply-demand imbalances and trade policy, impacting industrial material costs."
+   },
+   {
+    "point": "Cuba has lost between one million and over two million people since 2020, representing nearly a quarter of its population.",
+    "why_it_matters": "The departure of young, educated workers creates a labor shortage that hampers the country's attempts to expand its private sector."
+   },
+   {
+    "point": "Israel agreed to allow an international stabilization force into Gaza to oversee demilitarization and train a new Palestinian police force.",
+    "why_it_matters": "The introduction of international forces is a key component of the current US administration's plan to wind down the conflict in Gaza."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "15%",
+    "context": "Anthropic shares closed up more than 15% on the day."
+   },
+   {
+    "figure": "-15%",
+    "context": "US copper futures dropped 15% this month, marking their worst month in 15 years."
+   },
+   {
+    "figure": "90%",
+    "context": "As much as 90% of the world's copper was hoarded in the US, while the US only uses about 10% of global supply."
+   },
+   {
+    "figure": "50%",
+    "context": "China accounts for about 50% of the world's demand for copper."
+   }
+  ],
+  "lesson": "When trade policies create artificial price disparities between regions, market participants will move goods to exploit those gaps until prices realign, a process known as arbitrage.",
+  "opinions_and_predictions": [
+   "Some analysts believe tech stock prices rely on an underlying assumption that earnings will continue to grow by leaps and bounds, which may prove incorrect."
+  ],
+  "tickers": [
+   "Anthropic"
+  ],
+  "glossary": [
+   {
+    "term": "Tariffs",
+    "definition": "Taxes imposed by a government on imported goods, making them more expensive to purchase.",
+    "example": "President Trump imposed tariffs on a range of copper products."
+   },
+   {
+    "term": "Futures",
+    "definition": "Financial contracts that obligate the buyer to purchase an asset at a predetermined future date and price.",
+    "example": "The falling price of physical copper in the US is bringing futures down with it."
+   },
+   {
+    "term": "Arbitrage",
+    "definition": "The practice of buying an asset in one market and simultaneously selling it in another to profit from the price difference.",
+    "example": "Traders are shipping copper from the US to China because the metal is more valuable in China."
+   },
+   {
+    "term": "Demilitarization",
+    "definition": "The reduction or removal of military forces, equipment, or fortifications from a specific area.",
+    "example": "The international force is intended to oversee the demilitarization of Gaza."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "ai",
+   "commodities",
+   "geopolitics",
+   "labor markets"
+  ],
+  "quality_note": "The report features interviews with industry reporters and correspondents, providing a mix of factual market data and on-the-ground observations.",
+  "worth_reading": true
+ }
+}
