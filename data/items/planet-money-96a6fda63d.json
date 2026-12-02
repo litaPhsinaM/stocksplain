@@ -1,0 +1,100 @@
+{
+ "id": "planet-money-96a6fda63d",
+ "source_id": "planet-money",
+ "source_name": "Planet Money",
+ "kind": "podcast",
+ "title": "Remembering Warren Buffett\u2019s big bet",
+ "url": "https://www.npr.org/2026/12/02/nx-s1-6060870/warren-buffett-obituary-seides-bet-index-hedge",
+ "media_url": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/4b9b0914-6963-4cc2-82aa-387784a10e4c/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=4b9b0914-6963-4cc2-82aa-387784a10e4c&feed=hvWWWzRv&t=podcast&e=nx-s1-6060870&p=510289&d=1268&size=20289079",
+ "published": "2026-12-02",
+ "duration": 1268,
+ "digest_date": "2026-12-02",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "Warren Buffett dies at 96",
+   "The 2008 million dollar bet",
+   "John Bogle and the index fund",
+   "Hedge fund manager Ted Seides' perspective",
+   "The bet's final results"
+  ],
+  "headline": "Warren Buffett wins million-dollar bet against hedge funds",
+  "tldr": "In 2008, Warren Buffett bet $1 million that a low-cost S&P 500 index fund would outperform a collection of elite hedge funds over ten years. By the end of the bet in 2017, the index fund significantly outperformed the hedge funds, proving the difficulty of beating the market consistently.",
+  "key_points": [
+   {
+    "point": "Warren Buffett bet $1 million that a Vanguard S&P 500 index fund would beat a selection of hedge funds over a 10-year period.",
+    "why_it_matters": "This highlighted the argument that high fees charged by active managers often erode returns, making it difficult for them to beat the market average."
+   },
+   {
+    "point": "John Bogle founded the first index fund in 1976, designed to track the 500 largest US companies without attempting to pick individual stocks.",
+    "why_it_matters": "Index funds provide a low-cost way for individuals to capture market returns, avoiding the risks and costs associated with active stock picking."
+   },
+   {
+    "point": "At the end of the 10-year bet in 2017, the S&P 500 index fund returned an average of 7.1% annually, while the hedge funds returned 2.2% after fees.",
+    "why_it_matters": "The significant performance gap demonstrates that even professional money managers struggle to consistently outperform the market over long periods."
+   },
+   {
+    "point": "Buffett donated the $1 million winnings to Girls Incorporated of Omaha to support housing for young women.",
+    "why_it_matters": "The bet served as a public demonstration of Buffett's philosophy on long-term investing and philanthropy."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "7.1%",
+    "context": "The average annual return of the S&P 500 index fund over the 10-year bet period."
+   },
+   {
+    "figure": "2.2%",
+    "context": "The average annual return of the hedge funds over the 10-year bet period after accounting for fees."
+   },
+   {
+    "figure": "$1 million",
+    "context": "The total amount staked by Warren Buffett and his opponent in the 10-year bet."
+   },
+   {
+    "figure": "$5",
+    "context": "The annual fee charged by a Vanguard index fund for every $10,000 invested, compared to $100 for a typical stock fund."
+   }
+  ],
+  "lesson": "When high management fees are subtracted from investment returns, the net performance of active stock pickers frequently trails the market average, making low-cost index funds a more efficient vehicle for long-term wealth accumulation.",
+  "opinions_and_predictions": [
+   "Ted Seides (hedge fund manager) believes he would take the bet again, arguing that the hedge funds were unlucky and that the odds were in his favor.",
+   "Ted Seides (hedge fund manager) admits that for ordinary people, indexing is the best strategy because picking the next Warren Buffett is nearly impossible.",
+   "Jacob Goldstein (Planet Money) and David Kestenbaum (Planet Money) both personally invest in index funds."
+  ],
+  "tickers": [
+   "IBM (IBM)"
+  ],
+  "glossary": [
+   {
+    "term": "Index fund",
+    "definition": "A type of mutual fund or exchange-traded fund designed to follow certain preset rules so that the fund can track a specified basket of underlying investments.",
+    "example": "The Vanguard S&P 500 Index fund tracks the 500 largest companies in the US market."
+   },
+   {
+    "term": "Hedge fund",
+    "definition": "An investment partnership for wealthy individuals and institutions that uses complex strategies, such as short-selling and derivatives, to attempt to earn high returns.",
+    "example": "The hedge funds in the bet used elite managers and complex strategies to try to beat the market."
+   },
+   {
+    "term": "Short-selling",
+    "definition": "An investment strategy where an investor borrows shares and sells them, hoping to buy them back later at a lower price to profit from a decline in value.",
+    "example": "Hedge funds use short-selling to bet against companies they believe will perform poorly."
+   },
+   {
+    "term": "Derivatives",
+    "definition": "Financial contracts whose value is based on an underlying asset, such as a stock, bond, or commodity.",
+    "example": "Hedge funds often use derivatives as part of their complex trading strategies."
+   }
+  ],
+  "level": "beginner",
+  "topics": [
+   "investing",
+   "index funds",
+   "market performance"
+  ],
+  "quality_note": "The source features interviews with a legendary investor, a fund founder, and a hedge fund manager, providing balanced perspectives on the bet, though the outcome is presented as a historical fact.",
+  "worth_reading": true
+ }
+}

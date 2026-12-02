@@ -359,7 +359,7 @@
   "symbol": null,
   "target": null,
   "deadline": "2026-12-01",
-  "status": "open"
+  "status": "awaiting_check"
  },
  {
   "id": "bloomberg-surveillance-1f356bd785-0",
@@ -881,7 +881,7 @@
   "symbol": null,
   "target": null,
   "deadline": "2026-12-01",
-  "status": "open"
+  "status": "awaiting_check"
  },
  {
   "id": "goldman-exchanges-e4eb5bcad2-0",
@@ -1349,6 +1349,60 @@
   "symbol": null,
   "target": null,
   "deadline": "2027-01-01",
+  "status": "open"
+ },
+ {
+  "id": "bloomberg-surveillance-8fc1672ef7-0",
+  "item_id": "bloomberg-surveillance-8fc1672ef7",
+  "source": "Bloomberg Surveillance",
+  "episode": "Bloomberg Surveillance TV: December 1st, 2026",
+  "url": "https://omny.fm/shows/bloomberg-surveillance/bloomberg-surveillance-tv-december-1st-2026",
+  "said_on": "2026-12-01",
+  "speaker": "Sima Shaw",
+  "role": "Principal Asset Management",
+  "quote": "to my mind, the bigger risk though is that we actually see hikes not just in the first half of 2027, but extending into the second half.",
+  "claim": "The Federal Reserve will raise interest rates in both the first and second halves of 2027.",
+  "kind": "rate_hike",
+  "subject": "Fed funds rate",
+  "symbol": null,
+  "target": null,
+  "deadline": "2027-12-31",
+  "status": "open"
+ },
+ {
+  "id": "bloomberg-surveillance-8fc1672ef7-1",
+  "item_id": "bloomberg-surveillance-8fc1672ef7",
+  "source": "Bloomberg Surveillance",
+  "episode": "Bloomberg Surveillance TV: December 1st, 2026",
+  "url": "https://omny.fm/shows/bloomberg-surveillance/bloomberg-surveillance-tv-december-1st-2026",
+  "said_on": "2026-12-01",
+  "speaker": "Ted Morrison",
+  "role": "Bad writing",
+  "quote": "I think the adoption on enterprise is not going to be in 27, it's going to be 28. And I think that's going to be more like 28.",
+  "claim": "Enterprise AI adoption will not occur in 2027, but will instead happen in 2028.",
+  "kind": "other",
+  "subject": "Enterprise AI adoption",
+  "symbol": null,
+  "target": null,
+  "deadline": "2028-12-31",
+  "status": "open"
+ },
+ {
+  "id": "marketplace-3c9ed0fd65-0",
+  "item_id": "marketplace-3c9ed0fd65",
+  "source": "Marketplace",
+  "episode": "How new pharmacy benefit manager rules could lower drug prices",
+  "url": "https://www.marketplace.org/episode/2026/12/01/how-new-pharmacy-benefit-manager-rules-could-lower-drug-prices",
+  "said_on": "2026-12-01",
+  "speaker": "Nick Tripper",
+  "role": "economist with the payroll firm Gusto",
+  "quote": "More than half of small businesses told us that they're passing on those higher input costs next year.",
+  "claim": "More than 50% of small businesses will increase their prices next year.",
+  "kind": "other",
+  "subject": "small business prices",
+  "symbol": null,
+  "target": null,
+  "deadline": "2027-12-31",
   "status": "open"
  }
 ]

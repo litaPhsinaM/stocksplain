@@ -185,6 +185,9 @@
  "capex (capital expenditure)": {
   "topic": "companies"
  },
+ "capital allocation": {
+  "topic": "companies"
+ },
  "capital gain": {
   "topic": "personal"
  },
@@ -219,6 +222,9 @@
  "churn rate": {
   "topic": "companies"
  },
+ "cigar butt investing": {
+  "topic": "stocks"
+ },
  "circular financing": {
   "topic": "companies"
  },
@@ -234,8 +240,14 @@
  "class a shares": {
   "topic": "stocks"
  },
+ "class action lawsuit": {
+  "topic": "policy"
+ },
  "clearing event": {
   "topic": "trading"
+ },
+ "cloud provider": {
+  "topic": "tech"
  },
  "co-investment": {
   "topic": "stocks"
@@ -278,6 +290,9 @@
  },
  "concentration risk": {
   "topic": "stocks"
+ },
+ "conglomerate": {
+  "topic": "companies"
  },
  "consolidated volume": {
   "topic": "trading"
@@ -407,6 +422,9 @@
   "topic": "other"
  },
  "disinflation": {
+  "topic": "economy"
+ },
+ "disinflationary": {
   "topic": "economy"
  },
  "diversification": {
@@ -725,6 +743,9 @@
  "hedge": {
   "topic": "trading"
  },
+ "hedge fund": {
+  "topic": "trading"
+ },
  "high arousal negative content": {
   "topic": "other"
  },
@@ -734,6 +755,9 @@
  },
  "high beta": {
   "topic": "trading"
+ },
+ "holding company": {
+  "topic": "companies"
  },
  "holiday creep": {
   "topic": "other"
@@ -1084,6 +1108,9 @@
   "topic": "tech",
   "same_as": "open source"
  },
+ "openweight ai model": {
+  "topic": "tech"
+ },
  "operating leverage": {
   "topic": "companies"
  },
@@ -1149,6 +1176,9 @@
  "pestel": {
   "topic": "companies"
  },
+ "pharmacy benefit manager (pbm)": {
+  "topic": "companies"
+ },
  "phishing": {
   "topic": "personal"
  },
@@ -1178,6 +1208,9 @@
  },
  "prediction market": {
   "topic": "trading"
+ },
+ "preferred stock": {
+  "topic": "stocks"
  },
  "premium": {
   "topic": "personal"
@@ -1224,6 +1257,9 @@
  "protein folding": {
   "topic": "other"
  },
+ "proxy": {
+  "topic": "companies"
+ },
  "public benefit corporation": {
   "topic": "companies"
  },
@@ -1247,6 +1283,9 @@
  },
  "quit rate": {
   "topic": "economy"
+ },
+ "rainmakers": {
+  "topic": "companies"
  },
  "range trading": {
   "topic": "trading"
@@ -1420,6 +1459,10 @@
  },
  "short selling": {
   "topic": "trading"
+ },
+ "short-selling": {
+  "topic": "trading",
+  "same_as": "short selling"
  },
  "shrinkflation": {
   "topic": "economy"
@@ -1604,6 +1647,9 @@
  "utopia": {
   "topic": "other"
  },
+ "valuation compression": {
+  "topic": "stocks"
+ },
  "valuation multiple": {
   "topic": "stocks"
  },
@@ -1615,6 +1661,12 @@
  },
  "value capture": {
   "topic": "companies"
+ },
+ "value investing": {
+  "topic": "stocks"
+ },
+ "value investor": {
+  "topic": "stocks"
  },
  "venture capital": {
   "topic": "stocks"
@@ -1650,6 +1702,9 @@
   "topic": "energy"
  },
  "yield": {
+  "topic": "bonds"
+ },
+ "yield curve": {
   "topic": "bonds"
  },
  "zoning": {

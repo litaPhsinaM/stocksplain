@@ -1,0 +1,100 @@
+{
+ "id": "bloomberg-surveillance-8fc1672ef7",
+ "source_id": "bloomberg-surveillance",
+ "source_name": "Bloomberg Surveillance",
+ "kind": "podcast",
+ "title": "Bloomberg Surveillance TV: December 1st, 2026",
+ "url": "https://omny.fm/shows/bloomberg-surveillance/bloomberg-surveillance-tv-december-1st-2026",
+ "media_url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8e704079-ca57-4eac-9741-ae27003e2b7f/6773bed6-adbf-448a-83ca-b5130123bedd/audio.mp3?utm_source=Podcast&in_playlist=9739700c-72c3-4176-ae55-ae27003e2b96",
+ "published": "2026-12-01",
+ "duration": 1191,
+ "digest_date": "2026-12-02",
+ "backend": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "summary": {
+  "segments": [
+   "Market earnings and AI trade outlook",
+   "US-China business environment and tensions",
+   "Nvidia"
+  ],
+  "headline": "Sima Shaw on AI earnings proof; Leta Miller on US-China friction",
+  "tldr": "Markets are shifting from valuing AI growth promises to demanding proof of productivity and returns. Meanwhile, geopolitical tensions between the US and China are escalating, creating risks for foreign companies and supply chains.",
+  "key_points": [
+   {
+    "point": "Sima Shaw (Principal Asset Management) notes that the market now demands proof of productivity gains from AI investments rather than just promises.",
+    "why_it_matters": "This shift indicates that companies failing to demonstrate tangible financial returns from AI may face valuation pressure."
+   },
+   {
+    "point": "Leta Miller (China Beige Book) reports that US-China relations are fraying, with China restricting supply chains and export controls on over 40 technologies.",
+    "why_it_matters": "Increased regulatory and geopolitical friction creates significant operational risks for foreign firms relying on Chinese supply chains."
+   },
+   {
+    "point": "Ted Morrison (Bad Writing) identifies a funding deficit for AI, split between $600 billion in debt and $500 billion in equity.",
+    "why_it_matters": "A lack of private capital may force government intervention or slow the pace of AI infrastructure development."
+   },
+   {
+    "point": "Sima Shaw forecasts that the Federal Reserve may need to continue tightening through 2027 to combat stubborn inflation.",
+    "why_it_matters": "Extended interest rate hikes could weigh on the broader economy and challenge the market's expectation of a shallow cycle."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "$600B",
+    "context": "The estimated debt funding deficit for AI development."
+   },
+   {
+    "figure": "$500B",
+    "context": "The estimated equity funding deficit for AI development."
+   }
+  ],
+  "lesson": "When a new technology sector matures, the market shifts its focus from speculative growth potential to concrete financial returns; companies that fail to prove productivity gains or cost savings face valuation corrections.",
+  "opinions_and_predictions": [
+   "Sima Shaw expects the Federal Reserve to hike rates in 2027, potentially extending into the second half of the year.",
+   "Leta Miller believes the January 10th truce between the US and China is likely to be curtailed due to China's failure to meet agreed-upon commitments.",
+   "Ted Morrison predicts that enterprise AI adoption will likely occur in 2028 rather than 2027 due to security headwinds.",
+   "Ted Morrison suggests the US government taking an equity stake in Nvidia is a logical solution to address the AI funding deficit."
+  ],
+  "tickers": [
+   "Nvidia (NVDA)",
+   "Meta (META)",
+   "Oracle (ORCL)",
+   "Tesla (TSLA)",
+   "Palantir (PLTR)",
+   "Microsoft (MSFT)",
+   "SAP (SAP)",
+   "JPMorgan (JPM)",
+   "Delta (DAL)"
+  ],
+  "glossary": [
+   {
+    "term": "Yield curve",
+    "definition": "A line plotting the interest rates of bonds having equal credit quality but differing maturity dates.",
+    "example": "The 2-year to 10-year yield curve is a key indicator of recession expectations."
+   },
+   {
+    "term": "Capex",
+    "definition": "Funds used by a company to acquire, upgrade, and maintain physical assets like property, buildings, or equipment.",
+    "example": "AI infrastructure build-outs are currently driving massive corporate capex."
+   },
+   {
+    "term": "Valuation compression",
+    "definition": "A decline in the price-to-earnings multiple of a stock, often occurring when market sentiment shifts or interest rates rise.",
+    "example": "Big chip names have seen valuation compression over the last month."
+   },
+   {
+    "term": "Disinflationary",
+    "definition": "A slowing in the rate of price inflation.",
+    "example": "Some analysts assume a disinflationary trend next year due to falling energy prices."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "ai stocks",
+   "geopolitics",
+   "interest rates",
+   "macroeconomics"
+  ],
+  "quality_note": "The source features professional analysts and strategists providing market commentary; claims are based on current economic data and geopolitical observations.",
+  "worth_reading": true
+ }
+}
