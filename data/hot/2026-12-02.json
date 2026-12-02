@@ -1,113 +1,78 @@
 {
  "date": "2026-12-02",
  "edition": "am",
- "updated": "4:39 am ET",
+ "updated": "5:34 am ET",
  "topics": [
   {
-   "title": "Famed investor Warren Buffett dies at age 96",
-   "explanation": "Warren Buffett, the billionaire chairman of Berkshire Hathaway known as the 'Oracle of Omaha,' has died peacefully at age 96. Over more than 50 years leading Berkshire, he built a global investment empire and pioneered value investing while pledging to give away his fortune.",
-   "why_it_matters": "Buffett was one of the world's most influential value investors, a strategy focused on buying underpriced companies with strong fundamentals rather than chasing market momentum.",
+   "title": "Legendary investor Warren Buffett dies at 96",
+   "explanation": "Warren Buffett, the chairman of Berkshire Hathaway and one of the world's most influential investors, has passed away at age 96. Known as the 'Oracle of Omaha,' he was celebrated for his value-investing philosophy and long-term success in building a massive business empire.",
+   "why_it_matters": "Buffett's death marks the end of an era for global markets, as investors reflect on the legacy of a figure whose investment decisions and business advice shaped the strategies of generations.",
    "tickers": [
-    "BRK.A",
-    "BRK.B"
+    "BRK.A"
    ],
    "beat": "markets",
    "headline_ids": [
-    "h06b6bc01",
-    "h26aef3d0",
     "h4d2abafa",
-    "hfed3f219"
+    "h9e9a242a",
+    "h2afbe20c",
+    "h1e9411b8",
+    "hc5fbac72"
    ]
   },
   {
-   "title": "Nvidia CEO Jensen Huang testifies before Congress over chip smuggling concerns",
-   "explanation": "Nvidia Chief Executive Officer Jensen Huang testified in an 11-hour congressional hearing regarding the diversion of restricted artificial intelligence chips into China. Under questioning, Huang acknowledged that Nvidia AI chips were diverted to China, reversing previous denials, but denied intentionally providing sensitive information to an alleged Chinese spy.",
-   "why_it_matters": "Increased regulatory scrutiny and potential trade restrictions on advanced semiconductor exports can directly impact revenue for major chipmakers.",
+   "title": "Nvidia CEO Jensen Huang testifies before Congress amid spying scandal",
+   "explanation": "Nvidia CEO Jensen Huang appeared before U.S. congressional committees to address allegations regarding his relationship with an executive at a Chinese firm and the unauthorized diversion of advanced AI chips to China. Huang reversed previous denials, admitting that chips were diverted, while lawmakers accused him of 'willful blindness' regarding national security risks.",
+   "why_it_matters": "The controversy has roiled the semiconductor sector and raised concerns about the company's compliance with U.S. export controls, potentially impacting the broader AI-driven market rally.",
    "tickers": [
     "NVDA"
    ],
    "beat": "tech",
    "headline_ids": [
     "h507d5373",
-    "hc3ea9e5e",
-    "hd9945787",
-    "ha02e5818",
-    "h6b72a86d"
+    "h1d4e6329",
+    "ha3950b5a",
+    "h7b0cbf25",
+    "h57e2c866"
    ]
   },
   {
-   "title": "Chuck Schumer re-elected as Senate majority leader",
-   "explanation": "Senate Democrats re-elected Chuck Schumer as majority leader over challenger Chris Van Hollen. The vote secures Schumer's leadership as Democrats prepare to take a 56-seat Senate majority in January following midterm election victories.",
-   "why_it_matters": "Congressional leadership determines which economic, tax, and regulatory bills are brought to the floor for voting.",
+   "title": "U.S. House passes landmark energy permitting reform bill",
+   "explanation": "The U.S. House of Representatives has passed a sweeping energy permitting reform bill, which aims to accelerate the construction of both clean energy and fossil fuel infrastructure by cutting regulatory red tape. The legislation is expected to be signed into law by President Trump.",
+   "why_it_matters": "This legislation could significantly alter the timeline and cost of major energy projects, impacting companies across the power, oil, and renewable sectors.",
    "tickers": [],
    "beat": "policy",
    "headline_ids": [
-    "hccd1a507",
-    "h51e260a8",
-    "h09a7d43a"
+    "h2641766b",
+    "h15fccb5b",
+    "h33c3186f"
    ]
   },
   {
-   "title": "Ford announces plan to shut down German car manufacturing plant",
-   "explanation": "Ford Motor Company is ending nearly a century of car production in Germany by closing its Cologne plant, resulting in the loss of 2,300 jobs. The automaker cited high European production costs, intense competition from Chinese rivals, and challenges surrounding the electric vehicle transition.",
-   "why_it_matters": "Closing major factories highlights how rising input costs and fierce international competition can squeeze corporate profit margins.",
+   "title": "Ford to end car production in Germany",
+   "explanation": "Ford Motor Company announced it will cease car manufacturing at its Cologne plant in Germany, ending a century-long history of production at the site. The move involves 2,300 job losses and is attributed to high production costs, intense competition from Chinese automakers, and the expensive transition to electric vehicles.",
+   "why_it_matters": "The closure highlights the ongoing struggles of traditional European automotive manufacturing as it faces pressure from global competition and the shift toward electrification.",
    "tickers": [
     "F"
    ],
-   "beat": "markets",
+   "beat": "world",
    "headline_ids": [
     "ha156ca07",
     "hc31a72e5"
    ]
   },
   {
-   "title": "Kim Jong Un meets Xi Jinping on state visit to Beijing",
-   "explanation": "North Korean leader Kim Jong Un met with Chinese President Xi Jinping in Beijing during his first official state visit to China. Kim declared that strengthening bilateral collaboration with Beijing is North Korea's top foreign policy priority.",
-   "why_it_matters": "Shifting geopolitical alliances among key Asian powers can influence regional trade stability and international markets.",
-   "tickers": [],
-   "beat": "world",
-   "headline_ids": [
-    "hb7c986a6",
-    "h73026f69",
-    "hee3c716f"
-   ]
-  },
-  {
-   "title": "Australia's economic growth slows to 1.9% in third quarter",
-   "explanation": "Australia's gross domestic product growth slowed to a multi-quarter low of 1.9% in the third quarter, missing analyst estimates. The deceleration followed interest rate increases by the Reserve Bank of Australia, alongside drags from rising imports.",
-   "why_it_matters": "Gross domestic product measures total economic output, and unexpected slowing can alter central bank plans for future interest rate policy.",
+   "title": "Federal Reserve finalizes rule for FedNow instant payments",
+   "explanation": "The Federal Reserve Board has finalized a rule allowing U.S. banks and credit unions to use third-party intermediaries to process transactions through the FedNow instant payments infrastructure.",
+   "why_it_matters": "This change is intended to broaden access to the Fed's real-time payment system, potentially increasing the speed and efficiency of financial transactions for consumers and businesses.",
    "tickers": [],
    "beat": "economy",
    "headline_ids": [
-    "h5e353cb1",
-    "h5c36417b"
-   ]
-  },
-  {
-   "title": "Meta launches $299 Muse Charm AI wearable device",
-   "explanation": "Meta Platforms has released its new Muse Charm line of artificial intelligence wearables, priced at $299 and bundled with a Verizon 5G wireless plan. The product launch aims to test consumer demand for dedicated AI consumer hardware.",
-   "why_it_matters": "Tech companies are launching new consumer hardware to test whether consumers will buy dedicated artificial intelligence gadgets.",
-   "tickers": [
-    "META"
-   ],
-   "beat": "tech",
-   "headline_ids": [
-    "hb167b96a",
-    "hfb6e4797",
-    "h26537ef1"
+    "hcbcaa1ff",
+    "h57557e56"
    ]
   }
  ],
  "headlines": {
-  "h5e353cb1": {
-   "id": "h5e353cb1",
-   "source": "CNBC Economy",
-   "beat": "economy",
-   "title": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
-   "blurb": "The weaker-than-expected growth complicates the case for the central bank to press ahead with its policy tightening in the bid to curb inflation.",
-   "url": "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html",
-   "published": "2026-12-02T08:28"
-  },
   "h507d5373": {
    "id": "h507d5373",
    "source": "The Guardian Business",
@@ -117,77 +82,113 @@
    "url": "https://www.theguardian.com/technology/2026/dec/01/jensen-huang-house-questioning-over-chinese-spy-affair",
    "published": "2026-12-02T04:13"
   },
-  "hccd1a507": {
-   "id": "hccd1a507",
-   "source": "CNBC Politics",
-   "beat": "policy",
-   "title": "Chuck Schumer elected Senate majority leader over Chris Van Hollen",
-   "blurb": "Democrats will have a solid majority of 56 seats in the Senate in January as a result of several stunning victories over Republicans in the midterm elections.",
-   "url": "https://www.cnbc.com/2026/12/01/senate-democrats-schumer-van-hollen.html",
-   "published": "2026-12-01T19:28"
-  },
-  "hb7c986a6": {
-   "id": "hb7c986a6",
-   "source": "Bloomberg Markets",
+  "h4d2abafa": {
+   "id": "h4d2abafa",
+   "source": "CNBC Markets",
    "beat": "markets",
-   "title": "Kim Jong Un Says China Ties Are Top Foreign Policy Priority",
-   "blurb": "North Korean leader Kim Jong Un said strengthening ties with China is his top foreign policy priority as he met President Xi Jinping in Beijing on his first state visit to the country, according to the state-run Korean Central News Agency. Bloomberg\u2019s Philip Glamann has more.\u2026",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-02/kim-jong-un-says-china-ties-are-top-policy-priority-video",
-   "published": "2026-12-02T08:54"
+   "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
+   "blurb": "An affable tycoon and philanthropist, Warren Buffett became one of the world's richest and most respected investors.",
+   "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+   "published": "2026-12-02T01:10"
   },
-  "hc3ea9e5e": {
-   "id": "hc3ea9e5e",
-   "source": "Bloomberg Politics",
-   "beat": "policy",
-   "title": "Key Takeaways From Jensen Huang\u2019s House Testimony",
-   "blurb": "Nvidia CEO Jensen Huang fielded questions from US Congress in a marathon testimony touching on his affair with an alleged Chinese spy and the diversion of coveted AI chips to China. Here's what you need to know. (Source: Bloomberg)",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-02/key-takeaways-from-jensen-huang-s-house-testimony-video",
-   "published": "2026-12-02T08:03"
+  "hcbcaa1ff": {
+   "id": "hcbcaa1ff",
+   "source": "Federal Reserve",
+   "beat": "economy",
+   "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow\u00ae Service, the Federal Reserve\u2019s instant payments\u2026",
+   "blurb": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow\u00ae Service, the Federal Reserve\u2019s instant payments infrastructure",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+   "published": "2026-12-01T21:00"
   },
-  "h26aef3d0": {
-   "id": "h26aef3d0",
-   "source": "The Guardian Business",
-   "beat": "world",
-   "title": "Warren Buffett, famed investor and philanthropist, dies aged 96",
-   "blurb": "\u2018Oracle of Omaha\u2019, who led Berkshire Hathaway investment firm for more than 50 years, died \u2018peacefully\u2019, son Howard says Paying cash and \u2018swimming naked\u2019: Warren Buffett\u2019s words of wisdom Business live \u2013 latest updates Warren Buffett, the famed investor and philanthropist, died\u2026",
-   "url": "https://www.theguardian.com/business/2026/dec/01/warren-buffett-dies",
-   "published": "2026-12-02T00:06"
-  },
-  "h06b6bc01": {
-   "id": "h06b6bc01",
-   "source": "MarketWatch",
-   "beat": "markets",
-   "title": "Warren Buffett, the world\u2019s best-known investor and former chairman of Berkshire Hathaway, dies at 96",
-   "blurb": "Known as the \u201cOracle of Omaha\u201d for his closely followed pronouncements on markets and investing as well as his folksy demeanor and practical lifestyle tips, Buffett is seen as perhaps the most successful investor of the past six decades or more.",
-   "url": "https://www.marketwatch.com/story/warren-buffett-the-worlds-best-known-investor-and-former-chairman-of-berkshire-hathaway-dies-at-96-85fa29c9?mod=mw_rss_topstories",
-   "published": "2026-12-02T01:07"
-  },
-  "h73026f69": {
-   "id": "h73026f69",
+  "h9e9a242a": {
+   "id": "h9e9a242a",
    "source": "CNBC",
    "beat": "markets",
-   "title": "North Korea vows to make China ties top foreign policy priority in historic meeting",
-   "blurb": "North Korean and Chinese leaders called for stronger collaboration and closer ties as Beijing seeks to pull the reclusive world power closer to its orbit.",
-   "url": "https://www.cnbc.com/2026/12/02/china-north-korea-kim-jong-un-xi-jinping.html",
-   "published": "2026-12-02T09:18"
+   "title": "Buffett\u2019s death mourned by business world: \u2018We lost a legend\u2019: Live updates",
+   "blurb": "Follow live updates on Warren Buffett\u2019s death at 96, tributes to the legendary investor and what comes next for Berkshire Hathaway and Wall Street.",
+   "url": "https://www.cnbc.com/2026/12/01/warren-buffett-death-live-updates.html",
+   "published": "2026-12-02T10:24"
   },
-  "ha02e5818": {
-   "id": "ha02e5818",
-   "source": "Financial Times",
+  "h2641766b": {
+   "id": "h2641766b",
+   "source": "OilPrice.com",
+   "beat": "energy",
+   "title": "U.S. House Passes Landmark Energy Permitting Reform Bill",
+   "blurb": "The U.S. House of Representatives passed the landmark energy permitting bill, which will now go to President Donald Trump to sign into law as one of the most sweeping energy infrastructure-enabling pieces of legislation in recent years. The House passed the bill, the so-called\u2026",
+   "url": "https://oilprice.com/Energy/Energy-General/US-House-Passes-Landmark-Energy-Permitting-Reform-Bill.html",
+   "published": "2026-12-02T10:20"
+  },
+  "h2afbe20c": {
+   "id": "h2afbe20c",
+   "source": "BBC Business",
    "beat": "world",
-   "title": "Huang admits Nvidia chips were smuggled into China",
-   "blurb": "Heads of House committees accuse tech group\u2019s chief of being naive about US national security concerns",
-   "url": "https://www.ft.com/content/efe15b29-ac21-474b-aa6a-9f64c636a450?syn-25a6b1a6=1",
-   "published": "2026-12-02T05:14"
+   "title": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
+   "blurb": "Buffett was the world's seventh-richest man, according to Forbes \u2013 and was well known for promising to give most of it away.",
+   "url": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-02T09:37"
   },
-  "hee3c716f": {
-   "id": "hee3c716f",
-   "source": "CNBC Politics",
-   "beat": "policy",
-   "title": "North Korea\u2019s Kim Jong Un holds talks with China\u2019s Xi in historic state visit",
-   "blurb": "Kim Jong Un met Xi Jinping in Beijing on his first state visit to China, the first by a North Korean leader since Kim Il Sung\u2019s 1982 trip.",
-   "url": "https://www.cnbc.com/2026/12/01/north-korea-kim-jong-un-china-xi-meeting.html",
-   "published": "2026-12-01T14:10"
+  "h1e9411b8": {
+   "id": "h1e9411b8",
+   "source": "MarketWatch",
+   "beat": "markets",
+   "title": "Remembering Warren Buffett, from the bets that made him famous to his investment plan for his wife",
+   "blurb": "The investment world is remembering the late, great Warren Buffett.",
+   "url": "https://www.marketwatch.com/story/remembering-warren-buffett-from-the-bets-that-made-him-famous-to-his-investment-plan-for-his-wife-795486b4?mod=mw_rss_topstories",
+   "published": "2026-12-02T10:06"
+  },
+  "hc5fbac72": {
+   "id": "hc5fbac72",
+   "source": "Bloomberg Markets",
+   "beat": "markets",
+   "title": "How Buffett\u2019s European Advisor Helped Him Dodge Enron",
+   "blurb": "Angelo Moratti, chairman of Angel Capital Management, was Warren Buffett\u2019s informal \u201ceyes and ears\u201d in Europe for over two decades. Speaking on Bloomberg Television, he reflects on his relationship with the legendary Berkshire Hathaway Inc. investing legend, recounting their\u2026",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-02/how-buffett-s-european-advisor-helped-him-dodge-enron-video",
+   "published": "2026-12-02T10:08"
+  },
+  "h15fccb5b": {
+   "id": "h15fccb5b",
+   "source": "The Verge",
+   "beat": "tech",
+   "title": "Congress passed a giant infrastructure bill",
+   "blurb": "A sweeping bill that overhauls how the US builds energy infrastructure just cleared the House, and President Donald Trump is expected to sign it into law. The Bipartisan American Affordability and Jobs Act (BAAJA) is designed to fast-track power projects - including those for\u2026",
+   "url": "https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers",
+   "published": "2026-12-01T22:59"
+  },
+  "h1d4e6329": {
+   "id": "h1d4e6329",
+   "source": "TechCrunch",
+   "beat": "tech",
+   "title": "The unfolding Jensen Huang scandal: a timeline",
+   "blurb": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+   "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+   "published": "2026-12-01T23:45"
+  },
+  "ha3950b5a": {
+   "id": "ha3950b5a",
+   "source": "CNBC Tech",
+   "beat": "tech",
+   "title": "Nvidia\u2019s Jensen Huang says he didn\u2019t believe Alice Huang was a Chinese spy",
+   "blurb": "Huang's opening statement came before his closed-door testimony before the heads of the House Foreign Affairs and China Select Committees.",
+   "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
+   "published": "2026-12-02T04:12"
+  },
+  "h7b0cbf25": {
+   "id": "h7b0cbf25",
+   "source": "CNBC",
+   "beat": "markets",
+   "title": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
+   "blurb": "In remarks ahead of the hearing, Huang said Nvidia had not sold restricted chips to \"any customer it believed was diverting or would divert chips to China.\"",
+   "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html",
+   "published": "2026-12-02T10:11"
+  },
+  "h57e2c866": {
+   "id": "h57e2c866",
+   "source": "The Verge",
+   "beat": "tech",
+   "title": "Jensen Huang\u2019s congressional gauntlet is just getting started",
+   "blurb": "Nvidia's newly reinstated CEO Jensen Huang began a blockbuster week on Capitol Hill in chaos. As he entered the Rayburn House Office Building, he was quickly swarmed by reporters lining the hall and waiting for his arrival, shouting questions about the company's compliance with\u2026",
+   "url": "https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill",
+   "published": "2026-12-01T22:53"
   },
   "ha156ca07": {
    "id": "ha156ca07",
@@ -198,14 +199,14 @@
    "url": "https://www.theguardian.com/business/2026/dec/01/ford-end-german-car-production-cologne-plant-jobs",
    "published": "2026-12-01T12:52"
   },
-  "h51e260a8": {
-   "id": "h51e260a8",
+  "h33c3186f": {
+   "id": "h33c3186f",
    "source": "NPR Politics",
    "beat": "policy",
-   "title": "Senate Democrats go with Schumer over Van Hollen for majority leader",
-   "blurb": "Maryland's Chris Van Hollen ran against Schumer for the role of majority leader, but in the end the New York Democrat managed to stave off a challenge that was fueled by more progressive Democrats.",
-   "url": "https://www.npr.org/2026/12/01/nx-s1-6058295/senate-democrats-go-with-schumer-over-van-hollen-for-majority-leader",
-   "published": "2026-12-01T21:41"
+   "title": "House sends sweeping permitting bill that's split environmentalists to Trump's desk",
+   "blurb": "The bill sets out to cut red tape to help speed construction of both clean energy and fossil fuel projects. To do so, it weakens several bedrock environmental and historic preservation laws.",
+   "url": "https://www.npr.org/2026/12/01/nx-s1-6060144/house-permitting-reform-bill-baaja",
+   "published": "2026-12-01T23:06"
   },
   "hc31a72e5": {
    "id": "hc31a72e5",
@@ -216,98 +217,17 @@
    "url": "https://oilprice.com/Energy/Energy-General/Ford-to-End-German-Carmaking-The-Most-Expensive-Place-to-Build-a-Car.html",
    "published": "2026-12-01T23:00"
   },
-  "h09a7d43a": {
-   "id": "h09a7d43a",
-   "source": "NPR Politics",
-   "beat": "policy",
-   "title": "Chuck Schumer elected Senate majority leader",
-   "blurb": "New York's Chuck Schumer was elected Senate majority leader by his fellow Democrats on Tuesday, beating back a challenge from Chris Van Hollen of Maryland.",
-   "url": "https://www.npr.org/2026/12/01/nx-s1-6060276/chuck-schumer-elected-senate-majority-leader",
-   "published": "2026-12-01T18:10"
-  },
-  "h26537ef1": {
-   "id": "h26537ef1",
-   "source": "CNBC Markets",
-   "beat": "markets",
-   "title": "Meta is skirting the tech slide. Here\u2019s why Muse could be key",
-   "blurb": "The combination of Muse and Meta's digital advertising base could be a major win.",
-   "url": "https://www.cnbc.com/2026/12/01/meta-muse-ai-agent-advertising.html",
-   "published": "2026-12-01T15:29"
-  },
-  "hd9945787": {
-   "id": "hd9945787",
-   "source": "Bloomberg Technology",
-   "beat": "tech",
-   "title": "Huang Says Nvidia Chips Diverted to China, Reversing Denials",
-   "blurb": "Nvidia Corp. Chief Executive Officer Jensen Huang acknowledged under oath that his company\u2019s highly prized AI chips were diverted into China, effectively reversing years of denials that such breaches had occurred.",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-02/jensen-huang-admits-nvidia-ai-chips-were-diverted-to-china",
-   "published": "2026-12-02T03:57"
-  },
-  "h5c36417b": {
-   "id": "h5c36417b",
+  "h57557e56": {
+   "id": "h57557e56",
    "source": "Bloomberg Economics",
    "beat": "economy",
-   "title": "Australia\u2019s Economic Growth Misses Estimates After RBA Hikes",
-   "blurb": "Australia\u2019s economy expanded less than expected last quarter as the strength of data center-related spending was eroded by rising imports, in addition to the drag from the Reserve Bank\u2019s sharp interest-rate increases.",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-02/australia-s-economic-growth-misses-estimates-after-rba-hikes",
-   "published": "2026-12-02T00:31"
-  },
-  "hb167b96a": {
-   "id": "hb167b96a",
-   "source": "CNBC Tech",
-   "beat": "tech",
-   "title": "Meta\u2019s Muse Charm will cost $299 as company tests whether consumers want AI hardware",
-   "blurb": "Meta says the Muse Charm device will cost $299 and come bundled with a Verizon 5G wireless plan.",
-   "url": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html",
-   "published": "2026-12-01T19:11"
-  },
-  "hfed3f219": {
-   "id": "hfed3f219",
-   "source": "WSJ Markets",
-   "beat": "markets",
-   "title": "Warren Buffett, the \u2018Oracle of Omaha,\u2019 Dies at 96",
-   "blurb": "Watch a retrospective on philanthropist and businessman Warren Buffett, one of the best known investors in the world.",
-   "url": "https://www.wsj.com/finance/investing/warren-buffett-tribute-video-20c6dc84?mod=rss_markets_main",
-   "published": "2026-12-02T00:15"
-  },
-  "h6b72a86d": {
-   "id": "h6b72a86d",
-   "source": "MarketWatch",
-   "beat": "markets",
-   "title": "Jensen Huang tells lawmakers Nvidia didn\u2019t believe its restricted chips would go to China",
-   "blurb": "In a closed-door House interview, Nvidia CEO Jensen Huang also says the government didn\u2019t warn him about a suspected Chinese spy.",
-   "url": "https://www.marketwatch.com/story/jensen-huang-tells-lawmakers-nvidia-didnt-believe-it-was-selling-chips-that-would-go-to-china-and-he-says-the-government-didnt-warn-him-about-potential-spy-04d7e375?mod=mw_rss_topstories",
-   "published": "2026-12-01T22:03"
-  },
-  "hfb6e4797": {
-   "id": "hfb6e4797",
-   "source": "TechCrunch",
-   "beat": "tech",
-   "title": "Meta\u2019s Muse Charm is officially on sale",
-   "blurb": "The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers.",
-   "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
-   "published": "2026-12-01T20:11"
-  },
-  "h4d2abafa": {
-   "id": "h4d2abafa",
-   "source": "CNBC",
-   "beat": "markets",
-   "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
-   "blurb": "An affable tycoon and philanthropist, Warren Buffett became one of the world's richest and most respected investors.",
-   "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
-   "published": "2026-12-02T01:10"
+   "title": "Fed Expands Bank, Credit Union Use of Payment Network System",
+   "blurb": "The Federal Reserve unveiled a final rule Tuesday that will permit US banks and credit unions to use intermediaries to transfer funds through the agency\u2019s real-time payments system.",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-01/fed-expands-bank-credit-union-use-of-payment-network-system",
+   "published": "2026-12-01T21:00"
   }
  },
  "latest": [
-  {
-   "id": "h3e08a179",
-   "source": "CNBC",
-   "beat": "markets",
-   "title": "10-year Treasury yield holds above 5% as traders look ahead to jobs data",
-   "blurb": "Treasury yields rose on Wednesday, with the 10-year holding above 5% after rising sharply on Tuesday in response to better-than-expected manufacturing PMI data.",
-   "url": "https://www.cnbc.com/2026/12/02/treasury-yields-bonds-fed.html",
-   "published": "2026-12-02T09:31"
-  },
   {
    "id": "hebbadfe4",
    "source": "CNBC",
@@ -315,99 +235,108 @@
    "title": "S&P 500 futures edge lower after stocks begin December on a positive note: Live updates",
    "blurb": "The three major averages rose in Tuesday's trading as stocks linked to artificial intelligence climbed to start the new month.",
    "url": "https://www.cnbc.com/2026/12/01/stock-market-today-live-updates.html",
-   "published": "2026-12-02T09:28"
+   "published": "2026-12-02T10:25"
   },
   {
-   "id": "h3ed02ef8",
-   "source": "WSJ Markets",
-   "beat": "markets",
-   "title": "European Chip Stocks Mixed After Jensen Huang\u2019s Capitol Hill Appearance",
-   "blurb": "Shares of European semiconductor companies were mixed after Nvidia Chief Executive Jensen Huang answered questions from U.S. lawmakers.",
-   "url": "https://www.wsj.com/finance/stocks/bearish-bets-could-fuel-hang-seng-kospi-rally-b5748b06?mod=rss_markets_main",
-   "published": "2026-12-02T09:27"
+   "id": "ha161059d",
+   "source": "OilPrice.com",
+   "beat": "energy",
+   "title": "The EU\u2019s Russian LNG Import Bill Hits $11 Billion Ahead of Ban",
+   "blurb": "The European Union has imported an estimated $11.2 billion (10.3 billion euros) worth of LNG from Russia\u2019s Yamal export project so far this year, a month ahead of the full EU ban on imports of Russian LNG, preliminary analysis by campaign group Urgewald showed on Wednesday. A\u2026",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/The-EUs-Russian-LNG-Import-Bill-Hits-11-Billion-Ahead-of-Ban.html",
+   "published": "2026-12-02T10:25"
   },
   {
-   "id": "h73026f69",
+   "id": "h9e9a242a",
    "source": "CNBC",
    "beat": "markets",
-   "title": "North Korea vows to make China ties top foreign policy priority in historic meeting",
-   "blurb": "North Korean and Chinese leaders called for stronger collaboration and closer ties as Beijing seeks to pull the reclusive world power closer to its orbit.",
-   "url": "https://www.cnbc.com/2026/12/02/china-north-korea-kim-jong-un-xi-jinping.html",
-   "published": "2026-12-02T09:18"
+   "title": "Buffett\u2019s death mourned by business world: \u2018We lost a legend\u2019: Live updates",
+   "blurb": "Follow live updates on Warren Buffett\u2019s death at 96, tributes to the legendary investor and what comes next for Berkshire Hathaway and Wall Street.",
+   "url": "https://www.cnbc.com/2026/12/01/warren-buffett-death-live-updates.html",
+   "published": "2026-12-02T10:24"
   },
   {
-   "id": "h07f677c9",
-   "source": "Bloomberg Markets",
-   "beat": "markets",
-   "title": "Real Yields Near 5.5% an Attractive Starting Point for Portfolios: M&G",
-   "blurb": "Maria Municchi, multi-asset fund manager at M&G Investments, says real yields close to 5.5% provide an attractive starting point for balanced portfolios in 2027. Speaking on Bloomberg Television, she also weighs the outlook for US stocks and the AI trade. (Source: Bloomberg)",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-02/real-yields-near-5-5-attractive-for-portfolios-m-g-video",
-   "published": "2026-12-02T08:58"
+   "id": "h2641766b",
+   "source": "OilPrice.com",
+   "beat": "energy",
+   "title": "U.S. House Passes Landmark Energy Permitting Reform Bill",
+   "blurb": "The U.S. House of Representatives passed the landmark energy permitting bill, which will now go to President Donald Trump to sign into law as one of the most sweeping energy infrastructure-enabling pieces of legislation in recent years. The House passed the bill, the so-called\u2026",
+   "url": "https://oilprice.com/Energy/Energy-General/US-House-Passes-Landmark-Energy-Permitting-Reform-Bill.html",
+   "published": "2026-12-02T10:20"
   },
   {
-   "id": "hb7c986a6",
-   "source": "Bloomberg Markets",
-   "beat": "markets",
-   "title": "Kim Jong Un Says China Ties Are Top Foreign Policy Priority",
-   "blurb": "North Korean leader Kim Jong Un said strengthening ties with China is his top foreign policy priority as he met President Xi Jinping in Beijing on his first state visit to the country, according to the state-run Korean Central News Agency. Bloomberg\u2019s Philip Glamann has more.\u2026",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-02/kim-jong-un-says-china-ties-are-top-policy-priority-video",
-   "published": "2026-12-02T08:54"
-  },
-  {
-   "id": "h2254c8f5",
+   "id": "hccaa2b9f",
    "source": "Bloomberg Politics",
    "beat": "policy",
-   "title": "Israel Raids Extremist Settlements As West Bank Violence Surges",
-   "blurb": "Israel\u2019s security forces raided a cluster of Jewish settlement outposts in the West Bank that it says are hubs for surging violence against Palestinians throughout the territory.",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-02/israel-raids-extremist-settlements-as-west-bank-violence-surges",
-   "published": "2026-12-02T08:51"
+   "title": "Malaysia Probes Military Ties to Drug-Smuggling Ring, NST Says",
+   "blurb": "Malaysia\u2019s anti-graft agency has opened an investigation into an alleged drug-smuggling ring involving military personnel, the New Straits Times reported, a day after Prime Minister Anwar Ibrahim disclosed details of the case.",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-02/malaysia-probes-military-ties-to-drug-smuggling-ring-nst-says",
+   "published": "2026-12-02T10:18"
   },
   {
-   "id": "h84402e80",
-   "source": "Bloomberg Technology",
-   "beat": "tech",
-   "title": "TotalEnergies to Acquire Assets of Insolvent German Solar Firm",
-   "blurb": "TotalEnergies SE agreed to acquire assets of insolvent German solar farm and battery-storage developer Enerparc AG, further expanding in Europe\u2019s biggest power market as part of its diversification into electricity.",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-02/totalenergies-to-acquire-assets-of-insolvent-german-solar-firm",
-   "published": "2026-12-02T08:47"
+   "id": "h37d9843e",
+   "source": "BBC Business",
+   "beat": "world",
+   "title": "How community supermarkets are a vital 'stop gap'",
+   "blurb": "The county could get more community supermarkets to help people navigate the cost of living.",
+   "url": "https://www.bbc.co.uk/news/articles/cqwy4vlzp7jgo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-02T10:17"
   },
   {
-   "id": "h62ef4518",
+   "id": "h8a7e9ccb",
+   "source": "MarketWatch",
+   "beat": "markets",
+   "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
+   "blurb": "\u201cI\u2019ve read that this strategy is not always as successful as it sounds.\u201d",
+   "url": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
+   "published": "2026-12-02T10:15"
+  },
+  {
+   "id": "h7b0cbf25",
+   "source": "CNBC",
+   "beat": "markets",
+   "title": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
+   "blurb": "In remarks ahead of the hearing, Huang said Nvidia had not sold restricted chips to \"any customer it believed was diverting or would divert chips to China.\"",
+   "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html",
+   "published": "2026-12-02T10:11"
+  },
+  {
+   "id": "h59b187b3",
    "source": "Bloomberg Markets",
    "beat": "markets",
-   "title": "Finma Flags Autonomous AI as New Risk to Swiss Finance",
-   "blurb": "Switzerland\u2019s financial regulator warned that autonomous artificial intelligence agents are creating risks throughout the industry and said that institutions must step up their game on governance, authorization management and monitoring of the tools.",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-02/finma-flags-autonomous-ai-as-new-risk-to-swiss-finance",
-   "published": "2026-12-02T08:30"
+   "title": "Nigeria Finance Minister Cheers Dangote IPO, Plans Eurobond Sale",
+   "blurb": "Nigeria's Finance Minister Taiwo Oyedele talks to Bloomberg about Africa's largest ever IPO and says he plans to tap the eurobond market by January. The Minister spoke with Bloomberg\u2019s Jennifer Zabasajja in Nigeria on Bloomberg's \"The Opening Trade.\" (Source: Bloomberg)",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-02/nigeria-finance-minister-cheers-dangote-ipo-video",
+   "published": "2026-12-02T10:10"
   },
   {
-   "id": "h3a9bc18b",
-   "source": "Bloomberg Economics",
-   "beat": "economy",
-   "title": "France\u2019s Lecornu Expects 2027 Growth to Be Below 1% Forecast",
-   "blurb": "French Prime Minister S\u00e9bastien Lecornu expects growth next year to be below the government\u2019s 1% forecast amid a wait-and-see stance linked to the presidential election, he told Le Figaro newspaper.",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-02/france-s-lecornu-expects-2027-growth-to-be-below-1-forecast",
-   "published": "2026-12-02T08:29"
+   "id": "hc5fbac72",
+   "source": "Bloomberg Markets",
+   "beat": "markets",
+   "title": "How Buffett\u2019s European Advisor Helped Him Dodge Enron",
+   "blurb": "Angelo Moratti, chairman of Angel Capital Management, was Warren Buffett\u2019s informal \u201ceyes and ears\u201d in Europe for over two decades. Speaking on Bloomberg Television, he reflects on his relationship with the legendary Berkshire Hathaway Inc. investing legend, recounting their\u2026",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-02/how-buffett-s-european-advisor-helped-him-dodge-enron-video",
+   "published": "2026-12-02T10:08"
   },
   {
-   "id": "h5e353cb1",
-   "source": "CNBC Economy",
-   "beat": "economy",
-   "title": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
-   "blurb": "The weaker-than-expected growth complicates the case for the central bank to press ahead with its policy tightening in the bid to curb inflation.",
-   "url": "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html",
-   "published": "2026-12-02T08:28"
+   "id": "h1e9411b8",
+   "source": "MarketWatch",
+   "beat": "markets",
+   "title": "Remembering Warren Buffett, from the bets that made him famous to his investment plan for his wife",
+   "blurb": "The investment world is remembering the late, great Warren Buffett.",
+   "url": "https://www.marketwatch.com/story/remembering-warren-buffett-from-the-bets-that-made-him-famous-to-his-investment-plan-for-his-wife-795486b4?mod=mw_rss_topstories",
+   "published": "2026-12-02T10:06"
   },
   {
-   "id": "h8728c281",
-   "source": "Bloomberg Technology",
-   "beat": "tech",
-   "title": "KKR-Backed Data Center Firm\u2019s $2.4 Billion Loan Sale Faces Delay",
-   "blurb": "The syndication of a S$3.1 billion ($2.4 billion) loan for Singapore-based data center operator STT GDC Pte. is taking longer than expected to close, people familiar with the matter said, as banks more closely scrutinize AI financing deals.",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-02/kkr-backed-data-center-firm-s-2-4-billion-loan-sale-faces-delay",
-   "published": "2026-12-02T08:19"
+   "id": "h37bafbe7",
+   "source": "WSJ Markets",
+   "beat": "markets",
+   "title": "Stock Market Today: Tech Rebound Stalls After Jensen Huang's Testimony",
+   "blurb": "Nasdaq futures drop 1%",
+   "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-02-2026?mod=rss_markets_main",
+   "published": "2026-12-02T10:04"
   }
  ],
  "feeds": 27,
- "scanned": 254
+ "scanned": 256
 }
