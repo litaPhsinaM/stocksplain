@@ -1,203 +1,179 @@
 {
  "date": "2026-12-02",
- "edition": "am",
- "updated": "5:34 am ET",
+ "edition": "pm",
+ "updated": "12:51 pm ET",
  "topics": [
   {
-   "title": "Legendary investor Warren Buffett dies at 96",
-   "explanation": "Warren Buffett, the chairman of Berkshire Hathaway and one of the world's most influential investors, has passed away at age 96. Known as the 'Oracle of Omaha,' he was celebrated for his value-investing philosophy and long-term success in building a massive business empire.",
-   "why_it_matters": "Buffett's death marks the end of an era for global markets, as investors reflect on the legacy of a figure whose investment decisions and business advice shaped the strategies of generations.",
-   "tickers": [
-    "BRK.A"
-   ],
-   "beat": "markets",
-   "headline_ids": [
-    "h4d2abafa",
-    "h9e9a242a",
-    "h2afbe20c",
-    "h1e9411b8",
-    "hc5fbac72"
-   ]
-  },
-  {
-   "title": "Nvidia CEO Jensen Huang testifies before Congress amid spying scandal",
-   "explanation": "Nvidia CEO Jensen Huang appeared before U.S. congressional committees to address allegations regarding his relationship with an executive at a Chinese firm and the unauthorized diversion of advanced AI chips to China. Huang reversed previous denials, admitting that chips were diverted, while lawmakers accused him of 'willful blindness' regarding national security risks.",
-   "why_it_matters": "The controversy has roiled the semiconductor sector and raised concerns about the company's compliance with U.S. export controls, potentially impacting the broader AI-driven market rally.",
+   "title": "Nvidia CEO Jensen Huang faces congressional scrutiny over China chip diversion",
+   "explanation": "Nvidia CEO Jensen Huang testified before Congress regarding allegations that the company's restricted AI chips were smuggled into China. Lawmakers expressed frustration with the CEO's evasiveness during the 12-hour closed-door session, while the company's general counsel also faced questioning.",
+   "why_it_matters": "As a central player in the AI hardware market, Nvidia's potential violation of export control laws poses significant regulatory and national security risks that could impact its future operations and stock performance.",
    "tickers": [
     "NVDA"
    ],
-   "beat": "tech",
+   "beat": "markets",
    "headline_ids": [
-    "h507d5373",
-    "h1d4e6329",
-    "ha3950b5a",
     "h7b0cbf25",
-    "h57e2c866"
+    "h58ff50f8",
+    "h7ebe8a9d",
+    "h11c5749e",
+    "h46f36152"
    ]
   },
   {
-   "title": "U.S. House passes landmark energy permitting reform bill",
-   "explanation": "The U.S. House of Representatives has passed a sweeping energy permitting reform bill, which aims to accelerate the construction of both clean energy and fossil fuel infrastructure by cutting regulatory red tape. The legislation is expected to be signed into law by President Trump.",
-   "why_it_matters": "This legislation could significantly alter the timeline and cost of major energy projects, impacting companies across the power, oil, and renewable sectors.",
+   "title": "Legendary investor Warren Buffett dies at 96",
+   "explanation": "Warren Buffett, the iconic chairman of Berkshire Hathaway and one of the world's most influential investors, has passed away at age 96. Tributes from business titans, political leaders, and the broader investment community have poured in to honor his legacy of patience and long-term value investing.",
+   "why_it_matters": "Buffett's death marks the end of an era for Berkshire Hathaway and the global investment community, prompting widespread reflection on his philosophy and the future of the conglomerate he built.",
    "tickers": [],
-   "beat": "policy",
+   "beat": "markets",
    "headline_ids": [
-    "h2641766b",
-    "h15fccb5b",
-    "h33c3186f"
+    "hc51aff37",
+    "h16339e44",
+    "h078759d6",
+    "h66167f33",
+    "h9aab36e8"
    ]
   },
   {
-   "title": "Ford to end car production in Germany",
-   "explanation": "Ford Motor Company announced it will cease car manufacturing at its Cologne plant in Germany, ending a century-long history of production at the site. The move involves 2,300 job losses and is attributed to high production costs, intense competition from Chinese automakers, and the expensive transition to electric vehicles.",
-   "why_it_matters": "The closure highlights the ongoing struggles of traditional European automotive manufacturing as it faces pressure from global competition and the shift toward electrification.",
-   "tickers": [
-    "F"
-   ],
-   "beat": "world",
-   "headline_ids": [
-    "ha156ca07",
-    "hc31a72e5"
-   ]
-  },
-  {
-   "title": "Federal Reserve finalizes rule for FedNow instant payments",
-   "explanation": "The Federal Reserve Board has finalized a rule allowing U.S. banks and credit unions to use third-party intermediaries to process transactions through the FedNow instant payments infrastructure.",
-   "why_it_matters": "This change is intended to broaden access to the Fed's real-time payment system, potentially increasing the speed and efficiency of financial transactions for consumers and businesses.",
+   "title": "US labor market shows signs of stability with November job growth",
+   "explanation": "New data from ADP shows that US companies added 76,000 jobs in November, reflecting a stable but sluggish labor market. Meanwhile, job openings in October reached their highest level in over two years.",
+   "why_it_matters": "Labor market data is a key indicator for the economy; consistent hiring helps sustain consumer spending, which is vital for overall economic growth and corporate earnings.",
    "tickers": [],
    "beat": "economy",
    "headline_ids": [
-    "hcbcaa1ff",
-    "h57557e56"
+    "habc09dae",
+    "h9753c174",
+    "h3fa66f0b"
+   ]
+  },
+  {
+   "title": "Congress passes sweeping permitting reform bill",
+   "explanation": "The US House passed a major permitting bill aimed at accelerating the construction of both clean energy and fossil fuel infrastructure. The legislation, which now heads to the president's desk, seeks to reduce red tape by modifying existing environmental and historic preservation laws.",
+   "why_it_matters": "This legislation is expected to significantly impact the energy and technology sectors by streamlining the approval process for large-scale infrastructure projects required for AI and power generation.",
+   "tickers": [],
+   "beat": "policy",
+   "headline_ids": [
+    "hdbe6c70e",
+    "h33c3186f"
    ]
   }
  ],
  "headlines": {
-  "h507d5373": {
-   "id": "h507d5373",
-   "source": "The Guardian Business",
-   "beat": "world",
-   "title": "Top Republican accuses Jensen Huang of \u2018wilful blindness\u2019 after Nvidia CEO appears before House members",
-   "blurb": "Revelations of romantic affair with Alice Huang raise concerns that China may have intercepted Nvidia chips A top Republican lawmaker accused Nvidia chief Jensen Huang of \u201cwilful blindness\u201d to national security concerns, after the CEO of Nvidia appeared before two congressional\u2026",
-   "url": "https://www.theguardian.com/technology/2026/dec/01/jensen-huang-house-questioning-over-chinese-spy-affair",
-   "published": "2026-12-02T04:13"
-  },
-  "h4d2abafa": {
-   "id": "h4d2abafa",
-   "source": "CNBC Markets",
-   "beat": "markets",
-   "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
-   "blurb": "An affable tycoon and philanthropist, Warren Buffett became one of the world's richest and most respected investors.",
-   "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
-   "published": "2026-12-02T01:10"
-  },
-  "hcbcaa1ff": {
-   "id": "hcbcaa1ff",
-   "source": "Federal Reserve",
-   "beat": "economy",
-   "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow\u00ae Service, the Federal Reserve\u2019s instant payments\u2026",
-   "blurb": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow\u00ae Service, the Federal Reserve\u2019s instant payments infrastructure",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
-   "published": "2026-12-01T21:00"
-  },
-  "h9e9a242a": {
-   "id": "h9e9a242a",
-   "source": "CNBC",
-   "beat": "markets",
-   "title": "Buffett\u2019s death mourned by business world: \u2018We lost a legend\u2019: Live updates",
-   "blurb": "Follow live updates on Warren Buffett\u2019s death at 96, tributes to the legendary investor and what comes next for Berkshire Hathaway and Wall Street.",
-   "url": "https://www.cnbc.com/2026/12/01/warren-buffett-death-live-updates.html",
-   "published": "2026-12-02T10:24"
-  },
-  "h2641766b": {
-   "id": "h2641766b",
-   "source": "OilPrice.com",
-   "beat": "energy",
-   "title": "U.S. House Passes Landmark Energy Permitting Reform Bill",
-   "blurb": "The U.S. House of Representatives passed the landmark energy permitting bill, which will now go to President Donald Trump to sign into law as one of the most sweeping energy infrastructure-enabling pieces of legislation in recent years. The House passed the bill, the so-called\u2026",
-   "url": "https://oilprice.com/Energy/Energy-General/US-House-Passes-Landmark-Energy-Permitting-Reform-Bill.html",
-   "published": "2026-12-02T10:20"
-  },
-  "h2afbe20c": {
-   "id": "h2afbe20c",
-   "source": "BBC Business",
-   "beat": "world",
-   "title": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
-   "blurb": "Buffett was the world's seventh-richest man, according to Forbes \u2013 and was well known for promising to give most of it away.",
-   "url": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-02T09:37"
-  },
-  "h1e9411b8": {
-   "id": "h1e9411b8",
-   "source": "MarketWatch",
-   "beat": "markets",
-   "title": "Remembering Warren Buffett, from the bets that made him famous to his investment plan for his wife",
-   "blurb": "The investment world is remembering the late, great Warren Buffett.",
-   "url": "https://www.marketwatch.com/story/remembering-warren-buffett-from-the-bets-that-made-him-famous-to-his-investment-plan-for-his-wife-795486b4?mod=mw_rss_topstories",
-   "published": "2026-12-02T10:06"
-  },
-  "hc5fbac72": {
-   "id": "hc5fbac72",
-   "source": "Bloomberg Markets",
-   "beat": "markets",
-   "title": "How Buffett\u2019s European Advisor Helped Him Dodge Enron",
-   "blurb": "Angelo Moratti, chairman of Angel Capital Management, was Warren Buffett\u2019s informal \u201ceyes and ears\u201d in Europe for over two decades. Speaking on Bloomberg Television, he reflects on his relationship with the legendary Berkshire Hathaway Inc. investing legend, recounting their\u2026",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-02/how-buffett-s-european-advisor-helped-him-dodge-enron-video",
-   "published": "2026-12-02T10:08"
-  },
-  "h15fccb5b": {
-   "id": "h15fccb5b",
-   "source": "The Verge",
-   "beat": "tech",
-   "title": "Congress passed a giant infrastructure bill",
-   "blurb": "A sweeping bill that overhauls how the US builds energy infrastructure just cleared the House, and President Donald Trump is expected to sign it into law. The Bipartisan American Affordability and Jobs Act (BAAJA) is designed to fast-track power projects - including those for\u2026",
-   "url": "https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers",
-   "published": "2026-12-01T22:59"
-  },
-  "h1d4e6329": {
-   "id": "h1d4e6329",
-   "source": "TechCrunch",
-   "beat": "tech",
-   "title": "The unfolding Jensen Huang scandal: a timeline",
-   "blurb": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
-   "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-   "published": "2026-12-01T23:45"
-  },
-  "ha3950b5a": {
-   "id": "ha3950b5a",
-   "source": "CNBC Tech",
-   "beat": "tech",
-   "title": "Nvidia\u2019s Jensen Huang says he didn\u2019t believe Alice Huang was a Chinese spy",
-   "blurb": "Huang's opening statement came before his closed-door testimony before the heads of the House Foreign Affairs and China Select Committees.",
-   "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
-   "published": "2026-12-02T04:12"
-  },
   "h7b0cbf25": {
    "id": "h7b0cbf25",
-   "source": "CNBC",
-   "beat": "markets",
+   "source": "CNBC Tech",
+   "beat": "tech",
    "title": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
    "blurb": "In remarks ahead of the hearing, Huang said Nvidia had not sold restricted chips to \"any customer it believed was diverting or would divert chips to China.\"",
    "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html",
-   "published": "2026-12-02T10:11"
+   "published": "2026-12-02T17:48"
   },
-  "h57e2c866": {
-   "id": "h57e2c866",
-   "source": "The Verge",
-   "beat": "tech",
-   "title": "Jensen Huang\u2019s congressional gauntlet is just getting started",
-   "blurb": "Nvidia's newly reinstated CEO Jensen Huang began a blockbuster week on Capitol Hill in chaos. As he entered the Rayburn House Office Building, he was quickly swarmed by reporters lining the hall and waiting for his arrival, shouting questions about the company's compliance with\u2026",
-   "url": "https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill",
-   "published": "2026-12-01T22:53"
+  "h58ff50f8": {
+   "id": "h58ff50f8",
+   "source": "MarketWatch",
+   "beat": "markets",
+   "title": "Republican and Democratic lawmakers are frustrated with Jensen Huang\u2019s evasiveness. Now they\u2019re grilling Nvidia\u2019s top lawyer.",
+   "blurb": "In his testimony, the Nvidia CEO often said, \u201cI don\u2019t know, I do not recall,\u201d according to one House committee chair.",
+   "url": "https://www.marketwatch.com/story/republican-and-democratic-lawmakers-are-frustrated-with-jensen-huangs-evasiveness-now-theyre-grilling-nvidias-top-lawyer-aadf9a46?mod=mw_rss_topstories",
+   "published": "2026-12-02T17:47"
   },
-  "ha156ca07": {
-   "id": "ha156ca07",
+  "hc51aff37": {
+   "id": "hc51aff37",
+   "source": "Bloomberg Markets",
+   "beat": "markets",
+   "title": "Buffett's Lessons Are Too Powerful to Fade Away Says Levin",
+   "blurb": "Warren Buffett has died at 96, leaving behind a personal fortune of $158 billion and a legacy of virtues including patience, diligence and humility. Buffett's investment philosophy emphasized playing the long game, investing in companies he could understand, and avoiding\u2026",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-02/buffett-s-lessons-are-too-powerful-to-fade-away-levin-video",
+   "published": "2026-12-02T17:29"
+  },
+  "h16339e44": {
+   "id": "h16339e44",
    "source": "The Guardian Business",
    "beat": "world",
-   "title": "Ford to end car production in Germany after nearly a century",
-   "blurb": "US carmaker to shut Cologne plant with loss of 2,300 jobs amid Chinese competition and slowing EV transition Ford is to end a 100-year history of producing cars in Germany with the closure of its Cologne plan that used to produce the Ford Fiesta. The US carmaker had cut back\u2026",
-   "url": "https://www.theguardian.com/business/2026/dec/01/ford-end-german-car-production-cologne-plant-jobs",
-   "published": "2026-12-01T12:52"
+   "title": "From candy-making to cloth: Warren Buffett\u2019s biggest investment wins \u2013 and rare flops",
+   "blurb": "\u2018Oracle of Omaha\u2019 spent more than six decades buying shares in some of world\u2019s most familiar brands Warren Buffett, famed investor and philanthropist, dies aged 96 Paying cash and \u2018swimming naked\u2019: Warren Buffett\u2019s words of wisdom During Warren Buffett\u2019s more than six-decade\u2026",
+   "url": "https://www.theguardian.com/business/2026/dec/02/warren-buffett-biggest-investment-wins-and-flops-apple-tesco-heinz",
+   "published": "2026-12-02T16:43"
+  },
+  "h7ebe8a9d": {
+   "id": "h7ebe8a9d",
+   "source": "CNBC Politics",
+   "beat": "policy",
+   "title": "Jensen Huang accused of \u2018willful blindness\u2019 by lawmaker as another says he admitted Nvidia chips were smuggled to China",
+   "blurb": "\"We need to know if Nvidia broke export control laws ... and if the administration turned a blind eye,\" said Rep. Ro Khanna after Huang's testimony.",
+   "url": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html",
+   "published": "2026-12-02T14:47"
+  },
+  "h078759d6": {
+   "id": "h078759d6",
+   "source": "Bloomberg Markets",
+   "beat": "markets",
+   "title": "Titans of Business Mourn Warren Buffett",
+   "blurb": "Warren Buffett influenced titans of industry, heads of state and thousands of adoring fans during his long career as one of the world\u2019s most successful investors. Tributes to the stock-picking legend, who died on Tuesday at the age of 96, poured in from all corners of the\u2026",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-02/titans-of-business-mourn-warren-buffett-video",
+   "published": "2026-12-02T17:29"
+  },
+  "h11c5749e": {
+   "id": "h11c5749e",
+   "source": "BBC Business",
+   "beat": "world",
+   "title": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
+   "blurb": "The Nvidia CEO was questioned by lawmakers for about 12 hours and is meeting with the House Intelligence panel on Wednesday.",
+   "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-02T16:12"
+  },
+  "h66167f33": {
+   "id": "h66167f33",
+   "source": "NPR Business",
+   "beat": "world",
+   "title": "Legendary investor Warren Buffett dies",
+   "blurb": "Buffett was widely considered one of the world's greatest investors. Yet despite the accolades, he remained an unpretentious son of Omaha.",
+   "url": "https://www.npr.org/2026/12/01/nx-s1-1001421/warren-buffett-investor-obituary-berkshire-hathaway",
+   "published": "2026-12-01T23:20"
+  },
+  "habc09dae": {
+   "id": "habc09dae",
+   "source": "Bloomberg Economics",
+   "beat": "economy",
+   "title": "US Companies Added 76,000 Jobs in November, ADP Data Show",
+   "blurb": "US companies added jobs at a faster pace in November, adding to evidence of ongoing stability in the labor market.",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-02/us-companies-added-76-000-jobs-in-november-adp-data-show",
+   "published": "2026-12-02T13:16"
+  },
+  "h9aab36e8": {
+   "id": "h9aab36e8",
+   "source": "Financial Times",
+   "beat": "world",
+   "title": "\u2018I will miss him terribly\u2019: Bill Gates and Jamie Dimon lead tributes",
+   "blurb": "America\u2019s most influential business and political leaders reflect on the investor\u2019s legacy",
+   "url": "https://www.ft.com/content/0dd0b440-8d52-49b8-842c-cf9014ac2e93?syn-25a6b1a6=1",
+   "published": "2026-12-02T13:28"
+  },
+  "h3fa66f0b": {
+   "id": "h3fa66f0b",
+   "source": "CNBC Economy",
+   "beat": "economy",
+   "title": "Job openings rose in October to highest level in more than two years",
+   "blurb": "Available positions rose to 7.74 million, up by 214,000 from September to reach their highest since May 2024.",
+   "url": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html",
+   "published": "2026-12-01T17:01"
+  },
+  "hdbe6c70e": {
+   "id": "hdbe6c70e",
+   "source": "CNBC Tech",
+   "beat": "tech",
+   "title": "House passes BAAJA permitting bill sought by energy, tech sectors",
+   "blurb": "The bill is highly sought by the energy and technology industries, whose fortunes are linked by the emergence of artificial intelligence.",
+   "url": "https://www.cnbc.com/2026/12/01/baaja-permitting-bill-house-vote-trump.html",
+   "published": "2026-12-01T23:04"
+  },
+  "h46f36152": {
+   "id": "h46f36152",
+   "source": "CNBC",
+   "beat": "markets",
+   "title": "Nvidia counsel Teter sits for Capitol Hill grilling as lawmakers probe Huang spy scandal",
+   "blurb": "Congress continues its investigation into Nvidia and CEO Jensen Huang, as the company's general counsel Tim Teter answers questions from House members.",
+   "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html",
+   "published": "2026-12-02T16:56"
   },
   "h33c3186f": {
    "id": "h33c3186f",
@@ -208,135 +184,126 @@
    "url": "https://www.npr.org/2026/12/01/nx-s1-6060144/house-permitting-reform-bill-baaja",
    "published": "2026-12-01T23:06"
   },
-  "hc31a72e5": {
-   "id": "hc31a72e5",
-   "source": "OilPrice.com",
-   "beat": "energy",
-   "title": "Ford to End German Carmaking: \u201cThe Most Expensive Place to Build a Car\u201d",
-   "blurb": "Ford Motor Company (NYSE: F) is ending nearly a century of car manufacturing in Germany, dealing another blow to Europe's largest economy as its automotive industry struggles with soaring production costs, intensifying Chinese competition, and a costly transition to electric\u2026",
-   "url": "https://oilprice.com/Energy/Energy-General/Ford-to-End-German-Carmaking-The-Most-Expensive-Place-to-Build-a-Car.html",
-   "published": "2026-12-01T23:00"
-  },
-  "h57557e56": {
-   "id": "h57557e56",
-   "source": "Bloomberg Economics",
-   "beat": "economy",
-   "title": "Fed Expands Bank, Credit Union Use of Payment Network System",
-   "blurb": "The Federal Reserve unveiled a final rule Tuesday that will permit US banks and credit unions to use intermediaries to transfer funds through the agency\u2019s real-time payments system.",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-01/fed-expands-bank-credit-union-use-of-payment-network-system",
-   "published": "2026-12-01T21:00"
+  "h9753c174": {
+   "id": "h9753c174",
+   "source": "MarketWatch",
+   "beat": "markets",
+   "title": "ADP says businesses created mild 76,000 new jobs in November. Low-hire, low fire labor market isn\u2019t going away.",
+   "blurb": "U.S. businesses created 76,000 new jobs in November, ADP said, reflecting a modest increase in hiring this year that paints a picture of a stable but somewhat sluggish labor market.",
+   "url": "https://www.marketwatch.com/story/adp-says-businesses-created-mild-76-000-new-jobs-in-october-77cd5210?mod=mw_rss_topstories",
+   "published": "2026-12-02T13:27"
   }
  },
  "latest": [
   {
-   "id": "hebbadfe4",
-   "source": "CNBC",
-   "beat": "markets",
-   "title": "S&P 500 futures edge lower after stocks begin December on a positive note: Live updates",
-   "blurb": "The three major averages rose in Tuesday's trading as stocks linked to artificial intelligence climbed to start the new month.",
-   "url": "https://www.cnbc.com/2026/12/01/stock-market-today-live-updates.html",
-   "published": "2026-12-02T10:25"
-  },
-  {
-   "id": "ha161059d",
-   "source": "OilPrice.com",
-   "beat": "energy",
-   "title": "The EU\u2019s Russian LNG Import Bill Hits $11 Billion Ahead of Ban",
-   "blurb": "The European Union has imported an estimated $11.2 billion (10.3 billion euros) worth of LNG from Russia\u2019s Yamal export project so far this year, a month ahead of the full EU ban on imports of Russian LNG, preliminary analysis by campaign group Urgewald showed on Wednesday. A\u2026",
-   "url": "https://oilprice.com/Latest-Energy-News/World-News/The-EUs-Russian-LNG-Import-Bill-Hits-11-Billion-Ahead-of-Ban.html",
-   "published": "2026-12-02T10:25"
-  },
-  {
-   "id": "h9e9a242a",
-   "source": "CNBC",
-   "beat": "markets",
-   "title": "Buffett\u2019s death mourned by business world: \u2018We lost a legend\u2019: Live updates",
-   "blurb": "Follow live updates on Warren Buffett\u2019s death at 96, tributes to the legendary investor and what comes next for Berkshire Hathaway and Wall Street.",
-   "url": "https://www.cnbc.com/2026/12/01/warren-buffett-death-live-updates.html",
-   "published": "2026-12-02T10:24"
-  },
-  {
-   "id": "h2641766b",
-   "source": "OilPrice.com",
-   "beat": "energy",
-   "title": "U.S. House Passes Landmark Energy Permitting Reform Bill",
-   "blurb": "The U.S. House of Representatives passed the landmark energy permitting bill, which will now go to President Donald Trump to sign into law as one of the most sweeping energy infrastructure-enabling pieces of legislation in recent years. The House passed the bill, the so-called\u2026",
-   "url": "https://oilprice.com/Energy/Energy-General/US-House-Passes-Landmark-Energy-Permitting-Reform-Bill.html",
-   "published": "2026-12-02T10:20"
-  },
-  {
-   "id": "hccaa2b9f",
-   "source": "Bloomberg Politics",
-   "beat": "policy",
-   "title": "Malaysia Probes Military Ties to Drug-Smuggling Ring, NST Says",
-   "blurb": "Malaysia\u2019s anti-graft agency has opened an investigation into an alleged drug-smuggling ring involving military personnel, the New Straits Times reported, a day after Prime Minister Anwar Ibrahim disclosed details of the case.",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-02/malaysia-probes-military-ties-to-drug-smuggling-ring-nst-says",
-   "published": "2026-12-02T10:18"
-  },
-  {
-   "id": "h37d9843e",
-   "source": "BBC Business",
-   "beat": "world",
-   "title": "How community supermarkets are a vital 'stop gap'",
-   "blurb": "The county could get more community supermarkets to help people navigate the cost of living.",
-   "url": "https://www.bbc.co.uk/news/articles/cqwy4vlzp7jgo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-02T10:17"
-  },
-  {
-   "id": "h8a7e9ccb",
-   "source": "MarketWatch",
-   "beat": "markets",
-   "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
-   "blurb": "\u201cI\u2019ve read that this strategy is not always as successful as it sounds.\u201d",
-   "url": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
-   "published": "2026-12-02T10:15"
-  },
-  {
    "id": "h7b0cbf25",
-   "source": "CNBC",
-   "beat": "markets",
+   "source": "CNBC Tech",
+   "beat": "tech",
    "title": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
    "blurb": "In remarks ahead of the hearing, Huang said Nvidia had not sold restricted chips to \"any customer it believed was diverting or would divert chips to China.\"",
    "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html",
-   "published": "2026-12-02T10:11"
+   "published": "2026-12-02T17:48"
   },
   {
-   "id": "h59b187b3",
-   "source": "Bloomberg Markets",
-   "beat": "markets",
-   "title": "Nigeria Finance Minister Cheers Dangote IPO, Plans Eurobond Sale",
-   "blurb": "Nigeria's Finance Minister Taiwo Oyedele talks to Bloomberg about Africa's largest ever IPO and says he plans to tap the eurobond market by January. The Minister spoke with Bloomberg\u2019s Jennifer Zabasajja in Nigeria on Bloomberg's \"The Opening Trade.\" (Source: Bloomberg)",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-02/nigeria-finance-minister-cheers-dangote-ipo-video",
-   "published": "2026-12-02T10:10"
-  },
-  {
-   "id": "hc5fbac72",
-   "source": "Bloomberg Markets",
-   "beat": "markets",
-   "title": "How Buffett\u2019s European Advisor Helped Him Dodge Enron",
-   "blurb": "Angelo Moratti, chairman of Angel Capital Management, was Warren Buffett\u2019s informal \u201ceyes and ears\u201d in Europe for over two decades. Speaking on Bloomberg Television, he reflects on his relationship with the legendary Berkshire Hathaway Inc. investing legend, recounting their\u2026",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-02/how-buffett-s-european-advisor-helped-him-dodge-enron-video",
-   "published": "2026-12-02T10:08"
-  },
-  {
-   "id": "h1e9411b8",
+   "id": "h58ff50f8",
    "source": "MarketWatch",
    "beat": "markets",
-   "title": "Remembering Warren Buffett, from the bets that made him famous to his investment plan for his wife",
-   "blurb": "The investment world is remembering the late, great Warren Buffett.",
-   "url": "https://www.marketwatch.com/story/remembering-warren-buffett-from-the-bets-that-made-him-famous-to-his-investment-plan-for-his-wife-795486b4?mod=mw_rss_topstories",
-   "published": "2026-12-02T10:06"
+   "title": "Republican and Democratic lawmakers are frustrated with Jensen Huang\u2019s evasiveness. Now they\u2019re grilling Nvidia\u2019s top lawyer.",
+   "blurb": "In his testimony, the Nvidia CEO often said, \u201cI don\u2019t know, I do not recall,\u201d according to one House committee chair.",
+   "url": "https://www.marketwatch.com/story/republican-and-democratic-lawmakers-are-frustrated-with-jensen-huangs-evasiveness-now-theyre-grilling-nvidias-top-lawyer-aadf9a46?mod=mw_rss_topstories",
+   "published": "2026-12-02T17:47"
   },
   {
-   "id": "h37bafbe7",
+   "id": "h66f7c984",
+   "source": "The Verge",
+   "beat": "tech",
+   "title": "Twitch\u2019s CEO is stepping down",
+   "blurb": "Twitch CEO Dan Clancy is stepping down after four years in the role, he announced today in a blog post. The post doesn't name a successor, His Clancy says he'll remain CEO until a new one takes over and will also stick around to support them during the transition. \"You may be\u2026",
+   "url": "https://www.theverge.com/tech/1048855/twitch-ceo-dan-clancy-stepping-down",
+   "published": "2026-12-02T17:47"
+  },
+  {
+   "id": "h38802469",
+   "source": "CNBC",
+   "beat": "markets",
+   "title": "Stocks making the biggest moves midday: Macy's, Newell Brands, Rocket Companies, Gitlab & more",
+   "blurb": "Follow along as CNBC highlights the biggest stock moves of the day.",
+   "url": "https://www.cnbc.com/2026/12/02/stocks-moving-the-most-today-live-updates.html",
+   "published": "2026-12-02T17:45"
+  },
+  {
+   "id": "h2cfebd30",
+   "source": "CNBC",
+   "beat": "markets",
+   "title": "Huang jokes about his ouster on stage from GTC DC: \u2018I missed Nvidia for like two weeks\u2019",
+   "blurb": "Huang had been absent from the conference's first day as he testified on Capitol Hill.",
+   "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-gtc.html",
+   "published": "2026-12-02T17:44"
+  },
+  {
+   "id": "h7523b345",
+   "source": "The Verge",
+   "beat": "tech",
+   "title": "Mastodon launches a big update with pop-out composer and a visual refresh",
+   "blurb": "Mastodon is getting a big redesign as part of its 10th anniversary, including a new pop-out composer that appears as an overlay on your feed - much like X, Bluesky, and Threads. The composer, which previously lived in Mastodon's sidebar, now more clearly displays visibility,\u2026",
+   "url": "https://www.theverge.com/tech/1048839/mastodon-redesign-5-update",
+   "published": "2026-12-02T17:42"
+  },
+  {
+   "id": "h5eff824d",
+   "source": "CNBC",
+   "beat": "markets",
+   "title": "Macy's stock drops 15% as guidance underwhelms Wall Street",
+   "blurb": "Macy's reported its sixth consecutive quarter of comparable sales growth on Wednesday as the retailer continues to show signs of improvement.",
+   "url": "https://www.cnbc.com/2026/12/02/macys-m-q3-2026-earnings.html",
+   "published": "2026-12-02T17:39"
+  },
+  {
+   "id": "hf855b1a5",
    "source": "WSJ Markets",
    "beat": "markets",
-   "title": "Stock Market Today: Tech Rebound Stalls After Jensen Huang's Testimony",
-   "blurb": "Nasdaq futures drop 1%",
-   "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-02-2026?mod=rss_markets_main",
-   "published": "2026-12-02T10:04"
+   "title": "\u2018Warren Will Call You\u2019: How WSJ Got to Know Buffett Over Decades",
+   "blurb": "Watch as reporters recall meeting the legendary investor in his pajamas, and discussing movies, journalism and commas.",
+   "url": "https://www.wsj.com/finance/investing/warren-will-call-you-how-wsj-got-to-know-buffett-over-decades-3bb7fde2?mod=rss_markets_main",
+   "published": "2026-12-02T17:38"
+  },
+  {
+   "id": "h1f878d90",
+   "source": "Bloomberg Economics",
+   "beat": "economy",
+   "title": "Measured ECB Response to Iran Shock Is Appropriate, De Cos Says",
+   "blurb": "The European Central Bank\u2019s monetary-policy response to fallout from the Iran war is the right one, according to Pablo Hernandez de Cos, who\u2019s set to lead the institution starting early next year.",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-02/measured-ecb-response-to-iran-shock-is-appropriate-de-cos-says",
+   "published": "2026-12-02T17:36"
+  },
+  {
+   "id": "hebbadfe4",
+   "source": "CNBC",
+   "beat": "markets",
+   "title": "Dow jumps 300 points, but Nasdaq falls as Nvidia struggles: Live updates",
+   "blurb": "Selling pressure resumed in key stocks related to the artificial intelligence trade after they kicked off December's trading on a winning note.",
+   "url": "https://www.cnbc.com/2026/12/01/stock-market-today-live-updates.html",
+   "published": "2026-12-02T17:35"
+  },
+  {
+   "id": "h6a33d95c",
+   "source": "CNBC",
+   "beat": "markets",
+   "title": "Senate unanimously passes expanded Epstein Transparency Act, sends it to Trump",
+   "blurb": "The Justice Department has withheld about 3 million pages of documents related to sex offender Jeffrey Epstein, citing various reasons.",
+   "url": "https://www.cnbc.com/2026/12/02/senate-epstein-files-bill-trump.html",
+   "published": "2026-12-02T17:35"
+  },
+  {
+   "id": "ha5b492ef",
+   "source": "CNBC Markets",
+   "beat": "markets",
+   "title": "Sandisk has fallen hard. Here's why I'm betting on a bounce",
+   "blurb": "Sandisk shares have fallen more than 70% from their June peak, but signs of improving momentum suggest the stock could be poised for a rebound.",
+   "url": "https://www.cnbc.com/2026/12/02/sandisk-has-fallen-hard-heres-why-im-betting-on-a-bounce.html",
+   "published": "2026-12-02T17:34"
   }
  ],
  "feeds": 27,
- "scanned": 256
+ "scanned": 264
 }

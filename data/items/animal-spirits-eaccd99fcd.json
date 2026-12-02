@@ -1,0 +1,104 @@
+{
+ "id": "animal-spirits-eaccd99fcd",
+ "source_id": "animal-spirits",
+ "source_name": "Animal Spirits",
+ "kind": "podcast",
+ "title": "The Economy Is Booming (EP. 493)",
+ "url": "https://pdst.fm/e/mgln.ai/e/309/traffic.megaphone.fm/TCP5448124193.mp3",
+ "media_url": "https://pdst.fm/e/mgln.ai/e/309/traffic.megaphone.fm/TCP5448124193.mp3",
+ "published": "2026-12-02",
+ "duration": 4192,
+ "digest_date": "2026-12-02",
+ "backend": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "summary": {
+  "segments": [
+   "Retail investor losses on Nvidia drama",
+   "Underlying market volatility and 1% days",
+   "Path to market highs",
+   "Exchanges moving to 23-hour trading"
+  ],
+  "headline": "Nvidia Retail Fallout, Market Volatility, and 23-Hour Trading",
+  "tldr": "The podcast examines how retail investors got burned by Nvidia's stock swings, analyzes whether high market volatility is the new normal, and discusses the implications of exchanges opening for 23-hour trading.",
+  "key_points": [
+   {
+    "point": "Retail investors sold Nvidia shares after reported board drama and sharp declines, missing a subsequent 31% rally the following Monday.",
+    "why_it_matters": "Panicking during market drawdowns and trying to time the market often leads to missing sharp upward recoveries."
+   },
+   {
+    "point": "Since October 8th, Nvidia experienced 16 days of down 2% or worse, 9 days down 4% or more, and 6 days up 2% or more.",
+    "why_it_matters": "Underneath relatively calm major index levels, individual stocks are experiencing extreme underlying volatility."
+   },
+   {
+    "point": "The average number of 1% up and down days since the 1960s is 507 per decade, and the current decade has already reached 512 with years remaining.",
+    "why_it_matters": "High frequency of large daily moves is becoming the modern norm for the stock market."
+   },
+   {
+    "point": "Exchanges are moving to 5 by 23 trading, meaning markets will be open 23 hours a day, five days a week.",
+    "why_it_matters": "While intended for institutional hedging, extended trading hours expose retail traders to lower liquidity and potential overnight panic."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "-9%",
+    "context": "The single-day drop experienced by Nvidia during the stock turbulence."
+   },
+   {
+    "figure": "-14%",
+    "context": "Another severe single-day percentage drop for Nvidia prior to retail investors selling."
+   },
+   {
+    "figure": "+31%",
+    "context": "The sharp percentage gain Nvidia recorded on the Monday following the sell-off."
+   },
+   {
+    "figure": "22",
+    "context": "The level of the VIX volatility index, indicating moderate market nervousness."
+   },
+   {
+    "figure": "512",
+    "context": "The number of 1% up and down days recorded so far in the current decade, surpassing the historical average of 507."
+   }
+  ],
+  "lesson": "When market volatility increases and trading hours expand, easy access to round-the-clock trading creates liquidity risks and encourages emotional reactions that harm long-term returns.",
+  "opinions_and_predictions": [
+   "Michael believes that the board had no-win pressure from the government regarding Jensen's temporary departure.",
+   "Michael suspects that retail investors will get sucked into overnight trading and use it as another way to lose money.",
+   "Ben expects that most investors will eventually ignore extended trading hours and stick to regular market sessions."
+  ],
+  "tickers": [
+   "Nvidia (NVDA)"
+  ],
+  "glossary": [
+   {
+    "term": "VIX",
+    "definition": "A popular measure of the stock market's expectation of volatility based on S&P 500 index options.",
+    "example": "The VIX is at 22 right now."
+   },
+   {
+    "term": "Hyperscalers",
+    "definition": "Large cloud computing and tech companies that operate massive data centers.",
+    "example": "The hyperscale has never ever indicated that they would slow down."
+   },
+   {
+    "term": "Free cash flow",
+    "definition": "The cash a company generates after accounting for cash outflows to support operations and maintain its capital assets.",
+    "example": "Free cash flow starts to come the other way."
+   },
+   {
+    "term": "Liquidity",
+    "definition": "The ease with which an asset can be bought or sold in the market without affecting its price.",
+    "example": "Most of the stuff that happens in these after hours trading will be very thinly liquid traded."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "market volatility",
+   "retail investing",
+   "trading hours",
+   "stock market"
+  ],
+  "quality_note": "The hosts discuss market news, historical decade-level charts, and industry developments in trading access, blending personal commentary with cited market data.",
+  "worth_reading": true
+ }
+}

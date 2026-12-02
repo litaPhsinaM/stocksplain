@@ -1,43 +1,49 @@
 {
  "date": "2026-12-02",
- "big_picture": "Warren Buffett has died at age 96, ending a 60-year tenure at Berkshire Hathaway that transformed a failing textile business into a diversified conglomerate. Nvidia CEO Jensen Huang testified before Congress regarding export compliance and allegations of chip smuggling to China. Meanwhile, new Department of Labor transparency rules for pharmacy benefit managers aim to save employers $22 billion on drug costs over ten years.",
+ "big_picture": "Investor Warren Buffett passed away at age 96 after leading Berkshire Hathaway for 60 years as CEO. Nvidia CEO Jensen Huang testified before congressional committees regarding chip export restrictions while retail investors navigated stock volatility following a 31% single-day rally. Meanwhile, the Department of Labor issued a rule requiring pharmacy benefit managers to disclose pricing data to lower drug spending by $22 billion over ten years.",
  "themes": [
   {
-   "title": "Warren Buffett dies at 96, leaving a legacy of value investing and Berkshire Hathaway leadership",
-   "explanation": "Warren Buffett passed away at age 96 after spending 60 years transforming Berkshire Hathaway from a textile business into a conglomerate spanning retail, energy, and insurance. Over his career, he utilized insurance float to buy underappreciated companies, made contrarian investments such as $5 billion in Goldman Sachs during the 2008 financial crisis, and selected Greg Abel as his successor. He also demonstrated the efficiency of index funds by winning a 10-year $1 million bet where an S&P 500 index fund returned 7.1% annually compared to 2.2% for a group of hedge funds after fees.",
+   "title": "Warren Buffett dies at 96, leaving a legacy of value investing and insurance float deployment",
+   "explanation": "Warren Buffett passed away at 96 after serving 60 years as CEO of Berkshire Hathaway, evolving the enterprise from a struggling textile mill into a massive conglomerate. Throughout his career, Buffett utilized insurance float as low-cost investment capital, executed crisis investments including $5 billion into Goldman Sachs in 2008, and won a 10-year $1 million bet showing an S&P 500 index fund outperformed actively managed hedge funds with a 7.1% annual return versus 2.2%. Greg Abel was designated as his successor to direct Berkshire Hathaway's management.",
    "item_ids": [
     "indicator-08a9f307d8",
+    "wsj-whats-news-74dddf4b29",
     "wsj-whats-news-f38aac4863",
     "bloomberg-surveillance-b525506b8a",
-    "planet-money-96a6fda63d"
+    "planet-money-96a6fda63d",
+    "bloomberg-surveillance-561ad5308c"
    ]
   },
   {
-   "title": "Nvidia CEO Jensen Huang testifies before Congress over China chip export compliance",
-   "explanation": "Nvidia CEO Jensen Huang appeared before closed-door Congressional committees to defend the company against allegations that restricted AI technology reached Chinese data centers. Lawmakers scrutinized loose compliance checks and shell entity setups, pointing out that Singapore-based cloud provider Megaspeed received Nvidia certification despite holding only $5.7 million in cash and $33 million in assets at the end of 2023.",
+   "title": "Nvidia faces Congressional scrutiny over chip exports amidst high stock volatility",
+   "explanation": "Nvidia CEO Jensen Huang testified in closed-door hearings before the House Foreign Affairs and China Select Committees regarding whether restricted chips reached China through intermediaries such as Megaspeed, which held $5.7 million in cash at the end of 2023. Simultaneously, Nvidia shares experienced sharp drawdowns of 9% and 14% before recording a 31% recovery on a single Monday. Equity exchanges are moving toward 23-hour daily trading schedules, exposing retail traders to overnight price swings.",
    "item_ids": [
     "wsj-whats-news-f361668896",
-    "prof-g-markets-fbbcce003d"
+    "prof-g-markets-fbbcce003d",
+    "animal-spirits-eaccd99fcd"
    ]
   },
   {
-   "title": "AI infrastructure faces a $1.1 trillion funding gap as investors demand financial returns",
-   "explanation": "Financial markets are shifting away from valuing general AI promises toward requiring concrete proof of productivity gains and revenues. The technology sector faces an estimated funding deficit of $600 billion in debt and $500 billion in equity to fund ongoing AI infrastructure growth.",
-   "item_ids": [
-    "bloomberg-surveillance-8fc1672ef7"
-   ]
-  },
-  {
-   "title": "Labor turnover remains flat as small business fuel costs rise and PBM transparency rules begin",
-   "explanation": "The October Job Openings and Labor Turnover Survey showed minimal change in hiring and layoffs, while Bank of America reported that fuel costs for small and medium businesses rose over 20% year-over-year. In healthcare regulations, a new Department of Labor rule mandates that pharmacy benefit managers disclose pricing structures to employers, targeting an estimated $22 billion reduction in drug costs over a decade.",
+   "title": "Federal Labor Department mandates pricing transparency for pharmacy benefit managers",
+   "explanation": "A new Department of Labor rule mandates that pharmacy benefit managers (PBMs) disclose exact pricing data regarding payments to pharmacies and billing rates charged to corporate employers. Three insurers\u2014CVS, UnitedHealth Group, and Cigna\u2014currently control 80% of the domestic PBM market. Federal regulators estimate that forcing PBM pricing transparency will reduce employer prescription drug spending by $22 billion over the next decade.",
    "item_ids": [
     "marketplace-3c9ed0fd65"
+   ]
+  },
+  {
+   "title": "Enterprise AI adoption faces funding deficits and market demands for productivity proof",
+   "explanation": "Asset manager Sima Shaw noted that public financial markets are shifting from valuing AI growth promises to requiring proof of tangible productivity gains. Analysts identified an estimated AI funding deficit split between $600 billion in debt and $500 billion in equity capital. Meanwhile, Goldman Sachs deployed its internal GA Assistant tool across its entire global workforce, altering software development workflows and junior hiring criteria.",
+   "item_ids": [
+    "bloomberg-surveillance-8fc1672ef7",
+    "goldman-exchanges-268b3f95d8"
    ]
   }
  ],
  "concept_of_the_day": {
   "concept": "Insurance float",
-  "explanation": "Insurance float is the net pool of cash an insurance company collects from policyholders in upfront premiums that has not yet been paid out in claims. Because this money sits with the insurer for long periods before claims are settled, the firm can invest the funds in securities or corporate acquisitions to generate income. The investor incurs no cost for this capital as long as insurance premiums equal or exceed claim payouts. Today, Warren Buffett's early career strategies highlighted how he leveraged Berkshire Hathaway's insurance float as a steady, low-cost capital engine to acquire major stakes in other businesses without relying on expensive debt."
+  "explanation": "Insurance float refers to the pool of cash collected by an insurance provider in upfront policy premiums before it is required to pay out future customer claims. Because policyholders pay premiums immediately while claims occur over time, the insurance company holds a temporary capital reserve at zero explicit interest cost. The insurer can invest this float into dividend-paying stocks, fixed-income securities, or corporate acquisitions to generate investment returns during the interim period. If underwriting losses remain low, the float effectively functions as a continuous, zero-cost source of leverage for portfolio managers. In today's summaries, Warren Buffett used Berkshire Hathaway's insurance float as a permanent funding mechanism to buy undervalued companies and build his investment portfolio over six decades."
  },
- "watch_for": []
+ "watch_for": [
+  "January 10th US-China trade truce deadline"
+ ]
 }

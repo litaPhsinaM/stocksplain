@@ -1,0 +1,80 @@
+{
+ "id": "goldman-exchanges-268b3f95d8",
+ "source_id": "goldman-exchanges",
+ "source_name": "Exchanges (Goldman Sachs)",
+ "kind": "podcast",
+ "title": "How AI Is Reshaping the Workplace at Goldman Sachs",
+ "url": "https://mgln.ai/e/1720/traffic.megaphone.fm/GLD6332108386.mp3",
+ "media_url": "https://mgln.ai/e/1720/traffic.megaphone.fm/GLD6332108386.mp3",
+ "published": "2026-12-02",
+ "duration": 1784,
+ "digest_date": "2026-12-02",
+ "backend": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "summary": {
+  "segments": [
+   "Introduction to AI in the workplace",
+   "How AI integrates engineering and talent",
+   "Changes in the software developer role",
+   "Talent hiring and early-career learning",
+   "Balancing accountability and experimentation",
+   "Aligning AI with company culture and tenants",
+   "Final outlook on disruption and opportunity"
+  ],
+  "headline": "How Goldman Sachs is integrating AI across its workforce and talent models",
+  "tldr": "Goldman Sachs executives discuss how artificial intelligence is reshaping the firm's workforce, transforming software development, and altering apprenticeship models. They emphasize that while AI compresses time and automates routine tasks, human accountability, judgment, and cultural alignment remain critical.",
+  "key_points": [
+   {
+    "point": "Software developers at Goldman Sachs began using AI autocomplete tools about four years ago, and today every employee at the firm has access to GA Assistant.",
+    "why_it_matters": "Widespread internal adoption demonstrates how financial institutions are moving beyond initial experimentation into daily operational workflows."
+   },
+   {
+    "point": "AI has collapsed the traditional boundaries between product management and software development, shifting engineers away from writing code toward setting guidelines for AI agents.",
+    "why_it_matters": "This shift accelerates the timeline for junior staff to take on supervisory and management responsibilities much earlier in their careers."
+   },
+   {
+    "point": "Jack Arthur stated that resume pedigree is becoming less predictive of success, while AI fluency, adaptability, and communication skills are increasingly vital for early-career hires.",
+    "why_it_matters": "Hiring managers are adapting their evaluation criteria to focus on curiosity and the ability to leverage technology effectively."
+   },
+   {
+    "point": "Input tokens sent to AI models at Goldman Sachs are frequently higher than output tokens because prompts include augmented instructions, compliance rules, and engineering tenants.",
+    "why_it_matters": "Firms must actively codify their internal culture and operating principles into structured instructions to keep AI outputs aligned with corporate standards."
+   }
+  ],
+  "numbers": [],
+  "lesson": "When a technology automates execution and compresses task duration, the value of human work shifts from manual output generation to real-time judgment, oversight, and maintaining cultural alignment.",
+  "opinions_and_predictions": [
+   "George Lee thinks that AI adoption across businesses is still in a very early, embryonic stage given the rapid rate of technological change.",
+   "Marco Argenti believes that AI acts as the ultimate compression algorithm for time, vastly accelerating iteration cycles and the flywheel of innovation.",
+   "Jack Arthur predicts that AI will bring more opportunity than disruption to the workforce, provided firms invest adequately in their people.",
+   "Marco Argenti predicts that AI will create significant opportunities accompanied by a moment of uncertainty and the need to shake up existing beliefs."
+  ],
+  "tickers": [],
+  "glossary": [
+   {
+    "term": "AI agent",
+    "definition": "An artificial intelligence system designed to autonomously execute tasks, make decisions, or solve problems based on user goals.",
+    "example": "Developers use agents to execute complex programming workflows rather than just writing individual lines of code."
+   },
+   {
+    "term": "Large Language Model (LLM)",
+    "definition": "A type of artificial intelligence trained on vast amounts of text to understand, summarize, and generate human-like language.",
+    "example": "Employees teach LLMs by clearly communicating instructions and prompts to get accurate workplace outputs."
+   },
+   {
+    "term": "Token",
+    "definition": "A basic unit of text processed by language models, which can be a word or a fraction of a word.",
+    "example": "Input tokens include questions as well as organizational compliance guidelines and tenants fed into the model."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "artificial intelligence",
+   "workforce trends",
+   "corporate culture",
+   "talent management"
+  ],
+  "quality_note": "The source features internal executives discussing proprietary corporate strategies and workplace transformations, offering direct qualitative insights backed by internal firm experiences.",
+  "worth_reading": true
+ }
+}
