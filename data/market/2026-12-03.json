@@ -1,12 +1,12 @@
 {
- "as_of": "2026-12-03T05:58-05:00",
+ "as_of": "2026-12-03T09:32-05:00",
  "indices": [
   {
    "symbol": "^GSPC",
-   "price": 7401.2598,
-   "change": -2.940400000000409,
-   "date": "2026-12-02",
-   "change_pct": -0.039712594481178254,
+   "price": 7349.27,
+   "change": -51.98979999999938,
+   "date": "2026-12-03",
+   "change_pct": -0.702445278302477,
    "history": [
     [
      "2025-12-03",
@@ -1011,6 +1011,10 @@
     [
      "2026-12-02",
      7401.2598
+    ],
+    [
+     "2026-12-03",
+     7349.27
     ]
    ],
    "name": "S&P 500",
@@ -1018,10 +1022,10 @@
   },
   {
    "symbol": "^IXIC",
-   "price": 24689.0098,
-   "change": -111.04100000000108,
-   "date": "2026-12-02",
-   "change_pct": -0.4477450505867564,
+   "price": 24523.75,
+   "change": -165.2597999999998,
+   "date": "2026-12-03",
+   "change_pct": -0.669365848767256,
    "history": [
     [
      "2025-12-03",
@@ -2026,6 +2030,10 @@
     [
      "2026-12-02",
      24689.0098
+    ],
+    [
+     "2026-12-03",
+     24523.75
     ]
    ],
    "name": "Nasdaq",
@@ -2033,10 +2041,10 @@
   },
   {
    "symbol": "^DJI",
-   "price": 51257.3203,
-   "change": 321.9922000000006,
-   "date": "2026-12-02",
-   "change_pct": 0.6321588807042477,
+   "price": 50808.6484,
+   "change": -448.6719000000012,
+   "date": "2026-12-03",
+   "change_pct": -0.875332337652468,
    "history": [
     [
      "2025-12-03",
@@ -3041,6 +3049,10 @@
     [
      "2026-12-02",
      51257.3203
+    ],
+    [
+     "2026-12-03",
+     50808.6484
     ]
    ],
    "name": "Dow Jones",
@@ -3048,15 +3060,11 @@
   },
   {
    "symbol": "^TNX",
-   "price": 5.076,
-   "change": 0.021999999999999353,
-   "date": "2026-12-02",
-   "change_pct": 0.4352987732489044,
+   "price": 5.056,
+   "change": -0.019999999999999574,
+   "date": "2026-12-03",
+   "change_pct": -0.3940110323088941,
    "history": [
-    [
-     "2025-12-02",
-     4.086
-    ],
     [
      "2025-12-03",
      4.057
@@ -4060,6 +4068,10 @@
     [
      "2026-12-02",
      5.076
+    ],
+    [
+     "2026-12-03",
+     5.056
     ]
    ],
    "name": "10-yr Treasury",
@@ -4067,10 +4079,10 @@
   },
   {
    "symbol": "BTC-USD",
-   "price": 52780.3906,
-   "change": -6087.601600000002,
+   "price": 53115.9805,
+   "change": -5752.011700000003,
    "date": "2026-12-03",
-   "change_pct": -10.341106214932195,
+   "change_pct": -9.77103428372066,
    "history": [
     [
      "2025-12-03",
@@ -5534,7 +5546,7 @@
     ],
     [
      "2026-12-03",
-     52780.3906
+     53115.9805
     ]
    ],
    "name": "Bitcoin",
@@ -5544,10 +5556,10 @@
  "companies": [
   {
    "symbol": "GOOGL",
-   "price": 291.63,
-   "change": -8.350000000000023,
-   "date": "2026-12-02",
-   "change_pct": -2.783518901260096,
+   "price": 289.78,
+   "change": -1.8500000000000227,
+   "date": "2026-12-03",
+   "change_pct": -0.6343654630867945,
    "history": [
     [
      "2025-12-03",
@@ -5559,7 +5571,7 @@
     ],
     [
      "2025-12-05",
-     320.4367
+     320.4366
     ],
     [
      "2025-12-08",
@@ -5635,7 +5647,7 @@
     ],
     [
      "2026-01-05",
-     315.9254
+     315.9255
     ],
     [
      "2026-01-06",
@@ -5699,7 +5711,7 @@
     ],
     [
      "2026-01-28",
-     335.3576
+     335.3577
     ],
     [
      "2026-01-29",
@@ -5747,7 +5759,7 @@
     ],
     [
      "2026-02-13",
-     305.1265
+     305.1264
     ],
     [
      "2026-02-17",
@@ -5783,7 +5795,7 @@
     ],
     [
      "2026-02-27",
-     311.1548
+     311.1547
     ],
     [
      "2026-03-02",
@@ -5799,7 +5811,7 @@
     ],
     [
      "2026-03-05",
-     300.2959
+     300.2958
     ],
     [
      "2026-03-06",
@@ -6552,6 +6564,10 @@
     [
      "2026-12-02",
      291.63
+    ],
+    [
+     "2026-12-03",
+     289.78
     ]
    ],
    "name": "Alphabet Inc.",
@@ -6560,11 +6576,11 @@
    "sector": "Communication Services",
    "website": "https://abc.xyz",
    "stats": {
-    "open": 298.415,
-    "high": 299.935,
-    "low": 290.8,
-    "market_cap": 3585299185664,
-    "pe": 15.126037,
+    "open": 289.89,
+    "high": 291.42,
+    "low": 289.45,
+    "market_cap": 3563292721152,
+    "pe": 15.135248,
     "dividend_yield": 0.3,
     "high_52w": 408.61,
     "low_52w": 262.73
@@ -6572,21 +6588,21 @@
    "next_earnings": "2027-02-03",
    "news": [
     {
-     "title": "Bitcoin Plunges 10% as NSA, Big Tech Urge Quantum-Proof Encryption",
-     "source": "Unchained",
-     "url": "https://unchainedcrypto.com/bitcoin-plunges-10-as-nsa-big-tech-urge-quantum-proof-encryption/",
+     "title": "What to know about Amazon's new open-source AI model 'Ergo'",
+     "source": "Yahoo Finance Video",
+     "url": "https://finance.yahoo.com/video/what-to-know-about-amazons-new-open-source-ai-model-ergo-142806789.html",
      "date": "2026-12-03"
     },
     {
-     "title": "'Do not ignore this' \u2014 Big Tech warns world to adopt advanced encryption as AI advances",
-     "source": "Reuters",
-     "url": "https://uk.finance.yahoo.com/news/us-tech-companies-tell-organizations-052829924.html",
+     "title": "Why Amazon, Nvidia, and Google are giving away AI models for free",
+     "source": "Yahoo Finance Video",
+     "url": "https://finance.yahoo.com/video/why-amazon-nvidia-and-google-are-giving-away-ai-models-for-free-142305921.html",
      "date": "2026-12-03"
     },
     {
-     "title": "The NSA just issued a chilling security warning. CrowdStrike, Cloudflare and Palo Alto Networks stocks are soaring",
-     "source": "Yahoo Finance",
-     "url": "https://finance.yahoo.com/markets/article/the-nsa-just-issued-a-chilling-security-warning-crowdstrike-cloudflare-and-palo-alto-networks-stocks-are-soaring-102536720.html",
+     "title": "2 Reasons Amazon Could Be a Much Bigger Company by 2030",
+     "source": "24/7 Wall St.",
+     "url": "https://247wallst.com/investing/2026/12/03/2-reasons-amazon-could-be-a-much-bigger-company-by-2030/",
      "date": "2026-12-03"
     }
    ],
@@ -6596,10 +6612,10 @@
   },
   {
    "symbol": "AAPL",
-   "price": 350.95,
-   "change": -0.2400000000000091,
-   "date": "2026-12-02",
-   "change_pct": -0.06833907571400788,
+   "price": 346.26,
+   "change": -4.689999999999998,
+   "date": "2026-12-03",
+   "change_pct": -1.3363727026642014,
    "history": [
     [
      "2025-12-03",
@@ -6627,7 +6643,7 @@
     ],
     [
      "2025-12-11",
-     277.0647
+     277.0648
     ],
     [
      "2025-12-12",
@@ -6635,7 +6651,7 @@
     ],
     [
      "2025-12-15",
-     273.1583
+     273.1584
     ],
     [
      "2025-12-16",
@@ -6679,19 +6695,19 @@
     ],
     [
      "2025-12-31",
-     270.9162
+     270.9161
     ],
     [
      "2026-01-02",
-     270.0692
+     270.0691
     ],
     [
      "2026-01-05",
-     266.3321
+     266.3322
     ],
     [
      "2026-01-06",
-     261.4492
+     261.4491
     ],
     [
      "2026-01-07",
@@ -6719,7 +6735,7 @@
     ],
     [
      "2026-01-15",
-     257.3136
+     257.3135
     ],
     [
      "2026-01-16",
@@ -6739,7 +6755,7 @@
     ],
     [
      "2026-01-23",
-     247.1788
+     247.1789
     ],
     [
      "2026-01-26",
@@ -6767,7 +6783,7 @@
     ],
     [
      "2026-02-03",
-     268.5445
+     268.5444
     ],
     [
      "2026-02-04",
@@ -6807,7 +6823,7 @@
     ],
     [
      "2026-02-18",
-     263.6787
+     263.6788
     ],
     [
      "2026-02-19",
@@ -6815,7 +6831,7 @@
     ],
     [
      "2026-02-20",
-     263.9082
+     263.9081
     ],
     [
      "2026-02-23",
@@ -6931,7 +6947,7 @@
     ],
     [
      "2026-04-02",
-     255.2701
+     255.2702
     ],
     [
      "2026-04-06",
@@ -6947,7 +6963,7 @@
     ],
     [
      "2026-04-09",
-     259.8285
+     259.8286
     ],
     [
      "2026-04-10",
@@ -6963,11 +6979,11 @@
     ],
     [
      "2026-04-15",
-     265.7535
+     265.7534
     ],
     [
      "2026-04-16",
-     262.7311
+     262.7312
     ],
     [
      "2026-04-17",
@@ -6995,7 +7011,7 @@
     ],
     [
      "2026-04-27",
-     266.9304
+     266.9305
     ],
     [
      "2026-04-28",
@@ -7035,7 +7051,7 @@
     ],
     [
      "2026-05-11",
-     292.2057
+     292.2058
     ],
     [
      "2026-05-12",
@@ -7135,7 +7151,7 @@
     ],
     [
      "2026-06-16",
-     298.7551
+     298.7552
     ],
     [
      "2026-06-17",
@@ -7143,7 +7159,7 @@
     ],
     [
      "2026-06-18",
-     297.5272
+     297.5271
     ],
     [
      "2026-06-22",
@@ -7203,7 +7219,7 @@
     ],
     [
      "2026-07-13",
-     316.7959
+     316.7958
     ],
     [
      "2026-07-14",
@@ -7247,7 +7263,7 @@
     ],
     [
      "2026-07-28",
-     339.529
+     339.5289
     ],
     [
      "2026-07-29",
@@ -7604,6 +7620,10 @@
     [
      "2026-12-02",
      350.95
+    ],
+    [
+     "2026-12-03",
+     346.26
     ]
    ],
    "name": "Apple Inc.",
@@ -7612,11 +7632,11 @@
    "sector": "Technology",
    "website": "https://www.apple.com",
    "stats": {
-    "open": 352.005,
-    "high": 352.305,
-    "low": 349.46,
-    "market_cap": 5100069715968,
-    "pe": 39.081295,
+    "open": 349.4,
+    "high": 349.45,
+    "low": 346.04,
+    "market_cap": 5031253770240,
+    "pe": 38.553967,
     "dividend_yield": 0.31,
     "high_52w": 360.83,
     "low_52w": 243.42
@@ -7624,21 +7644,21 @@
    "next_earnings": "2027-01-28",
    "news": [
     {
-     "title": "Berkshire could drop 99% and still beat the S&P: Buffett's lesson",
-     "source": "Yahoo Finance Video",
-     "url": "https://finance.yahoo.com/video/berkshire-could-drop-99-and-still-beat-the-sp-buffetts-lesson-192922885.html",
-     "date": "2026-12-02"
-    },
-    {
-     "title": "Bitcoin Plunges 10% as NSA, Big Tech Urge Quantum-Proof Encryption",
-     "source": "Unchained",
-     "url": "https://unchainedcrypto.com/bitcoin-plunges-10-as-nsa-big-tech-urge-quantum-proof-encryption/",
+     "title": "Apple\u2019s Global Smartphone Revenue Share Rises To 50% In Q3 Even As iPhone Shipments Fall, Reports Counterpoint Research",
+     "source": "Stocktwits",
+     "url": "https://stocktwits.com/news-articles/markets/equity/apple-s-global-smartphone-revenue-share-rises-to-50-in-q3-even-as-i-phone-shipments-fall-reports-counterpoint-research/cN55qpwR9A2",
      "date": "2026-12-03"
     },
     {
-     "title": "The NSA just issued a chilling security warning. CrowdStrike, Cloudflare and Palo Alto Networks stocks are soaring",
-     "source": "Yahoo Finance",
-     "url": "https://finance.yahoo.com/markets/article/the-nsa-just-issued-a-chilling-security-warning-crowdstrike-cloudflare-and-palo-alto-networks-stocks-are-soaring-102536720.html",
+     "title": "What Is Apple No Longer Telling You?",
+     "source": "Trefis",
+     "url": "https://www.trefis.com/stock/aapl/articles/630986/what-is-apple-no-longer-telling-you/2026-12-03",
+     "date": "2026-12-03"
+    },
+    {
+     "title": "Apple\u2019s iPhone Duo closes in on Samsung\u2019s Fold8 in early sales",
+     "source": "Investing.com",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/apple-iphone-duo-closes-samsung-132417078.html",
      "date": "2026-12-03"
     }
    ],
@@ -7648,10 +7668,10 @@
   },
   {
    "symbol": "AXP",
-   "price": 320.43,
-   "change": 5.920000000000016,
-   "date": "2026-12-02",
-   "change_pct": 1.882293090839715,
+   "price": 314.486,
+   "change": -5.944000000000017,
+   "date": "2026-12-03",
+   "change_pct": -1.8550073338950868,
    "history": [
     [
      "2025-12-03",
@@ -7675,7 +7695,7 @@
     ],
     [
      "2025-12-10",
-     371.3881
+     371.3882
     ],
     [
      "2025-12-11",
@@ -7695,7 +7715,7 @@
     ],
     [
      "2025-12-17",
-     371.4277
+     371.4276
     ],
     [
      "2025-12-18",
@@ -7715,7 +7735,7 @@
     ],
     [
      "2025-12-24",
-     378.8441
+     378.8442
     ],
     [
      "2025-12-26",
@@ -8656,6 +8676,10 @@
     [
      "2026-12-02",
      320.43
+    ],
+    [
+     "2026-12-03",
+     314.486
     ]
    ],
    "name": "American Express Company",
@@ -8665,10 +8689,10 @@
    "website": "https://www.americanexpress.com",
    "stats": {
     "open": 315.78,
-    "high": 321.99,
-    "low": 315.75,
-    "market_cap": 214864969728,
-    "pe": 17.791782,
+    "high": 314.934,
+    "low": 312.96,
+    "market_cap": 210596921344,
+    "pe": 17.693804,
     "dividend_yield": 1.19,
     "high_52w": 387.49,
     "low_52w": 290.97
@@ -8676,22 +8700,22 @@
    "next_earnings": "2027-01-29",
    "news": [
     {
-     "title": "American Express (AXP) Stock May Be 25% Below Fair Value On New Card Launch",
-     "source": "Simply Wall St.",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/american-express-axp-stock-may-232254685.html",
-     "date": "2026-12-02"
+     "title": "Posthaste: Canadian snowbirds and sunlovers beware. Higher airfares are coming in 2027 and fellow travellers are partly to blame",
+     "source": "Financial Post",
+     "url": "https://financialpost.com/news/canadian-snowbirds-beware-higer-airfares-2027-amex/",
+     "date": "2026-12-03"
     },
     {
-     "title": "General Catalyst Chair Ken Chenault on Buffett's Friendship, Advice and Lessons",
-     "source": "Bloomberg",
-     "url": "https://finance.yahoo.com/video/general-catalyst-chair-ken-chenault-224139477.html",
-     "date": "2026-12-02"
+     "title": "American Express Taps Fetch's 13 Million Users: What Lies Ahead?",
+     "source": "Zacks",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/american-express-taps-fetchs-13-122600443.html",
+     "date": "2026-12-03"
     },
     {
-     "title": "American Express Stock Closed at $10.26 in March 2009. $10,000 Invested Then Is Worth About $313,000.",
-     "source": "Motley Fool",
-     "url": "https://www.fool.com/investing/2026/12/02/american-express-stock-closed-at-usd10-26-in-march-2009-usd10-000-invested-then-is-worth-about-usd313-000/",
-     "date": "2026-12-02"
+     "title": "Own Capital One? Its Bad-Loan Set-Asides Are Shrinking",
+     "source": "Trefis",
+     "url": "https://www.trefis.com/stock/cof/articles/630895/own-capital-one-its-bad-loan-set-asides-are-shrinking/2026-12-03",
+     "date": "2026-12-03"
     }
    ],
    "mentioned_in": [
@@ -8700,10 +8724,10 @@
   },
   {
    "symbol": "KO",
-   "price": 94.58,
-   "change": 0.5999999999999943,
-   "date": "2026-12-02",
-   "change_pct": 0.6384337092998349,
+   "price": 94.19,
+   "change": -0.39000000000000057,
+   "date": "2026-12-03",
+   "change_pct": -0.41234933389723283,
    "history": [
     [
      "2025-12-03",
@@ -8755,7 +8779,7 @@
     ],
     [
      "2025-12-19",
-     68.3454
+     68.3455
     ],
     [
      "2025-12-22",
@@ -8851,7 +8875,7 @@
     ],
     [
      "2026-01-27",
-     71.7501
+     71.75
     ],
     [
      "2026-01-28",
@@ -8947,7 +8971,7 @@
     ],
     [
      "2026-03-03",
-     77.3984
+     77.3983
     ],
     [
      "2026-03-04",
@@ -9015,7 +9039,7 @@
     ],
     [
      "2026-03-26",
-     73.3632
+     73.3631
     ],
     [
      "2026-03-27",
@@ -9031,7 +9055,7 @@
     ],
     [
      "2026-04-01",
-     74.7284
+     74.7285
     ],
     [
      "2026-04-02",
@@ -9211,7 +9235,7 @@
     ],
     [
      "2026-06-05",
-     78.068
+     78.0681
     ],
     [
      "2026-06-08",
@@ -9315,7 +9339,7 @@
     ],
     [
      "2026-07-15",
-     81.5082
+     81.5081
     ],
     [
      "2026-07-16",
@@ -9463,7 +9487,7 @@
     ],
     [
      "2026-09-04",
-     87.0639
+     87.064
     ],
     [
      "2026-09-08",
@@ -9708,6 +9732,10 @@
     [
      "2026-12-02",
      94.58
+    ],
+    [
+     "2026-12-03",
+     94.19
     ]
    ],
    "name": "Coca-Cola Company (The)",
@@ -9717,10 +9745,10 @@
    "website": "https://www.coca-colacompany.com",
    "stats": {
     "open": 94.5,
-    "high": 95.63,
-    "low": 94.37,
-    "market_cap": 406873931776,
-    "pe": 27.899704,
+    "high": 94.2,
+    "low": 93.61,
+    "market_cap": 405196177408,
+    "pe": 27.78466,
     "dividend_yield": 2.24,
     "high_52w": 100.56,
     "low_52w": 67.27
@@ -9728,22 +9756,22 @@
    "next_earnings": "2027-02-09",
    "news": [
     {
-     "title": "Coca-Cola partners with movie giant Regal Cinemas, a second jab at PepsiCo",
-     "source": "Yahoo Finance",
-     "url": "https://finance.yahoo.com/markets/stocks/article/coca-cola-partners-with-movie-giant-regal-cinemas-a-second-jab-at-pepsico-203901977.html",
-     "date": "2026-12-02"
-    },
-    {
-     "title": "How Buffett's Death Will Impact Coca Cola (KO) Investors",
-     "source": "Simply Wall St.",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/buffetts-death-impact-coca-cola-001701287.html",
+     "title": "5 Of Buffett's 14 Famous Buys Beat The Market",
+     "source": "Trefis",
+     "url": "https://www.trefis.com/stock/brk-b/articles/630526/5-of-buffett-s-14-famous-buys-beat-the-market/2026-12-03",
      "date": "2026-12-03"
     },
     {
-     "title": "Michael Burry Is Shorting Coca-Cola, One of Warren Buffett's Longest-Held Stocks. Should Investors Worry?",
-     "source": "Motley Fool",
-     "url": "https://www.fool.com/investing/2026/12/02/michael-burry-is-shorting-coca-cola-one-of-warren-buffett-s-longest-held-stocks-should-investors-worry/",
-     "date": "2026-12-02"
+     "title": "Coca-Cola takes over from PepsiCo as Regal cinema drinks supplier",
+     "source": "Just Drinks",
+     "url": "https://www.just-drinks.com/news/coca-cola-takes-over-from-pepsico-as-regal-cinema-drinks-supplier/",
+     "date": "2026-12-03"
+    },
+    {
+     "title": "Michael Burry Is Shorting Coca-Cola on Expectation of \u201cMeasly Returns.\u201d Its Price/Mix Growth Is Already Slowing",
+     "source": "TIKR",
+     "url": "https://www.tikr.com/blog/michael-burry-is-shorting-coca-cola-on-expectation-of-measly-returns-its-price-mix-growth-is-already-slowing?ref=yahoofinance&tlnk=yf-261203-m5r9vvp5",
+     "date": "2026-12-03"
     }
    ],
    "mentioned_in": [
@@ -9752,10 +9780,10 @@
   },
   {
    "symbol": "BAC",
-   "price": 48.5,
-   "change": -0.20000000000000284,
-   "date": "2026-12-02",
-   "change_pct": -0.4106776180698213,
+   "price": 47.2757,
+   "change": -1.2242999999999995,
+   "date": "2026-12-03",
+   "change_pct": -2.524329896907218,
    "history": [
     [
      "2025-12-03",
@@ -9927,7 +9955,7 @@
     ],
     [
      "2026-02-04",
-     54.5059
+     54.506
     ],
     [
      "2026-02-05",
@@ -10760,6 +10788,10 @@
     [
      "2026-12-02",
      48.5
+    ],
+    [
+     "2026-12-03",
+     47.2757
     ]
    ],
    "name": "Bank of America Corporation",
@@ -10769,10 +10801,10 @@
    "website": "https://www.bankofamerica.com",
    "stats": {
     "open": 49.09,
-    "high": 49.35,
-    "low": 48.5,
-    "market_cap": 334660141056,
-    "pe": 11.602871,
+    "high": 47.46,
+    "low": 47.01,
+    "market_cap": 326069387264,
+    "pe": 11.278043,
     "dividend_yield": 2.64,
     "high_52w": 65.23,
     "low_52w": 46.12
@@ -10780,22 +10812,22 @@
    "next_earnings": "2027-01-15",
    "news": [
     {
-     "title": "What Is Bank Of America (BAC) Saying About AI And 2027 Growth?",
-     "source": "Simply Wall St.",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/bank-america-bac-saying-ai-051900427.html",
+     "title": "Bank of America Names Top Software Stocks for AI Boom",
+     "source": "GuruFocus.com",
+     "url": "https://finance.yahoo.com/technology/ai/articles/bank-america-names-top-software-130929939.html",
      "date": "2026-12-03"
     },
     {
-     "title": "GE Vernova cashes in on more than just the AI boom",
-     "source": "TheStreet",
-     "url": "https://www.thestreet.com/investing/stocks/ge-vernova-cashes-in-on-more-than-just-the-ai-boom",
+     "title": "CRM Stock Eyes 4-Month Low After Q4 Outlook Prompts Wall Street Price Target Cuts: Citi Warns Of 'Increased Uncertainty' Into FY28",
+     "source": "Stocktwits",
+     "url": "https://stocktwits.com/news-articles/markets/equity/crm-stock-eyes-4-month-low-after-q4-outlook-prompts-wall-street-price-target-cuts-citi-warns-of-increased-uncertainty-into-fy-28/cN55oyeR9Ab",
      "date": "2026-12-03"
     },
     {
-     "title": "Bank of America delivers stunning verdict on 2027 economy",
-     "source": "TheStreet",
-     "url": "https://www.thestreet.com/economy/bank-of-america-2027-us-economy-forecast",
-     "date": "2026-12-02"
+     "title": "Bank of America adds account management features to CashPro",
+     "source": "Electronic Payments",
+     "url": "https://www.electronicpaymentsinternational.com/news/bank-of-america-adds-account-management-features-to-cashpro/",
+     "date": "2026-12-03"
     }
    ],
    "mentioned_in": [
@@ -10804,10 +10836,10 @@
   },
   {
    "symbol": "SBUX",
-   "price": 110.01,
-   "change": 0.5400000000000063,
-   "date": "2026-12-02",
-   "change_pct": 0.4932858317347355,
+   "price": 109.31,
+   "change": -0.7000000000000028,
+   "date": "2026-12-03",
+   "change_pct": -0.6363057903826963,
    "history": [
     [
      "2025-12-03",
@@ -10823,7 +10855,7 @@
     ],
     [
      "2025-12-08",
-     81.4409
+     81.4408
     ],
     [
      "2025-12-09",
@@ -10851,7 +10883,7 @@
     ],
     [
      "2025-12-17",
-     83.1984
+     83.1983
     ],
     [
      "2025-12-18",
@@ -11251,7 +11283,7 @@
     ],
     [
      "2026-05-13",
-     104.1159
+     104.1158
     ],
     [
      "2026-05-14",
@@ -11259,7 +11291,7 @@
     ],
     [
      "2026-05-15",
-     105.586
+     105.5861
     ],
     [
      "2026-05-18",
@@ -11363,7 +11395,7 @@
     ],
     [
      "2026-06-24",
-     102.3341
+     102.334
     ],
     [
      "2026-06-25",
@@ -11812,6 +11844,10 @@
     [
      "2026-12-02",
      110.01
+    ],
+    [
+     "2026-12-03",
+     109.31
     ]
    ],
    "name": "Starbucks Corporation",
@@ -11820,17 +11856,23 @@
    "sector": "Consumer Cyclical",
    "website": "https://www.starbucks.com",
    "stats": {
-    "open": 110.01,
-    "high": 112.11,
-    "low": 109.43,
-    "market_cap": 125422403584,
-    "pe": 49.33184,
+    "open": 108.63,
+    "high": 109.4599,
+    "low": 108.28,
+    "market_cap": 124749733888,
+    "pe": 49.067265,
     "dividend_yield": 2.29,
-    "high_52w": 112.11,
+    "high_52w": 112.12,
     "low_52w": 81.97
    },
    "next_earnings": "2027-01-27",
    "news": [
+    {
+     "title": "5 Big Funds Bought Starbucks Last Quarter, While 6 Sold. Who\u2019s Right?",
+     "source": "TIKR",
+     "url": "https://www.tikr.com/blog/starbucks-stock-funds-bought-sold-13f-whos-right?ref=yahoofinance&tlnk=yf-261203-hcjrq8j8",
+     "date": "2026-12-03"
+    },
     {
      "title": "Why Did GTLB, SBUX, DIS Stocks Hit 52-Week Highs Today?",
      "source": "Stocktwits",
@@ -11842,12 +11884,6 @@
      "source": "MarketBeat",
      "url": "https://www.marketbeat.com/instant-alerts/event-starbucks-sees-room-for-5000-more-us-stores-as-2-billion-savings-plan-advances-2026-12-02/?utm_source=yahoofinance&utm_medium=yahoofinance",
      "date": "2026-12-03"
-    },
-    {
-     "title": "Smaller Stores and Afternoon Tea: How Starbucks Plans to Keep Its Stock Rally Going",
-     "source": "Barrons.com",
-     "url": "https://www.barrons.com/articles/starbucks-stock-rally-coffee-ee6f7bc2?siteid=yhoof2&yptr=yahoo",
-     "date": "2026-12-03"
     }
    ],
    "mentioned_in": [
@@ -11856,10 +11892,10 @@
   },
   {
    "symbol": "CMG",
-   "price": 38.01,
-   "change": -0.3300000000000054,
-   "date": "2026-12-02",
-   "change_pct": -0.8607198748043943,
+   "price": 37.9142,
+   "change": -0.095799999999997,
+   "date": "2026-12-03",
+   "change_pct": -0.25203893712180125,
    "history": [
     [
      "2025-12-03",
@@ -12864,6 +12900,10 @@
     [
      "2026-12-02",
      38.01
+    ],
+    [
+     "2026-12-03",
+     37.9142
     ]
    ],
    "name": "Chipotle Mexican Grill, Inc.",
@@ -12873,16 +12913,22 @@
    "website": "https://www.chipotle.com",
    "stats": {
     "open": 38.55,
-    "high": 38.835,
-    "low": 37.99,
-    "market_cap": 48081694720,
-    "pe": 35.52336,
+    "high": 37.9142,
+    "low": 37.64,
+    "market_cap": 47891951616,
+    "pe": 34.733944,
     "dividend_yield": 0.0,
     "high_52w": 41.42,
     "low_52w": 27.31
    },
    "next_earnings": "2027-02-09",
    "news": [
+    {
+     "title": "5 Big Funds Bought Starbucks Last Quarter, While 6 Sold. Who\u2019s Right?",
+     "source": "TIKR",
+     "url": "https://www.tikr.com/blog/starbucks-stock-funds-bought-sold-13f-whos-right?ref=yahoofinance&tlnk=yf-261203-hcjrq8j8",
+     "date": "2026-12-03"
+    },
     {
      "title": "Chipotle Just Gained 20% in a Month as \u201cLower Income Cohort Outperformed.\u201d Take Profits, or Buy More?",
      "source": "TIKR",
@@ -12894,12 +12940,6 @@
      "source": "TheStreet",
      "url": "https://www.thestreet.com/restaurants/starbucks-cfo-sparks-new-chipotle-buyout-speculation",
      "date": "2026-12-02"
-    },
-    {
-     "title": "Starbucks Is Open to M&A to Expand Its Reach",
-     "source": "The Wall Street Journal",
-     "url": "https://www.wsj.com/business/hospitality/starbucks-open-to-m-a-to-expand-its-reach-8b32f9ef?siteid=yhoof2&yptr=yahoo",
-     "date": "2026-12-02"
     }
    ],
    "mentioned_in": [
@@ -12908,10 +12948,10 @@
   },
   {
    "symbol": "F",
-   "price": 11.47,
-   "change": -0.8499999999999996,
-   "date": "2026-12-02",
-   "change_pct": -6.8993506493506445,
+   "price": 11.3662,
+   "change": -0.10380000000000145,
+   "date": "2026-12-03",
+   "change_pct": -0.9049694856146595,
    "history": [
     [
      "2025-12-03",
@@ -13215,7 +13255,7 @@
     ],
     [
      "2026-03-24",
-     11.4288
+     11.4287
     ],
     [
      "2026-03-25",
@@ -13916,6 +13956,10 @@
     [
      "2026-12-02",
      11.47
+    ],
+    [
+     "2026-12-03",
+     11.3662
     ]
    ],
    "name": "Ford Motor Company",
@@ -13925,9 +13969,9 @@
    "website": "https://www.ford.com",
    "stats": {
     "open": 12.31,
-    "high": 12.29,
-    "low": 11.465,
-    "market_cap": 45802205184,
+    "high": 11.42,
+    "low": 11.29,
+    "market_cap": 45342982144,
     "pe": null,
     "dividend_yield": 5.23,
     "high_52w": 17.78,
@@ -13936,21 +13980,21 @@
    "next_earnings": "2027-02-10",
    "news": [
     {
-     "title": "Berkshire could drop 99% and still beat the S&P: Buffett's lesson",
-     "source": "Yahoo Finance Video",
-     "url": "https://finance.yahoo.com/video/berkshire-could-drop-99-and-still-beat-the-sp-buffetts-lesson-192922885.html",
-     "date": "2026-12-02"
-    },
-    {
-     "title": "Ford Stock Just Had Its Worst Day Since May. Henry Ford\u2019s Heirs Still Collect More Than $42 Million a Year From Shares the Public Can\u2019t Buy",
-     "source": "24/7 Wall St.",
-     "url": "https://247wallst.com/investing/2026/12/03/ford-stock-just-had-its-worst-day-since-may-henry-fords-heirs-still-collect-more-than-42-million-a-year-from-shares-the-public-cant-buy/",
+     "title": "Ford's $28K Fathom to feature new, in-house built hands-free driving system",
+     "source": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/stocks/article/fords-28k-fathom-to-feature-new-in-house-built-hands-free-driving-system-140000117.html",
      "date": "2026-12-03"
     },
     {
-     "title": "3 Auto Stocks That Could Benefit If Chinese Cars Are Blocked In The US",
-     "source": "Simply Wall St.",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/3-auto-stocks-could-benefit-031630542.html",
+     "title": "Ford's new Fathom to be first to get advanced hands-free driving",
+     "source": "USA TODAY",
+     "url": "https://finance.yahoo.com/video/fords-fathom-first-advanced-hands-140104984.html",
+     "date": "2026-12-03"
+    },
+    {
+     "title": "The Morning Risk Report: Congress Wants to Shape Nvidia Narrative With Huang Hearings",
+     "source": "The Wall Street Journal",
+     "url": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-congress-wants-to-shape-nvidia-narrative-with-huang-hearings-0eea136f?siteid=yhoof2&yptr=yahoo",
      "date": "2026-12-03"
     }
    ],
@@ -13960,18 +14004,18 @@
   },
   {
    "symbol": "NVDA",
-   "price": 151.72,
-   "change": -4.699999999999989,
-   "date": "2026-12-02",
-   "change_pct": -3.004730852832116,
+   "price": 146.835,
+   "change": -4.884999999999991,
+   "date": "2026-12-03",
+   "change_pct": -3.2197469021882363,
    "history": [
     [
      "2025-12-03",
-     178.8749
+     178.8748
     ],
     [
      "2025-12-04",
-     182.66
+     182.6599
     ],
     [
      "2025-12-05",
@@ -14083,7 +14127,7 @@
     ],
     [
      "2026-01-15",
-     186.3156
+     186.3155
     ],
     [
      "2026-01-16",
@@ -14135,7 +14179,7 @@
     ],
     [
      "2026-02-04",
-     173.506
+     173.5061
     ],
     [
      "2026-02-05",
@@ -14968,6 +15012,10 @@
     [
      "2026-12-02",
      151.72
+    ],
+    [
+     "2026-12-03",
+     146.835
     ]
    ],
    "name": "NVIDIA Corporation",
@@ -14976,11 +15024,11 @@
    "sector": "Technology",
    "website": "https://www.nvidia.com",
    "stats": {
-    "open": 153.07,
-    "high": 153.43,
-    "low": 149.22,
-    "market_cap": 3663582724096,
-    "pe": 16.296455,
+    "open": 146.12,
+    "high": 147.92,
+    "low": 146.1,
+    "market_cap": 3544091197440,
+    "pe": 15.76493,
     "dividend_yield": 0.66,
     "high_52w": 243.37,
     "low_52w": 124.5
@@ -14988,22 +15036,22 @@
    "next_earnings": "2027-02-24",
    "news": [
     {
-     "title": "Stock market today: Dow futures, S&P 500 and Nasdaq futures fall ahead of Nvidia CEO hearing",
+     "title": "4 new questions that have arisen since Huang faced lawmakers Tuesday",
      "source": "Yahoo Finance",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html",
+     "url": "https://finance.yahoo.com/markets/article/4-new-questions-that-have-arisen-since-huang-faced-lawmakers-tuesday-142908533.html",
      "date": "2026-12-03"
     },
     {
-     "title": "Nvidia CEO Jensen Huang commits to stopping chip smuggling ahead of Senate testimony",
-     "source": "Yahoo Finance",
-     "url": "https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-commits-to-stopping-chip-smuggling-ahead-of-senate-testimony-031114430.html",
-     "date": "2026-12-03"
-    },
-    {
-     "title": "Jensen Huang returns to offense ahead of his Senate testimony",
+     "title": "Why Amazon, Nvidia, and Google are giving away AI models for free",
      "source": "Yahoo Finance Video",
-     "url": "https://finance.yahoo.com/video/jensen-huang-returns-to-offense-ahead-of-his-senate-testimony-221627119.html",
-     "date": "2026-12-02"
+     "url": "https://finance.yahoo.com/video/why-amazon-nvidia-and-google-are-giving-away-ai-models-for-free-142305921.html",
+     "date": "2026-12-03"
+    },
+    {
+     "title": "What to expect from Nvidia CEO Jensen Huang's public Senate hearing",
+     "source": "Yahoo Finance Video",
+     "url": "https://finance.yahoo.com/video/what-to-expect-from-nvidia-ceo-jensen-huangs-public-senate-hearing-135725860.html",
+     "date": "2026-12-03"
     }
    ],
    "mentioned_in": [
@@ -15012,10 +15060,10 @@
   },
   {
    "symbol": "UBER",
-   "price": 66.13,
-   "change": 0.1700000000000017,
-   "date": "2026-12-02",
-   "change_pct": 0.2577319587628857,
+   "price": 64.39,
+   "change": -1.7399999999999949,
+   "date": "2026-12-03",
+   "change_pct": -2.6311810071072084,
    "history": [
     [
      "2025-12-03",
@@ -16020,6 +16068,10 @@
     [
      "2026-12-02",
      66.13
+    ],
+    [
+     "2026-12-03",
+     64.39
     ]
    ],
    "name": "Uber Technologies, Inc.",
@@ -16029,10 +16081,10 @@
    "website": "https://www.uber.com",
    "stats": {
     "open": 66.5,
-    "high": 67.09,
-    "low": 65.89,
-    "market_cap": 135030718464,
-    "pe": 38.899998,
+    "high": 65.2156,
+    "low": 64.3388,
+    "market_cap": 131457392640,
+    "pe": 37.870586,
     "dividend_yield": 0.0,
     "high_52w": 92.78,
     "low_52w": 63.29
@@ -16040,16 +16092,16 @@
    "next_earnings": "2027-02-03",
    "news": [
     {
-     "title": "Jensen Huang returns to offense ahead of his Senate testimony",
-     "source": "Yahoo Finance Video",
-     "url": "https://finance.yahoo.com/video/jensen-huang-returns-to-offense-ahead-of-his-senate-testimony-221627119.html",
-     "date": "2026-12-02"
+     "title": "Shots Fired: Jim Chanos Says Tesla\u2019s FSD Is \u201cStill at Level 2\u201d After 12 Years",
+     "source": "TIKR",
+     "url": "https://www.tikr.com/blog/jim-chanos-tesla-fsd-level-2-robotaxi-valuation?ref=yahoofinance&tlnk=yf-261203-48375g4j",
+     "date": "2026-12-03"
     },
     {
-     "title": "Berkshire could drop 99% and still beat the S&P: Buffett's lesson",
-     "source": "Yahoo Finance Video",
-     "url": "https://finance.yahoo.com/video/berkshire-could-drop-99-and-still-beat-the-sp-buffetts-lesson-192922885.html",
-     "date": "2026-12-02"
+     "title": "DoorDash Fell 10% in a Month. Is Amazon\u2019s Uber Eats Deal Really That Bad?",
+     "source": "TIKR",
+     "url": "https://www.tikr.com/blog/doordash-fell-10-in-a-month-is-amazons-uber-eats-deal-really-that-bad?ref=yahoofinance&tlnk=yf-261203-vgj48wq4",
+     "date": "2026-12-03"
     },
     {
      "title": "Market Chatter: Uber's South African EV Partner Raises $42 Million for Fleet Expansion",
@@ -16064,10 +16116,10 @@
   },
   {
    "symbol": "DASH",
-   "price": 175.69,
-   "change": 6.530000000000001,
-   "date": "2026-12-02",
-   "change_pct": 3.8602506502719347,
+   "price": 171.98,
+   "change": -3.710000000000008,
+   "date": "2026-12-03",
+   "change_pct": -2.1116739711992794,
    "history": [
     [
      "2025-12-03",
@@ -17072,6 +17124,10 @@
     [
      "2026-12-02",
      175.69
+    ],
+    [
+     "2026-12-03",
+     171.98
     ]
    ],
    "name": "DoorDash, Inc.",
@@ -17080,11 +17136,11 @@
    "sector": "Consumer Cyclical",
    "website": "https://www.doordash.com",
    "stats": {
-    "open": 169.81,
-    "high": 176.49,
-    "low": 169.7,
-    "market_cap": 76596682752,
-    "pe": 72.90041,
+    "open": 172.0,
+    "high": 172.53,
+    "low": 170.56,
+    "market_cap": 74979205120,
+    "pe": 71.36099,
     "dividend_yield": 0.0,
     "high_52w": 239.0,
     "low_52w": 143.3
@@ -17092,21 +17148,21 @@
    "next_earnings": "2027-02-17",
    "news": [
     {
+     "title": "What DoorDash's $17 billion acquisition of Instacart means for delivery workers and customers",
+     "source": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/article/what-doordashs-17-billion-acquisition-of-instacart-means-for-delivery-workers-and-customers-131439908.html",
+     "date": "2026-12-03"
+    },
+    {
+     "title": "DoorDash Fell 10% in a Month. Is Amazon\u2019s Uber Eats Deal Really That Bad?",
+     "source": "TIKR",
+     "url": "https://www.tikr.com/blog/doordash-fell-10-in-a-month-is-amazons-uber-eats-deal-really-that-bad?ref=yahoofinance&tlnk=yf-261203-vgj48wq4",
+     "date": "2026-12-03"
+    },
+    {
      "title": "Advanced Micro Devices And 2 Other High Growth Stocks To Watch",
      "source": "Simply Wall St.",
      "url": "https://finance.yahoo.com/markets/stocks/articles/advanced-micro-devices-2-other-232145317.html",
-     "date": "2026-12-02"
-    },
-    {
-     "title": "DoorDash vs. GameStop: Which Consumer Stock Is a Better Buy for 2027?",
-     "source": "Motley Fool",
-     "url": "https://www.fool.com/coverage/better-buy/2026/12/02/doordash-vs-gamestop-which-consumer-stock-is-a-better-buy-for-2027/",
-     "date": "2026-12-02"
-    },
-    {
-     "title": "Don Julio, DoorDash tap Lil Jon and Big Sean to assist last-minute gift-givers",
-     "source": "Marketing Dive",
-     "url": "https://www.marketingdive.com/news/don-julio-doordash-tap-lil-jon-and-big-sean-to-assist-last-minute-gift-giv/876115/",
      "date": "2026-12-02"
     }
    ],
@@ -17116,10 +17172,10 @@
   },
   {
    "symbol": "MSFT",
-   "price": 476.54,
-   "change": 1.080000000000041,
-   "date": "2026-12-02",
-   "change_pct": 0.22714844571574133,
+   "price": 466.86,
+   "change": -9.680000000000007,
+   "date": "2026-12-03",
+   "change_pct": -2.0313090191799277,
    "history": [
     [
      "2025-12-03",
@@ -17151,7 +17207,7 @@
     ],
     [
      "2025-12-12",
-     474.5964
+     474.5965
     ],
     [
      "2025-12-15",
@@ -17175,7 +17231,7 @@
     ],
     [
      "2025-12-22",
-     480.934
+     480.9339
     ],
     [
      "2025-12-23",
@@ -17295,11 +17351,11 @@
     ],
     [
      "2026-02-05",
-     390.4341
+     390.434
     ],
     [
      "2026-02-06",
-     397.8427
+     397.8426
     ],
     [
      "2026-02-09",
@@ -17315,7 +17371,7 @@
     ],
     [
      "2026-02-12",
-     398.5369
+     398.5368
     ],
     [
      "2026-02-13",
@@ -17323,7 +17379,7 @@
     ],
     [
      "2026-02-17",
-     393.5977
+     393.5978
     ],
     [
      "2026-02-18",
@@ -17399,7 +17455,7 @@
     ],
     [
      "2026-03-16",
-     397.5678
+     397.5677
     ],
     [
      "2026-03-17",
@@ -17463,19 +17519,19 @@
     ],
     [
      "2026-04-08",
-     372.1004
+     372.1003
     ],
     [
      "2026-04-09",
-     370.8479
+     370.8478
     ],
     [
      "2026-04-10",
-     368.661
+     368.6609
     ],
     [
      "2026-04-13",
-     382.0806
+     382.0805
     ],
     [
      "2026-04-14",
@@ -17499,7 +17555,7 @@
     ],
     [
      "2026-04-21",
-     421.6335
+     421.6336
     ],
     [
      "2026-04-22",
@@ -17507,7 +17563,7 @@
     ],
     [
      "2026-04-23",
-     413.2737
+     413.2736
     ],
     [
      "2026-04-24",
@@ -17531,7 +17587,7 @@
     ],
     [
      "2026-05-01",
-     411.9714
+     411.9715
     ],
     [
      "2026-05-04",
@@ -18124,6 +18180,10 @@
     [
      "2026-12-02",
      476.54
+    ],
+    [
+     "2026-12-03",
+     466.86
     ]
    ],
    "name": "Microsoft Corporation",
@@ -18132,11 +18192,11 @@
    "sector": "Technology",
    "website": "https://www.microsoft.com",
    "stats": {
-    "open": 475.95,
-    "high": 478.22,
-    "low": 468.065,
-    "market_cap": 3538878726144,
-    "pe": 24.871609,
+    "open": 469.605,
+    "high": 470.21,
+    "low": 466.42,
+    "market_cap": 3464393916416,
+    "pe": 24.348122,
     "dividend_yield": 0.82,
     "high_52w": 559.15,
     "low_52w": 349.2
@@ -18150,15 +18210,15 @@
      "date": "2026-12-02"
     },
     {
-     "title": "Jensen Huang returns to offense ahead of his Senate testimony",
-     "source": "Yahoo Finance Video",
-     "url": "https://finance.yahoo.com/video/jensen-huang-returns-to-offense-ahead-of-his-senate-testimony-221627119.html",
-     "date": "2026-12-02"
+     "title": "Snowflake delivers the AI news Wall Street was waiting for",
+     "source": "GuruFocus.com",
+     "url": "https://finance.yahoo.com/technology/ai/articles/snowflake-delivers-ai-news-wall-142142786.html",
+     "date": "2026-12-03"
     },
     {
-     "title": "Bitcoin Plunges 10% as NSA, Big Tech Urge Quantum-Proof Encryption",
-     "source": "Unchained",
-     "url": "https://unchainedcrypto.com/bitcoin-plunges-10-as-nsa-big-tech-urge-quantum-proof-encryption/",
+     "title": "Bitcoin Dives, Cryptocurrency Stocks Jump As AI Sparks Rush To Encryption Upgrades",
+     "source": "Investor's Business Daily",
+     "url": "https://www.investors.com/news/technology/bitcoin-dives-cryptocurrency-stocks-tech-giants-government-post-quantum-encryption-artificial-intelligence/?src=A00220&yptr=yahoo",
      "date": "2026-12-03"
     }
    ],
@@ -18166,10 +18226,10 @@
   },
   {
    "symbol": "CRM",
-   "price": 192.37,
-   "change": -2.1200000000000045,
-   "date": "2026-12-02",
-   "change_pct": -1.0900303357499141,
+   "price": 168.49,
+   "change": -23.879999999999995,
+   "date": "2026-12-03",
+   "change_pct": -12.413578000727766,
    "history": [
     [
      "2025-12-03",
@@ -18261,7 +18321,7 @@
     ],
     [
      "2026-01-06",
-     261.1096
+     261.1097
     ],
     [
      "2026-01-07",
@@ -18301,7 +18361,7 @@
     ],
     [
      "2026-01-21",
-     220.071
+     220.0711
     ],
     [
      "2026-01-22",
@@ -19174,6 +19234,10 @@
     [
      "2026-12-02",
      192.37
+    ],
+    [
+     "2026-12-03",
+     168.49
     ]
    ],
    "name": "Salesforce, Inc.",
@@ -19183,10 +19247,10 @@
    "website": "https://www.salesforce.com",
    "stats": {
     "open": 193.965,
-    "high": 196.57,
-    "low": 191.01,
-    "market_cap": 158320508928,
-    "pe": 17.504095,
+    "high": 173.25,
+    "low": 167.88,
+    "market_cap": 138979999744,
+    "pe": 15.450136,
     "dividend_yield": 0.91,
     "high_52w": 269.11,
     "low_52w": 146.32
@@ -19194,21 +19258,21 @@
    "next_earnings": "2027-02-24",
    "news": [
     {
+     "title": "Salesforce stock slides as outlook renews AI competition fears",
+     "source": "Yahoo Finance Video",
+     "url": "https://finance.yahoo.com/video/salesforce-stock-slides-as-outlook-renews-ai-competition-fears-141240744.html",
+     "date": "2026-12-03"
+    },
+    {
      "title": "Salesforce stock falls sharply after Q4 revenue, profit guidance miss estimates",
      "source": "Yahoo Finance",
      "url": "https://finance.yahoo.com/markets/article/salesforce-stock-falls-sharply-after-q4-revenue-profit-guidance-miss-estimates-211629593.html",
      "date": "2026-12-02"
     },
     {
-     "title": "Salesforce announces OpenAI partnership, stock sinks on guidance",
-     "source": "Yahoo Finance Video",
-     "url": "https://finance.yahoo.com/video/salesforce-announces-openai-partnership-stock-sinks-on-guidance-215159247.html",
-     "date": "2026-12-02"
-    },
-    {
-     "title": "Marc Benioff Just Called It \u2018Another Exceptional Quarter.\u2019 Salesforce Stock Sank Anyway. Here\u2019s What Happened the Last 9 Times It Fell This Hard After Earnings",
-     "source": "24/7 Wall St.",
-     "url": "https://247wallst.com/investing/2026/12/03/marc-benioff-just-called-it-another-exceptional-quarter-salesforce-stock-sank-anyway-heres-what-happened-the-last-9-times-it-fell-this-hard-after-earnings/",
+     "title": "Stock Market Today: Dow Skids As Bitcoin Dives, Cybersecurity Stocks Jump; Huang Faces Senate (Live Coverage)",
+     "source": "Investor's Business Daily",
+     "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-bitcoin-dives-cybersecurity-nvidia-jensen-huang-senate-hearing/?src=A00220&yptr=yahoo",
      "date": "2026-12-03"
     }
    ],
@@ -19216,10 +19280,10 @@
   },
   {
    "symbol": "AMZN",
-   "price": 262.47,
-   "change": -0.009999999999990905,
-   "date": "2026-12-02",
-   "change_pct": -0.0038098140810682857,
+   "price": 256.21,
+   "change": -6.260000000000048,
+   "date": "2026-12-03",
+   "change_pct": -2.3850344801310763,
    "history": [
     [
      "2025-12-03",
@@ -20224,6 +20288,10 @@
     [
      "2026-12-02",
      262.47
+    ],
+    [
+     "2026-12-03",
+     256.21
     ]
    ],
    "name": "Amazon.com, Inc.",
@@ -20232,11 +20300,11 @@
    "sector": "Consumer Cyclical",
    "website": "https://www.amazon.com",
    "stats": {
-    "open": 264.835,
-    "high": 267.0,
-    "low": 260.8907,
-    "market_cap": 2838124298240,
-    "pe": 21.218271,
+    "open": 258.15,
+    "high": 258.99,
+    "low": 255.91,
+    "market_cap": 2767406235648,
+    "pe": 20.689571,
     "dividend_yield": 0.0,
     "high_52w": 287.2,
     "low_52w": 196.0
@@ -20244,22 +20312,1076 @@
    "next_earnings": "2027-02-04",
    "news": [
     {
-     "title": "Jensen Huang returns to offense ahead of his Senate testimony",
+     "title": "Why Amazon, Nvidia, and Google are giving away AI models for free",
      "source": "Yahoo Finance Video",
-     "url": "https://finance.yahoo.com/video/jensen-huang-returns-to-offense-ahead-of-his-senate-testimony-221627119.html",
-     "date": "2026-12-02"
+     "url": "https://finance.yahoo.com/video/why-amazon-nvidia-and-google-are-giving-away-ai-models-for-free-142305921.html",
+     "date": "2026-12-03"
     },
     {
-     "title": "Do enterprises need to have the latest AI models?",
+     "title": "Why Jeff Bezos gave his AI away for free",
      "source": "Yahoo Finance Video",
-     "url": "https://finance.yahoo.com/video/enterprises-latest-ai-models-215000461.html",
-     "date": "2026-12-02"
+     "url": "https://finance.yahoo.com/video/why-jeff-bezos-gave-ai-120000543.html",
+     "date": "2026-12-03"
     },
     {
-     "title": "Berkshire could drop 99% and still beat the S&P: Buffett's lesson",
+     "title": "What to know about Amazon's new open-source AI model 'Ergo'",
      "source": "Yahoo Finance Video",
-     "url": "https://finance.yahoo.com/video/berkshire-could-drop-99-and-still-beat-the-sp-buffetts-lesson-192922885.html",
-     "date": "2026-12-02"
+     "url": "https://finance.yahoo.com/video/what-to-know-about-amazons-new-open-source-ai-model-ergo-142806789.html",
+     "date": "2026-12-03"
+    }
+   ],
+   "mentioned_in": []
+  },
+  {
+   "symbol": "TSLA",
+   "price": 422.38,
+   "change": -2.2099999999999795,
+   "date": "2026-12-03",
+   "change_pct": -0.5205021314680036,
+   "history": [
+    [
+     "2025-12-03",
+     446.74
+    ],
+    [
+     "2025-12-04",
+     454.53
+    ],
+    [
+     "2025-12-05",
+     455.0
+    ],
+    [
+     "2025-12-08",
+     439.58
+    ],
+    [
+     "2025-12-09",
+     445.17
+    ],
+    [
+     "2025-12-10",
+     451.45
+    ],
+    [
+     "2025-12-11",
+     446.89
+    ],
+    [
+     "2025-12-12",
+     458.96
+    ],
+    [
+     "2025-12-15",
+     475.31
+    ],
+    [
+     "2025-12-16",
+     489.88
+    ],
+    [
+     "2025-12-17",
+     467.26
+    ],
+    [
+     "2025-12-18",
+     483.37
+    ],
+    [
+     "2025-12-19",
+     481.2
+    ],
+    [
+     "2025-12-22",
+     488.73
+    ],
+    [
+     "2025-12-23",
+     485.56
+    ],
+    [
+     "2025-12-24",
+     485.4
+    ],
+    [
+     "2025-12-26",
+     475.19
+    ],
+    [
+     "2025-12-29",
+     459.64
+    ],
+    [
+     "2025-12-30",
+     454.43
+    ],
+    [
+     "2025-12-31",
+     449.72
+    ],
+    [
+     "2026-01-02",
+     438.07
+    ],
+    [
+     "2026-01-05",
+     451.67
+    ],
+    [
+     "2026-01-06",
+     432.96
+    ],
+    [
+     "2026-01-07",
+     431.41
+    ],
+    [
+     "2026-01-08",
+     435.8
+    ],
+    [
+     "2026-01-09",
+     445.01
+    ],
+    [
+     "2026-01-12",
+     448.96
+    ],
+    [
+     "2026-01-13",
+     447.2
+    ],
+    [
+     "2026-01-14",
+     439.2
+    ],
+    [
+     "2026-01-15",
+     438.57
+    ],
+    [
+     "2026-01-16",
+     437.5
+    ],
+    [
+     "2026-01-20",
+     419.25
+    ],
+    [
+     "2026-01-21",
+     431.44
+    ],
+    [
+     "2026-01-22",
+     449.36
+    ],
+    [
+     "2026-01-23",
+     449.06
+    ],
+    [
+     "2026-01-26",
+     435.2
+    ],
+    [
+     "2026-01-27",
+     430.9
+    ],
+    [
+     "2026-01-28",
+     431.46
+    ],
+    [
+     "2026-01-29",
+     416.56
+    ],
+    [
+     "2026-01-30",
+     430.41
+    ],
+    [
+     "2026-02-02",
+     421.81
+    ],
+    [
+     "2026-02-03",
+     421.96
+    ],
+    [
+     "2026-02-04",
+     406.01
+    ],
+    [
+     "2026-02-05",
+     397.21
+    ],
+    [
+     "2026-02-06",
+     411.11
+    ],
+    [
+     "2026-02-09",
+     417.32
+    ],
+    [
+     "2026-02-10",
+     425.21
+    ],
+    [
+     "2026-02-11",
+     428.27
+    ],
+    [
+     "2026-02-12",
+     417.07
+    ],
+    [
+     "2026-02-13",
+     417.44
+    ],
+    [
+     "2026-02-17",
+     410.63
+    ],
+    [
+     "2026-02-18",
+     411.32
+    ],
+    [
+     "2026-02-19",
+     411.71
+    ],
+    [
+     "2026-02-20",
+     411.82
+    ],
+    [
+     "2026-02-23",
+     399.83
+    ],
+    [
+     "2026-02-24",
+     409.38
+    ],
+    [
+     "2026-02-25",
+     417.4
+    ],
+    [
+     "2026-02-26",
+     408.58
+    ],
+    [
+     "2026-02-27",
+     402.51
+    ],
+    [
+     "2026-03-02",
+     403.32
+    ],
+    [
+     "2026-03-03",
+     392.43
+    ],
+    [
+     "2026-03-04",
+     405.94
+    ],
+    [
+     "2026-03-05",
+     405.55
+    ],
+    [
+     "2026-03-06",
+     396.73
+    ],
+    [
+     "2026-03-09",
+     398.68
+    ],
+    [
+     "2026-03-10",
+     399.24
+    ],
+    [
+     "2026-03-11",
+     407.82
+    ],
+    [
+     "2026-03-12",
+     395.01
+    ],
+    [
+     "2026-03-13",
+     391.2
+    ],
+    [
+     "2026-03-16",
+     395.56
+    ],
+    [
+     "2026-03-17",
+     399.27
+    ],
+    [
+     "2026-03-18",
+     392.78
+    ],
+    [
+     "2026-03-19",
+     380.3
+    ],
+    [
+     "2026-03-20",
+     367.96
+    ],
+    [
+     "2026-03-23",
+     380.85
+    ],
+    [
+     "2026-03-24",
+     383.03
+    ],
+    [
+     "2026-03-25",
+     385.95
+    ],
+    [
+     "2026-03-26",
+     372.11
+    ],
+    [
+     "2026-03-27",
+     361.83
+    ],
+    [
+     "2026-03-30",
+     355.28
+    ],
+    [
+     "2026-03-31",
+     371.75
+    ],
+    [
+     "2026-04-01",
+     381.26
+    ],
+    [
+     "2026-04-02",
+     360.59
+    ],
+    [
+     "2026-04-06",
+     352.82
+    ],
+    [
+     "2026-04-07",
+     346.65
+    ],
+    [
+     "2026-04-08",
+     343.25
+    ],
+    [
+     "2026-04-09",
+     345.62
+    ],
+    [
+     "2026-04-10",
+     348.95
+    ],
+    [
+     "2026-04-13",
+     352.42
+    ],
+    [
+     "2026-04-14",
+     364.2
+    ],
+    [
+     "2026-04-15",
+     391.95
+    ],
+    [
+     "2026-04-16",
+     388.9
+    ],
+    [
+     "2026-04-17",
+     400.62
+    ],
+    [
+     "2026-04-20",
+     392.5
+    ],
+    [
+     "2026-04-21",
+     386.42
+    ],
+    [
+     "2026-04-22",
+     387.51
+    ],
+    [
+     "2026-04-23",
+     373.72
+    ],
+    [
+     "2026-04-24",
+     376.3
+    ],
+    [
+     "2026-04-27",
+     378.67
+    ],
+    [
+     "2026-04-28",
+     376.02
+    ],
+    [
+     "2026-04-29",
+     372.8
+    ],
+    [
+     "2026-04-30",
+     381.63
+    ],
+    [
+     "2026-05-01",
+     390.82
+    ],
+    [
+     "2026-05-04",
+     392.51
+    ],
+    [
+     "2026-05-05",
+     389.37
+    ],
+    [
+     "2026-05-06",
+     398.73
+    ],
+    [
+     "2026-05-07",
+     411.79
+    ],
+    [
+     "2026-05-08",
+     428.35
+    ],
+    [
+     "2026-05-11",
+     445.0
+    ],
+    [
+     "2026-05-12",
+     433.45
+    ],
+    [
+     "2026-05-13",
+     445.27
+    ],
+    [
+     "2026-05-14",
+     443.3
+    ],
+    [
+     "2026-05-15",
+     422.24
+    ],
+    [
+     "2026-05-18",
+     409.99
+    ],
+    [
+     "2026-05-19",
+     404.11
+    ],
+    [
+     "2026-05-20",
+     417.26
+    ],
+    [
+     "2026-05-21",
+     417.85
+    ],
+    [
+     "2026-05-22",
+     426.01
+    ],
+    [
+     "2026-05-26",
+     433.59
+    ],
+    [
+     "2026-05-27",
+     440.36
+    ],
+    [
+     "2026-05-28",
+     442.1
+    ],
+    [
+     "2026-05-29",
+     435.79
+    ],
+    [
+     "2026-06-01",
+     415.88
+    ],
+    [
+     "2026-06-02",
+     423.74
+    ],
+    [
+     "2026-06-03",
+     423.7
+    ],
+    [
+     "2026-06-04",
+     418.45
+    ],
+    [
+     "2026-06-05",
+     391.0
+    ],
+    [
+     "2026-06-08",
+     408.95
+    ],
+    [
+     "2026-06-09",
+     396.68
+    ],
+    [
+     "2026-06-10",
+     381.59
+    ],
+    [
+     "2026-06-11",
+     399.15
+    ],
+    [
+     "2026-06-12",
+     406.43
+    ],
+    [
+     "2026-06-15",
+     411.15
+    ],
+    [
+     "2026-06-16",
+     404.66
+    ],
+    [
+     "2026-06-17",
+     396.38
+    ],
+    [
+     "2026-06-18",
+     400.49
+    ],
+    [
+     "2026-06-22",
+     405.05
+    ],
+    [
+     "2026-06-23",
+     381.61
+    ],
+    [
+     "2026-06-24",
+     375.53
+    ],
+    [
+     "2026-06-25",
+     375.12
+    ],
+    [
+     "2026-06-26",
+     379.71
+    ],
+    [
+     "2026-06-29",
+     411.84
+    ],
+    [
+     "2026-06-30",
+     420.6
+    ],
+    [
+     "2026-07-01",
+     425.3
+    ],
+    [
+     "2026-07-02",
+     393.45
+    ],
+    [
+     "2026-07-06",
+     419.77
+    ],
+    [
+     "2026-07-07",
+     402.9
+    ],
+    [
+     "2026-07-08",
+     394.06
+    ],
+    [
+     "2026-07-09",
+     406.55
+    ],
+    [
+     "2026-07-10",
+     407.76
+    ],
+    [
+     "2026-07-13",
+     394.76
+    ],
+    [
+     "2026-07-14",
+     396.18
+    ],
+    [
+     "2026-07-15",
+     394.46
+    ],
+    [
+     "2026-07-16",
+     391.06
+    ],
+    [
+     "2026-07-17",
+     380.84
+    ],
+    [
+     "2026-07-20",
+     369.57
+    ],
+    [
+     "2026-07-21",
+     378.93
+    ],
+    [
+     "2026-07-22",
+     374.01
+    ],
+    [
+     "2026-07-23",
+     319.69
+    ],
+    [
+     "2026-07-24",
+     313.03
+    ],
+    [
+     "2026-07-27",
+     309.22
+    ],
+    [
+     "2026-07-28",
+     307.44
+    ],
+    [
+     "2026-07-29",
+     298.32
+    ],
+    [
+     "2026-07-30",
+     308.85
+    ],
+    [
+     "2026-07-31",
+     311.21
+    ],
+    [
+     "2026-08-03",
+     322.08
+    ],
+    [
+     "2026-08-04",
+     327.35
+    ],
+    [
+     "2026-08-05",
+     321.55
+    ],
+    [
+     "2026-08-06",
+     319.53
+    ],
+    [
+     "2026-08-07",
+     328.58
+    ],
+    [
+     "2026-08-10",
+     330.88
+    ],
+    [
+     "2026-08-11",
+     332.81
+    ],
+    [
+     "2026-08-12",
+     327.51
+    ],
+    [
+     "2026-08-13",
+     339.96
+    ],
+    [
+     "2026-08-14",
+     342.27
+    ],
+    [
+     "2026-08-17",
+     339.3
+    ],
+    [
+     "2026-08-18",
+     336.87
+    ],
+    [
+     "2026-08-19",
+     351.12
+    ],
+    [
+     "2026-08-20",
+     345.13
+    ],
+    [
+     "2026-08-21",
+     362.86
+    ],
+    [
+     "2026-08-24",
+     348.95
+    ],
+    [
+     "2026-08-25",
+     350.25
+    ],
+    [
+     "2026-08-26",
+     345.82
+    ],
+    [
+     "2026-08-27",
+     354.81
+    ],
+    [
+     "2026-08-28",
+     348.75
+    ],
+    [
+     "2026-08-31",
+     367.95
+    ],
+    [
+     "2026-09-01",
+     356.09
+    ],
+    [
+     "2026-09-02",
+     357.01
+    ],
+    [
+     "2026-09-03",
+     376.37
+    ],
+    [
+     "2026-09-04",
+     354.08
+    ],
+    [
+     "2026-09-08",
+     368.16
+    ],
+    [
+     "2026-09-09",
+     367.81
+    ],
+    [
+     "2026-09-10",
+     363.56
+    ],
+    [
+     "2026-09-11",
+     365.44
+    ],
+    [
+     "2026-09-14",
+     358.97
+    ],
+    [
+     "2026-09-15",
+     356.58
+    ],
+    [
+     "2026-09-16",
+     358.08
+    ],
+    [
+     "2026-09-17",
+     366.2
+    ],
+    [
+     "2026-09-18",
+     364.27
+    ],
+    [
+     "2026-09-21",
+     375.3
+    ],
+    [
+     "2026-09-22",
+     378.9
+    ],
+    [
+     "2026-09-23",
+     380.12
+    ],
+    [
+     "2026-09-24",
+     377.94
+    ],
+    [
+     "2026-09-25",
+     372.11
+    ],
+    [
+     "2026-09-28",
+     357.45
+    ],
+    [
+     "2026-09-29",
+     352.84
+    ],
+    [
+     "2026-09-30",
+     354.81
+    ],
+    [
+     "2026-10-01",
+     354.11
+    ],
+    [
+     "2026-10-02",
+     370.59
+    ],
+    [
+     "2026-10-05",
+     378.73
+    ],
+    [
+     "2026-10-06",
+     380.68
+    ],
+    [
+     "2026-10-07",
+     377.81
+    ],
+    [
+     "2026-10-08",
+     375.0
+    ],
+    [
+     "2026-10-09",
+     382.7
+    ],
+    [
+     "2026-10-12",
+     378.03
+    ],
+    [
+     "2026-10-13",
+     375.23
+    ],
+    [
+     "2026-10-14",
+     367.16
+    ],
+    [
+     "2026-10-15",
+     362.44
+    ],
+    [
+     "2026-10-16",
+     354.72
+    ],
+    [
+     "2026-10-19",
+     368.06
+    ],
+    [
+     "2026-10-20",
+     373.71
+    ],
+    [
+     "2026-10-21",
+     386.47
+    ],
+    [
+     "2026-10-22",
+     374.58
+    ],
+    [
+     "2026-10-23",
+     372.22
+    ],
+    [
+     "2026-10-26",
+     391.62
+    ],
+    [
+     "2026-10-27",
+     407.46
+    ],
+    [
+     "2026-10-28",
+     404.22
+    ],
+    [
+     "2026-10-29",
+     403.3
+    ],
+    [
+     "2026-10-30",
+     399.81
+    ],
+    [
+     "2026-11-02",
+     403.82
+    ],
+    [
+     "2026-11-03",
+     398.5
+    ],
+    [
+     "2026-11-04",
+     385.19
+    ],
+    [
+     "2026-11-05",
+     343.69
+    ],
+    [
+     "2026-11-06",
+     358.22
+    ],
+    [
+     "2026-11-09",
+     378.05
+    ],
+    [
+     "2026-11-10",
+     379.78
+    ],
+    [
+     "2026-11-11",
+     390.84
+    ],
+    [
+     "2026-11-12",
+     397.45
+    ],
+    [
+     "2026-11-13",
+     390.22
+    ],
+    [
+     "2026-11-16",
+     379.74
+    ],
+    [
+     "2026-11-17",
+     380.11
+    ],
+    [
+     "2026-11-18",
+     383.72
+    ],
+    [
+     "2026-11-19",
+     374.41
+    ],
+    [
+     "2026-11-20",
+     345.82
+    ],
+    [
+     "2026-11-23",
+     385.46
+    ],
+    [
+     "2026-11-24",
+     384.68
+    ],
+    [
+     "2026-11-25",
+     380.14
+    ],
+    [
+     "2026-11-27",
+     400.0
+    ],
+    [
+     "2026-11-30",
+     413.73
+    ],
+    [
+     "2026-12-01",
+     424.46
+    ],
+    [
+     "2026-12-02",
+     424.59
+    ],
+    [
+     "2026-12-03",
+     422.38
+    ]
+   ],
+   "name": "Tesla, Inc.",
+   "quote_type": "EQUITY",
+   "exchange": "NasdaqGS",
+   "sector": "Consumer Cyclical",
+   "website": "https://www.tesla.com",
+   "stats": {
+    "open": 420.0625,
+    "high": 422.55,
+    "low": 418.08,
+    "market_cap": 1669154471936,
+    "pe": 464.03946,
+    "dividend_yield": 0.0,
+    "high_52w": 498.83,
+    "low_52w": 297.38
+   },
+   "next_earnings": "2027-01-27",
+   "news": [
+    {
+     "title": "Jeff Bezos is Brokering Deals Between Amazon and Blue Origin",
+     "source": "Moby",
+     "url": "https://app.moby.co/home/news/news-jeff-bezos-is-brokering-deals-between-amazon-and-blue-origin?utm_source=yahoo_finance&utm_medium=rss",
+     "date": "2026-12-03"
+    },
+    {
+     "title": "Surprise! The 2027 SUV of the Year Is Electric -- and It's Not a Tesla",
+     "source": "Motley Fool",
+     "url": "https://www.fool.com/investing/2026/12/03/surprise-the-2027-suv-of-the-year-is-electric-and-it-s-not-a-tesla/",
+     "date": "2026-12-03"
+    },
+    {
+     "title": "Tesla Forgets Its Memory Chip. Elon Musk Scraps Plans For New AI4.5 Chip.",
+     "source": "Investor's Business Daily",
+     "url": "https://www.investors.com/news/tesla-ai-chip-elon-musk-sk-hynix-sandisk-micron/?src=A00220&yptr=yahoo",
+     "date": "2026-12-03"
     }
    ],
    "mentioned_in": []
@@ -20268,159 +21390,159 @@
  "movers": {
   "day_gainers": [
    {
-    "symbol": "MAAS",
-    "name": "Maase Inc.",
-    "price": 12.83,
-    "change_pct": 26.7787,
-    "change": 2.71,
-    "date": "2026-12-02"
+    "symbol": "NTSK",
+    "name": "Netskope, Inc.",
+    "price": 34.83,
+    "change_pct": 22.987297,
+    "change": 6.510002,
+    "date": "2026-12-03"
    },
    {
-    "symbol": "SMMT",
-    "name": "Summit Therapeutics Inc.",
-    "price": 27.69,
-    "change_pct": 17.9302,
-    "change": 4.21,
-    "date": "2026-12-02"
+    "symbol": "QNT",
+    "name": "Quantinuum Inc.",
+    "price": 51.06,
+    "change_pct": 16.11947,
+    "change": 7.0699997,
+    "date": "2026-12-03"
    },
    {
-    "symbol": "NWL",
-    "name": "Newell Brands Inc.",
-    "price": 6.9,
-    "change_pct": 17.7474,
-    "change": 1.04,
-    "date": "2026-12-02"
+    "symbol": "LSCC",
+    "name": "Lattice Semiconductor Corporati",
+    "price": 141.785,
+    "change_pct": 16.293476,
+    "change": 19.865005,
+    "date": "2026-12-03"
    },
    {
-    "symbol": "ARGX",
-    "name": "argenx SE",
-    "price": 1145.67,
-    "change_pct": 16.1019,
-    "change": 158.89,
-    "date": "2026-12-02"
+    "symbol": "FFIV",
+    "name": "F5, Inc.",
+    "price": 385.8425,
+    "change_pct": 16.323221,
+    "change": 54.122498,
+    "date": "2026-12-03"
    },
    {
-    "symbol": "INFQ",
-    "name": "Infleqtion, Inc.",
-    "price": 9.18,
-    "change_pct": 13.8958,
-    "change": 1.12,
-    "date": "2026-12-02"
+    "symbol": "NET",
+    "name": "Cloudflare, Inc.",
+    "price": 375.635,
+    "change_pct": 13.896096,
+    "change": 45.830017,
+    "date": "2026-12-03"
    }
   ],
   "day_losers": [
    {
-    "symbol": "MDB",
-    "name": "MongoDB, Inc.",
-    "price": 270.88,
-    "change_pct": -19.381,
-    "change": -65.12,
-    "date": "2026-12-02"
+    "symbol": "VSXY",
+    "name": "Victorias Secret & Co.",
+    "price": 78.98,
+    "change_pct": -18.206291,
+    "change": -17.579994,
+    "date": "2026-12-03"
    },
    {
-    "symbol": "M",
-    "name": "Macy's Inc",
-    "price": 20.97,
-    "change_pct": -15.3753,
-    "change": -3.81,
-    "date": "2026-12-02"
+    "symbol": "DXCM",
+    "name": "DexCom, Inc.",
+    "price": 71.64,
+    "change_pct": -15.817944,
+    "change": -13.449997,
+    "date": "2026-12-03"
    },
    {
-    "symbol": "GRFS",
-    "name": "Grifols, S.A.",
-    "price": 6.85,
-    "change_pct": -10.9812,
-    "change": -0.845,
-    "date": "2026-12-02"
+    "symbol": "MSTR",
+    "name": "Strategy Inc",
+    "price": 72.81,
+    "change_pct": -13.2920475,
+    "change": -11.160004,
+    "date": "2026-12-03"
    },
    {
-    "symbol": "DNTH",
-    "name": "Dianthus Therapeutics, Inc.",
-    "price": 89.0,
-    "change_pct": -9.48846,
-    "change": -9.33,
-    "date": "2026-12-02"
+    "symbol": "CRM",
+    "name": "Salesforce, Inc.",
+    "price": 169.3401,
+    "change_pct": -11.866294,
+    "change": -22.799896,
+    "date": "2026-12-03"
    },
    {
-    "symbol": "ARE",
-    "name": "Alexandria Real Estate Equities",
-    "price": 40.15,
-    "change_pct": -8.64619,
-    "change": -3.8,
-    "date": "2026-12-02"
+    "symbol": "HRL",
+    "name": "Hormel Foods Corporation",
+    "price": 19.75,
+    "change_pct": -10.512006,
+    "change": -2.3199997,
+    "date": "2026-12-03"
    }
   ],
   "most_actives": [
    {
+    "symbol": "AES",
+    "name": "The AES Corporation",
+    "price": 15.04,
+    "change_pct": 0,
+    "change": 0,
+    "date": "2026-12-03"
+   },
+   {
     "symbol": "NVDA",
     "name": "NVIDIA Corporation",
-    "price": 151.72,
-    "change_pct": -3.00473,
-    "change": -4.7,
-    "date": "2026-12-02"
+    "price": 146.735,
+    "change_pct": -3.2856581,
+    "change": -4.9850006,
+    "date": "2026-12-03"
+   },
+   {
+    "symbol": "DV",
+    "name": "DoubleVerify Holdings, Inc.",
+    "price": 13.62,
+    "change_pct": 0,
+    "change": 0,
+    "date": "2026-11-27"
    },
    {
     "symbol": "ANT",
     "name": "Anthropic, PBC",
-    "price": 111.78,
-    "change_pct": 0.920907,
-    "change": 1.02,
-    "date": "2026-12-02"
+    "price": 118.8873,
+    "change_pct": 6.358293,
+    "change": 7.1073,
+    "date": "2026-12-03"
    },
    {
-    "symbol": "RKT",
-    "name": "Rocket Companies, Inc.",
-    "price": 15.58,
-    "change_pct": 3.38421,
-    "change": 0.51,
-    "date": "2026-12-02"
-   },
-   {
-    "symbol": "SNDK",
-    "name": "Sandisk Corporation",
-    "price": 90.07,
-    "change_pct": -4.04815,
-    "change": -3.8,
-    "date": "2026-12-02"
-   },
-   {
-    "symbol": "F",
-    "name": "Ford Motor Company",
-    "price": 11.47,
-    "change_pct": -6.89935,
-    "change": -0.849999,
-    "date": "2026-12-02"
+    "symbol": "MSTR",
+    "name": "Strategy Inc",
+    "price": 72.81,
+    "change_pct": -13.2920475,
+    "change": -11.160004,
+    "date": "2026-12-03"
    }
   ]
  },
  "mood": {
-  "score": 44,
-  "label": "Neutral",
+  "score": 38,
+  "label": "Fear",
   "parts": [
    {
     "name": "Today's S&P 500 move",
-    "value": "-0.04%",
-    "score": 49.007185137970545
+    "value": "-0.70%",
+    "score": 32.438868042438074
    },
    {
     "name": "S&P 500 past month",
-    "value": "-2.4%",
-    "score": 26.410507459970823
+    "value": "-2.5%",
+    "score": 24.523310983680947
    },
    {
     "name": "VIX (expected volatility)",
-    "value": "20.2",
-    "score": 57.529411764705884
+    "value": "20.1",
+    "score": 58.058823529411775
    }
   ]
  },
  "funds": [
   {
    "symbol": "SPY",
-   "price": 738.86,
-   "change": -0.18999999999994088,
-   "date": "2026-12-02",
-   "change_pct": -0.025708680062230815,
+   "price": 733.545,
+   "change": -5.315000000000055,
+   "date": "2026-12-03",
+   "change_pct": -0.7193514332891282,
    "history": [
     [
      "2025-12-03",
@@ -20436,11 +21558,11 @@
     ],
     [
      "2025-12-08",
-     676.3334
+     676.3333
     ],
     [
      "2025-12-09",
-     675.7496
+     675.7495
     ],
     [
      "2025-12-10",
@@ -20452,7 +21574,7 @@
     ],
     [
      "2025-12-12",
-     674.4833
+     674.4832
     ],
     [
      "2025-12-15",
@@ -20536,7 +21658,7 @@
     ],
     [
      "2026-01-14",
-     685.0095
+     685.0096
     ],
     [
      "2026-01-15",
@@ -20548,7 +21670,7 @@
     ],
     [
      "2026-01-20",
-     672.3287
+     672.3286
     ],
     [
      "2026-01-21",
@@ -20560,15 +21682,15 @@
     ],
     [
      "2026-01-23",
-     683.8884
+     683.8883
     ],
     [
      "2026-01-26",
-     687.3612
+     687.3613
     ],
     [
      "2026-01-27",
-     690.0999
+     690.0998
     ],
     [
      "2026-01-28",
@@ -20580,7 +21702,7 @@
     ],
     [
      "2026-01-30",
-     686.6071
+     686.6072
     ],
     [
      "2026-02-02",
@@ -20608,7 +21730,7 @@
     ],
     [
      "2026-02-10",
-     686.756
+     686.7559
     ],
     [
      "2026-02-11",
@@ -20620,7 +21742,7 @@
     ],
     [
      "2026-02-13",
-     676.4664
+     676.4663
     ],
     [
      "2026-02-17",
@@ -20628,7 +21750,7 @@
     ],
     [
      "2026-02-18",
-     680.9712
+     680.9711
     ],
     [
      "2026-02-19",
@@ -20636,7 +21758,7 @@
     ],
     [
      "2026-02-20",
-     684.0868
+     684.0869
     ],
     [
      "2026-02-23",
@@ -20660,15 +21782,15 @@
     ],
     [
      "2026-03-02",
-     681.0605
+     681.0604
     ],
     [
      "2026-03-03",
-     675.0573
+     675.0574
     ],
     [
      "2026-03-04",
-     679.8201
+     679.8202
     ],
     [
      "2026-03-05",
@@ -20684,7 +21806,7 @@
     ],
     [
      "2026-03-10",
-     671.9317
+     671.9318
     ],
     [
      "2026-03-11",
@@ -20712,7 +21834,7 @@
     ],
     [
      "2026-03-19",
-     654.6865
+     654.6864
     ],
     [
      "2026-03-20",
@@ -20728,7 +21850,7 @@
     ],
     [
      "2026-03-25",
-     653.5095
+     653.5094
     ],
     [
      "2026-03-26",
@@ -20752,7 +21874,7 @@
     ],
     [
      "2026-04-02",
-     652.5245
+     652.5244
     ],
     [
      "2026-04-06",
@@ -20812,15 +21934,15 @@
     ],
     [
      "2026-04-24",
-     710.3415
+     710.3416
     ],
     [
      "2026-04-27",
-     711.5654
+     711.5653
     ],
     [
      "2026-04-28",
-     708.1029
+     708.1028
     ],
     [
      "2026-04-29",
@@ -20880,7 +22002,7 @@
     ],
     [
      "2026-05-19",
-     730.0317
+     730.0318
     ],
     [
      "2026-05-20",
@@ -20900,7 +22022,7 @@
     ],
     [
      "2026-05-27",
-     746.6774
+     746.6775
     ],
     [
      "2026-05-28",
@@ -20936,7 +22058,7 @@
     ],
     [
      "2026-06-09",
-     733.3351
+     733.335
     ],
     [
      "2026-06-10",
@@ -21425,16 +22547,20 @@
     [
      "2026-12-02",
      738.86
+    ],
+    [
+     "2026-12-03",
+     733.545
     ]
    ],
    "name": "S&P 500 index fund (SPY)"
   },
   {
    "symbol": "QQQ",
-   "price": 666.26,
-   "change": -3.75,
-   "date": "2026-12-02",
-   "change_pct": -0.5596931389083792,
+   "price": 664.23,
+   "change": -2.0299999999999727,
+   "date": "2026-12-03",
+   "change_pct": -0.30468585837359896,
    "history": [
     [
      "2025-12-03",
@@ -21442,7 +22568,7 @@
     ],
     [
      "2025-12-04",
-     620.0269
+     620.0268
     ],
     [
      "2025-12-05",
@@ -21450,15 +22576,15 @@
     ],
     [
      "2025-12-08",
-     621.3606
+     621.3605
     ],
     [
      "2025-12-09",
-     622.127
+     622.1269
     ],
     [
      "2025-12-10",
-     624.6749
+     624.675
     ],
     [
      "2025-12-11",
@@ -21482,11 +22608,11 @@
     ],
     [
      "2025-12-18",
-     606.2615
+     606.2614
     ],
     [
      "2025-12-19",
-     614.1643
+     614.1644
     ],
     [
      "2025-12-22",
@@ -21506,7 +22632,7 @@
     ],
     [
      "2025-12-29",
-     618.7626
+     618.7627
     ],
     [
      "2025-12-30",
@@ -21522,7 +22648,7 @@
     ],
     [
      "2026-01-05",
-     615.8924
+     615.8925
     ],
     [
      "2026-01-06",
@@ -21538,7 +22664,7 @@
     ],
     [
      "2026-01-09",
-     624.5231
+     624.523
     ],
     [
      "2026-01-12",
@@ -21622,7 +22748,7 @@
     ],
     [
      "2026-02-10",
-     609.3945
+     609.3946
     ],
     [
      "2026-02-11",
@@ -21650,7 +22776,7 @@
     ],
     [
      "2026-02-20",
-     606.7436
+     606.7437
     ],
     [
      "2026-02-23",
@@ -21666,15 +22792,15 @@
     ],
     [
      "2026-02-26",
-     607.1721
+     607.1722
     ],
     [
      "2026-02-27",
-     605.2287
+     605.2288
     ],
     [
      "2026-03-02",
-     606.0261
+     606.026
     ],
     [
      "2026-03-03",
@@ -21682,7 +22808,7 @@
     ],
     [
      "2026-03-04",
-     608.677
+     608.6771
     ],
     [
      "2026-03-05",
@@ -21690,7 +22816,7 @@
     ],
     [
      "2026-03-06",
-     597.7144
+     597.7143
     ],
     [
      "2026-03-09",
@@ -21750,7 +22876,7 @@
     ],
     [
      "2026-03-27",
-     561.3775
+     561.3774
     ],
     [
      "2026-03-30",
@@ -21786,11 +22912,11 @@
     ],
     [
      "2026-04-10",
-     609.7639
+     609.7638
     ],
     [
      "2026-04-13",
-     616.0703
+     616.0704
     ],
     [
      "2026-04-14",
@@ -21814,7 +22940,7 @@
     ],
     [
      "2026-04-21",
-     642.9527
+     642.9528
     ],
     [
      "2026-04-22",
@@ -21842,7 +22968,7 @@
     ],
     [
      "2026-04-30",
-     666.3126
+     666.3127
     ],
     [
      "2026-05-01",
@@ -21886,7 +23012,7 @@
     ],
     [
      "2026-05-15",
-     707.4147
+     707.4146
     ],
     [
      "2026-05-18",
@@ -21898,7 +23024,7 @@
     ],
     [
      "2026-05-20",
-     711.6257
+     711.6256
     ],
     [
      "2026-05-21",
@@ -21910,11 +23036,11 @@
     ],
     [
      "2026-05-26",
-     728.7191
+     728.719
     ],
     [
      "2026-05-27",
-     727.8908
+     727.8907
     ],
     [
      "2026-05-28",
@@ -21926,7 +23052,7 @@
     ],
     [
      "2026-06-01",
-     741.1524
+     741.1523
     ],
     [
      "2026-06-02",
@@ -21958,11 +23084,11 @@
     ],
     [
      "2026-06-11",
-     715.5871
+     715.5872
     ],
     [
      "2026-06-12",
-     719.7981
+     719.7982
     ],
     [
      "2026-06-15",
@@ -22439,20 +23565,24 @@
     [
      "2026-12-02",
      666.26
+    ],
+    [
+     "2026-12-03",
+     664.23
     ]
    ],
    "name": "Nasdaq-100 index fund (QQQ)"
   },
   {
    "symbol": "VTI",
-   "price": 364.51,
-   "change": 0.08999999999997499,
-   "date": "2026-12-02",
-   "change_pct": 0.024696778442456768,
+   "price": 362.18,
+   "change": -2.329999999999984,
+   "date": "2026-12-03",
+   "change_pct": -0.6392142876738616,
    "history": [
     [
      "2025-12-03",
-     332.7605
+     332.7604
     ],
     [
      "2025-12-04",
@@ -23453,6 +24583,10 @@
     [
      "2026-12-02",
      364.51
+    ],
+    [
+     "2026-12-03",
+     362.18
     ]
    ],
    "name": "Total US market fund (VTI)"
@@ -23462,513 +24596,520 @@
   {
    "symbol": "VOO",
    "name": "S&P 500 fund (Vanguard)",
-   "price": 679.17,
-   "change_pct": -0.02355261802070574,
-   "date": "2026-12-02"
+   "price": 674.17,
+   "change_pct": -0.736192705802674,
+   "date": "2026-12-03"
   },
   {
    "symbol": "IWM",
    "name": "Small US companies fund",
-   "price": 276.97,
-   "change_pct": 0.5262775842044265,
-   "date": "2026-12-02"
+   "price": 274.81,
+   "change_pct": -0.7798678557244587,
+   "date": "2026-12-03"
   },
   {
    "symbol": "DIA",
    "name": "Dow Jones 30 fund",
-   "price": 512.61,
-   "change_pct": 0.6775866132453512,
-   "date": "2026-12-02"
+   "price": 508.11,
+   "change_pct": -0.877860361678473,
+   "date": "2026-12-03"
   },
   {
    "symbol": "SCHD",
    "name": "US dividend stocks fund",
-   "price": 35.6,
-   "change_pct": 0.7642230399094396,
-   "date": "2026-12-02"
+   "price": 35.375,
+   "change_pct": -0.6320224719101208,
+   "date": "2026-12-03"
   },
   {
    "symbol": "VXUS",
    "name": "International stocks fund",
-   "price": 81.06,
-   "change_pct": 0.3714710252600284,
-   "date": "2026-12-02"
+   "price": 80.86,
+   "change_pct": -0.2467308166790083,
+   "date": "2026-12-03"
   },
   {
    "symbol": "BND",
    "name": "US bond fund",
-   "price": 70.64,
-   "change_pct": -0.04245082779114062,
-   "date": "2026-12-02"
+   "price": 70.7201,
+   "change_pct": 0.11339184597962682,
+   "date": "2026-12-03"
   },
   {
    "symbol": "TLT",
    "name": "Long-term US Treasury bond fund",
-   "price": 79.8,
-   "change_pct": -0.10015022533800266,
-   "date": "2026-12-02"
+   "price": 80.03,
+   "change_pct": 0.2882205513784486,
+   "date": "2026-12-03"
   },
   {
    "symbol": "GLD",
    "name": "Gold fund",
-   "price": 335.41,
-   "change_pct": 1.4487931764563644,
-   "date": "2026-12-02"
+   "price": 343.76,
+   "change_pct": 2.489490474344813,
+   "date": "2026-12-03"
   },
   {
    "symbol": "XLK",
    "name": "Tech sector fund",
-   "price": 164.07,
-   "change_pct": -0.8880028996013034,
-   "date": "2026-12-02"
+   "price": 164.045,
+   "change_pct": -0.015237398671297253,
+   "date": "2026-12-03"
   },
   {
    "symbol": "XLF",
    "name": "Financials sector fund",
-   "price": 57.21,
-   "change_pct": 0.6509500351864927,
-   "date": "2026-12-02"
+   "price": 56.19,
+   "change_pct": -1.7829050865233453,
+   "date": "2026-12-03"
   },
   {
    "symbol": "XLE",
    "name": "Energy sector fund",
-   "price": 63.64,
-   "change_pct": 0.8717704866064269,
-   "date": "2026-12-02"
+   "price": 63.57,
+   "change_pct": -0.10999371464487373,
+   "date": "2026-12-03"
   },
   {
    "symbol": "XLV",
    "name": "Healthcare sector fund",
-   "price": 183.84,
-   "change_pct": 1.6870402124011363,
-   "date": "2026-12-02"
+   "price": 183.125,
+   "change_pct": -0.38892515230635194,
+   "date": "2026-12-03"
   },
   {
    "symbol": "AAPL",
    "name": "Apple",
-   "price": 350.95,
-   "change_pct": -0.06833907571400788,
-   "date": "2026-12-02"
+   "price": 346.26,
+   "change_pct": -1.3363727026642014,
+   "date": "2026-12-03"
   },
   {
    "symbol": "MSFT",
    "name": "Microsoft",
-   "price": 476.54,
-   "change_pct": 0.22714844571574133,
-   "date": "2026-12-02"
+   "price": 466.86,
+   "change_pct": -2.0313090191799277,
+   "date": "2026-12-03"
   },
   {
    "symbol": "NVDA",
    "name": "Nvidia",
-   "price": 151.72,
-   "change_pct": -3.004730852832116,
-   "date": "2026-12-02"
+   "price": 146.835,
+   "change_pct": -3.2197469021882363,
+   "date": "2026-12-03"
   },
   {
    "symbol": "GOOGL",
    "name": "Alphabet (Google)",
-   "price": 291.63,
-   "change_pct": -2.783518901260096,
-   "date": "2026-12-02"
+   "price": 289.78,
+   "change_pct": -0.6343654630867945,
+   "date": "2026-12-03"
   },
   {
    "symbol": "AMZN",
    "name": "Amazon",
-   "price": 262.47,
-   "change_pct": -0.0038098140810682857,
-   "date": "2026-12-02"
+   "price": 256.21,
+   "change_pct": -2.3850344801310763,
+   "date": "2026-12-03"
   },
   {
    "symbol": "META",
    "name": "Meta Platforms",
-   "price": 646.3,
-   "change_pct": -0.257727981233713,
-   "date": "2026-12-02"
+   "price": 633.585,
+   "change_pct": -1.9673526226210658,
+   "date": "2026-12-03"
+  },
+  {
+   "symbol": "TSLA",
+   "name": "Tesla",
+   "price": 422.38,
+   "change_pct": -0.5205021314680036,
+   "date": "2026-12-03"
   },
   {
    "symbol": "BRK-B",
    "name": "Berkshire Hathaway",
-   "price": 575.96,
-   "change_pct": 0.3904343582235237,
-   "date": "2026-12-02"
+   "price": 572.43,
+   "change_pct": -0.6128897840127934,
+   "date": "2026-12-03"
   },
   {
    "symbol": "AVGO",
    "name": "Broadcom",
-   "price": 340.36,
-   "change_pct": -0.43877610717837356,
-   "date": "2026-12-02"
+   "price": 340.26,
+   "change_pct": -0.02938065577624549,
+   "date": "2026-12-03"
   },
   {
    "symbol": "JPM",
    "name": "JPMorgan Chase",
-   "price": 325.1,
-   "change_pct": 0.3054518527660477,
-   "date": "2026-12-02"
+   "price": 318.71,
+   "change_pct": -1.9655490618271432,
+   "date": "2026-12-03"
   },
   {
    "symbol": "V",
    "name": "Visa",
-   "price": 433.11,
-   "change_pct": 1.9154293244229015,
-   "date": "2026-12-02"
+   "price": 425.76,
+   "change_pct": -1.6970284685183912,
+   "date": "2026-12-03"
   },
   {
    "symbol": "MA",
    "name": "Mastercard",
-   "price": 672.19,
-   "change_pct": 1.6283148377732815,
-   "date": "2026-12-02"
+   "price": 662.54,
+   "change_pct": -1.4356060042547636,
+   "date": "2026-12-03"
   },
   {
    "symbol": "UNH",
    "name": "UnitedHealth",
-   "price": 359.25,
-   "change_pct": 2.4671990872789484,
-   "date": "2026-12-02"
+   "price": 364.9501,
+   "change_pct": 1.5866666666666696,
+   "date": "2026-12-03"
   },
   {
    "symbol": "LLY",
    "name": "Eli Lilly",
-   "price": 1410.55,
-   "change_pct": 2.440927160292161,
-   "date": "2026-12-02"
+   "price": 1412.205,
+   "change_pct": 0.11733011945693761,
+   "date": "2026-12-03"
   },
   {
    "symbol": "JNJ",
    "name": "Johnson & Johnson",
-   "price": 267.53,
-   "change_pct": 0.6470787404536882,
-   "date": "2026-12-02"
+   "price": 266.945,
+   "change_pct": -0.2186670653758327,
+   "date": "2026-12-03"
   },
   {
    "symbol": "PFE",
    "name": "Pfizer",
-   "price": 28.61,
-   "change_pct": 1.202688362221438,
-   "date": "2026-12-02"
+   "price": 28.4601,
+   "change_pct": -0.5239426773855249,
+   "date": "2026-12-03"
   },
   {
    "symbol": "MRK",
    "name": "Merck",
-   "price": 142.72,
-   "change_pct": 1.1481218993621534,
-   "date": "2026-12-02"
+   "price": 143.69,
+   "change_pct": 0.6796524663677195,
+   "date": "2026-12-03"
   },
   {
    "symbol": "ABBV",
    "name": "AbbVie",
-   "price": 286.2,
-   "change_pct": 0.4809886599024038,
-   "date": "2026-12-02"
+   "price": 286.895,
+   "change_pct": 0.2428371767994486,
+   "date": "2026-12-03"
   },
   {
    "symbol": "XOM",
    "name": "Exxon Mobil",
-   "price": 163.06,
-   "change_pct": 0.5860218370242309,
-   "date": "2026-12-02"
+   "price": 162.885,
+   "change_pct": -0.10732245799093265,
+   "date": "2026-12-03"
   },
   {
    "symbol": "CVX",
    "name": "Chevron",
-   "price": 215.67,
-   "change_pct": 0.9643743270445926,
-   "date": "2026-12-02"
+   "price": 214.87,
+   "change_pct": -0.3709370797978284,
+   "date": "2026-12-03"
   },
   {
    "symbol": "PG",
    "name": "Procter & Gamble",
-   "price": 174.32,
-   "change_pct": 1.3370538309498858,
-   "date": "2026-12-02"
+   "price": 173.835,
+   "change_pct": -0.2782239559430799,
+   "date": "2026-12-03"
   },
   {
    "symbol": "KO",
    "name": "Coca-Cola",
-   "price": 94.58,
-   "change_pct": 0.6384337092998349,
-   "date": "2026-12-02"
+   "price": 94.19,
+   "change_pct": -0.41234933389723283,
+   "date": "2026-12-03"
   },
   {
    "symbol": "PEP",
    "name": "PepsiCo",
-   "price": 141.37,
-   "change_pct": 0.0637032842582208,
-   "date": "2026-12-02"
+   "price": 140.51,
+   "change_pct": -0.6083327438636266,
+   "date": "2026-12-03"
   },
   {
    "symbol": "MCD",
    "name": "McDonald's",
-   "price": 278.6,
-   "change_pct": 2.4942976970053765,
-   "date": "2026-12-02"
+   "price": 277.15,
+   "change_pct": -0.5204594400574414,
+   "date": "2026-12-03"
   },
   {
    "symbol": "SBUX",
    "name": "Starbucks",
-   "price": 110.01,
-   "change_pct": 0.4932858317347355,
-   "date": "2026-12-02"
+   "price": 109.31,
+   "change_pct": -0.6363057903826963,
+   "date": "2026-12-03"
   },
   {
    "symbol": "NKE",
    "name": "Nike",
-   "price": 35.46,
-   "change_pct": 0.2828054298642524,
-   "date": "2026-12-02"
+   "price": 34.86,
+   "change_pct": -1.6920473773265665,
+   "date": "2026-12-03"
   },
   {
    "symbol": "DIS",
    "name": "Disney",
-   "price": 131.35,
-   "change_pct": 0.28248587570622874,
-   "date": "2026-12-02"
+   "price": 130.745,
+   "change_pct": -0.46060144651692836,
+   "date": "2026-12-03"
   },
   {
    "symbol": "NFLX",
    "name": "Netflix",
-   "price": 60.2,
-   "change_pct": -1.343821697804004,
-   "date": "2026-12-02"
+   "price": 59.4,
+   "change_pct": -1.3289036544850585,
+   "date": "2026-12-03"
   },
   {
    "symbol": "COST",
    "name": "Costco",
-   "price": 1090.29,
-   "change_pct": 1.2283344262776108,
-   "date": "2026-12-02"
+   "price": 1092.7299,
+   "change_pct": 0.22378449770246167,
+   "date": "2026-12-03"
   },
   {
    "symbol": "WMT",
    "name": "Walmart",
-   "price": 126.64,
-   "change_pct": -0.5575186493914308,
-   "date": "2026-12-02"
+   "price": 125.86,
+   "change_pct": -0.6159191408717679,
+   "date": "2026-12-03"
   },
   {
    "symbol": "TGT",
    "name": "Target",
-   "price": 176.26,
-   "change_pct": 2.9075198505371214,
-   "date": "2026-12-02"
+   "price": 175.53,
+   "change_pct": -0.414160898672411,
+   "date": "2026-12-03"
   },
   {
    "symbol": "HD",
    "name": "Home Depot",
-   "price": 356.33,
-   "change_pct": 0.2955415446971532,
-   "date": "2026-12-02"
+   "price": 351.85,
+   "change_pct": -1.2572615272359755,
+   "date": "2026-12-03"
   },
   {
    "symbol": "LOW",
    "name": "Lowe's",
-   "price": 236.47,
-   "change_pct": -0.09716941275875746,
-   "date": "2026-12-02"
+   "price": 234.505,
+   "change_pct": -0.830972216348802,
+   "date": "2026-12-03"
   },
   {
    "symbol": "AMD",
    "name": "AMD",
-   "price": 457.75,
-   "change_pct": -1.2831572137157576,
-   "date": "2026-12-02"
+   "price": 467.34,
+   "change_pct": 2.095030038230461,
+   "date": "2026-12-03"
   },
   {
    "symbol": "INTC",
    "name": "Intel",
-   "price": 60.5,
-   "change_pct": -3.2619123760793123,
-   "date": "2026-12-02"
+   "price": 61.53,
+   "change_pct": 1.702479338842977,
+   "date": "2026-12-03"
   },
   {
    "symbol": "QCOM",
    "name": "Qualcomm",
-   "price": 166.6,
-   "change_pct": -2.3847190484560854,
-   "date": "2026-12-02"
+   "price": 164.3551,
+   "change_pct": -1.34747899159664,
+   "date": "2026-12-03"
   },
   {
    "symbol": "TXN",
    "name": "Texas Instruments",
-   "price": 284.85,
-   "change_pct": -3.4406779661016906,
-   "date": "2026-12-02"
+   "price": 285.645,
+   "change_pct": 0.27909426013690286,
+   "date": "2026-12-03"
   },
   {
    "symbol": "ORCL",
    "name": "Oracle",
-   "price": 107.19,
-   "change_pct": -1.8676187860477977,
-   "date": "2026-12-02"
+   "price": 104.9596,
+   "change_pct": -2.0807911185744987,
+   "date": "2026-12-03"
   },
   {
    "symbol": "CRM",
    "name": "Salesforce",
-   "price": 192.37,
-   "change_pct": -1.0900303357499141,
-   "date": "2026-12-02"
+   "price": 168.49,
+   "change_pct": -12.413578000727766,
+   "date": "2026-12-03"
   },
   {
    "symbol": "ADBE",
    "name": "Adobe",
-   "price": 222.81,
-   "change_pct": -0.14788921753158268,
-   "date": "2026-12-02"
+   "price": 214.29,
+   "change_pct": -3.8238858220008165,
+   "date": "2026-12-03"
   },
   {
    "symbol": "IBM",
    "name": "IBM",
-   "price": 252.66,
-   "change_pct": 2.4823558043319593,
-   "date": "2026-12-02"
+   "price": 264.8144,
+   "change_pct": 4.810575476925516,
+   "date": "2026-12-03"
   },
   {
    "symbol": "CSCO",
    "name": "Cisco",
-   "price": 101.44,
-   "change_pct": -0.2360346184107076,
-   "date": "2026-12-02"
+   "price": 105.725,
+   "change_pct": 4.22417192429021,
+   "date": "2026-12-03"
   },
   {
    "symbol": "UBER",
    "name": "Uber",
-   "price": 66.13,
-   "change_pct": 0.2577319587628857,
-   "date": "2026-12-02"
+   "price": 64.39,
+   "change_pct": -2.6311810071072084,
+   "date": "2026-12-03"
   },
   {
    "symbol": "ABNB",
    "name": "Airbnb",
-   "price": 184.32,
-   "change_pct": -0.11921534626638808,
-   "date": "2026-12-02"
+   "price": 180.48,
+   "change_pct": -2.083333333333337,
+   "date": "2026-12-03"
   },
   {
    "symbol": "SHOP",
    "name": "Shopify",
-   "price": 142.56,
-   "change_pct": 1.192504258943794,
-   "date": "2026-12-02"
+   "price": 139.36,
+   "change_pct": -2.244668911335568,
+   "date": "2026-12-03"
   },
   {
    "symbol": "PYPL",
    "name": "PayPal",
-   "price": 58.99,
-   "change_pct": -1.0898725687458088,
-   "date": "2026-12-02"
+   "price": 57.98,
+   "change_pct": -1.7121546024750023,
+   "date": "2026-12-03"
   },
   {
    "symbol": "COIN",
    "name": "Coinbase",
-   "price": 108.1,
-   "change_pct": -1.3596131033853487,
-   "date": "2026-12-02"
+   "price": 97.875,
+   "change_pct": -9.458834412580941,
+   "date": "2026-12-03"
   },
   {
    "symbol": "PLTR",
    "name": "Palantir",
-   "price": 183.84,
-   "change_pct": 1.8222099141512071,
-   "date": "2026-12-02"
+   "price": 183.38,
+   "change_pct": -0.2502175805047857,
+   "date": "2026-12-03"
   },
   {
    "symbol": "SNOW",
    "name": "Snowflake",
-   "price": 298.75,
-   "change_pct": -0.32363539303350564,
-   "date": "2026-12-02"
+   "price": 297.985,
+   "change_pct": -0.2560669456066922,
+   "date": "2026-12-03"
   },
   {
    "symbol": "SPOT",
    "name": "Spotify",
-   "price": 634.8,
-   "change_pct": 1.5436295289130486,
-   "date": "2026-12-02"
+   "price": 625.58,
+   "change_pct": -1.4524259609325685,
+   "date": "2026-12-03"
   },
   {
    "symbol": "BAC",
    "name": "Bank of America",
-   "price": 48.5,
-   "change_pct": -0.4106776180698213,
-   "date": "2026-12-02"
+   "price": 47.2757,
+   "change_pct": -2.524329896907218,
+   "date": "2026-12-03"
   },
   {
    "symbol": "WFC",
    "name": "Wells Fargo",
-   "price": 81.86,
-   "change_pct": 0.454043440912999,
-   "date": "2026-12-02"
+   "price": 79.43,
+   "change_pct": -2.9684827754703047,
+   "date": "2026-12-03"
   },
   {
    "symbol": "GS",
    "name": "Goldman Sachs",
-   "price": 846.95,
-   "change_pct": 0.34714817184426927,
-   "date": "2026-12-02"
+   "price": 833.06,
+   "change_pct": -1.6400023614144943,
+   "date": "2026-12-03"
   },
   {
    "symbol": "MS",
    "name": "Morgan Stanley",
-   "price": 174.79,
-   "change_pct": -0.017160507951030635,
-   "date": "2026-12-02"
+   "price": 172.055,
+   "change_pct": -1.5647348246467074,
+   "date": "2026-12-03"
   },
   {
    "symbol": "AXP",
    "name": "American Express",
-   "price": 320.43,
-   "change_pct": 1.882293090839715,
-   "date": "2026-12-02"
+   "price": 314.486,
+   "change_pct": -1.8550073338950868,
+   "date": "2026-12-03"
   },
   {
    "symbol": "BA",
    "name": "Boeing",
-   "price": 172.9,
-   "change_pct": -0.3860114075012855,
-   "date": "2026-12-02"
+   "price": 172.985,
+   "change_pct": 0.049161364950833786,
+   "date": "2026-12-03"
   },
   {
    "symbol": "CAT",
    "name": "Caterpillar",
-   "price": 586.16,
-   "change_pct": -0.6525313130285926,
-   "date": "2026-12-02"
+   "price": 590.11,
+   "change_pct": 0.6738774396069402,
+   "date": "2026-12-03"
   },
   {
    "symbol": "GE",
    "name": "GE Aerospace",
-   "price": 338.16,
-   "change_pct": 0.34123616509897925,
-   "date": "2026-12-02"
+   "price": 338.37,
+   "change_pct": 0.06210078069552871,
+   "date": "2026-12-03"
   },
   {
    "symbol": "F",
    "name": "Ford",
-   "price": 11.47,
-   "change_pct": -6.8993506493506445,
-   "date": "2026-12-02"
+   "price": 11.3662,
+   "change_pct": -0.9049694856146595,
+   "date": "2026-12-03"
   },
   {
    "symbol": "GM",
    "name": "General Motors",
-   "price": 81.86,
-   "change_pct": -4.391497313711756,
-   "date": "2026-12-02"
+   "price": 80.85,
+   "change_pct": -1.2338138284876732,
+   "date": "2026-12-03"
   },
   {
    "symbol": "T",
    "name": "AT&T",
-   "price": 23.05,
-   "change_pct": 1.2296881862099207,
-   "date": "2026-12-02"
+   "price": 23.01,
+   "change_pct": -0.17353579175705125,
+   "date": "2026-12-03"
   },
   {
    "symbol": "VZ",
    "name": "Verizon",
-   "price": 47.82,
-   "change_pct": 2.179487179487194,
-   "date": "2026-12-02"
+   "price": 47.53,
+   "change_pct": -0.6064408197406945,
+   "date": "2026-12-03"
   }
  ]
 }
