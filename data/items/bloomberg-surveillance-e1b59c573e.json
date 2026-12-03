@@ -1,0 +1,108 @@
+{
+ "id": "bloomberg-surveillance-e1b59c573e",
+ "source_id": "bloomberg-surveillance",
+ "source_name": "Bloomberg Surveillance",
+ "kind": "podcast",
+ "title": "Bloomberg Surveillance TV: December 2nd, 2026",
+ "url": "https://omny.fm/shows/bloomberg-surveillance/bloomberg-surveillance-tv-december-2nd-2026",
+ "media_url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8e704079-ca57-4eac-9741-ae27003e2b7f/3583f59e-99a9-4973-aeb0-b51401229146/audio.mp3?utm_source=Podcast&in_playlist=9739700c-72c3-4176-ae55-ae27003e2b96",
+ "published": "2026-12-02",
+ "duration": 1451,
+ "digest_date": "2026-12-03",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "Tech sector valuation and AI outlook",
+   "Market leadership and investment strategy",
+   "Warren Buffett's legacy and impact",
+   "Fed policy and economic outlook",
+   "Fed communication and leadership challenges"
+  ],
+  "headline": "Tech sector valuation reset; Fed policy and communication debate",
+  "tldr": "Market analysts discuss the recent pullback in tech stocks and the outlook for AI-driven earnings in 2027. Meanwhile, former New York Fed President Bill Dudley argues for continued Fed vigilance on inflation despite market volatility and debates the effectiveness of current central bank communication strategies.",
+  "key_points": [
+   {
+    "point": "The tech sector's forward price-to-earnings (PE) ratio has contracted by approximately 47% year-over-year.",
+    "why_it_matters": "This significant valuation reset suggests that many fears regarding AI and tech growth are already being priced into the market."
+   },
+   {
+    "point": "Semiconductor stocks experienced a sharp decline, giving back all gains from the second quarter and returning to February highs.",
+    "why_it_matters": "The volatility in chips reflects broader concerns about regulatory hurdles and potential export curbs impacting future demand."
+   },
+   {
+    "point": "Bill Dudley argues that the US economy is strengthening, citing data like real GDP and retail sales as evidence that the Fed should remain focused on inflation.",
+    "why_it_matters": "This perspective suggests that the Fed may continue to hike rates, contradicting the view that they are tightening into a slowdown."
+   },
+   {
+    "point": "Market volatility is currently being exacerbated by uncertainty regarding the Federal Reserve's future policy path and the lack of a clear reaction function from the Chair.",
+    "why_it_matters": "When market participants cannot predict how the Fed will respond to incoming data, it leads to increased price swings and less efficient policy transmission."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "-47%",
+    "context": "The year-over-year contraction in the forward price-to-earnings ratio for the technology sector."
+   },
+   {
+    "figure": "200%",
+    "context": "The total gain of the tech sector during the current bull market, double that of the S&P 500."
+   },
+   {
+    "figure": "7%",
+    "context": "The stock market's gain from the beginning of the year, cited as evidence that financial conditions have not tightened significantly."
+   },
+   {
+    "figure": "$6M",
+    "context": "The current value of a $1,000 investment made in Berkshire Hathaway in 1965."
+   }
+  ],
+  "lesson": "When market participants are uncertain about a central bank's future actions, they look for signals from secondary officials, which reduces the influence of the institution's leader and increases market volatility.",
+  "opinions_and_predictions": [
+   "Keith Learner (Truist) believes the risk-reward for tech stocks has improved and expects earnings to hold up better than feared.",
+   "Keith Learner (Truist) predicts that the underlying market trend will see higher prices in the coming year.",
+   "Bill Dudley (former NY Fed President) expects the Fed to hike interest rates and suggests the AI investment boom is not yet over.",
+   "Bill Dudley (former NY Fed President) believes the Fed Chair's silence is empowering other officials to speak, thereby reducing his own influence."
+  ],
+  "tickers": [
+   "Berkshire Hathaway (BRK.A)",
+   "S&P 500"
+  ],
+  "glossary": [
+   {
+    "term": "Forward PE",
+    "definition": "A valuation ratio that divides a company's current share price by its expected earnings over the next 12 months.",
+    "example": "The tech sector's forward PE contracted significantly this year."
+   },
+   {
+    "term": "Dot plot",
+    "definition": "A chart released by the Federal Reserve showing where each committee member expects interest rates to be in the future.",
+    "example": "The dot plot will provide insight into the committee's expectations for 2027."
+   },
+   {
+    "term": "Reaction function",
+    "definition": "The predictable way a central bank adjusts its policy in response to changes in economic data like inflation or unemployment.",
+    "example": "Market participants need to understand the Fed's reaction function to price in future policy moves."
+   },
+   {
+    "term": "Basis points",
+    "definition": "A unit of measure for interest rates where 100 basis points equals 1%.",
+    "example": "The market is debating whether the Fed will hike by 25 or 50 basis points."
+   },
+   {
+    "term": "Duration",
+    "definition": "A measure of how sensitive a bond's price is to changes in interest rates.",
+    "example": "Longer duration bonds were used as a hedge when the tech trade came under pressure."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "interest rates",
+   "tech stocks",
+   "monetary policy",
+   "ai"
+  ],
+  "quality_note": "The source features professional market strategists and a former Fed official providing analysis backed by historical data and economic indicators.",
+  "worth_reading": true
+ }
+}

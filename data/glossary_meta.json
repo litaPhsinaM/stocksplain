@@ -213,7 +213,13 @@
  "cash flow positive": {
   "topic": "companies"
  },
+ "catalytic converter": {
+  "topic": "energy"
+ },
  "chaebol": {
+  "topic": "companies"
+ },
+ "chairman emeritus": {
   "topic": "companies"
  },
  "cheapflation": {
@@ -287,6 +293,10 @@
  },
  "compound growth": {
   "topic": "personal"
+ },
+ "compounding": {
+  "topic": "personal",
+  "same_as": "compound growth"
  },
  "compute capacity": {
   "topic": "tech"
@@ -450,6 +460,9 @@
  },
  "dollar-cost averaging": {
   "topic": "personal"
+ },
+ "dot plot": {
+  "topic": "economy"
  },
  "dow jones industrial average": {
   "topic": "stocks"
@@ -638,6 +651,10 @@
  "forward p/e ratio": {
   "topic": "stocks",
   "same_as": "forward price-to-earnings ratio"
+ },
+ "forward pe": {
+  "topic": "stocks",
+  "same_as": "forward p/e ratio"
  },
  "forward price-to-earnings ratio": {
   "topic": "companies"
@@ -1302,6 +1319,9 @@
  "rate hike": {
   "topic": "economy"
  },
+ "reaction function": {
+  "topic": "economy"
+ },
  "real gdp": {
   "topic": "economy"
  },
@@ -1721,6 +1741,9 @@
  },
  "water rights": {
   "topic": "energy"
+ },
+ "white label business": {
+  "topic": "companies"
  },
  "yield": {
   "topic": "bonds"

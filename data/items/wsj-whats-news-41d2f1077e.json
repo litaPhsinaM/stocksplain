@@ -1,0 +1,110 @@
+{
+ "id": "wsj-whats-news-41d2f1077e",
+ "source_id": "wsj-whats-news",
+ "source_name": "WSJ What's News",
+ "kind": "podcast",
+ "title": "Could the AR-15 Change How the Supreme Court Sees Gun Rights?",
+ "url": "https://www.wsj.com/podcasts/whats-news",
+ "media_url": "https://dowjones.simplecastaudio.com/3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b/episodes/cce61265-5cda-4b9a-9f6b-ccc7f13040fb/audio/128/default.mp3?aid=rss_feed&awCollectionId=3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b&awEpisodeId=cce61265-5cda-4b9a-9f6b-ccc7f13040fb&feed=BA5QWI2p",
+ "published": "2026-12-02",
+ "duration": 784,
+ "digest_date": "2026-12-03",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "Berkshire Hathaway leadership after Warren Buffett",
+   "Starbucks and Chipotle takeover rumors",
+   "Ford vehicle recall over safety risks",
+   "Supreme Court hears AR-15 gun rights case",
+   "Nvidia CEO Jensen Huang on AI security",
+   "New energy bill impact on infrastructure",
+   "Food delivery companies cutting fees"
+  ],
+  "headline": "Berkshire Hathaway navigates post-Buffett era; Supreme Court weighs AR-15 bans",
+  "tldr": "Following Warren Buffett's death, Berkshire Hathaway's CEO Greg Abel faces the challenge of managing the conglomerate's diverse assets. Meanwhile, the Supreme Court is debating the constitutionality of AR-15 bans, and a new energy bill aims to streamline infrastructure permitting.",
+  "key_points": [
+   {
+    "point": "Greg Abel has taken over as CEO of Berkshire Hathaway, focusing on maintaining the company's structure while initiating stock buybacks.",
+    "why_it_matters": "The transition tests whether the massive, unique conglomerate built by Warren Buffett can remain cohesive under new leadership."
+   },
+   {
+    "point": "The Supreme Court is hearing challenges to state-level bans on AR-15 rifles, with conservative justices questioning the weapon's role in mass shootings.",
+    "why_it_matters": "The ruling could redefine the scope of the Second Amendment and set precedents for how legislatures regulate specific firearm technologies."
+   },
+   {
+    "point": "A new energy bill expected to be signed into law aims to streamline permitting for oil pipelines and renewable energy projects.",
+    "why_it_matters": "The legislation seeks to accelerate infrastructure development and potentially lower residential electricity costs by 3 to 4% by 2035."
+   },
+   {
+    "point": "Ford is recalling over 700,000 SUVs due to catalytic converter cracks that pose carbon monoxide risks.",
+    "why_it_matters": "Large-scale recalls can significantly impact a company's financial performance and reputation, as evidenced by Ford's stock falling nearly 7%."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "20 to 30 million",
+    "context": "The estimated number of AR-15 rifles currently in civilian hands in the US."
+   },
+   {
+    "figure": "3 to 4%",
+    "context": "The estimated reduction in residential electricity prices by 2035 due to the new energy bill."
+   },
+   {
+    "figure": "170 gigawatts",
+    "context": "The additional wind, solar, and battery storage capacity expected over the next decade due to the energy bill."
+   },
+   {
+    "figure": "-7%",
+    "context": "The approximate decline in Ford's stock price following the announcement of a major vehicle recall."
+   }
+  ],
+  "lesson": "When a company's value is heavily tied to a single visionary leader, the organization faces 'key-person risk,' requiring a clear succession plan and operational stability to maintain market confidence after that leader departs.",
+  "opinions_and_predictions": [
+   "Justin Baer (WSJ) believes Berkshire Hathaway investors have been encouraged by Greg Abel's initial steps as CEO.",
+   "James Romoser (WSJ) thinks it is very possible the Supreme Court will strike down state bans on AR-15s given the court's pro-Second Amendment majority.",
+   "James Romoser (WSJ) expects the Supreme Court to acknowledge that regulations short of full-scale bans may be permissible even if they strike down current bans.",
+   "Analysts expect the new energy bill could reduce carbon emissions by about 13%."
+  ],
+  "tickers": [
+   "Berkshire Hathaway",
+   "Starbucks (SBUX)",
+   "Chipotle (CMG)",
+   "Ford (F)",
+   "Nvidia (NVDA)",
+   "Uber Eats (UBER)",
+   "Doordash (DASH)"
+  ],
+  "glossary": [
+   {
+    "term": "Conglomerate",
+    "definition": "A large corporation made up of several different, often unrelated, businesses.",
+    "example": "Berkshire Hathaway is a conglomerate owning railroads, insurance companies, and utilities."
+   },
+   {
+    "term": "Catalytic converter",
+    "definition": "A device in a vehicle's exhaust system that reduces toxic gases and pollutants.",
+    "example": "Ford is recalling vehicles because these converters can develop cracks."
+   },
+   {
+    "term": "Hyperscalers",
+    "definition": "Large cloud computing providers that operate massive data centers.",
+    "example": "The new energy bill requires these companies to pay for the power their data centers consume."
+   },
+   {
+    "term": "White label business",
+    "definition": "A service where a company provides a product or service that is rebranded and sold by another company.",
+    "example": "Uber Eats is growing its business by delivering orders placed directly through restaurant websites."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "corporate governance",
+   "supreme court",
+   "energy policy",
+   "market trends"
+  ],
+  "quality_note": "The report relies on journalists summarizing legal proceedings, corporate announcements, and analyst projections; claims regarding future legislative impacts are based on estimates from research groups.",
+  "worth_reading": true
+ }
+}
