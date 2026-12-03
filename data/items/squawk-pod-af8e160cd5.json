@@ -1,0 +1,89 @@
+{
+ "id": "squawk-pod-af8e160cd5",
+ "source_id": "squawk-pod",
+ "source_name": "Squawk Pod (CNBC)",
+ "kind": "podcast",
+ "title": "Sen. Elizabeth Warren & Jensen Huang on the Hill, Part 2",
+ "url": "https://www.cnbc.com",
+ "media_url": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/2abef7ca-625f-4c74-9157-968d7da67c81/episodes/cfb6840b-f1f3-4812-97e2-b70c6ef8fb1a/audio/128/default.mp3?aid=rss_feed&awCollectionId=2abef7ca-625f-4c74-9157-968d7da67c81&awEpisodeId=cfb6840b-f1f3-4812-97e2-b70c6ef8fb1a&feed=VHAcgaw_",
+ "published": "2026-12-03",
+ "duration": 2944,
+ "digest_date": "2026-12-03",
+ "backend": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "summary": {
+  "segments": [
+   "Jensen Huang on Capitol Hill",
+   "Semiconductors and crypto security",
+   "Nvidia CEO Senate testimony",
+   "FDA food definitions"
+  ],
+  "headline": "Jensen Huang testifies on Capitol Hill; Nvidia's chip export controls debated",
+  "tldr": "Nvidia CEO Jensen Huang testified before the Senate Banking Committee regarding AI chips and national security. Meanwhile, discussions highlighted concerns over U.S. export controls and potential chip smuggling, while the FDA proposed a new definition for ultra-processed foods.",
+  "key_points": [
+   {
+    "point": "Senator Elizabeth Warren criticized the lack of get-out-of-jail-free cards for selling American secrets and warned about shipping chips to China.",
+    "why_it_matters": "It highlights lawmakers' growing scrutiny on tech companies exporting sensitive technology to geopolitical rivals."
+   },
+   {
+    "point": "Nvidia CEO Jensen Huang testified before the Senate Banking Committee, stating he did not believe Nvidia chips were being diverted to China by former employers.",
+    "why_it_matters": "It demonstrates corporate defense against allegations of circumventing U.S. tech export controls."
+   },
+   {
+    "point": "Cryptocurrency assets faced pressure following NSA warnings that current security technologies could be threatened by future quantum computers.",
+    "why_it_matters": "It underscores the long-term technological risks encryption systems face as quantum computing advances."
+   },
+   {
+    "point": "The U.S. Food and Drug Administration proposed the government's first-ever definition for ultra-processed foods.",
+    "why_it_matters": "It lays the groundwork for future nutritional guidelines and potential regulation in the food manufacturing sector."
+   },
+   {
+    "point": "Bitcoin dropped over 11% to $52,966 amid broader market and crypto security concerns.",
+    "why_it_matters": "It illustrates the ongoing volatility in digital assets driven by regulatory and security apprehensions."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "-11%",
+    "context": "Bitcoin's drop in price down to $52,966."
+   },
+   {
+    "figure": "$52,966",
+    "context": "Bitcoin's price level following the market drop."
+   }
+  ],
+  "lesson": "When a company's technology is critical to national security, political scrutiny increases, affecting policy and compliance costs.",
+  "opinions_and_predictions": [
+   "Jensen Huang (Nvidia CEO) stated he did not believe Nvidia chips were being diverted to China by former employers.",
+   "Senator Elizabeth Warren stated there are no get-out-of-jail-free cards for selling American secrets."
+  ],
+  "tickers": [
+   "Nvidia (NVDA)",
+   "Amazon (AMZN)",
+   "Apple (AAPL)",
+   "Microsoft (MSFT)",
+   "Oracle (ORCL)"
+  ],
+  "glossary": [
+   {
+    "term": "Post-Quantum Cryptography",
+    "definition": "Encryption designed to be secure against a cryptographic quantum computer.",
+    "example": "Agencies are urging quick adoption of post-quantum cryptography to protect secure systems."
+   },
+   {
+    "term": "Ultra-Processed Foods",
+    "definition": "Food products made mostly or entirely from substances derived from foods or synthesized in laboratories.",
+    "example": "The FDA proposed the first-ever definition for ultra-processed foods."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "artificial intelligence",
+   "national security",
+   "crypto",
+   "regulation"
+  ],
+  "quality_note": "The content features reports and congressional testimony from reporters, senators, and corporate executives, combining factual policy discussions with stakeholder statements.",
+  "worth_reading": true
+ }
+}

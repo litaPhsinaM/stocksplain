@@ -1,178 +1,112 @@
 {
  "date": "2026-12-03",
- "edition": "am",
- "updated": "5:58 am ET",
+ "edition": "pm",
+ "updated": "12:59 pm ET",
  "topics": [
   {
-   "title": "Nvidia CEO Jensen Huang faces congressional scrutiny over China chip sales",
-   "explanation": "Nvidia CEO Jensen Huang is undergoing intense questioning by US lawmakers regarding allegations that the company's advanced AI chips were smuggled to China in violation of export controls. During the hearings, lawmakers noted contradictions between Huang's testimony and that of Nvidia's general counsel, Tim Teter, raising concerns about the company's national security compliance.",
-   "why_it_matters": "As a central player in the AI boom, Nvidia's regulatory and legal troubles could significantly impact its stock performance and future access to the critical Chinese market.",
+   "title": "Nvidia CEO Jensen Huang testifies before the Senate amid controversy over chip export rules and personal conduct",
+   "explanation": "Nvidia CEO Jensen Huang faced intense questioning in public and private Senate hearings regarding allegations of chip smuggling to China, his relationship with a former employee, and compliance with U.S. export controls. Lawmakers probed whether Nvidia's technology reached restricted markets through third parties like Megaspeed, while the executive defended his actions and confirmed a code of conduct violation.",
+   "why_it_matters": "Regulatory scrutiny on Nvidia directly impacts semiconductor supply chains and investor sentiment across the entire technology sector.",
    "tickers": [
     "NVDA"
    ],
-   "beat": "markets",
+   "beat": "policy",
    "headline_ids": [
-    "h69264ea4",
+    "h8c825bcf",
+    "h2e319678",
     "h7ebe8a9d",
-    "hd4e0fb67",
-    "hfce7468d",
-    "h46f36152"
+    "h4339db8c",
+    "h1c806ea5"
    ]
   },
   {
-   "title": "Tech giants and US government warn of urgent encryption risks from AI",
-   "explanation": "Major technology companies including OpenAI, Anthropic, Microsoft, and Apple have joined a US government call to rapidly upgrade encryption standards. The initiative is a response to emerging threats from AI and quantum computing, which experts warn could undermine current cryptographic systems.",
-   "why_it_matters": "Heightened cybersecurity risks can lead to increased volatility in the tech sector and force companies to spend heavily on infrastructure upgrades to protect sensitive data.",
+   "title": "NSA and tech giants issue urgent warnings over AI-driven encryption threats, sending crypto lower",
+   "explanation": "Major technology firms and the NSA have issued warnings that rapid advances in artificial intelligence and quantum computing pose significant risks to traditional cryptographic systems. The security concerns triggered a sharp sell-off in bitcoin and related digital asset infrastructure stocks while driving gains for cybersecurity equities.",
+   "why_it_matters": "New vulnerabilities in digital encryption threaten the security infrastructure underpinning cryptocurrencies and global financial networks.",
    "tickers": [
-    "MSFT",
-    "AAPL"
+    "COIN",
+    "MSFT"
    ],
    "beat": "tech",
    "headline_ids": [
+    "h9fb38467",
+    "h96551b87",
     "he79e1d65",
-    "hb44cd097",
-    "h73df32e1",
-    "h6dbc183c",
-    "h99852b7e"
+    "hed08a422",
+    "h465b67aa"
    ]
   },
   {
-   "title": "Legendary investor Warren Buffett dies at 96",
-   "explanation": "Warren Buffett, the iconic chairman of Berkshire Hathaway and one of the world's most influential investors, has passed away at age 96. His death has prompted tributes from across the financial world, with many reflecting on his long-term investing philosophy and estate-planning wisdom.",
-   "why_it_matters": "Buffett's death marks the end of an era for Berkshire Hathaway and the broader investment community, potentially influencing long-term market sentiment and the management of his massive charitable foundations.",
-   "tickers": [
-    "BRK.B"
-   ],
-   "beat": "markets",
-   "headline_ids": [
-    "ha5cfb241",
-    "h16339e44",
-    "h0eb7b026",
-    "hd7c3fed9",
-    "h4d11d34b"
-   ]
-  },
-  {
-   "title": "Salesforce stock drops following weak revenue forecast",
-   "explanation": "Salesforce shares fell significantly after the company issued a disappointing revenue forecast for the current quarter. While the company beat earnings estimates, investors expressed concern over slowing growth and the fading impact of past acquisitions.",
-   "why_it_matters": "The market's negative reaction highlights investor sensitivity to growth deceleration in major software companies, even when they beat current earnings expectations.",
-   "tickers": [
-    "CRM"
-   ],
-   "beat": "markets",
-   "headline_ids": [
-    "hbb23a364",
-    "h61299a45",
-    "h1f154186"
-   ]
-  },
-  {
-   "title": "European Central Bank signals likely December rate hike",
-   "explanation": "Governing Council members of the European Central Bank, including Yannis Stournaras and Olli Rehn, have signaled that an interest rate increase is likely later this month. Policymakers cited elevated price pressures and geopolitical instability as key factors driving the decision.",
-   "why_it_matters": "Higher interest rates generally increase borrowing costs for businesses and consumers, which can slow economic growth and impact currency valuations.",
+   "title": "U.S. private sector adds 76,000 jobs in November as service sector expands",
+   "explanation": "Private companies added 76,000 jobs in November according to the ADP report, while the broader U.S. service sector expanded at its fastest pace in nine months due to rising new orders. Meanwhile, weekly jobless claims fell to their lowest level since the 1960s, reflecting ongoing labor market resilience.",
+   "why_it_matters": "Employment and growth data help the Federal Reserve determine future interest rate adjustments, influencing broader borrowing costs.",
    "tickers": [],
    "beat": "economy",
    "headline_ids": [
-    "hfa188b10",
-    "h34a1b005",
-    "he559dd3e"
+    "h12fad470",
+    "h9599cf1c",
+    "h06f615da"
    ]
   },
   {
-   "title": "Amazon expands partnership with Blue Origin for satellite launches",
-   "explanation": "Amazon has signed a contract for 120 additional launches of Blue Origin's New Glenn rocket. This deal represents a major expansion of cooperation between the two companies as Amazon works to build a broadband satellite network to compete with SpaceX's Starlink.",
-   "why_it_matters": "This massive contract underscores the intensifying competition in the satellite internet sector and the strategic importance of launch capabilities for tech giants.",
-   "tickers": [
-    "AMZN"
-   ],
+   "title": "U.S. gasoline prices decline significantly as inventories grow and oil falls",
+   "explanation": "U.S. retail gasoline prices dropped by nearly a dollar from their late-September peak to roughly $3.53 per gallon. At the same time, crude oil prices fell more than 2% after U.S. crude inventories increased for a fourth consecutive week.",
+   "why_it_matters": "Lower energy costs reduce inflationary pressures for consumers and businesses, altering macroeconomic forecasts.",
+   "tickers": [],
+   "beat": "energy",
+   "headline_ids": [
+    "he3e6cac0",
+    "h25cd2a5f"
+   ]
+  },
+  {
+   "title": "Flock Safety cuts workforce significantly amid public backlash over surveillance technology",
+   "explanation": "Automated license plate reader maker Flock Safety is laying off a substantial portion of its workforce following a challenging year defined by intense public pushback and privacy concerns regarding its mass surveillance systems.",
+   "why_it_matters": "Regulatory and public resistance to surveillance technology can abruptly alter business models and growth prospects for private security firms.",
+   "tickers": [],
    "beat": "tech",
    "headline_ids": [
-    "h4cf1c28e",
-    "h16bb65a8"
+    "h48c88cc0",
+    "h10e7d198"
    ]
   }
  ],
  "headlines": {
-  "he79e1d65": {
-   "id": "he79e1d65",
-   "source": "BBC Business",
-   "beat": "world",
-   "title": "Tech companies issue urgent call for advanced security over AI threat",
-   "blurb": "OpenAI, Anthropic, Microsoft and Google are among a group of tech giants calling for organisations to strengthen encryption standards.",
-   "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-03T10:52"
-  },
-  "hb44cd097": {
-   "id": "hb44cd097",
+  "h9fb38467": {
+   "id": "h9fb38467",
    "source": "MarketWatch",
    "beat": "markets",
-   "title": "Cybersecurity stocks jump, bitcoin slumps, after Big Tech warns on encryption danger",
-   "blurb": "Anthropic, Microsoft and OpenAI among those saying organizations must beef up security now",
-   "url": "https://www.marketwatch.com/story/cybersecurity-stocks-jump-bitcoin-slumps-after-big-tech-warns-on-encryption-danger-3538f69d?mod=mw_rss_topstories",
-   "published": "2026-12-03T10:48"
+   "title": "The internet has an encryption problem. These cybersecurity stocks could be the biggest winners.",
+   "blurb": "An urgent warning from the NSA and tech giants could trigger a massive cybersecurity spending boom",
+   "url": "https://www.marketwatch.com/story/the-internet-has-an-encryption-problem-these-cybersecurity-stocks-could-be-the-biggest-winners-73731ea5?mod=mw_rss_topstories",
+   "published": "2026-12-03T17:52"
   },
-  "h4cf1c28e": {
-   "id": "h4cf1c28e",
-   "source": "Ars Technica",
-   "beat": "tech",
-   "title": "Amazon just broke its own record for the largest launch contract in history",
-   "blurb": "Blue Origin will supplant United Launch Alliance as Amazon Leo's leading launch provider.",
-   "url": "https://arstechnica.com/space/2026/12/amazon-just-broke-its-own-record-for-the-largest-launch-contract-in-history/",
-   "published": "2026-12-03T10:31"
-  },
-  "h16bb65a8": {
-   "id": "h16bb65a8",
-   "source": "Bloomberg Technology",
-   "beat": "tech",
-   "title": "Amazon Buys 120 More Rocket Launches From Bezos\u2019 Blue Origin",
-   "blurb": "Amazon.com Inc. has purchased an additional 120 launches of Blue Origin\u2019s New Glenn rocket, vastly expanding cooperation between two Jeff Bezos-founded companies in the race to build a broadband satellite network to rival SpaceX\u2019s Starlink.",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-03/amazon-buys-120-more-rocket-launches-from-bezos-blue-origin",
-   "published": "2026-12-03T10:30"
-  },
-  "h73df32e1": {
-   "id": "h73df32e1",
-   "source": "The Verge",
-   "beat": "tech",
-   "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
-   "blurb": "An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government \u200cguidance for bolstering protections in light of evolving threats posed by AI. The joint statement - issued by Amazon,\u2026",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
-   "published": "2026-12-03T10:28"
-  },
-  "h69264ea4": {
-   "id": "h69264ea4",
-   "source": "NPR Politics",
+  "h8c825bcf": {
+   "id": "h8c825bcf",
+   "source": "Bloomberg Politics",
    "beat": "policy",
-   "title": "Nvidia's Huang to tell Senate he 'did not see clearly' China's geopolitical risks",
-   "blurb": "The CEO will face questions over how his company's advanced AI chips are reaching China, as well as his relationship with Alice Huang, whom U.S. officials say had contact with Chinese intelligence.",
-   "url": "https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing",
-   "published": "2026-12-03T10:00"
+   "title": "Senator Ricketts Proposes Subpoena of Nvidia Board Members",
+   "blurb": "US Senator Pete Ricketts challenges Nvidia CEO Jensen Huang over reports that he denied an inappropriate relationship with a Megaspeed executive and that Nvidia's board later found his romantic relationships and lack of candor violated the company\u2019s code of conduct. (Source:\u2026",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-03/sen-ricketts-proposes-subpoena-of-nvidia-board-members-video",
+   "published": "2026-12-03T17:44"
   },
-  "hfa188b10": {
-   "id": "hfa188b10",
-   "source": "Bloomberg Economics",
-   "beat": "economy",
-   "title": "ECB\u2019s Stournaras Says December Hike Likely, 2027 Path Unsure",
-   "blurb": "The European Central Bank is likely to increase borrowing costs later this month, Governing Council member Yannis Stournaras said, adding that 2027 moves are up in the air.",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-03/ecb-s-stournaras-says-december-hike-likely-2027-path-unsure",
-   "published": "2026-12-03T09:44"
+  "h2e319678": {
+   "id": "h2e319678",
+   "source": "The Guardian Business",
+   "beat": "world",
+   "title": "US lawmakers accuse Jensen Huang of lying about affair with alleged Chinese spy",
+   "blurb": "Asked why Nvidia first claimed relationship with Alice Huang was \u2018not unusual\u2019, CEO says: \u2018I did not share that I had sex with Alice\u2019 Jensen Huang testimony \u2013 live The Nvidia CEO Jensen Huang faced probing questions as he testified publicly for the first time since becoming\u2026",
+   "url": "https://www.theguardian.com/technology/2026/dec/03/jensen-huang-testimony-nvidia-china",
+   "published": "2026-12-03T17:36"
   },
-  "hd4e0fb67": {
-   "id": "hd4e0fb67",
-   "source": "CNBC Tech",
-   "beat": "tech",
-   "title": "Lutnick says he\u2019s OK with public Senate hearing on Dec. 17: \u2018I have nothing to hide\u2019",
-   "blurb": "Commerce Secretary Howard Lutnick is scheduled to appear before the Senate banking committee Dec. 17 about Nvidia chip exports and potential diversion to China.",
-   "url": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html",
-   "published": "2026-12-02T23:16"
-  },
-  "ha5cfb241": {
-   "id": "ha5cfb241",
-   "source": "The Economist",
-   "beat": "economy",
-   "title": "Unpacking Warren Buffett\u2019s remarkable record",
-   "blurb": "He knew what to value. Usually, the market came to agree",
-   "url": "https://www.economist.com/finance-and-economics/2026/12/02/unpacking-warren-buffetts-remarkable-record",
-   "published": "2026-12-02T22:49"
+  "h96551b87": {
+   "id": "h96551b87",
+   "source": "Financial Times",
+   "beat": "world",
+   "title": "Bitcoin tumbles as NSA warning sparks crypto security fears",
+   "blurb": "Circle, Coinbase and Strategy slump on threat to digital asset infrastructure",
+   "url": "https://www.ft.com/content/7a7b7097-f413-4f35-9a29-b0aaf9d6e015?syn-25a6b1a6=1",
+   "published": "2026-12-03T17:08"
   },
   "h7ebe8a9d": {
    "id": "h7ebe8a9d",
@@ -181,236 +115,227 @@
    "title": "Jensen Huang accused of \u2018willful blindness\u2019 by lawmaker as another says he admitted Nvidia chips were smuggled to China",
    "blurb": "\"We need to know if Nvidia broke export control laws ... and if the administration turned a blind eye,\" said Rep. Ro Khanna after Huang's testimony.",
    "url": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html",
-   "published": "2026-12-02T22:46"
+   "published": "2026-12-03T14:33"
   },
-  "hbb23a364": {
-   "id": "hbb23a364",
-   "source": "MarketWatch",
-   "beat": "markets",
-   "title": "Why Salesforce\u2019s stock is falling hard in the wake of earnings",
-   "blurb": "Investors are concerned about slowing growth as sales projections for the current quarter come in light.",
-   "url": "https://www.marketwatch.com/story/why-salesforces-stock-is-falling-hard-in-the-wake-of-earnings-f539efc6?mod=mw_rss_topstories",
-   "published": "2026-12-03T10:38"
-  },
-  "h6dbc183c": {
-   "id": "h6dbc183c",
-   "source": "Financial Times",
-   "beat": "world",
-   "title": "Tech firms and US warn of urgent encryption threat",
-   "blurb": "National Security Agency says discoveries by AI companies show \u2018significant\u2019 risk to cryptographic systems",
-   "url": "https://www.ft.com/content/d88ba7c1-c028-4be9-81ce-d76c88d70ffc?syn-25a6b1a6=1",
-   "published": "2026-12-03T10:16"
-  },
-  "h34a1b005": {
-   "id": "h34a1b005",
-   "source": "Bloomberg Markets",
-   "beat": "markets",
-   "title": "Stournaras Says 'High Uncertainty' Makes ECB's 2027 Path Unsure",
-   "blurb": "European Central Bank Governing Council member Yannis Stournaras says the ECB is likely to increase borrowing costs later this month, adding that 2027 moves are up in the air. \u201cSo let\u2019s be data-dependent,\u201d Stournaras tells Bloomberg Television. \u201cAs you know, we have no forward\u2026",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-03/stournaras-high-uncertainty-makes-2027-path-unsure-video",
-   "published": "2026-12-03T10:12"
-  },
-  "h99852b7e": {
-   "id": "h99852b7e",
-   "source": "Bloomberg Technology",
-   "beat": "tech",
-   "title": "Major Tech Firms Back US Call For Encryption Overhaul",
-   "blurb": "Anthropic, Apple and other major technology companies backed a call by the US government to overhaul how encryption works due to rapidly evolving threats from artificial intelligence. Bloomberg's Neil Campling has the details. (Source: Bloomberg)",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-03/major-tech-firms-back-us-call-for-encryption-overhaul-video",
-   "published": "2026-12-03T09:27"
-  },
-  "hfce7468d": {
-   "id": "hfce7468d",
-   "source": "The Verge",
-   "beat": "tech",
-   "title": "Nvidia\u2019s head lawyer just made Jensen Huang look even worse",
-   "blurb": "Compared to Nvidia CEO Jensen Huang's frustrating 11-hour interview, House committee leaders seemed to get far more answers from general counsel Tim Teter on Wednesday. But the answers they got only seemed to raise more questions about Nvidia's impact on US national security -\u2026",
-   "url": "https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview",
-   "published": "2026-12-03T02:27"
-  },
-  "h46f36152": {
-   "id": "h46f36152",
-   "source": "CNBC Tech",
-   "beat": "tech",
-   "title": "Nvidia not under investigation for illegal chip sales, Blanche says as general counsel testifies",
-   "blurb": "Congress continues its investigation into Nvidia and CEO Jensen Huang, as the company's general counsel Tim Teter answers questions from House members.",
-   "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html",
-   "published": "2026-12-02T22:41"
-  },
-  "h16339e44": {
-   "id": "h16339e44",
-   "source": "The Guardian Business",
-   "beat": "world",
-   "title": "From candy-making to cloth: Warren Buffett\u2019s biggest investment wins \u2013 and rare flops",
-   "blurb": "\u2018Oracle of Omaha\u2019 spent more than six decades buying shares in some of world\u2019s most familiar brands Warren Buffett, famed investor and philanthropist, dies aged 96 Paying cash and \u2018swimming naked\u2019: Warren Buffett\u2019s words of wisdom During Warren Buffett\u2019s more than six-decade\u2026",
-   "url": "https://www.theguardian.com/business/2026/dec/02/warren-buffett-biggest-investment-wins-and-flops-apple-tesco-heinz",
-   "published": "2026-12-02T16:43"
-  },
-  "h0eb7b026": {
-   "id": "h0eb7b026",
-   "source": "Financial Times",
-   "beat": "world",
-   "title": "Buffett family foundations face $8bn annual giveaway",
-   "blurb": "Legendary investor left four charities shares in Berkshire Hathaway worth $163bn",
-   "url": "https://www.ft.com/content/321a1120-a3ec-43b1-8ab6-805f7711237b?syn-25a6b1a6=1",
-   "published": "2026-12-03T05:00"
-  },
-  "he559dd3e": {
-   "id": "he559dd3e",
-   "source": "Bloomberg Economics",
-   "beat": "economy",
-   "title": "ECB May Conclude December Rate Hike Is Warranted, Rehn Says",
-   "blurb": "Governing Council member Olli Rehn signaled that the European Central Bank will probably increase borrowing costs later this month, citing elevated prices and the Iran war.",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-03/ecb-may-conclude-december-rate-hike-is-warranted-rehn-says",
-   "published": "2026-12-03T07:51"
-  },
-  "h61299a45": {
-   "id": "h61299a45",
-   "source": "CNBC",
-   "beat": "markets",
-   "title": "Salesforce stock sinks 10% on weak earnings and revenue forecast",
-   "blurb": "Salesforce beat on the top and bottom lines but issued a disappointing forecast for the current quarter.",
-   "url": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html",
-   "published": "2026-12-03T09:16"
-  },
-  "hd7c3fed9": {
-   "id": "hd7c3fed9",
-   "source": "NPR Politics",
-   "beat": "policy",
-   "title": "Takeaways from Nvidia CEO's closed-door questioning. And, remembering Warren Buffett",
-   "blurb": "Lawmakers questioning Nvidia's Jensen Huang said the testimony left them with more questions than it answered. And, Warren Buffett died at the age of 96 after decades of running Berkshire Hathaway.",
-   "url": "https://www.npr.org/2026/12/02/g-s1-156566/up-first-newsletter-jensen-huang-california-storms-warren-buffett-senate-majority-leader",
-   "published": "2026-12-02T12:06"
-  },
-  "h1f154186": {
-   "id": "h1f154186",
-   "source": "MarketWatch",
-   "beat": "markets",
-   "title": "Salesforce\u2019s stock sinks as earnings stoke Wall Street\u2019s fears about AI growth",
-   "blurb": "Salesforce beat earnings and revenue estimates but projected a fourth-quarter slowdown as acquisition tailwinds fade.",
-   "url": "https://www.marketwatch.com/story/salesforces-stock-sinks-as-earnings-stoke-wall-streets-fears-about-ai-growth-a0e1d438?mod=mw_rss_topstories",
-   "published": "2026-12-03T01:05"
-  },
-  "h4d11d34b": {
-   "id": "h4d11d34b",
-   "source": "CNBC Tech",
-   "beat": "tech",
-   "title": "Investing world mourns the loss of Warren Buffett",
-   "blurb": "The legendary investor's market philosophy continues to influence traders worldwide.",
-   "url": "https://www.cnbc.com/2026/12/02/investing-world-mourns-warren-buffett-loss.html",
-   "published": "2026-12-02T11:22"
-  }
- },
- "latest": [
-  {
-   "id": "h4e6aa87c",
-   "source": "CNBC",
-   "beat": "markets",
-   "title": "Bitcoin plunges 11% as quantum security worries grow",
-   "blurb": "Cryptocurrencies are built on cryptography. The industry has been concerned about advancements in AI or quantum computing that could undermine that.",
-   "url": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
-   "published": "2026-12-03T10:54"
-  },
-  {
+  "he79e1d65": {
    "id": "he79e1d65",
    "source": "BBC Business",
    "beat": "world",
    "title": "Tech companies issue urgent call for advanced security over AI threat",
-   "blurb": "OpenAI, Anthropic, Microsoft and Google are among a group of tech giants calling for organisations to strengthen encryption standards.",
+   "blurb": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
    "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-03T10:52"
+   "published": "2026-12-03T14:55"
   },
-  {
-   "id": "hd3e8d00c",
-   "source": "CNBC",
-   "beat": "markets",
-   "title": "Modi\u2019s push to redraw India's electoral map gets parliamentary approval as rivals warn of power grab",
-   "blurb": "Modi says delimitation bills will ensure \"greater say for women in the decision-making process\" and \"ensure a greater canvas for fulfilling the aspirations of a rising India.\"",
-   "url": "https://www.cnbc.com/2026/12/03/india-modi-democracy-parliament-expansion.html",
-   "published": "2026-12-03T10:51"
-  },
-  {
-   "id": "hb44cd097",
-   "source": "MarketWatch",
-   "beat": "markets",
-   "title": "Cybersecurity stocks jump, bitcoin slumps, after Big Tech warns on encryption danger",
-   "blurb": "Anthropic, Microsoft and OpenAI among those saying organizations must beef up security now",
-   "url": "https://www.marketwatch.com/story/cybersecurity-stocks-jump-bitcoin-slumps-after-big-tech-warns-on-encryption-danger-3538f69d?mod=mw_rss_topstories",
-   "published": "2026-12-03T10:48"
-  },
-  {
-   "id": "hd6cced0d",
-   "source": "WSJ Markets",
-   "beat": "markets",
-   "title": "Trump Administration Calls for Probe of Contractor Behind Air-Traffic Outage",
-   "blurb": "Plus, JD Vance embraces economic populism as a solution to the GOP\u2019s political woes, and meet the \u201csuper boomers\u201d who are chasing extreme pursuits in retirement.",
-   "url": "https://www.wsj.com/world/trump-administration-calls-for-probe-of-contractor-behind-air-traffic-outage-f0704c25?mod=rss_markets_main",
-   "published": "2026-12-03T10:47"
-  },
-  {
-   "id": "h5c3d20aa",
+  "h4339db8c": {
+   "id": "h4339db8c",
    "source": "Bloomberg Politics",
    "beat": "policy",
-   "title": "Germany Summons Russian Ambassador After Embassy Damaged in Kyiv",
-   "blurb": "Germany\u2019s top diplomat summoned the Russian ambassador after an air attack in Kyiv shattered windows at the German embassy as Moscow escalates its assault on the Ukrainian capital.",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-03/germany-summons-russian-ambassador-after-embassy-damaged-in-kyiv",
-   "published": "2026-12-03T10:39"
+   "title": "Sen. Britt to Huang: Should Nvidia Chips Be Sold to China?",
+   "blurb": "Senator Katie Britt (R-AL) asks Nvidia CEO Jensen Huang if his company should be allowed to sell chips to China. Britt says it's \u201ccompletely unacceptable\u201d to give US adversaries valuable chips. Huang says Nvidia will comply with any US rules. (Source: Bloomberg)",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-03/sen-britt-challenges-huang-on-selling-chips-to-china-video",
+   "published": "2026-12-03T17:38"
   },
-  {
-   "id": "h96551b87",
-   "source": "Financial Times",
-   "beat": "world",
-   "title": "Bitcoin tumbles as NSA warning sparks crypto security fears",
-   "blurb": "Circle and other US digital asset firms down in pre-market trading",
-   "url": "https://www.ft.com/content/7a7b7097-f413-4f35-9a29-b0aaf9d6e015?syn-25a6b1a6=1",
-   "published": "2026-12-03T10:39"
-  },
-  {
-   "id": "hbb23a364",
-   "source": "MarketWatch",
-   "beat": "markets",
-   "title": "Why Salesforce\u2019s stock is falling hard in the wake of earnings",
-   "blurb": "Investors are concerned about slowing growth as sales projections for the current quarter come in light.",
-   "url": "https://www.marketwatch.com/story/why-salesforces-stock-is-falling-hard-in-the-wake-of-earnings-f539efc6?mod=mw_rss_topstories",
-   "published": "2026-12-03T10:38"
-  },
-  {
-   "id": "h8c166e0b",
-   "source": "Bloomberg Politics",
-   "beat": "policy",
-   "title": "Modi Pushes Through Divisive Political Overhaul",
-   "blurb": "Narendra Modi has secured a major political victory, pushing through an overhaul of the parliament that could reshape Indian politics for decades. Critics say the changes may also give his BJP an advantage before the 2029 election. (Source: Bloomberg)",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-03/modi-pushes-through-divisive-political-overhaul-video",
-   "published": "2026-12-03T10:38"
-  },
-  {
-   "id": "hc9accb69",
-   "source": "CNBC",
-   "beat": "markets",
-   "title": "Russia urges foreign diplomats to leave Kyiv after strikes damage German embassy, UK envoy residence",
-   "blurb": "Russia urged foreign governments to evacuate their diplomatic missions from Kyiv, as Ukraine called on allies to speed up air-defense support.",
-   "url": "https://www.cnbc.com/2026/12/03/russia-ukraine-war-kyiv-germany-embassy-uk.html",
-   "published": "2026-12-03T10:37"
-  },
-  {
-   "id": "h4cf1c28e",
-   "source": "Ars Technica",
+  "h1c806ea5": {
+   "id": "h1c806ea5",
+   "source": "TechCrunch",
    "beat": "tech",
-   "title": "Amazon just broke its own record for the largest launch contract in history",
-   "blurb": "Blue Origin will supplant United Launch Alliance as Amazon Leo's leading launch provider.",
-   "url": "https://arstechnica.com/space/2026/12/amazon-just-broke-its-own-record-for-the-largest-launch-contract-in-history/",
-   "published": "2026-12-03T10:31"
+   "title": "\u2018The board did not ask me to leave,\u2019 Jensen Huang says",
+   "blurb": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
+   "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
+   "published": "2026-12-03T17:36"
+  },
+  "he3e6cac0": {
+   "id": "he3e6cac0",
+   "source": "OilPrice.com",
+   "beat": "energy",
+   "title": "Why U.S. Gasoline Prices Have Plunged by Nearly $1 Per Gallon",
+   "blurb": "Americans are finally getting some relief at the gasoline pump. After reaching approximately $4.48 per gallon in late September, the national average price of regular gasoline has fallen to about $3.53 as of November 28. That\u2019s a decline of roughly 95 cents per gallon in just\u2026",
+   "url": "https://oilprice.com/Energy/Energy-General/Why-US-Gasoline-Prices-Have-Plunged-by-Nearly-1-Per-Gallon.html",
+   "published": "2026-12-03T17:00"
+  },
+  "h12fad470": {
+   "id": "h12fad470",
+   "source": "CNBC Economy",
+   "beat": "economy",
+   "title": "Private companies added 76,000 jobs in November, close to expectations",
+   "blurb": "The ADP report serves as a precursor for the nonfarm payrolls count that the Bureau of Labor Statistics will release Friday.",
+   "url": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html",
+   "published": "2026-12-02T15:25"
+  },
+  "hed08a422": {
+   "id": "hed08a422",
+   "source": "Bloomberg Technology",
+   "beat": "tech",
+   "title": "Cyber Stocks Soar as Encryption Fears Sink Crypto, Bank Shares",
+   "blurb": "Cybersecurity stocks surged while crypto shares fell following an extraordinary appeal from US intelligence officials and large technology companies for firms to overhaul how encryption works due to rising threats from artificial intelligence.",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-03/cyber-stocks-soar-as-encryption-fears-sink-crypto-bank-shares",
+   "published": "2026-12-03T16:57"
+  },
+  "h465b67aa": {
+   "id": "h465b67aa",
+   "source": "CNBC Tech",
+   "beat": "tech",
+   "title": "AI, quantum computing and encryption security explained",
+   "blurb": "Cryptography, encryption, post-quantum cryptography \u2014 these are all terms you may have come across. Let's break down what's happened and what it all means.",
+   "url": "https://www.cnbc.com/2026/12/03/ai-quantum-encryption-security.html",
+   "published": "2026-12-03T15:59"
+  },
+  "h48c88cc0": {
+   "id": "h48c88cc0",
+   "source": "The Guardian Business",
+   "beat": "world",
+   "title": "Flock lays off hundreds after nationwide backlash to AI-powered surveillance cameras",
+   "blurb": "Company said public pushback hadn\u2019t hurt it, despite outrage over privacy infringement from advocacy groups A year\u2019s worth of intense public backlash against Flock Safety, a major US maker of surveillance cameras and automated license plate readers, has taken a significant toll\u2026",
+   "url": "https://www.theguardian.com/technology/2026/dec/02/flock-job-cuts-surveillance-backlash",
+   "published": "2026-12-02T22:24"
+  },
+  "h9599cf1c": {
+   "id": "h9599cf1c",
+   "source": "Bloomberg Economics",
+   "beat": "economy",
+   "title": "US Service Sector Grew by Most in Nine Months on Firm Demand",
+   "blurb": "The US service sector expanded in November at the fastest pace in nine months on a pickup in new orders and business activity.",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-03/us-service-sector-grows-by-most-in-nine-months-on-strong-demand",
+   "published": "2026-12-03T15:00"
+  },
+  "h06f615da": {
+   "id": "h06f615da",
+   "source": "MarketWatch",
+   "beat": "markets",
+   "title": "The economy is growing rapidly as the year comes to an end, but high inflation is an Achilles heel",
+   "blurb": "The largest part of the U.S. economy grew in November at the fastest pace in nine months due to a flush of new orders, but the high cost of supplies and scattered shortages acted as a brake on growth and hiring.",
+   "url": "https://www.marketwatch.com/story/the-economy-is-growing-rapidly-as-the-year-comes-to-an-end-but-high-inflation-is-an-achilles-heel-61a173bc?mod=mw_rss_topstories",
+   "published": "2026-12-03T16:54"
+  },
+  "h10e7d198": {
+   "id": "h10e7d198",
+   "source": "The Verge",
+   "beat": "tech",
+   "title": "Flock is laying off 28 percent of its workers after \u2018challenging\u2019 year",
+   "blurb": "Flock is laying off 28 percent of its employees as its automated license plate readers (ALPRs) face backlash across the US. In an email to staff, Flock CEO Garrett Langley and chief people officer Paige Todd say the past year \"has been the most challenging we've faced,\" as\u2026",
+   "url": "https://www.theverge.com/tech/1049496/flock-is-laying-off-28-percent-of-its-workers-after-challenging-year",
+   "published": "2026-12-03T16:16"
+  },
+  "h25cd2a5f": {
+   "id": "h25cd2a5f",
+   "source": "OilPrice.com",
+   "beat": "energy",
+   "title": "Oil Falls More Than 2% as U.S. Stockpiles Grow",
+   "blurb": "Oil prices declined by more than 2% early on Thursday as U.S. crude oil inventories rose for the fourth week in a row, easing concerns that intensified attacks on tankers in the Strait of Hormuz could materially disrupt Middle Eastern oil exports once again. As of late morning\u2026",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Falls-More-Than-2-as-US-Stockpiles-Grow.html",
+   "published": "2026-12-03T14:20"
+  }
+ },
+ "latest": [
+  {
+   "id": "h5c9635a6",
+   "source": "CNBC",
+   "beat": "markets",
+   "title": "Nvidia\u2019s chips helped train a Chinese satellite\u2019s AI. Then Iran used it to attack the U.S.",
+   "blurb": "Nvidia chips were used to train an Iranian-owned satellite's AI, according to documents reviewed by CNBC. The satellite targeted U.S. military bases.",
+   "url": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
+   "published": "2026-12-03T17:56"
   },
   {
-   "id": "h12498f7e",
-   "source": "Bloomberg Markets",
+   "id": "hf600e791",
+   "source": "CNBC",
    "beat": "markets",
-   "title": "Kalshi Trader Leaves Wall Street After Prediction Market Win on Huang\u2019s Return",
-   "blurb": "For months, he\u2019s been known in prediction market circles as \u201cKenobi,\u201d a nod to the famous Star Wars character with the cloaked hood, Obi-Wan Kenobi.",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-03/kalshi-trader-leaves-wall-street-after-prediction-market-win-on-huang-s-return",
-   "published": "2026-12-03T10:30"
+   "title": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
+   "blurb": "Tesla and SpaceX are in \"heated negotiations\" and aiming to agree to a merger by Christmas, sources told CNBC's David Faber.",
+   "url": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html",
+   "published": "2026-12-03T17:55"
+  },
+  {
+   "id": "hd730864f",
+   "source": "CNBC",
+   "beat": "markets",
+   "title": "S&P 500 reverses higher, Nasdaq gains as Nvidia goes green despite Huang Senate grilling: Live updates",
+   "blurb": "Investors looked past concerns that artificial intelligence could threaten current cybersecurity infrastructure.",
+   "url": "https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html",
+   "published": "2026-12-03T17:54"
+  },
+  {
+   "id": "h74f85d2a",
+   "source": "CNBC",
+   "beat": "markets",
+   "title": "Stocks making the biggest moves Thursday: Okta, SentinelOne, Biogen, Hormel Foods, Moderna & more",
+   "blurb": "Follow along as CNBC highlights the biggest stock moves of the day.",
+   "url": "https://www.cnbc.com/2026/12/03/stocks-moving-the-most-today-live-updates.html",
+   "published": "2026-12-03T17:52"
+  },
+  {
+   "id": "h9fb38467",
+   "source": "MarketWatch",
+   "beat": "markets",
+   "title": "The internet has an encryption problem. These cybersecurity stocks could be the biggest winners.",
+   "blurb": "An urgent warning from the NSA and tech giants could trigger a massive cybersecurity spending boom",
+   "url": "https://www.marketwatch.com/story/the-internet-has-an-encryption-problem-these-cybersecurity-stocks-could-be-the-biggest-winners-73731ea5?mod=mw_rss_topstories",
+   "published": "2026-12-03T17:52"
+  },
+  {
+   "id": "h43fec5ea",
+   "source": "BBC Business",
+   "beat": "world",
+   "title": "Electricity grid operator boss resigns as government backs fresh leadership",
+   "blurb": "The government says it supports the decision by Neso's board that fresh leadership was needed",
+   "url": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-03T17:49"
+  },
+  {
+   "id": "h05c3946f",
+   "source": "MarketWatch",
+   "beat": "markets",
+   "title": "Stocks are bouncing \u2014 but bonds are still stressed out about the AI trade",
+   "blurb": "\u201cCredit needs to stay calm,\u201d says one strategist. \u201cOtherwise, the Fed becomes the Grinch as it relates to markets.\u201d",
+   "url": "https://www.marketwatch.com/story/stocks-are-shrugging-off-novembers-ai-scare-but-bonds-are-still-stressed-out-6cd81fb3?mod=mw_rss_topstories",
+   "published": "2026-12-03T17:48"
+  },
+  {
+   "id": "h8c825bcf",
+   "source": "Bloomberg Politics",
+   "beat": "policy",
+   "title": "Senator Ricketts Proposes Subpoena of Nvidia Board Members",
+   "blurb": "US Senator Pete Ricketts challenges Nvidia CEO Jensen Huang over reports that he denied an inappropriate relationship with a Megaspeed executive and that Nvidia's board later found his romantic relationships and lack of candor violated the company\u2019s code of conduct. (Source:\u2026",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-03/sen-ricketts-proposes-subpoena-of-nvidia-board-members-video",
+   "published": "2026-12-03T17:44"
+  },
+  {
+   "id": "hfbc1b23c",
+   "source": "CNBC",
+   "beat": "markets",
+   "title": "Jensen Huang testimony focuses on affairs, China chip diversion: Live updates",
+   "blurb": "Follow Nvidia CEO Jensen Huang's testimony today before the Senate on AI chip export controls, China questions and Nvidia stock reaction.",
+   "url": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html",
+   "published": "2026-12-03T17:43"
+  },
+  {
+   "id": "h128f6619",
+   "source": "MarketWatch",
+   "beat": "markets",
+   "title": "What it\u2019s like to study abroad \u2014 40 years after graduating from college",
+   "blurb": "University programs in places like Italy and Japan give adults a chance to be students again.",
+   "url": "https://www.marketwatch.com/story/what-its-like-to-study-abroad-40-years-after-graduating-from-college-9542351c?mod=mw_rss_topstories",
+   "published": "2026-12-03T17:43"
+  },
+  {
+   "id": "h0cdc9642",
+   "source": "MarketWatch",
+   "beat": "markets",
+   "title": "What Warren Buffett can teach families about estate planning",
+   "blurb": "As people mourn the iconic investor, they should also heed his estate-planning wisdom.",
+   "url": "https://www.marketwatch.com/story/what-warren-buffett-can-teach-families-about-estate-planning-c5c5fe17?mod=mw_rss_topstories",
+   "published": "2026-12-03T17:43"
+  },
+  {
+   "id": "h016489a3",
+   "source": "The Verge",
+   "beat": "tech",
+   "title": "My AI shopping agent failed me on Black Friday",
+   "blurb": "Leading up to the holiday shopping season, tech companies have introduced consumer-facing bots that can read a person's email, browse the web, and supposedly make purchases on their behalf. The promise is that AI could search for items, go through the checkout process on\u2026",
+   "url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
+   "published": "2026-12-03T17:42"
   }
  ],
  "feeds": 27,
- "scanned": 229
+ "scanned": 239
 }

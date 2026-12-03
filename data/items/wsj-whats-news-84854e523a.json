@@ -1,0 +1,99 @@
+{
+ "id": "wsj-whats-news-84854e523a",
+ "source_id": "wsj-whats-news",
+ "source_name": "WSJ What's News",
+ "kind": "podcast",
+ "title": "Could AI Usher In Bitcoin Doomsday?",
+ "url": "https://www.wsj.com/podcasts/whats-news",
+ "media_url": "https://dowjones.simplecastaudio.com/3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b/episodes/7567dea5-1061-4b66-bc42-809574792e8e/audio/128/default.mp3?aid=rss_feed&awCollectionId=3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b&awEpisodeId=7567dea5-1061-4b66-bc42-809574792e8e&feed=BA5QWI2p",
+ "published": "2026-12-03",
+ "duration": 995,
+ "digest_date": "2026-12-03",
+ "backend": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "summary": {
+  "segments": [
+   "Bitcoin drops on AI crypto fears",
+   "Flock Safety cuts workforce",
+   "BHP and London Mining copper project",
+   "Cahill Gordon merger talks stall",
+   "Europe fears US social media threat",
+   "Digital hoarding and cloud storage"
+  ],
+  "headline": "Bitcoin hits two-year low on AI encryption fears; Europe views US social media as national security threat",
+  "tldr": "Cryptocurrencies sank to a two-year low after AI warnings exposed potential flaws in digital encryption standards. Meanwhile, European leaders increasingly view US-owned social media platforms as a threat to their democracies amid strained transatlantic relations.",
+  "key_points": [
+   {
+    "point": "Bitcoin dropped to a two-year low following an urgent NSA warning for sensitive networks to upgrade their encryption standards.",
+    "why_it_matters": "Encryption is the foundational security layer for digital coins; any perceived vulnerability threatens the entire asset class."
+   },
+   {
+    "point": "Anthropic discovered a theoretical danger for a next-generation approach to encryption designed for quantum computing.",
+    "why_it_matters": "It suggests that widely used encryption forms could potentially be cracked with the help of AI, unsettling markets ahead of schedule."
+   },
+   {
+    "point": "Surveillance technology company Flock Safety laid off nearly 400 employees, representing about 30% of its workforce, following municipal contract cancellations.",
+    "why_it_matters": "Public backlash regarding privacy rights and camera misuse directly impacted the company's business model and staffing levels."
+   },
+   {
+    "point": "BHP and London Mining approved the first stage of an $8.7 billion copper project in Argentina.",
+    "why_it_matters": "The long-term mine aims to supply vital copper for electric vehicles and data centers over a projected operational span of more than 70 years."
+   },
+   {
+    "point": "Yaroslav Trafimov reported that European leaders view US-controlled social media algorithms as a national security risk due to foreign-backed political interference.",
+    "why_it_matters": "A lack of homegrown European tech platforms leaves local democracies vulnerable to foreign influence campaigns and deepfakes."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "-30%",
+    "context": "The share of Flock Safety's workforce laid off amid municipal contract cancellations."
+   },
+   {
+    "figure": "$8.7 billion",
+    "context": "The total cost of the approved copper and gold mining project in Argentina."
+   },
+   {
+    "figure": "70 years",
+    "context": "The potential operational lifespan of the new mining site in Argentina."
+   }
+  ],
+  "lesson": "When a technology relies entirely on an underlying security standard, any credible threat to that foundation triggers immediate panic and capital flight across the sector.",
+  "opinions_and_predictions": [
+   "Alex Osipovich (Wall Street Journal) notes that there is a lot of panic in crypto markets right now over potential underlying tech flaws.",
+   "Nery Singh (Cognition) stated that human defenders have run out of capacity to remediate cyber attacks at the speed they are arriving.",
+   "Yaroslav Trafimov (Wall Street Journal) believes that European angst is broadening regarding whether the traditional West still exists amid a breakdown in transatlantic ties."
+  ],
+  "tickers": [
+   "Apple (AAPL)",
+   "Google (GOOGL)",
+   "Microsoft (MSFT)"
+  ],
+  "glossary": [
+   {
+    "term": "Encryption",
+    "definition": "The process of converting information into a secret code to hide its true meaning.",
+    "example": "Cryptocurrencies use encryption as the foundational technology that secures digital coins."
+   },
+   {
+    "term": "Quantum computer",
+    "definition": "An advanced type of computer that uses quantum mechanics to solve complex mathematical problems much faster than conventional computers.",
+    "example": "Financial institutions and spy agencies are trying to beef up encryption standards for a post-quantum computing future."
+   },
+   {
+    "term": "Deepfake",
+    "definition": "AI-generated synthetic media where a person in an existing image or video is replaced with someone else's likeness.",
+    "example": "European officials cited deepfakes as a tool influencing politics and elections."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "cryptocurrency",
+   "cybersecurity",
+   "geopolitics",
+   "commodities"
+  ],
+  "quality_note": "The episode features reporting from Wall Street Journal journalists and quotes from startup executives and experts, balancing reported news with analytical commentary.",
+  "worth_reading": true
+ }
+}

@@ -96,6 +96,9 @@
  "autocallable": {
   "topic": "stocks"
  },
+ "autocracy": {
+  "topic": "other"
+ },
  "backers": {
   "topic": "companies"
  },
@@ -366,6 +369,9 @@
  "creative destruction": {
   "topic": "economy"
  },
+ "creator economy": {
+  "topic": "other"
+ },
  "credit default swap (cds)": {
   "topic": "bonds"
  },
@@ -412,6 +418,9 @@
  },
  "debt-to-asset ratio": {
   "topic": "companies"
+ },
+ "deepfake": {
+  "topic": "tech"
  },
  "defensive briefing": {
   "topic": "other"
@@ -526,6 +535,9 @@
  "employer match": {
   "topic": "personal"
  },
+ "encryption": {
+  "topic": "tech"
+ },
  "endowment": {
   "topic": "stocks"
  },
@@ -638,6 +650,9 @@
  },
  "force majeure": {
   "topic": "policy"
+ },
+ "forensic accounting": {
+  "topic": "companies"
  },
  "forward earnings": {
   "topic": "companies"
@@ -931,6 +946,9 @@
  "law fair": {
   "topic": "policy"
  },
+ "law of large numbers": {
+  "topic": "other"
+ },
  "lead azide": {
   "topic": "other"
  },
@@ -1076,6 +1094,9 @@
  },
  "municipal bond": {
   "topic": "bonds"
+ },
+ "mutual company": {
+  "topic": "companies"
  },
  "mutual fund": {
   "topic": "stocks"
@@ -1223,6 +1244,9 @@
  "ponzi scheme": {
   "topic": "personal"
  },
+ "post-quantum cryptography": {
+  "topic": "tech"
+ },
  "power of the purse": {
   "topic": "policy"
  },
@@ -1258,6 +1282,9 @@
  },
  "priced in": {
   "topic": "trading"
+ },
+ "primary market": {
+  "topic": "stocks"
  },
  "private equity": {
   "topic": "stocks"
@@ -1306,6 +1333,9 @@
  },
  "put option": {
   "topic": "trading"
+ },
+ "quantum computer": {
+  "topic": "tech"
  },
  "quit rate": {
   "topic": "economy"
@@ -1428,11 +1458,17 @@
  "salary cap": {
   "topic": "other"
  },
+ "same-store sales": {
+  "topic": "companies"
+ },
  "sandbox game": {
   "topic": "tech"
  },
  "saving": {
   "topic": "personal"
+ },
+ "secondary market": {
+  "topic": "stocks"
  },
  "section 301 investigation": {
   "topic": "policy"
@@ -1537,6 +1573,9 @@
  },
  "speculative assets": {
   "topic": "stocks"
+ },
+ "speculative selling": {
+  "topic": "trading"
  },
  "sponsored content": {
   "topic": "tech"
@@ -1669,6 +1708,10 @@
  },
  "ultra-processed food": {
   "topic": "other"
+ },
+ "ultra-processed foods": {
+  "topic": "energy",
+  "same_as": "ultra-processed food"
  },
  "upwelling": {
   "topic": "other"
