@@ -111,6 +111,9 @@
  "backtest": {
   "topic": "trading"
  },
+ "backwardation": {
+  "topic": "energy"
+ },
  "baked in": {
   "topic": "trading"
  },
@@ -161,6 +164,9 @@
  "bond market": {
   "topic": "bonds"
  },
+ "book value": {
+  "topic": "companies"
+ },
  "breakout / false breakout": {
   "topic": "trading"
  },
@@ -177,6 +183,9 @@
   "topic": "companies"
  },
  "cab and chassis": {
+  "topic": "other"
+ },
+ "calibration": {
   "topic": "other"
  },
  "cap table": {
@@ -236,6 +245,9 @@
  },
  "cigar butt investing": {
   "topic": "stocks"
+ },
+ "circle of competence": {
+  "topic": "personal"
  },
  "circular financing": {
   "topic": "companies"
@@ -440,6 +452,9 @@
  "digital twin": {
   "topic": "tech"
  },
+ "dilutive": {
+  "topic": "stocks"
+ },
  "disaggregate": {
   "topic": "other"
  },
@@ -451,6 +466,9 @@
  },
  "diversification": {
   "topic": "stocks"
+ },
+ "diversion": {
+  "topic": "other"
  },
  "dividend": {
   "topic": "stocks"
@@ -615,6 +633,9 @@
  "fdic insurance": {
   "topic": "banking"
  },
+ "feedback loop": {
+  "topic": "other"
+ },
  "fertility rate": {
   "topic": "other"
  },
@@ -641,6 +662,9 @@
  },
  "float": {
   "topic": "stocks"
+ },
+ "flow state": {
+  "topic": "other"
  },
  "fomo": {
   "topic": "personal"
@@ -732,6 +756,9 @@
  },
  "gridlock": {
   "topic": "policy"
+ },
+ "gross domestic income": {
+  "topic": "economy"
  },
  "gross domestic product (gdp)": {
   "topic": "economy"
@@ -842,6 +869,9 @@
  "idolatry of the innovator": {
   "topic": "other"
  },
+ "implicit put": {
+  "topic": "trading"
+ },
  "import prices": {
   "topic": "economy"
  },
@@ -916,6 +946,9 @@
  },
  "junk status": {
   "topic": "bonds"
+ },
+ "jurisdiction": {
+  "topic": "policy"
  },
  "k-shaped economy": {
   "topic": "economy"
@@ -1211,11 +1244,17 @@
  "peace dividend": {
   "topic": "economy"
  },
+ "peer review": {
+  "topic": "other"
+ },
  "pension": {
   "topic": "personal"
  },
  "permanent portfolio": {
   "topic": "stocks"
+ },
+ "permissionless": {
+  "topic": "crypto"
  },
  "permitting process": {
   "topic": "policy"
@@ -1270,6 +1309,9 @@
  },
  "price discovery": {
   "topic": "trading"
+ },
+ "price gouging": {
+  "topic": "economy"
  },
  "price takers": {
   "topic": "trading"
@@ -1335,6 +1377,9 @@
   "topic": "trading"
  },
  "quantum computer": {
+  "topic": "tech"
+ },
+ "quantum computing": {
   "topic": "tech"
  },
  "quit rate": {
@@ -1403,6 +1448,9 @@
  "reverse solicitation": {
   "topic": "policy"
  },
+ "revise and resubmit": {
+  "topic": "other"
+ },
  "rfid tags": {
   "topic": "tech"
  },
@@ -1466,6 +1514,9 @@
  },
  "saving": {
   "topic": "personal"
+ },
+ "second derivative": {
+  "topic": "trading"
  },
  "secondary market": {
   "topic": "stocks"
@@ -1586,6 +1637,9 @@
  "stablecoin": {
   "topic": "crypto"
  },
+ "stagnation": {
+  "topic": "economy"
+ },
  "standard deviation": {
   "topic": "trading"
  },
@@ -1597,6 +1651,9 @@
  },
  "strait of hormuz": {
   "topic": "energy"
+ },
+ "strategic asset allocation": {
+  "topic": "stocks"
  },
  "structured product": {
   "topic": "stocks",
@@ -1617,6 +1674,9 @@
  "supply chain": {
   "topic": "companies"
  },
+ "supply shock": {
+  "topic": "economy"
+ },
  "support": {
   "topic": "trading"
  },
@@ -1625,6 +1685,9 @@
  },
  "survivorship bias": {
   "topic": "trading"
+ },
+ "tactical asset allocation": {
+  "topic": "stocks"
  },
  "tail risk": {
   "topic": "trading"
@@ -1669,6 +1732,9 @@
  "think tank": {
   "topic": "other"
  },
+ "third space": {
+  "topic": "other"
+ },
  "time horizon": {
   "topic": "personal"
  },
@@ -1705,6 +1771,9 @@
  },
  "tunneling": {
   "topic": "companies"
+ },
+ "type 1 and type 2 errors": {
+  "topic": "other"
  },
  "ultra-processed food": {
   "topic": "other"
@@ -1793,6 +1862,9 @@
  },
  "yield curve": {
   "topic": "bonds"
+ },
+ "zirp": {
+  "topic": "economy"
  },
  "zoning": {
   "topic": "policy"

@@ -1,0 +1,97 @@
+{
+ "id": "prof-g-markets-eb0f80c90c",
+ "source_id": "prof-g-markets",
+ "source_name": "Prof G Markets",
+ "kind": "podcast",
+ "title": "Paul Kedrosky: The AI Boom Isn\u2019t Over Quite Yet",
+ "url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP1475045235.mp3",
+ "media_url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP1475045235.mp3",
+ "published": "2026-12-04",
+ "duration": 3349,
+ "digest_date": "2026-12-04",
+ "backend": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "summary": {
+  "segments": [
+   "Nvidia congressional hearings and Jensen Huang reinstatement",
+   "SpaceX and Tesla merger discussions",
+   "Hyperscalers and Amazon AWS model pricing",
+   "OpenAI private funding and upcoming IPO"
+  ],
+  "headline": "Nvidia congressional hearings, SpaceX-Tesla merger talks, and AI market liquidity",
+  "tldr": "Paul Kedrosky discusses the political intervention in Nvidia, the massive proposed merger between SpaceX and Tesla, and how institutional capital flows are shifting across major AI players. He notes that political rescues create dangerous moral hazards while hyperscalers continue to consolidate power.",
+  "key_points": [
+   {
+    "point": "Nvidia congressional hearings revealed that Blackwell chips were smuggled into Chinese data centers linked to Alice Huang, contradicting CEO Jensen Huang's initial statements.",
+    "why_it_matters": "Demonstrates the material dependency of Nvidia's business on restricted markets and increases regulatory uncertainty for shareholders."
+   },
+   {
+    "point": "Trump reinstated Jensen Huang as CEO and intervened to prevent a market collapse, which Paul Kedrosky compares to an implicit central bank put.",
+    "why_it_matters": "Political rescues create a moral hazard where market participants take on increasing risks assuming the government will always establish a floor."
+   },
+   {
+    "point": "SpaceX is reportedly moving closer to a merger with Tesla valued at around $3.4 trillion.",
+    "why_it_matters": "Represents an unusual corporate maneuver that may dilute value and serve to distract from underlying financial details of private units like X."
+   },
+   {
+    "point": "Amazon AWS announced a new frontier model priced aggressively at $3 per million output tokens, comparable to Chinese open-source models.",
+    "why_it_matters": "Shows that mega-cap hyperscalers are leveraging their massive balance sheets to aggressively undercut frontier lab pricing and act as major consolidators."
+   },
+   {
+    "point": "OpenAI reduced its fundraising target from $30 billion to $20 billion and is experiencing institutional pushback.",
+    "why_it_matters": "Reflects technical pricing concerns and high cash burn rates rather than necessarily poor fundamental prospects."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "$3.4T",
+    "context": "The combined valuation of the proposed merger between SpaceX and Tesla."
+   },
+   {
+    "figure": "$3",
+    "context": "The price per million output tokens for Amazon AWS's new frontier model."
+   },
+   {
+    "figure": "$20 billion",
+    "context": "OpenAI's revised fundraising target after reducing it from $30 billion."
+   }
+  ],
+  "lesson": "When a company's market dominance becomes intertwined with national political and economic stability, political leaders are incentivized to intervene to protect asset prices, which inadvertently encourages risk-taking and creates persistent regulatory uncertainty.",
+  "opinions_and_predictions": [
+   "Paul Kedrosky thinks that Jensen Huang being reinstated as CEO is actually a problem for shareholders because it ties the company closer to ongoing political scandals.",
+   "Paul Kedrosky expects that Nvidia will face endless, increasingly detailed congressional hearings early in the new year.",
+   "Paul Kedrosky predicts that hyperscalers will surprise people on the upside next year by building back their margins and leveraging cloud infrastructure in ways frontier labs cannot."
+  ],
+  "tickers": [
+   "Nvidia (NVDA)",
+   "Tesla (TSLA)",
+   "Amazon (AMZN)"
+  ],
+  "glossary": [
+   {
+    "term": "Hyperscaler",
+    "definition": "A large-scale provider of cloud computing and data storage infrastructure, such as Amazon AWS.",
+    "example": "AWS acts as a consolidator by providing massive token factories for cloud services."
+   },
+   {
+    "term": "Implicit put",
+    "definition": "An unwritten market expectation that a powerful authority or central bank will step in to rescue asset prices during a severe downturn.",
+    "example": "Trump's intervention to save Nvidia acted analogously to the historical Greenspan put."
+   },
+   {
+    "term": "Dilutive",
+    "definition": "Reducing the value or ownership percentage of existing shares when a company issues new stock or combines with another entity.",
+    "example": "The proposed merger between SpaceX and Tesla is described as profoundly dilutive."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "artificial intelligence",
+   "mergers and acquisitions",
+   "market liquidity",
+   "regulation"
+  ],
+  "quality_note": "Featuring Paul Kedrosky (managing partner at SK Ventures) as a guest alongside the host, the discussion combines reported political and financial news with expert analytical commentary and macroeconomic predictions.",
+  "worth_reading": true
+ }
+}

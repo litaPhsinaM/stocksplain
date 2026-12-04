@@ -1,0 +1,95 @@
+{
+ "id": "bloomberg-surveillance-16b96c87c1",
+ "source_id": "bloomberg-surveillance",
+ "source_name": "Bloomberg Surveillance",
+ "kind": "podcast",
+ "title": "Bloomberg Surveillance TV: December 3rd, 2026",
+ "url": "https://omny.fm/shows/bloomberg-surveillance/bloomberg-surveillance-tv-december-3rd-2026",
+ "media_url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8e704079-ca57-4eac-9741-ae27003e2b7f/0f13d9b4-6c49-458a-955f-b5150121dbc5/audio.mp3?utm_source=Podcast&in_playlist=9739700c-72c3-4176-ae55-ae27003e2b96",
+ "published": "2026-12-03",
+ "duration": 1250,
+ "digest_date": "2026-12-04",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "Nvidia policy risk and AI demand",
+   "Earnings growth and Fed policy outlook",
+   "Labor market and Fed communication",
+   "Nvidia Senate testimony and national security"
+  ],
+  "headline": "Nvidia faces Senate scrutiny; Fed policy outlook remains in focus",
+  "tldr": "Markets are navigating policy risks surrounding Nvidia's AI chip exports and broader concerns about slowing corporate earnings growth. Meanwhile, economists are calling for clearer communication from the Federal Reserve regarding its future interest rate path.",
+  "key_points": [
+   {
+    "point": "Angelo Karkafis (Edward Jones) argues that AI infrastructure demand remains strong, even as policy scrutiny increases.",
+    "why_it_matters": "It suggests that despite regulatory headwinds, the underlying business case for AI investment remains intact."
+   },
+   {
+    "point": "Earnings growth is expected to slow from 30% to roughly 15%, which Karkafis views as a rational adjustment.",
+    "why_it_matters": "A transition from rapid growth to a more sustainable pace is a normal part of the economic cycle that markets are already pricing in."
+   },
+   {
+    "point": "Claudia Sahm (New Century Advisors) emphasizes that the Federal Reserve needs to communicate a clear 'stopping rule' for rate hikes.",
+    "why_it_matters": "Without a clear reaction function, market uncertainty increases, making it difficult for participants to anticipate policy shifts."
+   },
+   {
+    "point": "Nvidia CEO Jensen Huang faces conflicting testimony regarding compliance and export controls during Senate hearings.",
+    "why_it_matters": "The outcome of these hearings could lead to stricter export regulations, impacting the company's ability to operate in key markets."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "30%",
+    "context": "The rate of earnings growth experienced this year, which is expected to slow."
+   },
+   {
+    "figure": "15%",
+    "context": "The projected sustainable level of earnings growth for the coming period."
+   },
+   {
+    "figure": "4%",
+    "context": "The typical annual downward revision in analyst earnings estimates."
+   }
+  ],
+  "lesson": "When a company faces high regulatory or political scrutiny, the market often discounts the stock in anticipation of potential earnings revisions, even if the underlying technological demand remains robust.",
+  "opinions_and_predictions": [
+   "Angelo Karkafis (Edward Jones) predicts the Fed will reach 'peak hawkishness' in the next few months and may pivot in the middle of 2027.",
+   "Claudia Sahm (New Century Advisors) believes the Fed will eventually adopt a clearer communication strategy regarding its reaction function.",
+   "Amos Hochstein (Former White House senior advisor) suggests that the US must implement international regimes similar to those used during the nuclear era to control technology re-exports."
+  ],
+  "tickers": [
+   "Nvidia (NVDA)"
+  ],
+  "glossary": [
+   {
+    "term": "Dot plot",
+    "definition": "A chart showing the individual interest rate projections of Federal Reserve officials.",
+    "example": "The Fed will release a revised dot plot next week."
+   },
+   {
+    "term": "Hyperscalers",
+    "definition": "Large cloud computing companies that require massive infrastructure and data center capacity.",
+    "example": "Hyperscalers are the primary drivers of Nvidia's earnings."
+   },
+   {
+    "term": "Second derivative",
+    "definition": "In finance, this refers to the rate of change of a trend, such as whether earnings growth is accelerating or decelerating.",
+    "example": "Slowing from 30% to 15% growth represents a negative second derivative."
+   },
+   {
+    "term": "Hawkish",
+    "definition": "A preference for higher interest rates to keep inflation in check.",
+    "example": "The Fed's language will determine how hawkish they sound next year."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "ai stocks",
+   "interest rates",
+   "geopolitics"
+  ],
+  "quality_note": "The source features professional analysts and former government officials providing expert commentary, though some political claims regarding specific administrations remain speculative.",
+  "worth_reading": true
+ }
+}

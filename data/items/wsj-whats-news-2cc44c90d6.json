@@ -1,0 +1,101 @@
+{
+ "id": "wsj-whats-news-2cc44c90d6",
+ "source_id": "wsj-whats-news",
+ "source_name": "WSJ What's News",
+ "kind": "podcast",
+ "title": "A Bruising Day on Capitol Hill for Nvidia\u2019s Jensen Huang",
+ "url": "https://www.wsj.com/podcasts/whats-news",
+ "media_url": "https://dowjones.simplecastaudio.com/3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b/episodes/1c27dd4f-e7a3-45e4-abca-9eb43e9caad0/audio/128/default.mp3?aid=rss_feed&awCollectionId=3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b&awEpisodeId=1c27dd4f-e7a3-45e4-abca-9eb43e9caad0&feed=BA5QWI2p",
+ "published": "2026-12-03",
+ "duration": 604,
+ "digest_date": "2026-12-04",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "Nvidia CEO Jensen Huang grilled by Senate",
+   "Trump administration mixed messages on Ukraine",
+   "Bipartisan bill to ban Chinese cars",
+   "Crypto sell-off amid AI encryption fears",
+   "States targeting airport gas station price gouging"
+  ],
+  "headline": "Nvidia CEO faces Senate grilling; crypto slides on AI security fears",
+  "tldr": "Nvidia CEO Jensen Huang faced intense Senate scrutiny over supply chain issues and personal ties to Chinese intelligence. Meanwhile, crypto markets fell as AI-driven cybersecurity concerns intensified, and lawmakers moved to regulate airport gas pricing.",
+  "key_points": [
+   {
+    "point": "Nvidia CEO Jensen Huang admitted that company chips are being smuggled into China despite previous denials.",
+    "why_it_matters": "This highlights supply chain oversight challenges and raises national security concerns regarding restricted technology."
+   },
+   {
+    "point": "Bitcoin fell 12% as fears grew that AI advancements could break the encryption securing digital currencies.",
+    "why_it_matters": "The sell-off demonstrates how emerging technological threats can rapidly impact speculative asset classes."
+   },
+   {
+    "point": "A bipartisan bill aims to ban Chinese-manufactured cars in the US for at least 15 years due to potential spying risks.",
+    "why_it_matters": "This reflects growing legislative efforts to decouple critical technology and infrastructure from foreign adversaries."
+   },
+   {
+    "point": "State officials are pursuing legal action against gas stations near airports for excessive price gouging.",
+    "why_it_matters": "Inconsistent state-level definitions of price gouging make it difficult for regulators to enforce uniform consumer protections."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "-12%",
+    "context": "The daily decline in Bitcoin price amid cybersecurity fears."
+   },
+   {
+    "figure": "$53,000",
+    "context": "The price level Bitcoin fell below, marking its lowest point since February 2024."
+   },
+   {
+    "figure": "15 years",
+    "context": "The proposed duration for a ban on Chinese cars in the US."
+   }
+  ],
+  "lesson": "When a company's market position relies on complex global supply chains, regulatory or geopolitical shifts can create sudden, material risks to its operations and leadership credibility.",
+  "opinions_and_predictions": [
+   "Elizabeth Warren (Senator) believes Jensen Huang should be prosecuted if crimes are uncovered.",
+   "Donald Trump (President) called Jensen Huang the 'Babe Ruth of the chip industry'.",
+   "Anisa Gardizi (WSJ Reporter) thinks the Senate hearing showed the issues surrounding Nvidia are far from over.",
+   "Marco Rubio (Secretary of State) stated Russia is not serious about negotiating a Ukraine peace deal.",
+   "David Uberti (WSJ Reporter) predicts continued pressure on cryptocurrency prices due to boom and bust cycles."
+  ],
+  "tickers": [
+   "Nvidia (NVDA)",
+   "Coinbase (COIN)",
+   "CrowdStrike (CRWD)"
+  ],
+  "glossary": [
+   {
+    "term": "Price gouging",
+    "definition": "The act of raising prices on essential goods to an unfair level, often during a crisis or when consumers have no other options.",
+    "example": "Gas stations near airports charging significantly more than local averages."
+   },
+   {
+    "term": "Encryption",
+    "definition": "The process of converting information into a code to prevent unauthorized access.",
+    "example": "The security technology that protects Bitcoin transactions."
+   },
+   {
+    "term": "Quantum computing",
+    "definition": "A type of computing that uses quantum mechanics to solve problems much faster than traditional computers, potentially threatening current encryption.",
+    "example": "Stocks in this sector rallied as cybersecurity fears increased."
+   },
+   {
+    "term": "Jurisdiction",
+    "definition": "The official power or territory over which a legal authority has the right to make decisions and enforce laws.",
+    "example": "Price gouging laws vary by jurisdiction, making enforcement difficult."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "geopolitics",
+   "technology",
+   "cryptocurrency",
+   "regulation"
+  ],
+  "quality_note": "The report combines verified accounts of Senate testimony and legislative actions with analyst commentary on market trends and geopolitical disagreements.",
+  "worth_reading": true
+ }
+}
