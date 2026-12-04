@@ -1,0 +1,75 @@
+{
+ "id": "squawk-pod-ba5f4abd41",
+ "source_id": "squawk-pod",
+ "source_name": "Squawk Pod (CNBC)",
+ "kind": "podcast",
+ "title": "The Path with Becky Quick: A Mother\u2019s Fight for Treatment",
+ "url": "https://www.cnbc.com",
+ "media_url": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/2abef7ca-625f-4c74-9157-968d7da67c81/episodes/5acab961-e775-4558-bef5-e25049ca147c/audio/128/default.mp3?aid=rss_feed&awCollectionId=2abef7ca-625f-4c74-9157-968d7da67c81&awEpisodeId=5acab961-e775-4558-bef5-e25049ca147c&feed=VHAcgaw_",
+ "published": "2026-12-04",
+ "duration": 3841,
+ "digest_date": "2026-12-04",
+ "backend": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "summary": {
+  "segments": [
+   "Introduction to rare disease podcast",
+   "Angelman syndrome and early diagnosis",
+   "Allison's background in veterinary medicine",
+   "Starting a veterinary IR program",
+   "Reflections on life with Quincy"
+  ],
+  "headline": "A Mother's Fight for Treatment in Rare Disease",
+  "tldr": "CNBC anchor Becky Quick interviews Allison Bart about her journey raising a daughter with Angelman syndrome. The episode explores the challenges of rare diseases and the determination required to push for medical innovation.",
+  "key_points": [
+   {
+    "point": "Quincy received a positive test for a microdeletion on chromosome 15, leading to a diagnosis of Angelman syndrome.",
+    "why_it_matters": "A rare disease diagnosis forces families into the role of lifelong advocates from day one."
+   },
+   {
+    "point": "Angelman syndrome is a neurodevelopmental disorder defined by intellectual disability, seizures, and lack of speech or independent living.",
+    "why_it_matters": "It reframes how families view the capabilities and medical needs of affected children."
+   },
+   {
+    "point": "Allison and her husband were academic professors who started the first interventional radiology program in New York City for veterinary medicine.",
+    "why_it_matters": "Their professional background in pushing boundaries in veterinary medicine shaped their refusal to accept limitations in human medicine."
+   },
+   {
+    "point": "Allison notes that veterinary medicine was far ahead of human medicine in certain interventional techniques when she was training.",
+    "why_it_matters": "It highlights disparities in how medical innovation is applied across different fields."
+   }
+  ],
+  "numbers": [],
+  "lesson": "When existing systems lack solutions for a complex problem, individuals often have to build new paths and advocate for innovation themselves (advocacy-driven research).",
+  "opinions_and_predictions": [
+   "Becky Quick thinks listeners will find the journey to therapeutics unforgettable.",
+   "Allison Bart believes Quincy is joy and that she brings her family down to the natural world they should be living in daily."
+  ],
+  "tickers": [],
+  "glossary": [
+   {
+    "term": "microdeletion",
+    "definition": "A small chromosomal deletion that removes a tiny piece of DNA.",
+    "example": "A microdeletion on chromosome 15 causes Angelman syndrome."
+   },
+   {
+    "term": "interventional radiology",
+    "definition": "A medical field that uses imaging guidance to perform minimally invasive procedures.",
+    "example": "Allison and her husband started the first interventional radiology program in New York City for veterinary medicine."
+   },
+   {
+    "term": "neurodevelopmental disorder",
+    "definition": "A group of disorders that impair the development of the brain and central nervous system.",
+    "example": "Angelman syndrome and SYNGAP1 are neurodevelopmental disorders."
+   }
+  ],
+  "level": "beginner",
+  "topics": [
+   "rare disease",
+   "healthcare",
+   "biotech"
+  ],
+  "quality_note": "The source features a personal interview conducted by a journalist with a parent and scientist, blending emotional narrative with professional background, but contains mostly qualitative lived experience rather than quantitative data.",
+  "worth_reading": true
+ }
+}

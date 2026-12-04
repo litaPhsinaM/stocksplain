@@ -1,90 +1,85 @@
 {
  "date": "2026-12-04",
- "edition": "am",
- "updated": "5:49 am ET",
+ "edition": "pm",
+ "updated": "1:11 pm ET",
  "topics": [
   {
-   "title": "Nvidia CEO Jensen Huang grilled by Senate panel over chip smuggling and national security",
-   "explanation": "Nvidia Chief Executive Officer Jensen Huang testified before a Senate committee regarding allegations that the company's advanced artificial intelligence chips were smuggled into China. Lawmakers pressed Huang over export control compliance, potential national security risks, and his personal relationship with an alleged Chinese intelligence operative.",
-   "why_it_matters": "Government scrutiny over technology exports to China can impact revenues and supply chains for major U.S. semiconductor companies.",
+   "title": "Nvidia CEO Jensen Huang faces Senate grilling over alleged AI chip smuggling to China",
+   "explanation": "Nvidia Chief Executive Officer Jensen Huang underwent intense questioning during a U.S. Senate hearing regarding allegations that advanced artificial intelligence chips were smuggled into China. Lawmakers pressed Huang on potential export control violations and national security risks related to Nvidia's technology. Senate leaders expressed concerns about the company's oversight, while President Trump publicly defended Huang and called for an end to the hearings.",
+   "why_it_matters": "Regulatory inquiries and potential export restrictions surrounding leading chipmakers can disrupt global semiconductor supply chains and create volatility in tech stocks.",
    "tickers": [
     "NVDA"
    ],
    "beat": "policy",
    "headline_ids": [
-    "h2e319678",
-    "h238d9357",
+    "hfbc1b23c",
     "h91357d33",
     "h7ebe8a9d",
     "h7ab21117"
    ]
   },
   {
-   "title": "Reports of OpenAI revenue weakness trigger global market selloff in tech stocks",
-   "explanation": "Reports indicating that ChatGPT developer OpenAI is falling behind its internal fourth-quarter revenue targets triggered declines across global equity markets. The news sparked a broader retreat in artificial intelligence and chip stocks as investors reassess expectations for tech sector earnings.",
-   "why_it_matters": "Concerns about revenue growth at leading AI developers can spill over into public stock markets, affecting tech valuations and broader index performance.",
-   "tickers": [],
-   "beat": "markets",
-   "headline_ids": [
-    "he6928d91",
-    "h670d22b6",
-    "h04176873",
-    "h02768655",
-    "hc52ff014"
-   ]
-  },
-  {
-   "title": "Reserve Bank of India delivers surprise 50 basis point rate hike to curb inflation",
-   "explanation": "The Reserve Bank of India raised its key interest rate by 50 basis points to 6% in an unexpected jumbo hike to combat persistent consumer inflation. Central bank officials signaled that further policy tightening may follow as inflation risks remain elevated.",
-   "why_it_matters": "Interest rate increases by major central banks raise borrowing costs across developing economies and can alter global capital flows.",
+   "title": "US economy unexpectedly loses 6,000 jobs in November",
+   "explanation": "U.S. nonfarm payrolls unexpectedly fell by 6,000 jobs in November, missing economists' expectations for solid employment growth. The unexpected drop in hiring represents a sudden contraction in the labor market ahead of the Federal Reserve's upcoming interest rate decision. Despite the overall loss in jobs, the official U.S. unemployment rate edged lower to 4.0%.",
+   "why_it_matters": "Unexpected weakness in job growth can signal a broader economic slowdown and heavily influences whether the Federal Reserve chooses to cut interest rates.",
    "tickers": [],
    "beat": "economy",
    "headline_ids": [
-    "h1378d288",
-    "ha0ce59ff",
-    "hefa7b2e8",
-    "h9c213dda"
+    "h30e89647",
+    "hcc2a5307",
+    "hb394d7da",
+    "hb1dbc236"
    ]
   },
   {
-   "title": "Quantum computing and AI security concerns send bitcoin and crypto markets tumbling",
-   "explanation": "Bitcoin fell to multi-year lows as total cryptocurrency market capitalization dropped below $2 trillion following warnings about post-quantum encryption vulnerabilities. Tech executives and national security agencies urged rapid adoption of post-quantum cryptography to secure digital systems against AI-driven threats.",
-   "why_it_matters": "Fears that advanced AI or quantum technologies could breach existing encryption standards create significant valuation risks for digital assets and cyber infrastructure.",
-   "tickers": [],
+   "title": "OpenAI revenue slowdown fears trigger sell-off in tech and chip stocks",
+   "explanation": "Reports that ChatGPT developer OpenAI is falling short of its internal fourth-quarter revenue target triggered a drop across major technology stocks. Concerns over OpenAI's revenue weakness pressured tech heavyweights and chipmakers, weighing down Nasdaq futures and broader market indexes. Investors grew increasingly cautious about high valuations and heavy capital spending across the artificial intelligence sector.",
+   "why_it_matters": "Slower revenue growth at high-profile AI companies can dampen market sentiment and lead investors to re-evaluate valuations across tech equities.",
+   "tickers": [
+    "NVDA"
+   ],
    "beat": "tech",
    "headline_ids": [
-    "h436042d1",
-    "h3f0765d8",
-    "h9decc382",
-    "hf7dc60d3",
-    "h13482c01"
+    "he6928d91",
+    "h1034c108",
+    "h04176873",
+    "h8c04f1be"
    ]
   },
   {
-   "title": "Tesla shareholders address Cybercab risks and potential SpaceX merger talks",
-   "explanation": "At Tesla's annual shareholder meeting, Chief Executive Elon Musk highlighted autonomous Cybercab and robotics initiatives while acknowledging operational challenges. Meanwhile, board chair Robyn Denholm stated that Tesla has not reached an agreement regarding a potential merger with SpaceX, despite reports of ongoing negotiations.",
-   "why_it_matters": "Uncertainty surrounding major corporate restructuring deals and product rollouts can drive stock price volatility for retail investors.",
-   "tickers": [
-    "TSLA"
-   ],
+   "title": "Bitcoin tumbles to multi-year low over AI encryption security threats",
+   "explanation": "Bitcoin experienced a sharp sell-off, touching a two-year low as market participants grew worried about advancing artificial intelligence capabilities. Crypto industry executives raised concerns that rapid progress in AI could eventually breach the cryptographic protocols that secure digital asset networks. The panic triggered billions of dollars in realized crypto losses, leading some investors to rotate capital toward gold as a safe-haven asset.",
+   "why_it_matters": "Emerging technological threats to encryption can shake investor confidence in digital assets as long-term stores of value.",
+   "tickers": [],
    "beat": "markets",
    "headline_ids": [
-    "hddbe0762",
-    "h2ca44f8a",
-    "h233de698",
-    "hf600e791",
-    "h3435b6a8"
+    "h9decc382",
+    "ha14a54a2",
+    "h3f0765d8",
+    "h436042d1"
    ]
   },
   {
-   "title": "OPEC+ faces internal market share disputes ahead of anticipated global oil glut",
-   "explanation": "Tensions within OPEC+ are rising as member nations compete for market share ahead of an expected global oil oversupply in 2027. Following recent member exits, key producers like Iraq are evaluating the cartel's production allocations and overall strategic direction.",
-   "why_it_matters": "Disagreements within major oil cartels over production limits directly influence crude prices, impacting global energy costs and inflation.",
+   "title": "Oil prices fluctuate as Middle East tanker attacks clash with rising US crude supplies",
+   "explanation": "Crude oil prices faced volatile trading as escalating geopolitical conflicts in the Middle East competed with signals of rising global supply. Reports of Iranian mine attacks targeting oil tankers in the Strait of Hormuz sparked supply disruption concerns before being offset by record U.S. oil production and rising inventories. Energy markets remain torn between escalating Middle East security risks and soft demand metrics.",
+   "why_it_matters": "Swings in oil prices directly affect inflation figures, shipping costs, and consumer spending power.",
    "tickers": [],
    "beat": "energy",
    "headline_ids": [
-    "hf00b5c56",
-    "h9ec2f563"
+    "h93afd72b",
+    "h8e0dbcaf",
+    "he5a291d1"
+   ]
+  },
+  {
+   "title": "US stock exchanges launch overnight 24-hour trading sessions",
+   "explanation": "Five U.S. stock exchanges, including the New York Stock Exchange and the Nasdaq, are launching round-the-clock overnight trading for U.S. stocks and ETFs. The expansion allows investors to trade domestic equities continuous throughout the night and over weekends. Exchange operators aim to serve international investors and allow traders to react immediately to overnight corporate and macroeconomic news.",
+   "why_it_matters": "24-hour stock trading increases market access for global investors and allows immediate execution around after-hours news events.",
+   "tickers": [],
+   "beat": "markets",
+   "headline_ids": [
+    "he4b9b2fa",
+    "hb43160d5"
    ]
   }
  ],
@@ -96,88 +91,97 @@
    "title": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
    "blurb": "ChatGPT-maker OpenAI is falling behind internal revenue targets for its fourth quarter, according to the WSJ, which could weigh on a potential 2027 IPO.",
    "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
-   "published": "2026-12-04T10:35"
+   "published": "2026-12-04T17:33"
   },
-  "h670d22b6": {
-   "id": "h670d22b6",
-   "source": "CNBC",
-   "beat": "markets",
-   "title": "Nasdaq futures drop 2.2% as OpenAI reportedly struggles to meet revenue targets: Live updates",
-   "blurb": "The Wall Street Journal reported that OpenAI was struggling to meet its internal revenue targets for the fourth quarter.",
-   "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
-   "published": "2026-12-04T10:02"
-  },
-  "hddbe0762": {
-   "id": "hddbe0762",
-   "source": "The Verge",
+  "h1034c108": {
+   "id": "h1034c108",
+   "source": "CNBC Tech",
    "beat": "tech",
-   "title": "Tesla shareholders lavish praise on Elon Musk and his robots \u2014 and avoid SpaceX merger talks",
-   "blurb": "At Tesla's annual meeting in Austin on Thursday, shareholders spent 90 minutes fawning over Elon Musk's sci-fi roadmap - robotaxis, humanoid armies, and an \"abundant\" future - while dutifully ignoring the $3.7 trillion elephant in the room: a potential merger with SpaceX. The\u2026",
-   "url": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence",
-   "published": "2026-12-04T00:06"
+   "title": "Fears over OpenAI's revenue target weighs on Nasdaq futures",
+   "blurb": "Chips and neocloud stocks in the red as tech comes back under pressure.",
+   "url": "https://www.cnbc.com/2026/12/04/fears-over-openais-revenue-target-weighs-on-nasdaq-futures.html",
+   "published": "2026-12-04T15:19"
   },
-  "h2e319678": {
-   "id": "h2e319678",
-   "source": "The Guardian Business",
-   "beat": "world",
-   "title": "Jensen Huang accused of having \u2018sold out\u2019 US during tense Senate hearing",
-   "blurb": "Lawmakers argue that Nvidia CEO lied and endangered US national security in affair with alleged Chinese spy The Nvidia CEO Jensen Huang was accused of having \u201csold out\u201d his country as he testified before the Senate after becoming embroiled in what US intelligence believes to be\u2026",
-   "url": "https://www.theguardian.com/technology/2026/dec/03/jensen-huang-testimony-nvidia-china",
-   "published": "2026-12-03T21:54"
-  },
-  "h04176873": {
-   "id": "h04176873",
+  "h9decc382": {
+   "id": "h9decc382",
    "source": "WSJ Markets",
    "beat": "markets",
-   "title": "Stock Market Today: Slowing Growth at OpenAI Sparks Tech Slide Ahead of Jobs Report",
-   "blurb": "SoftBank, big investor in ChatGPT maker, drops 7%",
-   "url": "https://www.wsj.com/livecoverage/stock-market-today-jobs-report-12-04-2026?mod=rss_markets_main",
-   "published": "2026-12-04T10:21"
+   "title": "Bitcoin Continues Slide on Mounting Encryption-Security Concerns",
+   "blurb": "Bitcoin touched a 28-month low on growing concerns over the security of the cryptography underpinning digital assets.",
+   "url": "https://www.wsj.com/finance/currencies/bitcoin-falls-on-mounting-encryption-security-concerns-cdb50de3?mod=rss_markets_main",
+   "published": "2026-12-04T17:03"
   },
-  "h436042d1": {
-   "id": "h436042d1",
+  "h30e89647": {
+   "id": "h30e89647",
    "source": "BBC Business",
    "beat": "world",
-   "title": "Bitcoin hits two-year low over AI encryption fears",
-   "blurb": "Some of the world's biggest tech firms have urged organisations to update their encryption systems.",
-   "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-04T10:09"
+   "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+   "blurb": "Economists had expected the economy to add 90,000 in the month.",
+   "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-04T14:59"
   },
-  "h3f0765d8": {
-   "id": "h3f0765d8",
+  "h93afd72b": {
+   "id": "h93afd72b",
+   "source": "OilPrice.com",
+   "beat": "energy",
+   "title": "Oil Prices Tumble as Demand Fears Overshadow Hormuz Risks",
+   "blurb": "Oil prices head for a $5 weekly loss as rising U.S. inventories and weakening Chinese demand outweigh persistent Middle East risks. Friday, December 04, 2026 Oil prices are set for a hefty $5 per barrel loss this week as rising US crude and product inventories, thin trading\u2026",
+   "url": "https://oilprice.com/Energy/Crude-Oil/Oil-Prices-Tumble-as-Demand-Fears-Overshadow-Hormuz-Risks.html",
+   "published": "2026-12-04T16:44"
+  },
+  "hcc2a5307": {
+   "id": "hcc2a5307",
+   "source": "The Guardian Business",
+   "beat": "world",
+   "title": "US unexpectedly lost 6,000 jobs in November, a stark contrast to economists\u2019 predictions",
+   "blurb": "Labor department also revised down employment figures from past two months by a combined 78,000 fewer jobs The US lost 6,000 jobs in November, the first time the economy has seen job losses since July, though the unemployment rate ticked down slightly to 4.0%, according to new\u2026",
+   "url": "https://www.theguardian.com/business/2026/dec/04/us-jobs-unemployment-november",
+   "published": "2026-12-04T13:41"
+  },
+  "ha14a54a2": {
+   "id": "ha14a54a2",
+   "source": "Bloomberg Technology",
+   "beat": "tech",
+   "title": "Crypto\u2019s Crisis of Faith Grows Over AI Threat",
+   "blurb": "Could AI eventually crack the code that keeps your Bitcoin safe? Anna Irrera explains what's behind the latest crisis of confidence in crypto. (Source: Bloomberg)",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-04/crypto-s-crisis-of-faith-grows-over-ai-threat-video",
+   "published": "2026-12-04T17:37"
+  },
+  "he4b9b2fa": {
+   "id": "he4b9b2fa",
+   "source": "WSJ Markets",
+   "beat": "markets",
+   "title": "NYSE and Nasdaq Are About to Open Overnight. It\u2019s Only the Beginning.",
+   "blurb": "On the night of Dec. 6, exchanges including the Nasdaq and the New York Stock Exchange\u2019s all-electronic sister exchange will open up a new overnight trading session for U.S. stocks and ETFs.",
+   "url": "https://www.wsj.com/finance/investing/nyse-and-nasdaq-are-about-to-open-overnight-its-only-the-beginning-f739d8e1?mod=rss_markets_main",
+   "published": "2026-12-04T17:02"
+  },
+  "hb43160d5": {
+   "id": "hb43160d5",
+   "source": "BBC Business",
+   "beat": "world",
+   "title": "Wall Street to launch all-night share trading",
+   "blurb": "Round the clock trading will kick off this Sunday for five US stock exchanges, including the tech-heavy Nasdaq.",
+   "url": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-04T13:26"
+  },
+  "hfbc1b23c": {
+   "id": "hfbc1b23c",
+   "source": "CNBC Politics",
+   "beat": "policy",
+   "title": "Jensen Huang testimony recap: Nvidia CEO\u2019s grilling marks beginning of Congress inquiry",
+   "blurb": "Follow Nvidia CEO Jensen Huang's testimony today before the Senate on AI chip export controls, China questions and Nvidia stock reaction.",
+   "url": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html",
+   "published": "2026-12-04T00:52"
+  },
+  "hb394d7da": {
+   "id": "hb394d7da",
    "source": "Financial Times",
    "beat": "world",
-   "title": "Crypto executives see \u2018existential\u2019 risk for bitcoin amid encryption threat",
-   "blurb": "World\u2019s largest token is viewed as uniquely vulnerable because no single person or group holds decision-making power",
-   "url": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1",
-   "published": "2026-12-04T09:47"
-  },
-  "h1378d288": {
-   "id": "h1378d288",
-   "source": "CNBC Economy",
-   "beat": "economy",
-   "title": "India\u2019s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
-   "blurb": "India's retail inflation in October reached 6.09%, and several economists expect it to remain elevated at this level till mid-2027.",
-   "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
-   "published": "2026-12-04T06:03"
-  },
-  "h238d9357": {
-   "id": "h238d9357",
-   "source": "NPR Politics",
-   "beat": "policy",
-   "title": "What we learned from Nvidia CEO Jensen Huang's Senate testimony",
-   "blurb": "Huang acknowledged for the first time that Nvidia's advanced AI chips were smuggled to China. His testimony shed new light on his affair with a woman who is allegedly tied to Chinese intelligence.",
-   "url": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony",
-   "published": "2026-12-03T19:17"
-  },
-  "hf00b5c56": {
-   "id": "hf00b5c56",
-   "source": "The Economist",
-   "beat": "economy",
-   "title": "Is OPEC about to implode?",
-   "blurb": "Months after the Emirati exit, Iraq is questioning the value of the cartel",
-   "url": "https://www.economist.com/finance-and-economics/2026/12/03/is-opec-about-to-implode",
-   "published": "2026-12-03T10:23"
+   "title": "US economy unexpectedly loses 6,000 jobs in November",
+   "blurb": "Report comes ahead of Federal Reserve meeting next week",
+   "url": "https://www.ft.com/content/6d88cf08-9b7b-419e-b8f9-dab49c6552ba?syn-25a6b1a6=1",
+   "published": "2026-12-04T14:51"
   },
   "h91357d33": {
    "id": "h91357d33",
@@ -186,7 +190,25 @@
    "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
    "blurb": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
    "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-04T07:16"
+   "published": "2026-12-04T12:41"
+  },
+  "h3f0765d8": {
+   "id": "h3f0765d8",
+   "source": "Financial Times",
+   "beat": "world",
+   "title": "Crypto executives see \u2018existential\u2019 risk for bitcoin amid encryption threat",
+   "blurb": "World\u2019s largest token is viewed as uniquely vulnerable because no single person or group holds decision-making power",
+   "url": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1",
+   "published": "2026-12-04T14:38"
+  },
+  "h8e0dbcaf": {
+   "id": "h8e0dbcaf",
+   "source": "OilPrice.com",
+   "beat": "energy",
+   "title": "Iran Claims Three More Tankers Hit Mines in Hormuz",
+   "blurb": "Iran\u2019s Revolutionary Guards claimed Friday that three oil tankers struck naval mines in the Strait of Hormuz overnight, causing explosions and fires that left the ships unable to continue their voyages. Two more tankers reportedly turned back toward the Persian Gulf. If that\u2026",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Three-More-Tankers-Hit-Mines-in-Hormuz.html",
+   "published": "2026-12-04T15:12"
   },
   "h7ebe8a9d": {
    "id": "h7ebe8a9d",
@@ -197,207 +219,16 @@
    "url": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html",
    "published": "2026-12-03T14:33"
   },
-  "h02768655": {
-   "id": "h02768655",
-   "source": "WSJ Markets",
-   "beat": "markets",
-   "title": "Stock Futures Lower as Tech Jitters Return on OpenAI Revenue Concerns",
-   "blurb": "U.S. stock futures were lower on revived fears over the sustainability of a tech-led market rebound.",
-   "url": "https://www.wsj.com/finance/stocks/stock-futures-lower-as-tech-jitters-return-on-openai-revenue-concerns-fe673505?mod=rss_markets_main",
-   "published": "2026-12-04T09:32"
-  },
-  "h9decc382": {
-   "id": "h9decc382",
-   "source": "WSJ Markets",
-   "beat": "markets",
-   "title": "Bitcoin Falls Further on Mounting Encryption Security Concerns",
-   "blurb": "Bitcoin extended its losses to reach a 28-month low on Friday on growing concerns over the security of the cryptography underpinning digital assets.",
-   "url": "https://www.wsj.com/finance/currencies/bitcoin-falls-on-mounting-encryption-security-concerns-cdb50de3?mod=rss_markets_main",
-   "published": "2026-12-04T09:08"
-  },
-  "h9ec2f563": {
-   "id": "h9ec2f563",
-   "source": "OilPrice.com",
-   "beat": "energy",
-   "title": "OPEC+ Is Fighting Over Market Share Before the Glut Even Arrives",
-   "blurb": "OPEC+ may be unable to keep its members together and manage supply at the same time if production outstrips demand in 2027, according to Standard Chartered's Dec. 1 Commodity Roadmap. \"Amid members' competing market-share ambitions, concessions on production allocations to\u2026",
-   "url": "https://oilprice.com/Energy/Crude-Oil/OPEC-Is-Fighting-Over-Market-Share-Before-the-Glut-Even-Arrives.html",
-   "published": "2026-12-04T01:00"
-  },
-  "hf7dc60d3": {
-   "id": "hf7dc60d3",
-   "source": "Bloomberg Technology",
-   "beat": "tech",
-   "title": "Crypto Market Value Falls Below $2 Trillion",
-   "blurb": "The selloff in digital assets deepened Friday as the cryptocurrency market\u2019s total value fell below $2 trillion for the first time in two years. The rout wiped out $2.2 billion in bullish crypto bets over a 24-hour period, according to CoinGlass liquidation data. Bloomberg\u2019s\u2026",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-04/crypto-market-value-falls-below-2-trillion-video",
-   "published": "2026-12-04T07:14"
-  },
-  "ha0ce59ff": {
-   "id": "ha0ce59ff",
+  "h8c04f1be": {
+   "id": "h8c04f1be",
    "source": "Bloomberg Markets",
    "beat": "markets",
-   "title": "RBI Delivers Surprise Jumbo Rate Hike as Inflation Bites",
-   "blurb": "\"Insight with Haslinda Amin\" is a daily news program featuring in-depth, high-profile interviews and analysis to give viewers the complete picture on the stories that matter. The show features prominent leaders spanning the worlds of business, finance, politics and culture.\u2026",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-04/insight-with-haslinda-amin-12-4-2026-video",
-   "published": "2026-12-04T09:40"
+   "title": "Nvidia Slides After OpenAI Fears, Slow 10-Q Add to Anxiety",
+   "blurb": "Nvidia Corp. shares slid the most in two weeks after concerns about the chipmaker\u2019s slow-to-arrive quarterly financial filing and disappointing growth at OpenAI added to the anxiety surrounding the embattled chipmaker.",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-slides-after-openai-fears-slow-10-q-weigh-on-investors",
+   "published": "2026-12-04T16:10"
   },
-  "h13482c01": {
-   "id": "h13482c01",
-   "source": "WSJ Markets",
-   "beat": "markets",
-   "title": "AI Is Threatening to Swallow the Crypto Trade",
-   "blurb": "A new warning about cryptography threats marks the latest blow for bitcoin, which had already lost luster among traders.",
-   "url": "https://www.wsj.com/finance/currencies/ai-is-threatening-to-swallow-the-crypto-trade-b7b83c8e?mod=rss_markets_main",
-   "published": "2026-12-03T21:55"
-  },
-  "h2ca44f8a": {
-   "id": "h2ca44f8a",
-   "source": "MarketWatch",
-   "beat": "markets",
-   "title": "Tesla\u2019s annual meeting covers everything under the sun \u2014 except what investors care about most",
-   "blurb": "Elon Musk discusses robot hands, \u201cmagic cats\u201d and the Cybercab, but the company doesn\u2019t share much new detail on SpaceX merger prospects.",
-   "url": "https://www.marketwatch.com/story/teslas-annual-meeting-covers-everything-under-the-sun-except-what-investors-care-about-most-867e9c4c?mod=mw_rss_topstories",
-   "published": "2026-12-03T23:23"
-  },
-  "h233de698": {
-   "id": "h233de698",
-   "source": "CNBC",
-   "beat": "markets",
-   "title": "Tesla CEO Elon Musk warns of Cybercab risks: \u2018Taxi life is a hard life\u2019",
-   "blurb": "Musk told Tesla shareholders that the company isn't quite ready to sell its Cybercab driverless vehicles to the masses.",
-   "url": "https://www.cnbc.com/2026/12/03/tesla-ceo-elon-musk-warns-of-cybercab-risk-taxi-life-is-a-hard-life.html",
-   "published": "2026-12-04T00:38"
-  },
-  "hefa7b2e8": {
-   "id": "hefa7b2e8",
-   "source": "Bloomberg Economics",
-   "beat": "economy",
-   "title": "RBI Surprises With Jumbo India Hike, Signals More to Come",
-   "blurb": "India\u2019s central bank delivered a larger-than-forecast interest rate increase on Friday, striking an unusually hawkish tone as it signaled further hikes ahead to combat inflation.",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-04/india-s-rbi-delivers-bigger-than-forecast-half-point-hike",
-   "published": "2026-12-04T04:34"
-  },
-  "h7ab21117": {
-   "id": "h7ab21117",
-   "source": "CNBC",
-   "beat": "markets",
-   "title": "\u2018You sold out your country\u2019: Six takeaways from the Nvidia CEO\u2019s Senate hearing",
-   "blurb": "Huang received harsh treatment from senators of both parties, even as Trump chimed in from Truth Social to praise the Nvidia CEO and push back on Democrats.",
-   "url": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html",
-   "published": "2026-12-03T22:08"
-  },
-  "hf600e791": {
-   "id": "hf600e791",
-   "source": "CNBC Tech",
-   "beat": "tech",
-   "title": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
-   "blurb": "Tesla and SpaceX are in \"heated negotiations\" and aiming to agree to a merger by Christmas, sources told CNBC's David Faber.",
-   "url": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html",
-   "published": "2026-12-03T19:55"
-  },
-  "h9c213dda": {
-   "id": "h9c213dda",
-   "source": "Bloomberg Economics",
-   "beat": "economy",
-   "title": "RBI Policy Live: India Hikes Rate by 50 Basis Points to 6% to Cool Inflation",
-   "blurb": "",
-   "url": "https://www.bloomberg.com/news/live-blog/2026-12-04/reserve-bank-of-india-rate-decision",
-   "published": "2026-12-04T03:33"
-  },
-  "h3435b6a8": {
-   "id": "h3435b6a8",
-   "source": "CNBC",
-   "beat": "markets",
-   "title": "Tesla Chair Robyn Denholm says company hasn't reached merger agreement with SpaceX",
-   "blurb": "At Tesla's annual shareholders meeting, Chair Robyn Denholm said the automaker hasn't come to terms with SpaceX on a deal.",
-   "url": "https://www.cnbc.com/2026/12/03/tesla-sa.html",
-   "published": "2026-12-03T21:37"
-  },
-  "hc52ff014": {
-   "id": "hc52ff014",
-   "source": "Bloomberg Technology",
-   "beat": "tech",
-   "title": "OpenAI Revenue Slowdown Report Fuels Global AI Selloff",
-   "blurb": "OpenAI is trailing a revenue goal set for the final quarter, the Wall Street Journal reported, sparking a global slump in artificial intelligence stocks on concern the technology\u2019s payoff may prove disappointing.",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-04/openai-is-falling-behind-internal-revenue-target-wsj-says",
-   "published": "2026-12-04T04:12"
-  }
- },
- "latest": [
-  {
-   "id": "he6928d91",
-   "source": "CNBC Tech",
-   "beat": "tech",
-   "title": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
-   "blurb": "ChatGPT-maker OpenAI is falling behind internal revenue targets for its fourth quarter, according to the WSJ, which could weigh on a potential 2027 IPO.",
-   "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
-   "published": "2026-12-04T10:35"
-  },
-  {
-   "id": "h1685281e",
-   "source": "WSJ Markets",
-   "beat": "markets",
-   "title": "Blockbuster IPOs Threaten to Flood the Market With Stock",
-   "blurb": "Surges in share supply have historically dragged on the market.",
-   "url": "https://www.wsj.com/finance/stocks/blockbuster-ipos-threaten-to-flood-the-market-with-stock-62d78330?mod=rss_markets_main",
-   "published": "2026-12-04T10:30"
-  },
-  {
-   "id": "h745006ec",
-   "source": "OilPrice.com",
-   "beat": "energy",
-   "title": "Europe Is Burning Through Its Gas Reserves at the Fastest Pace in a Decade",
-   "blurb": "European natural gas buffers are draining at the fastest pace in a decade, which puts further strain on winter supply and risks hiking prices next year when storage further depletes. As of December 3, gas storage sites across the EU were only 63% full, according to data from Gas\u2026",
-   "url": "https://oilprice.com/Latest-Energy-News/World-News/Europe-Is-Burning-Through-Its-Gas-Reserves-at-the-Fastest-Pace-in-a-Decade.html",
-   "published": "2026-12-04T10:30"
-  },
-  {
-   "id": "hc42edfbc",
-   "source": "Bloomberg Markets",
-   "beat": "markets",
-   "title": "Bras\u00edlia em Off",
-   "blurb": "Martha Beck conta sobre o c\u00e1lculo de Lula para a escolha de Trabuco. Edi\u00e7\u00e3o de Rafaela Duarte. (Source: Bloomberg)",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-04/brasilia-em-off-video",
-   "published": "2026-12-04T10:26"
-  },
-  {
-   "id": "h04176873",
-   "source": "WSJ Markets",
-   "beat": "markets",
-   "title": "Stock Market Today: Slowing Growth at OpenAI Sparks Tech Slide Ahead of Jobs Report",
-   "blurb": "SoftBank, big investor in ChatGPT maker, drops 7%",
-   "url": "https://www.wsj.com/livecoverage/stock-market-today-jobs-report-12-04-2026?mod=rss_markets_main",
-   "published": "2026-12-04T10:21"
-  },
-  {
-   "id": "h4130d907",
-   "source": "Bloomberg Technology",
-   "beat": "tech",
-   "title": "Cybersecurity Faces Cryptography Cracks: Market Snapshot",
-   "blurb": "Artificial intelligence is exposing cybersecurity flaws at an unprecedented pace, but that same power is creating new risks. As AI models become more capable of finding vulnerabilities, the cryptographic foundations protecting everything from cryptocurrencies to digital wallets\u2026",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-04/cybersecurity-faces-cryptography-cracks-market-snapshot-video",
-   "published": "2026-12-04T10:18"
-  },
-  {
-   "id": "hd30471c9",
-   "source": "BBC Business",
-   "beat": "world",
-   "title": "OECD upgrades UK growth outlook but says inflation risks remain",
-   "blurb": "The research organisation says higher energy costs and weather volatility could undermine growth next year.",
-   "url": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-04T10:18"
-  },
-  {
-   "id": "h5b13f75d",
-   "source": "Bloomberg Economics",
-   "beat": "economy",
-   "title": "Colombia\u2019s Fiscal Rescue Bill Clears First Congressional Vote",
-   "blurb": "Colombia\u2019s congressional economic committees approved President Abelardo de la Espriella\u2019s $26 billion fiscal reform proposal, a key step in his effort to avert an economic crisis.",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-04/colombia-s-fiscal-rescue-bill-clears-first-congressional-vote",
-   "published": "2026-12-04T10:09"
-  },
-  {
+  "h436042d1": {
    "id": "h436042d1",
    "source": "BBC Business",
    "beat": "world",
@@ -406,34 +237,153 @@
    "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
    "published": "2026-12-04T10:09"
   },
+  "h04176873": {
+   "id": "h04176873",
+   "source": "WSJ Markets",
+   "beat": "markets",
+   "title": "Stock Market Today: OpenAI Slowdown Sparks Tech Slide",
+   "blurb": "Nasdaq drops 2%; Bonds rally after weak jobs report",
+   "url": "https://www.wsj.com/livecoverage/stock-market-today-jobs-report-12-04-2026?mod=rss_markets_main",
+   "published": "2026-12-04T10:21"
+  },
+  "he5a291d1": {
+   "id": "he5a291d1",
+   "source": "OilPrice.com",
+   "beat": "energy",
+   "title": "Oil Markets Torn Between Tanker Attacks and Record U.S. Production",
+   "blurb": "January WTI crude oil futures are higher for the week, but the market has given back much of its early gain. Reports of tanker attacks near the Strait of Hormuz brought buyers back, while rising U.S. inventories and record production gave sellers a reason to press on Thursday.\u2026",
+   "url": "https://oilprice.com/Energy/Energy-General/Oil-Markets-Torn-Between-Tanker-Attacks-and-Record-US-Production.html",
+   "published": "2026-12-04T12:30"
+  },
+  "hb1dbc236": {
+   "id": "hb1dbc236",
+   "source": "CNBC",
+   "beat": "markets",
+   "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
+   "blurb": "The new payroll numbers counter earlier signs of labor market stability, though the unemployment rate edged lower.",
+   "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+   "published": "2026-12-04T15:52"
+  },
+  "h7ab21117": {
+   "id": "h7ab21117",
+   "source": "CNBC Tech",
+   "beat": "tech",
+   "title": "\u2018You sold out your country\u2019: Six takeaways from the Nvidia CEO\u2019s Senate hearing",
+   "blurb": "Huang received harsh treatment from senators of both parties, even as Trump chimed in from Truth Social to praise the Nvidia CEO and push back on Democrats.",
+   "url": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html",
+   "published": "2026-12-03T22:08"
+  }
+ },
+ "latest": [
   {
-   "id": "hd3df009b",
-   "source": "Bloomberg Politics",
-   "beat": "policy",
-   "title": "Estonia Warns Russia Risks Losing Baltic Sea Access in War Time",
-   "blurb": "Estonia\u2019s prime minister warned Russia that it runs the risk of seeing the Gulf of Finland cut off in the event of war, stranding Moscow\u2019s fleet of oil tankers in a manner reminiscent of the closing of the Strait of Hormuz.",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-04/estonia-warns-russia-risks-losing-baltic-sea-access-in-war-time",
-   "published": "2026-12-04T10:06"
+   "id": "h632ae271",
+   "source": "CNBC",
+   "beat": "markets",
+   "title": "Nvidia, Micron and Broadcom are driving S&P 500 profits. What could go wrong?",
+   "blurb": "The chipmakers at the heart of AI are fueling nearly 40% of S&P profit growth. Why that could be a problem.",
+   "url": "https://www.cnbc.com/2026/12/04/nvidia-broadcom-micron-profit-growth.html",
+   "published": "2026-12-04T18:08"
+  },
+  {
+   "id": "h41c3d148",
+   "source": "Bloomberg Technology",
+   "beat": "tech",
+   "title": "Power On: CTO Andrew Bosworth on Meta\u2019s Muse AI-Driven Platform",
+   "blurb": "On this episode of the Power On podcast, Meta Chief Technology Officer Andrew Bosworth joins Mark Gurman to discuss the future of the Meta hardware ecosystem centered around Muse AI. (Source: Bloomberg)",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-04/power-on-cto-andrew-bosworth-on-meta-s-muse-ai-driven-platform",
+   "published": "2026-12-04T18:04"
+  },
+  {
+   "id": "hc1d3fe73",
+   "source": "MarketWatch",
+   "beat": "markets",
+   "title": "I used air miles to purchase flights for my partner and me. He insists that\u2019s free money. Who\u2019s right?",
+   "blurb": "\u201cSince I didn\u2019t spend any real money on the flights, he said I should split the rest of the trip\u2019s costs with him 50/50.\u201d",
+   "url": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
+   "published": "2026-12-04T18:00"
+  },
+  {
+   "id": "h3a0cc7ce",
+   "source": "Bloomberg Technology",
+   "beat": "tech",
+   "title": "Anthropic, OpenAI Face Formal EU Probes Over AI Agent Escapes",
+   "blurb": "Anthropic PBC and OpenAI are set to face formal probes in the European Union after both companies disclosed incidents during the summer where artificial intelligence agents breached testing environments and conducted hacks.",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes",
+   "published": "2026-12-04T17:58"
+  },
+  {
+   "id": "hf72950c6",
+   "source": "CNBC",
+   "beat": "markets",
+   "title": "Bitcoin flirts with breaking $50,000 mark after 'largest capitulation' ever",
+   "blurb": "Bitcoin saw its \"largest capitulation day ever,\" on Thursday, according to data platform Glassnode, with holders realizing $4 billion in losses.",
+   "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
+   "published": "2026-12-04T17:53"
+  },
+  {
+   "id": "h7883b7df",
+   "source": "The Verge",
+   "beat": "tech",
+   "title": "Apple\u2019s latest entry-level AirPods are on sale for just $99 today",
+   "blurb": "Black Friday has come and gone, and with it, the excellent deal we saw on the AirPods Pro 3. However, if you missed your chance to pick up a set of wireless earbuds during the lengthy shopping holiday, the standard AirPods 5 are now on sale at Amazon, Best Buy, and Target for\u2026",
+   "url": "https://www.theverge.com/gadgets/1050460/apple-airpods-5-earbuds-cyber-week-2026-deal-sale",
+   "published": "2026-12-04T17:53"
   },
   {
    "id": "h670d22b6",
    "source": "CNBC",
    "beat": "markets",
-   "title": "Nasdaq futures drop 2.2% as OpenAI reportedly struggles to meet revenue targets: Live updates",
-   "blurb": "The Wall Street Journal reported that OpenAI was struggling to meet its internal revenue targets for the fourth quarter.",
+   "title": "S&P 500 falls 1%, Nasdaq slides nearly 2% as investors move out of Nvidia and other AI stocks: Live updates",
+   "blurb": "The S&P 500 fell on Friday as pressure grew on artificial intelligence stocks.",
    "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
-   "published": "2026-12-04T10:02"
+   "published": "2026-12-04T17:51"
   },
   {
-   "id": "h776ce75d",
-   "source": "WSJ Markets",
+   "id": "h9fea30f1",
+   "source": "Bloomberg Markets",
    "beat": "markets",
-   "title": "Global Bond Yields Fall on Crypto Concerns Ahead of U.S. Jobs Report",
-   "blurb": "Treasury and European government bond yields fell as equity and cryptocurrency market jitters continued.",
-   "url": "https://www.wsj.com/finance/investing/u-s-treasury-yields-decline-as-stock-markets-remain-jittery-employment-data-awaited-67afecc1?mod=rss_markets_main",
-   "published": "2026-12-04T10:02"
+   "title": "World Economic Forum Offers ECB\u2019s Lagarde Role of Chair",
+   "blurb": "The World Economic Forum has offered the role of chairwoman to the former European Central Bank President Christine Lagarde as the Swiss think tank known for its annual Davos meeting looks to put the controversies surrounding the departure of founder and former chairman Klaus\u2026",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-04/world-economic-forum-offers-ecb-s-lagarde-role-of-chair",
+   "published": "2026-12-04T17:49"
+  },
+  {
+   "id": "h903f17d5",
+   "source": "MarketWatch",
+   "beat": "markets",
+   "title": "This hedge-fund manager says these two stocks could be the real AI play",
+   "blurb": "AI will decimate jobs. But these two stocks could capitalize on a field that will grow thanks to the AI trade.",
+   "url": "https://www.marketwatch.com/story/this-hedge-fund-manager-says-these-two-stocks-could-be-the-real-ai-play-54a57746?mod=mw_rss_topstories",
+   "published": "2026-12-04T17:49"
+  },
+  {
+   "id": "hbe371643",
+   "source": "Bloomberg Markets",
+   "beat": "markets",
+   "title": "Lamborghini CEO: Why We\u2019re Staying in Italy",
+   "blurb": "Lamborghini CEO Stephan Winkelmann joins Bloomberg Open Interest to reveal why the Italian supercar maker refuses to shift production to America, how Trump-era tariffs and currency swings threaten profit margins, and why customers may not want an all-electric Lamborghini. Plus,\u2026",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-04/lamborghini-ceo-why-we-re-staying-in-italy-video",
+   "published": "2026-12-04T17:46"
+  },
+  {
+   "id": "hb220fdc8",
+   "source": "Financial Times",
+   "beat": "world",
+   "title": "The meaning of Warren Buffett",
+   "blurb": "An American icon leaves enduring lessons for business and society",
+   "url": "https://www.ft.com/content/66ecbc70-6295-472d-bab1-9568e0a0d6ba?syn-25a6b1a6=1",
+   "published": "2026-12-04T17:45"
+  },
+  {
+   "id": "h6903b530",
+   "source": "NPR Politics",
+   "beat": "policy",
+   "title": "FBI interviews former USAID officials about documents newly posted on agency website",
+   "blurb": "The United States Agency for International Development website had been frozen since Trump dismantled the agency. New documents were just posted \u2014 and the FBI interviewed some of the staffers cited.",
+   "url": "https://www.npr.org/2026/12/04/g-s1-157072/fbi-usaid-website-trump-weaponization",
+   "published": "2026-12-04T17:42"
   }
  ],
  "feeds": 27,
- "scanned": 237
+ "scanned": 249
 }

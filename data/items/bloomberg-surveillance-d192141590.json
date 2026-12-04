@@ -1,0 +1,108 @@
+{
+ "id": "bloomberg-surveillance-d192141590",
+ "source_id": "bloomberg-surveillance",
+ "source_name": "Bloomberg Surveillance",
+ "kind": "podcast",
+ "title": "Bloomberg Surveillance TV: December 4th, 2026",
+ "url": "https://omny.fm/shows/bloomberg-surveillance/bloomberg-surveillance-tv-december-4th-2026",
+ "media_url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8e704079-ca57-4eac-9741-ae27003e2b7f/5599be6e-95d7-4303-8697-b5160122d625/audio.mp3?utm_source=Podcast&in_playlist=9739700c-72c3-4176-ae55-ae27003e2b96",
+ "published": "2026-12-04",
+ "duration": 1410,
+ "digest_date": "2026-12-04",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "OpenAI revenue struggles and tech stock impact",
+   "Navigating valuations",
+   "Enterprise AI adoption trends and pricing pressures"
+  ],
+  "headline": "OpenAI growth concerns weigh on tech stocks as analysts debate AI valuations and earnings",
+  "tldr": "Stocks pulled back following reports that OpenAI is struggling to meet revenue targets and face difficulty expanding beyond engineering use cases. Market guests discussed whether slowing AI growth and high valuations signal a broader market transition or if a valuation reset could set up future gains.",
+  "key_points": [
+   {
+    "point": "OpenAI represents 40% of Microsoft's cloud backlog, Microsoft accounts for 22% of Nvidia's revenue, and Nvidia makes up 17% of Micron's revenue.",
+    "why_it_matters": "The high interdependence of these tech giants means that any slowdown or capital-raising struggle at OpenAI can cascade through the entire artificial intelligence hardware and software ecosystem."
+   },
+   {
+    "point": "The sticker price for AI models has dropped by 20% over 7 weeks, and the price per million tokens has fallen by half over the past 6 months.",
+    "why_it_matters": "Intense competition among model makers like OpenAI, Anthropic, and Amazon is driving down prices, which benefits end-users but creates revenue growth challenges for the AI model companies."
+   },
+   {
+    "point": "Cameron Dawson noted that consumer staples are trading at a nearly 50% premium to the overall market despite low earnings growth.",
+    "why_it_matters": "High valuations in defensive sectors make them risky places to hide, prompting investors to look for quality businesses and diversification outside of the crowded AI trade."
+   },
+   {
+    "point": "Aria Carzaran pointed out that the top 1% of businesses spend $10.2,000 per employee per month on AI, whereas the median firm spends only about 16%.",
+    "why_it_matters": "Heavy AI spending is currently concentrated among tech, finance, and technical services firms, making broader enterprise adoption outside of engineering workflows critical for future revenue growth."
+   },
+   {
+    "point": "The 2-year Treasury yield signals that the bond market expects the Federal Reserve to hike rates at least two more times in 2027.",
+    "why_it_matters": "Potential Federal Reserve rate hikes could become a fresh source of volatility for risk assets if wage data and labor market tightness persist."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "50%",
+    "context": "The valuation premium at which consumer staples are trading relative to the overall market, according to Cameron Dawson."
+   },
+   {
+    "figure": "40%",
+    "context": "OpenAI's share of Microsoft's cloud backlog, illustrating the deep linkages across the tech sector."
+   },
+   {
+    "figure": "22%",
+    "context": "Microsoft's share of Nvidia's total revenue."
+   },
+   {
+    "figure": "17%",
+    "context": "Nvidia's share of Micron's total revenue."
+   }
+  ],
+  "lesson": "When an entire sector's growth relies on capital-intensive spending concentrated within a small group of top-tier customers, increasing competition and falling end-user prices can quickly compress revenue growth for the underlying infrastructure providers.",
+  "opinions_and_predictions": [
+   "Cameron Dawson (New Edge Wealth) thinks that forward earnings per share (EPS) estimates could get cut, and expects earnings estimate cuts to be a source of volatility moving into 2027.",
+   "Cameron Dawson believes that positioning has reset to the point where institutional investors are deeply underweight, meaning it will not take much good news to draw them back in.",
+   "Cameron Dawson suggests that the October high in 10- and 30-year bond yields may effectively be the high for the next few months, leading to yield curve flattening.",
+   "Aria Carzaran (Ramp) believes that the release of highly performant open-weight models by U.S. companies like Amazon and Meta represents a significant threat to OpenAI and Anthropic."
+  ],
+  "tickers": [
+   "Microsoft (MSFT)",
+   "Nvidia (NVDA)",
+   "Micron Technology (MU)",
+   "Amazon (AMZN)",
+   "Meta Platforms (META)"
+  ],
+  "glossary": [
+   {
+    "term": "EPS estimates",
+    "definition": "Projections made by analysts regarding a company's earnings per share over future quarters or years.",
+    "example": "Cameron Dawson warned that forward EPS estimates could get cut as growth peaks."
+   },
+   {
+    "term": "Consumer staples",
+    "definition": "Essential products such as food, beverages, and household items that people need regardless of economic conditions.",
+    "example": "Consumer staples are trading at a nearly 50% premium to the overall market."
+   },
+   {
+    "term": "Yield curve flattening",
+    "definition": "A scenario where the gap between short-term and long-term interest rates narrows.",
+    "example": "The 2-year yield sitting at 4.88% has contributed to curve flattening."
+   },
+   {
+    "term": "Open-weight model",
+    "definition": "An artificial intelligence model whose underlying parameters and weights are publicly available for developers to use, modify, and run locally.",
+    "example": "Amazon releasing an open-weight model poses a threat to closed model providers like OpenAI."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "artificial intelligence",
+   "stock market",
+   "interest rates",
+   "earnings"
+  ],
+  "quality_note": "The episode features commentary from financial market analysts and fintech executives backed by survey data, spending metrics, and recent news reports.",
+  "worth_reading": true
+ }
+}

@@ -1,0 +1,96 @@
+{
+ "id": "indicator-1c21987888",
+ "source_id": "indicator",
+ "source_name": "The Indicator from Planet Money",
+ "kind": "podcast",
+ "title": "Is America\u2019s creative class shrinking?",
+ "url": "https://www.npr.org/2026/12/04/nx-s1-6064856/is-americas-creative-class-shrinking",
+ "media_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/f5eb4857-4c25-4dc6-8e06-036b7f25bde1/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=f5eb4857-4c25-4dc6-8e06-036b7f25bde1&feed=IFy3imsg&t=podcast&e=nx-s1-6064856&p=510325&d=537&size=8601687",
+ "published": "2026-12-04",
+ "duration": 537,
+ "digest_date": "2026-12-04",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "November jobs report overview",
+   "Creative class economic challenges",
+   "Cultural economics of creative labor",
+   "Measuring the creative workforce",
+   "Regional declines in creative jobs",
+   "Impact of AI on artists"
+  ],
+  "headline": "US creative sector faces regional job declines despite steady national workforce numbers",
+  "tldr": "While the overall US labor market remains stable, the creative sector is experiencing significant regional instability and anxiety. Economists note that while total artist employment has remained steady, workers face challenges from gig-economy volatility, generative AI, and declining production in hubs like California.",
+  "key_points": [
+   {
+    "point": "The US economy lost 6,000 jobs in November, though the unemployment rate dipped to 4%.",
+    "why_it_matters": "This provides a snapshot of the broader labor market health, which often masks specific sectoral struggles."
+   },
+   {
+    "point": "Creative workers often hold high levels of education but frequently experience lower earnings compared to other professionals with similar degrees.",
+    "why_it_matters": "This discrepancy highlights the unique economic challenges of pursuing careers in the arts."
+   },
+   {
+    "point": "Counting creative workers is difficult because the Census Bureau primarily tracks primary occupations, often missing artists who hold multiple jobs.",
+    "why_it_matters": "Official data may underrepresent the precarious nature of creative work, where many rely on gig-based income."
+   },
+   {
+    "point": "California has lost over 100,000 creative economy jobs since late 2022, according to Otis College of Art and Design.",
+    "why_it_matters": "This illustrates that national averages can obscure severe localized economic downturns in specific industries."
+   },
+   {
+    "point": "Generative AI is creating existential uncertainty for artists regarding job replacement, copyright, and the definition of authentic work.",
+    "why_it_matters": "Technological shifts are fundamentally changing the labor landscape for creative professionals."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "-6,000",
+    "context": "The number of jobs lost in the US economy during November."
+   },
+   {
+    "figure": "4%",
+    "context": "The national unemployment rate for November, down from 4.1% in October."
+   },
+   {
+    "figure": "1%",
+    "context": "The percentage of the total US labor force represented by artists."
+   },
+   {
+    "figure": "-100,000",
+    "context": "The number of creative economy jobs lost in California since late 2022."
+   }
+  ],
+  "lesson": "When labor market data relies on primary occupation reporting, it fails to capture the reality of gig-based sectors where workers hold multiple jobs, leading to a disconnect between official statistics and the lived experience of the workforce.",
+  "opinions_and_predictions": [
+   "Joanna Verankovich (Indiana University) believes there is no large-scale evidence that the US is losing its creative workforce despite widespread anecdotes of an apocalyptic environment for the arts."
+  ],
+  "tickers": [],
+  "glossary": [
+   {
+    "term": "Gig economy",
+    "definition": "A labor market characterized by the prevalence of short-term contracts or freelance work rather than permanent jobs.",
+    "example": "Artists often work multiple freelance gigs to sustain their careers."
+   },
+   {
+    "term": "Cultural economist",
+    "definition": "An economist who studies the production, distribution, and consumption of arts and culture.",
+    "example": "Joanna Verankovich uses economic theory to understand the labor market for actors and artists."
+   },
+   {
+    "term": "Generative AI",
+    "definition": "Artificial intelligence systems capable of generating text, images, or other media in response to prompts.",
+    "example": "Artists are concerned about AI replacing tasks like writing and image creation."
+   }
+  ],
+  "level": "beginner",
+  "topics": [
+   "labor market",
+   "creative economy",
+   "economics"
+  ],
+  "quality_note": "The report combines official BLS and Census data with academic analysis and personal anecdotes from creative workers, providing a balanced view of the sector's challenges.",
+  "worth_reading": true
+ }
+}

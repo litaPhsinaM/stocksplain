@@ -1,0 +1,80 @@
+{
+ "id": "freakonomics-4e75b4cf87",
+ "source_id": "freakonomics",
+ "source_name": "Freakonomics Radio",
+ "kind": "podcast",
+ "title": "698. Is Happiness the Wrong Goal?",
+ "url": "https://freakonomics.com",
+ "media_url": "https://mgln.ai/e/2/pdst.fm/e/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/2be48404-a43c-4fa8-a32c-760a3216272e/episodes/7ebb1ea6-cccc-4d1b-9c46-624e8e60334a/audio/128/default.mp3?aid=rss_feed&awCollectionId=2be48404-a43c-4fa8-a32c-760a3216272e&awEpisodeId=7ebb1ea6-cccc-4d1b-9c46-624e8e60334a&feed=Y8lFbOT4",
+ "published": "2026-12-04",
+ "duration": 3646,
+ "digest_date": "2026-12-04",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "George Loewenstein's critique of behavioral economics",
+   "The role of emotions in economic behavior",
+   "Systemic causes of human misery",
+   "Potential of chatbot therapy"
+  ],
+  "headline": "Behavioral economist George Loewenstein critiques his field's focus on individual behavior over systemic issues",
+  "tldr": "George Loewenstein, a pioneer of behavioral economics, argues that the field has failed to address human misery because it focuses too much on changing individual behavior rather than systemic problems. He suggests that emotions are fundamental to economic decision-making but have been largely ignored by both traditional and behavioral economists.",
+  "key_points": [
+   {
+    "point": "George Loewenstein argues that behavioral economics has failed to address human misery by focusing on individual behavior rather than holding corporations and governments accountable.",
+    "why_it_matters": "It suggests that current policy interventions may be misaligned by placing the burden of change on individuals instead of systemic structures."
+   },
+   {
+    "point": "Loewenstein identifies a 'hot-cold empathy gap,' where individuals in a calm state cannot accurately predict their behavior or feelings when in an emotional state.",
+    "why_it_matters": "This cognitive bias helps explain why people often make poor decisions during market volatility or high-stress situations."
+   },
+   {
+    "point": "The 'identifiable victim effect' describes the tendency for people to be more generous toward a single person in need than a group.",
+    "why_it_matters": "This demonstrates how human emotions, rather than rational calculation, drive charitable and economic decision-making."
+   },
+   {
+    "point": "Chatbots are being explored as a tool for mental health support, offering care at times when human therapists are unavailable.",
+    "why_it_matters": "Technology may fill gaps in mental health access, though it raises questions about the long-term impact on human social interaction."
+   }
+  ],
+  "numbers": [],
+  "lesson": "When a field of study focuses exclusively on individual choices, it may overlook systemic causes of outcomes; effective solutions require addressing both the individual's cognitive biases and the broader environment that influences those choices.",
+  "opinions_and_predictions": [
+   "George Loewenstein believes misery is inevitable and baked into human evolutionary programming.",
+   "George Loewenstein argues that behavioral economics has mostly failed to alleviate misery because it focuses on individual behavior while letting corporations and governments off the hook.",
+   "George Loewenstein believes that attention is as addictive as drugs."
+  ],
+  "tickers": [],
+  "glossary": [
+   {
+    "term": "Behavioral economics",
+    "definition": "A field of study that combines psychology and economics to understand how people actually make decisions, rather than how they would make them if they were perfectly rational.",
+    "example": "Loewenstein helped pioneer this field by incorporating psychological insights into economic models."
+   },
+   {
+    "term": "Hot-cold empathy gap",
+    "definition": "A cognitive bias where people in a calm, rational state (cold) struggle to understand or predict how they will feel or act when they are in an emotional, aroused state (hot).",
+    "example": "A person might think they will remain calm during a market crash, but they panic sell when it actually happens."
+   },
+   {
+    "term": "Identifiable victim effect",
+    "definition": "The tendency for people to offer greater aid to a specific, identifiable individual than to a larger, anonymous group of people in need.",
+    "example": "People are more likely to donate to one person in a crisis than to a statistical group of thousands."
+   },
+   {
+    "term": "Empirical",
+    "definition": "Based on observation or experience rather than theory or pure logic.",
+    "example": "Loewenstein's early career was built on empirical work that challenged standard economic theory."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "behavioral economics",
+   "psychology",
+   "mental health"
+  ],
+  "quality_note": "The source features an interview with a prominent academic in the field, providing personal insights and critiques of his own discipline, though the discussion of chatbot therapy remains speculative.",
+  "worth_reading": true
+ }
+}

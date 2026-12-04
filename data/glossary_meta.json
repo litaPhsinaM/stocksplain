@@ -66,6 +66,9 @@
  "amortize": {
   "topic": "banking"
  },
+ "annualized revenue": {
+  "topic": "companies"
+ },
  "apec": {
   "topic": "policy"
  },
@@ -140,8 +143,14 @@
  "bear market": {
   "topic": "stocks"
  },
+ "behavioral economics": {
+  "topic": "economy"
+ },
  "bellwether": {
   "topic": "stocks"
+ },
+ "benchmark rate": {
+  "topic": "economy"
  },
  "bid": {
   "topic": "trading"
@@ -337,6 +346,9 @@
  "consumer sentiment": {
   "topic": "economy"
  },
+ "consumer staples": {
+  "topic": "stocks"
+ },
  "containerization": {
   "topic": "other"
  },
@@ -400,6 +412,9 @@
  },
  "cuda": {
   "topic": "tech"
+ },
+ "cultural economist": {
+  "topic": "other"
  },
  "cutout": {
   "topic": "other"
@@ -550,6 +565,9 @@
  "emergency fund": {
   "topic": "personal"
  },
+ "empirical": {
+  "topic": "other"
+ },
  "employer match": {
   "topic": "personal"
  },
@@ -563,6 +581,9 @@
   "topic": "tech"
  },
  "eps": {
+  "topic": "companies"
+ },
+ "eps estimates": {
   "topic": "companies"
  },
  "equal-weighted index": {
@@ -629,6 +650,9 @@
  },
  "factor": {
   "topic": "stocks"
+ },
+ "fast entry": {
+  "topic": "trading"
  },
  "fdic insurance": {
   "topic": "banking"
@@ -742,6 +766,12 @@
  "gdp (gross domestic product)": {
   "topic": "economy"
  },
+ "generative ai": {
+  "topic": "tech"
+ },
+ "gig economy": {
+  "topic": "economy"
+ },
  "gini coefficient": {
   "topic": "economy"
  },
@@ -836,6 +866,9 @@
  "hot wallet": {
   "topic": "crypto"
  },
+ "hot-cold empathy gap": {
+  "topic": "personal"
+ },
  "hydropower": {
   "topic": "energy"
  },
@@ -863,6 +896,9 @@
  "icarus paradox": {
   "topic": "companies"
  },
+ "identifiable victim effect": {
+  "topic": "personal"
+ },
  "idiosyncratic risk": {
   "topic": "stocks"
  },
@@ -870,6 +906,9 @@
   "topic": "other"
  },
  "implicit put": {
+  "topic": "trading"
+ },
+ "implied volatility": {
   "topic": "trading"
  },
  "import prices": {
@@ -921,6 +960,9 @@
  },
  "interoperability": {
   "topic": "tech"
+ },
+ "interventional radiology": {
+  "topic": "other"
  },
  "invasive species": {
   "topic": "other"
@@ -1082,6 +1124,9 @@
  "mercantilism": {
   "topic": "economy"
  },
+ "microdeletion": {
+  "topic": "other"
+ },
  "microtransactions": {
   "topic": "tech"
  },
@@ -1137,6 +1182,9 @@
  "name, image, and likeness (nil)": {
   "topic": "policy"
  },
+ "nasdaq 100 index": {
+  "topic": "stocks"
+ },
  "nasdaq composite": {
   "topic": "stocks"
  },
@@ -1169,10 +1217,16 @@
  "net income": {
   "topic": "companies"
  },
+ "neurodevelopmental disorder": {
+  "topic": "other"
+ },
  "nimby": {
   "topic": "policy"
  },
  "nominal growth": {
+  "topic": "economy"
+ },
+ "nonfarm payrolls": {
   "topic": "economy"
  },
  "off-balance sheet loans": {
@@ -1187,6 +1241,10 @@
  "open-source": {
   "topic": "tech",
   "same_as": "open source"
+ },
+ "open-weight model": {
+  "topic": "tech",
+  "same_as": "openweight ai model"
  },
  "openweight ai model": {
   "topic": "tech"
@@ -1420,6 +1478,9 @@
  },
  "reconciliation bill": {
   "topic": "policy"
+ },
+ "reconstitution": {
+  "topic": "stocks"
  },
  "redlining": {
   "topic": "banking"
@@ -1861,6 +1922,9 @@
   "topic": "bonds"
  },
  "yield curve": {
+  "topic": "bonds"
+ },
+ "yield curve flattening": {
   "topic": "bonds"
  },
  "zirp": {

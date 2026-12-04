@@ -1,0 +1,104 @@
+{
+ "id": "wsj-whats-news-a1aaddf8b0",
+ "source_id": "wsj-whats-news",
+ "source_name": "WSJ What's News",
+ "kind": "podcast",
+ "title": "The State Going All-In on Data Centers",
+ "url": "https://www.wsj.com/podcasts/whats-news",
+ "media_url": "https://dowjones.simplecastaudio.com/3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b/episodes/2dd07d4c-cd6f-4c59-91c0-ee64d0a823b9/audio/128/default.mp3?aid=rss_feed&awCollectionId=3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b&awEpisodeId=2dd07d4c-cd6f-4c59-91c0-ee64d0a823b9&feed=BA5QWI2p",
+ "published": "2026-12-04",
+ "duration": 870,
+ "digest_date": "2026-12-04",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "OpenAI revenue targets and IPO pressure",
+   "Anthropic Nasdaq 100 inclusion",
+   "Tesla cyber cab production and expansion",
+   "Reserve Bank of India rate hike",
+   "Louisiana data center investment boom",
+   "Weekly arts and culture roundup"
+  ],
+  "headline": "OpenAI misses revenue targets; Louisiana sees data center investment surge",
+  "tldr": "OpenAI faces pressure after missing revenue goals, while Louisiana experiences an economic transformation driven by massive data center investments. Meanwhile, global central banks navigate interest rate decisions amid market volatility.",
+  "key_points": [
+   {
+    "point": "OpenAI ended November with $50 billion in annualized revenue, missing internal quarterly projections by nearly 20%.",
+    "why_it_matters": "Revenue shortfalls create uncertainty for the company's planned IPO and its competitive standing against rivals like Anthropic."
+   },
+   {
+    "point": "Meta increased its planned investment in a Louisiana data center from $10 billion to $50 billion.",
+    "why_it_matters": "This massive capital injection is transforming a historically poor region, creating thousands of jobs and fueling local service businesses."
+   },
+   {
+    "point": "The Reserve Bank of India raised its benchmark interest rate by 50 basis points to 6%.",
+    "why_it_matters": "The move was larger than the 25 basis point hike markets expected, signaling a shift in how central banks manage inflation amid global volatility."
+   },
+   {
+    "point": "Tesla is retooling service centers in multiple cities to support a fleet of autonomous cyber cabs.",
+    "why_it_matters": "The shift highlights Tesla's strategic pivot toward autonomous transport as its traditional vehicle business faces a two-year decline."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "$50B",
+    "context": "OpenAI's annualized revenue at the end of November."
+   },
+   {
+    "figure": "6%",
+    "context": "The new benchmark interest rate set by the Reserve Bank of India."
+   },
+   {
+    "figure": "$50B",
+    "context": "Meta's total planned investment for its Louisiana data center project."
+   },
+   {
+    "figure": "50 basis points",
+    "context": "The magnitude of the Reserve Bank of India's interest rate increase."
+   }
+  ],
+  "lesson": "When a company or region experiences a sudden, massive influx of capital, the economic impact ripples through local infrastructure and services, creating secondary winners like hospitality and construction support.",
+  "opinions_and_predictions": [
+   "Elon Musk (CEO, Tesla) believes Tesla can achieve a manufacturing rate of one vehicle every 5 to 10 seconds using a new production method.",
+   "Fabiana Negrin Ochoa (Editor, Dow Jones) suggests that because interest rates remain low in India, the central bank has room for further hikes.",
+   "Fabiana Negrin Ochoa (Editor, Dow Jones) predicts the Reserve Bank of Australia will likely pause rate hikes next week."
+  ],
+  "tickers": [
+   "Tesla (TSLA)",
+   "Meta (META)",
+   "Anthropic"
+  ],
+  "glossary": [
+   {
+    "term": "Annualized revenue",
+    "definition": "A projection of a company's total revenue for the year based on the performance of a shorter period, like a month or quarter.",
+    "example": "OpenAI reported $50 billion in annualized revenue at the end of November."
+   },
+   {
+    "term": "Basis points",
+    "definition": "A common unit of measure for interest rates; one basis point is equal to 0.01%.",
+    "example": "The Reserve Bank of India raised rates by 50 basis points, or 0.50%."
+   },
+   {
+    "term": "Nasdaq 100 Index",
+    "definition": "A stock market index consisting of 100 of the largest non-financial companies listed on the Nasdaq exchange.",
+    "example": "Anthropic is set to join the Nasdaq 100 Index on December 21st."
+   },
+   {
+    "term": "Benchmark rate",
+    "definition": "The base interest rate set by a central bank that influences the cost of borrowing for banks and consumers.",
+    "example": "The Reserve Bank of India raised its benchmark rate to 6%."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "tech stocks",
+   "central banks",
+   "infrastructure",
+   "ai"
+  ],
+  "quality_note": "The report relies on exclusive company data, official central bank announcements, and on-the-ground reporting, providing a mix of factual updates and executive projections.",
+  "worth_reading": true
+ }
+}

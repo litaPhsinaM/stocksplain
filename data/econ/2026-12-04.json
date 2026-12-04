@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "fetched": "2026-12-04T10:49+00:00",
+ "fetched": "2026-12-04T18:11+00:00",
  "indicators": [
   {
    "id": "CPIAUCSL",
@@ -19,12 +19,12 @@
    "id": "UNRATE",
    "label": "Unemployment",
    "vs": "last month",
-   "change": "down from 4.2% last month",
-   "value": 4.1,
-   "prev": 4.2,
-   "text": "4.1%",
+   "change": "down from 4.1% last month",
+   "value": 4.0,
+   "prev": 4.1,
+   "text": "4.0%",
    "unit": "%",
-   "date": "2026-10-01",
+   "date": "2026-11-01",
    "explain": "Share of people who want a job but don't have one. Low means a strong job market.",
    "url": "https://fred.stlouisfed.org/series/UNRATE"
   },
@@ -32,12 +32,12 @@
    "id": "PAYEMS",
    "label": "Jobs added",
    "vs": "last month",
-   "change": "up from +60K last month",
-   "value": 165.0,
-   "prev": 60.0,
-   "text": "+165K",
+   "change": "down from +144K last month",
+   "value": -6.0,
+   "prev": 144.0,
+   "text": "-6K",
    "unit": "K",
-   "date": "2026-10-01",
+   "date": "2026-11-01",
    "explain": "How many jobs US employers added last month (nonfarm payrolls), in thousands.",
    "url": "https://fred.stlouisfed.org/series/PAYEMS"
   },
@@ -50,7 +50,7 @@
    "prev": 4.0,
    "text": "4.00%",
    "unit": "%",
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "explain": "The top of the Federal Reserve's target rate. Higher rates make borrowing costlier and can cool prices.",
    "url": "https://fred.stlouisfed.org/series/DFEDTARU"
   },

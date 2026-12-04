@@ -1,0 +1,101 @@
+{
+ "id": "squawk-pod-88134d918a",
+ "source_id": "squawk-pod",
+ "source_name": "Squawk Pod (CNBC)",
+ "kind": "podcast",
+ "title": "November Jobs, Chip Questions, & Jokes with Warren Buffett",
+ "url": "https://www.cnbc.com",
+ "media_url": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/2abef7ca-625f-4c74-9157-968d7da67c81/episodes/f9553e47-7166-4776-b4b6-f7ea9122cee3/audio/128/default.mp3?aid=rss_feed&awCollectionId=2abef7ca-625f-4c74-9157-968d7da67c81&awEpisodeId=f9553e47-7166-4776-b4b6-f7ea9122cee3&feed=VHAcgaw_",
+ "published": "2026-12-04",
+ "duration": 2701,
+ "digest_date": "2026-12-04",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "Nvidia CEO Senate hearing",
+   "OpenAI revenue growth concerns",
+   "Anthropic joins Nasdaq 100",
+   "Market updates and jobs report"
+  ],
+  "headline": "Nvidia CEO faces Senate grilling; OpenAI revenue growth slows",
+  "tldr": "Nvidia CEO Jensen Huang testified before the Senate regarding national security concerns and his ties to an alleged Chinese spy. Meanwhile, OpenAI faces revenue growth challenges, and Anthropic is set to join the Nasdaq 100 index.",
+  "key_points": [
+   {
+    "point": "Nvidia CEO Jensen Huang faced hostile questioning from the Senate Banking Committee regarding potential national security risks and his relationship with Alice Huang.",
+    "why_it_matters": "High-profile regulatory scrutiny can impact corporate leadership stability and influence future AI industry oversight."
+   },
+   {
+    "point": "OpenAI's annualized revenue reached $50 billion but is reportedly 20% lower than internal targets, potentially complicating plans for an IPO.",
+    "why_it_matters": "Revenue growth is a critical metric for companies preparing to go public, and missing targets can dampen market expectations."
+   },
+   {
+    "point": "Anthropic will join the Nasdaq 100 index on December 21st under fast-entry provisions.",
+    "why_it_matters": "Inclusion in major indices often triggers automatic buying from index funds and ETFs, which can increase demand for the company's stock."
+   },
+   {
+    "point": "Senator Kevin Kramer noted that the primary national security risk regarding Nvidia involves the potential for extortion of its leadership.",
+    "why_it_matters": "This highlights the concept of key-person risk, where a company's vulnerability is tied to the personal associations of its executives."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "$50B",
+    "context": "OpenAI's annualized revenue measure at the end of November."
+   },
+   {
+    "figure": "-20%",
+    "context": "The amount by which OpenAI's revenue fell short of its internal quarterly outlook."
+   },
+   {
+    "figure": "$51,122",
+    "context": "The price of crypto as it continued its decline."
+   },
+   {
+    "figure": "82.65",
+    "context": "The price of energy as it fell by approximately 2%."
+   }
+  ],
+  "lesson": "When a company's strategic direction or public offering depends heavily on a single leader, the company faces key-person risk, where the leader's personal or professional controversies can directly impact the firm's regulatory standing and market valuation.",
+  "opinions_and_predictions": [
+   "Senator Kevin Kramer believes the national security risk regarding Nvidia is the potential for extortion of Jensen Huang.",
+   "Andrew Ross Sorkin thinks the Senate hearing format, which limits questioning to short time slots, is ineffective for gathering information and encourages grandstanding.",
+   "The CNBC hosts suggest that a longer, in-depth interview format would be more effective for complex corporate oversight than standard congressional hearings."
+  ],
+  "tickers": [
+   "Nvidia (NVDA)",
+   "OpenAI",
+   "Anthropic"
+  ],
+  "glossary": [
+   {
+    "term": "Reconstitution",
+    "definition": "The annual process where index providers like the Nasdaq update the list of companies included in an index.",
+    "example": "Anthropic is joining the Nasdaq 100 as part of the December reconstitution."
+   },
+   {
+    "term": "Fast entry",
+    "definition": "A provision that allows a company to join an index sooner than the standard waiting period if it meets specific size requirements.",
+    "example": "Anthropic was allowed to join the Nasdaq 100 under fast-entry provisions."
+   },
+   {
+    "term": "Annualized revenue",
+    "definition": "A projection of a company's total revenue for a full year based on its current performance over a shorter period.",
+    "example": "OpenAI reported $50 billion in an annualized revenue measure."
+   },
+   {
+    "term": "Key-person risk",
+    "definition": "The risk that a company's performance or reputation is overly dependent on one specific individual.",
+    "example": "Senator Kramer suggested Jensen Huang's personal associations create a security risk for Nvidia."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "ai stocks",
+   "market regulation",
+   "ipo"
+  ],
+  "quality_note": "The report combines factual summaries of a Senate hearing and company news with the hosts' subjective critiques of political processes.",
+  "worth_reading": true
+ }
+}
