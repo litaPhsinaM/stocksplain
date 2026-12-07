@@ -1,0 +1,56 @@
+{
+ "date": "2026-12-07",
+ "big_picture": "Nvidia faced congressional scrutiny over CEO conduct and chip distribution, while Tesla and SpaceX entered talks for a $3.4 trillion merger. The US economy unexpectedly lost 6,000 jobs, contrasting with strong holiday consumer spending data. Meanwhile, market commentary reflected on the death of Warren Buffett at age 96 and the rollout of 23-hour stock trading.",
+ "themes": [
+  {
+   "title": "Nvidia faces congressional scrutiny and key-person governance risks",
+   "explanation": "Nvidia CEO Jensen Huang underwent Senate Banking Committee questioning regarding chip exports and personal conduct, sending shares down 7.8%. Reports highlighted structural governance weaknesses at Nvidia, including a lack of a chairman, COO, or succession plan, leaving 60 direct reports underneath a single executive during a period of intense regulatory pressure.",
+   "item_ids": [
+    "wsj-whats-news-181ac5f8ee",
+    "prof-g-markets-0a36c547bc"
+   ]
+  },
+  {
+   "title": "The death and investment legacy of Warren Buffett",
+   "explanation": "Following Warren Buffett's death at age 96, media coverage examined his long-term investment principles, refusal to charge management fees, and decentralized leadership structure at Berkshire Hathaway. Historical perspectives from Buffett and Charlie Munger highlighted the systemic risks of excessive leverage like total return swaps and warned that millennials face tougher wealth creation due to elevated asset valuations.",
+   "item_ids": [
+    "squawk-pod-33918b9a4c",
+    "squawk-pod-d07d641c46",
+    "wsj-whats-news-5d46acfae5",
+    "bloomberg-surveillance-6de619f90a"
+   ]
+  },
+  {
+   "title": "US job loss of 6,000 workers raises labor market concerns ahead of Fed meeting",
+   "explanation": "The US economy lost 6,000 jobs last month against an expected gain of 86,000, even as the unemployment rate held at 4.0%. Structural issues persist as 30% of job seekers remain unemployed for over six months, while businesses face rising costs like a 60% increase in ground beef prices since the pandemic. Analysts anticipate the Federal Reserve will consider this labor market cooling when evaluating a potential 25 basis point rate hike next week.",
+   "item_ids": [
+    "wsj-whats-news-181ac5f8ee",
+    "marketplace-ab2c4499eb",
+    "bloomberg-surveillance-6de619f90a"
+   ]
+  },
+  {
+   "title": "Major US exchanges shift to 23-hour daily stock trading",
+   "explanation": "US stock exchanges expanded trading hours to 23 hours a day, 5 days a week, aiming to capture international market share and compete with 24/7 crypto markets. Critics caution that retail investors trading during off-market hours face effective bid-ask spreads approximately three times wider than standard sessions due to low liquidity. Institutional investors are expected to avoid overnight sessions initially until liquidity improves.",
+   "item_ids": [
+    "prof-g-markets-0a36c547bc",
+    "bloomberg-surveillance-6de619f90a"
+   ]
+  },
+  {
+   "title": "Small businesses use weather prediction markets for financial hedging",
+   "explanation": "A Los Angeles ice cream shop is utilizing prediction markets like Kalshi to hedge against revenue drops caused by cold weather by placing bets on local daily temperatures. While climate scientists note that crowd-sourced prediction markets can beat standard forecasts, consumer protection advocates warn that unregulated event markets carry significant risks of insider trading and price manipulation.",
+   "item_ids": [
+    "marketplace-27fd879671"
+   ]
+  }
+ ],
+ "concept_of_the_day": {
+  "concept": "Key-person risk",
+  "explanation": "Key-person risk is the operational and financial hazard an organization faces when it relies excessively on a single executive for strategic decisions and public leadership. If that individual faces regulatory scrutiny, legal issues, or sudden removal, the lack of delegated authority can paralyze management and trigger severe stock volatility. This mechanism appeared in coverage of Nvidia, where CEO Jensen Huang faced intense Senate questioning. Analysts noted that Nvidia lacks a board chairman, a chief operating officer, or a formal succession plan while 60 executives report directly to Huang. This concentrated governance structure left Nvidia uniquely exposed to key-person risk, contributing to a 7.8% weekly decline in its stock price."
+ },
+ "watch_for": [
+  "Federal Reserve rate decision next week, with analysts predicting a 25 basis point rate hike",
+  "Headline CPI inflation report release next week, with a forecast of 3.7%"
+ ]
+}

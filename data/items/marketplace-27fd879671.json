@@ -1,0 +1,95 @@
+{
+ "id": "marketplace-27fd879671",
+ "source_id": "marketplace",
+ "source_name": "Marketplace",
+ "kind": "podcast",
+ "title": "Could prediction markets be the new insurance?",
+ "url": "https://www.marketplace.org/episode/2026/12/05/could-prediction-markets-be-the-new-insurance",
+ "media_url": "https://pscrb.fm/rss/p/mgln.ai/e/5/dts.podtrac.com/redirect.mp3/tracking.swap.fm/track/VnCzW2iO9G8z4eDWfXCd/play.publicradio.org/podcast/o/marketplace/pm/2026/12/05/pm_20261205_HWS_Ep_1_Feed_Drop_64.mp3?awCollectionId=mkp-MKP-PM&awEpisodeId=01M8W8BA9YE1V3WX8KMQ50GE19",
+ "published": "2026-12-05",
+ "duration": 1864,
+ "digest_date": "2026-12-07",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "Ice cream shop 28 Wishes",
+   "Using prediction markets for weather insurance",
+   "How prediction markets work",
+   "Prediction markets as a business tool",
+   "Risks of prediction markets"
+  ],
+  "headline": "Ice cream shop uses prediction markets to hedge against weather risks",
+  "tldr": "A Los Angeles ice cream shop is using prediction markets to hedge against extreme weather that impacts its sales. While these markets offer a unique way to manage business risks, experts warn that they are largely speculative and carry significant risks.",
+  "key_points": [
+   {
+    "point": "Jason Jang, co-owner of the ice cream shop 28 Wishes, uses prediction markets to hedge against weather-related revenue losses.",
+    "why_it_matters": "Business owners are looking for creative ways to manage the financial impact of extreme weather events on their operations."
+   },
+   {
+    "point": "Prediction markets allow participants to bet on the outcome of future events, such as the daily high temperature in a specific city.",
+    "why_it_matters": "These markets provide a mechanism for individuals and businesses to transfer risk by betting on specific outcomes."
+   },
+   {
+    "point": "Patrick Brown, a meteorologist and climate scientist, notes that prediction markets are often more accurate than traditional weather forecasts.",
+    "why_it_matters": "The \"wisdom of the crowd\" can sometimes outperform conventional models, making these markets an interesting tool for information gathering."
+   },
+   {
+    "point": "Corey Frayer, director of investor protection at the Consumer Federation of America, warns that prediction markets are largely unregulated and can invite insider trading.",
+    "why_it_matters": "These markets are not traditional insurance products and lack the consumer protections found in regulated financial sectors."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "$650",
+    "context": "The amount Jason Jang won from a $10 bet on the daily high temperature in Los Angeles."
+   },
+   {
+    "figure": "$1B",
+    "context": "The expected annual trading volume for prediction markets this year, according to Kalshi."
+   },
+   {
+    "figure": "78%",
+    "context": "The percentage of respondents who believe 2026 will be the hottest year ever."
+   }
+  ],
+  "lesson": "When a market is not regulated, the lack of oversight increases the risk of manipulation and insider trading, making it difficult for participants to rely on the market for legitimate risk management.",
+  "opinions_and_predictions": [
+   "Patrick Brown (meteorologist) believes prediction markets are more accurate than traditional weather forecasts.",
+   "Corey Frayer (Consumer Federation of America) thinks prediction markets are essentially gambling and should be subject to state gambling laws.",
+   "Corey Frayer (Consumer Federation of America) warns that prediction markets are not suitable for serious financial hedging."
+  ],
+  "tickers": [],
+  "glossary": [
+   {
+    "term": "Prediction market",
+    "definition": "A market where participants trade contracts based on the outcome of future events.",
+    "example": "Betting on whether the daily high temperature will exceed 100 degrees."
+   },
+   {
+    "term": "Hedge",
+    "definition": "An investment or strategy used to reduce the risk of adverse price movements in an asset.",
+    "example": "Using a prediction market bet to offset revenue lost from poor weather."
+   },
+   {
+    "term": "Derivative",
+    "definition": "A financial contract whose value is based on an underlying asset, index, or event.",
+    "example": "A contract that pays out based on the temperature."
+   },
+   {
+    "term": "Insider trading",
+    "definition": "Trading in a financial market based on non-public, material information.",
+    "example": "Using private knowledge about a company's performance to make profitable trades."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "prediction markets",
+   "risk management",
+   "weather",
+   "regulation"
+  ],
+  "quality_note": "The source features a mix of business owners, meteorologists, and policy experts, providing a balanced view of the utility and risks of prediction markets.",
+  "worth_reading": true
+ }
+}

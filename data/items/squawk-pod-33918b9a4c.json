@@ -1,0 +1,102 @@
+{
+ "id": "squawk-pod-33918b9a4c",
+ "source_id": "squawk-pod",
+ "source_name": "Squawk Pod (CNBC)",
+ "kind": "podcast",
+ "title": "Warren Buffett & Charlie Munger: A Swing & A Risk",
+ "url": "https://www.cnbc.com",
+ "media_url": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/2abef7ca-625f-4c74-9157-968d7da67c81/episodes/b90a2376-d72e-4c98-9cb8-3211a500816a/audio/128/default.mp3?aid=rss_feed&awCollectionId=2abef7ca-625f-4c74-9157-968d7da67c81&awEpisodeId=b90a2376-d72e-4c98-9cb8-3211a500816a&feed=VHAcgaw_",
+ "published": "2026-12-05",
+ "duration": 2131,
+ "digest_date": "2026-12-07",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "Warren Buffett and Charlie Munger's legacy",
+   "Buffett's early investment history",
+   "The dangers of total return swaps",
+   "China's regulatory and political power",
+   "The 2008 financial crisis and AIG",
+   "The role of regulators and leverage"
+  ],
+  "headline": "Buffett and Munger on leverage, regulation, and the 2008 financial crisis",
+  "tldr": "Warren Buffett and Charlie Munger discuss their long-term investment philosophy, the dangers of excessive leverage, and the regulatory lessons from the 2008 financial crisis. They emphasize the importance of avoiding speculative financial instruments and maintaining a disciplined, long-term approach to investing.",
+  "key_points": [
+   {
+    "point": "Warren Buffett and Charlie Munger emphasize that excessive leverage, such as that used in total return swaps, creates systemic risk.",
+    "why_it_matters": "Understanding how financial institutions use complex instruments to bypass regulations helps explain the origins of systemic economic crises."
+   },
+   {
+    "point": "Buffett and Munger argue that the 2008 financial crisis was exacerbated by financial institutions taking on excessive risk through instruments like credit default swaps.",
+    "why_it_matters": "This highlights the danger of financial innovation that obscures risk and evades regulatory oversight."
+   },
+   {
+    "point": "Buffett and Munger express concern over the regulatory environment in China, noting that the government has significant power to intervene in private business.",
+    "why_it_matters": "This illustrates the political risks inherent in international investing, where government policy can abruptly shift the landscape for private companies."
+   },
+   {
+    "point": "Buffett and Munger advocate for simple, long-term investment strategies and warn against chasing quick profits through speculative assets like Bitcoin.",
+    "why_it_matters": "This reinforces the principle that sustainable wealth creation is typically the result of patience and fundamental analysis rather than gambling on trends."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "96",
+    "context": "The age at which Warren Buffett passed away."
+   },
+   {
+    "figure": "97",
+    "context": "The age of Charlie Munger when he passed away."
+   },
+   {
+    "figure": "$50B",
+    "context": "The estimated value of Bank of America's purchase of Merrill Lynch in stock."
+   }
+  ],
+  "lesson": "When financial institutions use complex instruments to bypass regulatory constraints on leverage, they create hidden systemic risks that can lead to widespread economic instability.",
+  "opinions_and_predictions": [
+   "Charlie Munger believes the Chinese government behaves in a way that is contrary to the interests of a free-enterprise economy.",
+   "Warren Buffett and Charlie Munger view Bitcoin as a worthless artificial asset that provides no unique value.",
+   "Warren Buffett and Charlie Munger believe that the 2008 financial crisis was a result of excessive leverage and that regulators were too slow to address the risks."
+  ],
+  "tickers": [
+   "Bank of America (BAC)",
+   "Berkshire Hathaway (BRK.A)",
+   "Goldman Sachs (GS)",
+   "JPMorgan Chase (JPM)",
+   "Wells Fargo (WFC)",
+   "Alibaba (BABA)"
+  ],
+  "glossary": [
+   {
+    "term": "Total return swap",
+    "definition": "A financial contract where one party transfers the total economic performance of an asset to another party in exchange for a fee.",
+    "example": "Financial institutions used these to gain exposure to assets without owning them, effectively increasing leverage."
+   },
+   {
+    "term": "Credit default swap",
+    "definition": "A financial derivative that acts as insurance against the default of a debt instrument.",
+    "example": "AIG used these to insure subprime mortgage-backed securities, which led to massive losses during the 2008 crisis."
+   },
+   {
+    "term": "Leverage",
+    "definition": "The use of borrowed capital to increase the potential return of an investment.",
+    "example": "Using borrowed money to buy stocks can amplify gains, but it also significantly increases the risk of total loss."
+   },
+   {
+    "term": "Systemic risk",
+    "definition": "The risk that the failure of a single entity or cluster of entities will cause a cascading failure throughout the entire financial system.",
+    "example": "The collapse of AIG posed a systemic risk because of its interconnectedness with other major financial institutions."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "investing",
+   "financial history",
+   "regulation"
+  ],
+  "quality_note": "The source features two of the most experienced investors in history providing retrospective analysis on financial crises and regulatory history; their views are based on decades of market participation.",
+  "worth_reading": true
+ }
+}

@@ -1,4 +1,11 @@
 {
+ "10-q": {
+  "topic": "companies",
+  "same_as": "10q"
+ },
+ "10q": {
+  "topic": "companies"
+ },
  "13f": {
   "topic": "policy"
  },
@@ -49,6 +56,10 @@
  },
  "aigc": {
   "topic": "tech"
+ },
+ "all-stock agreement": {
+  "topic": "companies",
+  "same_as": "all-stock deal"
  },
  "all-stock deal": {
   "topic": "companies"
@@ -155,6 +166,9 @@
  "bid": {
   "topic": "trading"
  },
+ "bid-ask spread": {
+  "topic": "trading"
+ },
  "blacklisting": {
   "topic": "policy"
  },
@@ -187,6 +201,9 @@
  },
  "bull market": {
   "topic": "stocks"
+ },
+ "bureaucracy": {
+  "topic": "other"
  },
  "c-suite": {
   "topic": "companies"
@@ -269,6 +286,9 @@
  },
  "civil asset forfeiture": {
   "topic": "policy"
+ },
+ "claim check": {
+  "topic": "other"
  },
  "class a shares": {
   "topic": "stocks"
@@ -396,6 +416,10 @@
  "creator economy": {
   "topic": "other"
  },
+ "credit default swap": {
+  "topic": "bonds",
+  "same_as": "credit default swap (cds)"
+ },
  "credit default swap (cds)": {
   "topic": "bonds"
  },
@@ -446,6 +470,9 @@
  "debt-to-asset ratio": {
   "topic": "companies"
  },
+ "decentralization": {
+  "topic": "crypto"
+ },
  "deepfake": {
   "topic": "tech"
  },
@@ -457,6 +484,10 @@
  },
  "derisking": {
   "topic": "trading"
+ },
+ "derivative": {
+  "topic": "trading",
+  "same_as": "derivatives"
  },
  "derivatives": {
   "topic": "trading"
@@ -535,6 +566,9 @@
   "topic": "tech",
   "same_as": "dual use"
  },
+ "due diligence": {
+  "topic": "stocks"
+ },
  "due process": {
   "topic": "policy"
  },
@@ -558,6 +592,9 @@
  },
  "economies of scale": {
   "topic": "companies"
+ },
+ "effective spread": {
+  "topic": "trading"
  },
  "efficient-market hypothesis": {
   "topic": "stocks"
@@ -656,6 +693,9 @@
  },
  "fdic insurance": {
   "topic": "banking"
+ },
+ "federal funds rate": {
+  "topic": "economy"
  },
  "feedback loop": {
   "topic": "other"
@@ -946,6 +986,9 @@
  "insider selling": {
   "topic": "stocks"
  },
+ "insider trading": {
+  "topic": "trading"
+ },
  "institutional capital": {
   "topic": "stocks"
  },
@@ -1008,6 +1051,9 @@
  },
  "know your customer (kyc)": {
   "topic": "banking"
+ },
+ "labor force participation rate": {
+  "topic": "economy"
  },
  "lagging indicator": {
   "topic": "economy"
@@ -1139,6 +1185,9 @@
  "moat": {
   "topic": "companies"
  },
+ "modern monetary theory": {
+  "topic": "economy"
+ },
  "modular construction": {
   "topic": "other"
  },
@@ -1169,6 +1218,10 @@
  },
  "multiple compression": {
   "topic": "stocks"
+ },
+ "multiple contraction": {
+  "topic": "stocks",
+  "same_as": "multiple compression"
  },
  "municipal bond": {
   "topic": "bonds"
@@ -1317,6 +1370,9 @@
  "permitting process": {
   "topic": "policy"
  },
+ "perpetual futures": {
+  "topic": "trading"
+ },
  "pestel": {
   "topic": "companies"
  },
@@ -1413,6 +1469,9 @@
  "proxy": {
   "topic": "companies"
  },
+ "proxy statement": {
+  "topic": "companies"
+ },
  "public benefit corporation": {
   "topic": "companies"
  },
@@ -1490,6 +1549,9 @@
  },
  "refining capacity": {
   "topic": "energy"
+ },
+ "reshoring": {
+  "topic": "economy"
  },
  "resource economist": {
   "topic": "economy"
@@ -1747,6 +1809,9 @@
  "survivorship bias": {
   "topic": "trading"
  },
+ "systemic risk": {
+  "topic": "stocks"
+ },
  "tactical asset allocation": {
   "topic": "stocks"
  },
@@ -1805,6 +1870,9 @@
  "total return": {
   "topic": "stocks"
  },
+ "total return swap": {
+  "topic": "trading"
+ },
  "transcriptome": {
   "topic": "other"
  },
@@ -1857,6 +1925,10 @@
  },
  "utopia": {
   "topic": "other"
+ },
+ "valuation": {
+  "topic": "stocks",
+  "same_as": "valuations"
  },
  "valuation compression": {
   "topic": "stocks"

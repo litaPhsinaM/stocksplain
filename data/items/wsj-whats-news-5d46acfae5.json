@@ -1,0 +1,99 @@
+{
+ "id": "wsj-whats-news-5d46acfae5",
+ "source_id": "wsj-whats-news",
+ "source_name": "WSJ What's News",
+ "kind": "podcast",
+ "title": "The Stories Behind Years of Covering Warren Buffett",
+ "url": "https://www.wsj.com/podcasts/whats-news",
+ "media_url": "https://dowjones.simplecastaudio.com/3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b/episodes/abc23333-3c76-411e-a7ac-98b612a8e648/audio/128/default.mp3?aid=rss_feed&awCollectionId=3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b&awEpisodeId=abc23333-3c76-411e-a7ac-98b612a8e648&feed=BA5QWI2p",
+ "published": "2026-12-06",
+ "duration": 1321,
+ "digest_date": "2026-12-07",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "Warren Buffett passes away at 96",
+   "Reporters share personal experiences with Buffett",
+   "Buffett's unique role as a business statesman",
+   "The evolution of Berkshire's annual meeting",
+   "Buffett's approach to mistakes and transparency",
+   "Why there will never be another Buffett",
+   "Buffett's estate and succession planning",
+   "Buffett's passion for journalism and writing"
+  ],
+  "headline": "Remembering Warren Buffett: His unique impact, leadership, and legacy",
+  "tldr": "Warren Buffett, the legendary leader of Berkshire Hathaway, died at 96. Reporters who covered him for years reflect on his unusual accessibility, his role as a business statesman, and his commitment to transparency and lifelong learning.",
+  "key_points": [
+   {
+    "point": "Buffett maintained an unusually direct relationship with journalists, often calling them personally to discuss news or share insights.",
+    "why_it_matters": "This accessibility allowed him to shape his own narrative and communicate directly with the public, bypassing traditional corporate PR filters."
+   },
+   {
+    "point": "Buffett acted as a statesman for the American economy, notably testifying before Congress in 1991 regarding the Salomon Brothers scandal.",
+    "why_it_matters": "His willingness to publicly own mistakes and explain his management principles established a level of trust that was rare for a CEO."
+   },
+   {
+    "point": "The Berkshire Hathaway annual meeting evolved into a massive community event focused on sharing eternal business truths.",
+    "why_it_matters": "It demonstrated how a company can build a loyal, movement-like following by fostering a sense of shared values and community."
+   },
+   {
+    "point": "Buffett's success was driven by structural choices, such as refusing to charge management fees, which allowed him to build a unique track record.",
+    "why_it_matters": "It highlights how aligning incentives with shareholders rather than maximizing short-term fee income can lead to long-term outperformance."
+   },
+   {
+    "point": "Buffett regularly admitted to investment mistakes, such as a failed 1950s Cuban investment, and used them as learning tools.",
+    "why_it_matters": "Transparency about failures is a critical component of building long-term credibility and institutional wisdom."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "96",
+    "context": "The age at which Warren Buffett passed away."
+   },
+   {
+    "figure": "1991",
+    "context": "The year Buffett testified before Congress regarding the Salomon Brothers scandal."
+   }
+  ],
+  "lesson": "When a leader builds a company's reputation on personal integrity and long-term alignment rather than short-term fees, they create a unique brand of trust that is difficult for competitors to replicate.",
+  "opinions_and_predictions": [
+   "Jason Zweig (WSJ columnist) believes there will never be another Warren Buffett because no other modern money manager is willing to forgo management fees to build a similar track record.",
+   "Karen Langley (WSJ reporter) suggests that Buffett's stature as a cultural icon would be difficult to replicate today because the media landscape is much more fragmented and polarized.",
+   "Crystal Her (WSJ reporter) notes that Buffett's success was aided by maturing in a less polarized media atmosphere than the one current leaders face."
+  ],
+  "tickers": [
+   "Berkshire Hathaway"
+  ],
+  "glossary": [
+   {
+    "term": "Conglomerate",
+    "definition": "A large corporation made up of several different, often unrelated, businesses.",
+    "example": "Berkshire Hathaway is a conglomerate with holdings in railroads, insurance, and manufacturing."
+   },
+   {
+    "term": "Hedge fund",
+    "definition": "A private investment partnership that uses aggressive strategies to earn high returns for investors, typically charging high management fees.",
+    "example": "Jason Zweig noted that while Berkshire looked like a hedge fund, it was actually a corporation."
+   },
+   {
+    "term": "Proxy statement",
+    "definition": "A document containing information that shareholders need to make informed decisions at an annual meeting.",
+    "example": "Buffett sent a proxy statement from the 1970s to a reporter to help them understand Berkshire's history."
+   },
+   {
+    "term": "Due diligence",
+    "definition": "The comprehensive appraisal of a business or investment to confirm all material facts and financial information.",
+    "example": "The reporter performed due diligence to understand how a friend of Buffett became a shareholder."
+   }
+  ],
+  "level": "beginner",
+  "topics": [
+   "investing",
+   "leadership",
+   "business history"
+  ],
+  "quality_note": "The source features firsthand accounts from veteran journalists who covered Buffett for years, providing a mix of personal anecdotes and professional analysis.",
+  "worth_reading": true
+ }
+}
