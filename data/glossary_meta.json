@@ -80,6 +80,9 @@
  "annualized revenue": {
   "topic": "companies"
  },
+ "antisense oligonucleotide (aso)": {
+  "topic": "tech"
+ },
  "apec": {
   "topic": "policy"
  },
@@ -136,6 +139,9 @@
  },
  "balloon payment": {
   "topic": "banking"
+ },
+ "base effect": {
+  "topic": "economy"
  },
  "basis point": {
   "topic": "bonds"
@@ -305,6 +311,9 @@
  "co-investment": {
   "topic": "stocks"
  },
+ "coalition": {
+  "topic": "policy"
+ },
  "cohort fertility": {
   "topic": "other"
  },
@@ -399,6 +408,10 @@
  "correction": {
   "topic": "trading"
  },
+ "correction territory": {
+  "topic": "trading",
+  "same_as": "correction"
+ },
  "coupon": {
   "topic": "bonds"
  },
@@ -433,6 +446,9 @@
  "credit spreads": {
   "topic": "bonds",
   "same_as": "credit spread"
+ },
+ "cryptography": {
+  "topic": "crypto"
  },
  "cuda": {
   "topic": "tech"
@@ -471,6 +487,9 @@
   "topic": "companies"
  },
  "decentralization": {
+  "topic": "crypto"
+ },
+ "decentralized system": {
   "topic": "crypto"
  },
  "deepfake": {
@@ -1152,6 +1171,9 @@
  "maturity": {
   "topic": "bonds"
  },
+ "mean reversion": {
+  "topic": "trading"
+ },
  "measles elimination status": {
   "topic": "other"
  },
@@ -1493,6 +1515,9 @@
  "put option": {
   "topic": "trading"
  },
+ "qe trade": {
+  "topic": "trading"
+ },
  "quantum computer": {
   "topic": "tech"
  },
@@ -1638,6 +1663,9 @@
  "saving": {
   "topic": "personal"
  },
+ "scapegoat": {
+  "topic": "other"
+ },
  "second derivative": {
   "topic": "trading"
  },
@@ -1732,6 +1760,9 @@
  },
  "solar inverter": {
   "topic": "energy"
+ },
+ "solvency": {
+  "topic": "banking"
  },
  "sortition": {
   "topic": "other"
@@ -1867,6 +1898,9 @@
  "token": {
   "topic": "crypto"
  },
+ "tokenized stocks": {
+  "topic": "crypto"
+ },
  "total return": {
   "topic": "stocks"
  },
@@ -1986,6 +2020,9 @@
  },
  "water rights": {
   "topic": "energy"
+ },
+ "whipsaw": {
+  "topic": "trading"
  },
  "white label business": {
   "topic": "companies"

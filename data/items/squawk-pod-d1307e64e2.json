@@ -1,0 +1,104 @@
+{
+ "id": "squawk-pod-d1307e64e2",
+ "source_id": "squawk-pod",
+ "source_name": "Squawk Pod (CNBC)",
+ "kind": "podcast",
+ "title": "SpaceX-Tesla Merger Talks Terminated, Bitcoin Stress",
+ "url": "https://www.cnbc.com",
+ "media_url": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/2abef7ca-625f-4c74-9157-968d7da67c81/episodes/d440aab0-1979-4fcd-8220-184462c54bf6/audio/128/default.mp3?aid=rss_feed&awCollectionId=2abef7ca-625f-4c74-9157-968d7da67c81&awEpisodeId=d440aab0-1979-4fcd-8220-184462c54bf6&feed=VHAcgaw_",
+ "published": "2026-12-07",
+ "duration": 2793,
+ "digest_date": "2026-12-07",
+ "backend": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "summary": {
+  "segments": [
+   "Tesla SpaceX merger talks end",
+   "Bitcoin drops on AI encryption fears",
+   "Nvidia CEO faces congressional grilling",
+   "Spinraza and spinal muscular atrophy"
+  ],
+  "headline": "Tesla-SpaceX merger talks end; Bitcoin tumbles and Nvidia CEO faces grill",
+  "tldr": "Tesla and SpaceX terminated their merger talks while former Tesla president John McNeil discussed the appeal of a single public entity. Meanwhile, Bitcoin dropped sharply on fears that AI could crack its encryption, and Nvidia CEO Jensen Huang faced intense questioning from lawmakers over chip smuggling and security practices.",
+  "key_points": [
+   {
+    "point": "Tesla and SpaceX merger discussions have been officially terminated, though former Tesla president John McNeil noted the appeal of having a CEO dedicated to a single public entity.",
+    "why_it_matters": "It removes potential corporate restructuring for two of Elon Musk's major ventures, keeping them as separate entities."
+   },
+   {
+    "point": "Bitcoin prices fell sharply over the weekend, trading below $41,000, driven by fears that advanced AI might crack its encryption system.",
+    "why_it_matters": "Decentralized crypto systems require widespread updates to counter security threats, making technological vulnerabilities a major risk for holders."
+   },
+   {
+    "point": "Nvidia CEO Jensen Huang faced a grilling in over 250 pages of released congressional testimony, answering 'I don't know' or 'I do not recall' at least 260 times.",
+    "why_it_matters": "Evasiveness from a major tech executive during a government probe heightens regulatory scrutiny and damages investor confidence."
+   },
+   {
+    "point": "Nvidia struck a deal with the Trump administration in December 2025 to sell US H200 chips to China while giving the US government a 25% cut.",
+    "why_it_matters": "It highlights direct government involvement in corporate sales agreements and revenue-sharing for critical technology exports."
+   },
+   {
+    "point": "The drug Spinraza received FDA approval on December 23rd, 2016, providing an antisense oligonucleotide (ASO) therapy to treat spinal muscular atrophy (SMA).",
+    "why_it_matters": "It demonstrates how long-term scientific research and biotech collaboration can transform a fatal pediatric genetic disease into a treatable condition."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "-2.3%",
+    "context": "The decline recorded by technology stocks on Friday."
+   },
+   {
+    "figure": "5.01%",
+    "context": "The yield on the 10-year Treasury note."
+   },
+   {
+    "figure": "-20%",
+    "context": "The drop in Bitcoin's price over the course of last week before falling further over the weekend."
+   },
+   {
+    "figure": "25%",
+    "context": "The cut of chip sales to China provided to the US government under Nvidia's 2025 deal."
+   },
+   {
+    "figure": "260",
+    "context": "The minimum number of times Nvidia CEO Jensen Huang answered 'I don't know' or 'I do not recall' during his testimony."
+   }
+  ],
+  "lesson": "When a company's leadership faces severe regulatory or political scrutiny, uncertainty surrounding governance and compliance can weigh heavily on its stock valuation.",
+  "opinions_and_predictions": [
+   "Former Tesla president John McNeil thinks that having a CEO's time spent on one public entity is preferable rather than splitting attention across multiple companies.",
+   "Joe Kernan thinks that 40,000 might have been a place where you might have expected Bitcoin to bounce.",
+   "President Trump stated that he wants lawmakers to feel free to investigate and refer newly uncovered material from hearings to the DOJ."
+  ],
+  "tickers": [
+   "Tesla (TSLA)",
+   "Nvidia (NVDA)"
+  ],
+  "glossary": [
+   {
+    "term": "Antisense oligonucleotide (ASO)",
+    "definition": "A short strand of DNA or RNA designed to bind to genetic material and alter how proteins are made in the cell.",
+    "example": "Spinraza is an ASO therapy injected through the spinal tap to treat spinal muscular atrophy."
+   },
+   {
+    "term": "Correction territory",
+    "definition": "A market condition where an index or asset falls 10% or more from its recent all-time high.",
+    "example": "The Nasdaq is off about 12% from its all-time highs, placing it back in correction territory."
+   },
+   {
+    "term": "Decentralized system",
+    "definition": "A network that operates without a central authority or single server, relying instead on distributed participants.",
+    "example": "Bitcoin is a decentralized system, making it complex to update encryption across all participants."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "cryptocurrency",
+   "technology",
+   "regulation",
+   "biotech"
+  ],
+  "quality_note": "The episode features CNBC hosts, reporting from journalists like Megan Cassella, comments from former corporate executives, and an interview with a medical researcher, mixing market data reporting with political controversy and personal medical narratives.",
+  "worth_reading": true
+ }
+}

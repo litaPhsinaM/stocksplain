@@ -1,133 +1,234 @@
 {
  "date": "2026-12-07",
- "edition": "am",
- "updated": "6:04 am ET",
+ "edition": "pm",
+ "updated": "1:10 pm ET",
  "topics": [
   {
-   "title": "Major US stock exchanges launch 23-hour weekday trading",
-   "explanation": "Major U.S. stock exchanges including Nasdaq and NYSE Arca have officially launched 23-hour weekday trading sessions running from Sunday evening to Friday evening. The extended schedule aims to capture global liquidity by allowing investors in Asia and Europe to trade U.S. equities during their local business hours. Initial extended sessions saw steady major stock indexes alongside wider bid-ask spreads in heavily traded technology stocks.",
-   "why_it_matters": "Extended trading hours allow investors to react to market-moving news around the clock, though overnight sessions can carry higher price volatility due to lower trading volume.",
-   "tickers": [],
+   "title": "Tesla and SpaceX terminate merger talks due to valuation disagreements",
+   "explanation": "Tesla and SpaceX have officially ended discussions on a merger that would have created one of the largest corporate combinations in history. Securities filings confirmed that special committees representing each company were unable to reach an agreement on valuation and other terms. Following the announcement, Tesla's stock slid as markets reacted to the end of the potential mega-deal.",
+   "why_it_matters": "A merger between two of Elon Musk's most prominent ventures would have heavily impacted the auto and technology sectors, and the collapse of the deal directly weighed on Tesla shares and broader market indexes.",
+   "tickers": [
+    "TSLA"
+   ],
    "beat": "markets",
    "headline_ids": [
-    "he7fa9159",
-    "h86ca1858",
-    "hc9a07b9d"
+    "h9de1b22a",
+    "hc9a07b9d",
+    "h2b670a08",
+    "hd47625a3",
+    "hf2ab2569"
    ]
   },
   {
-   "title": "Nvidia faces pressure over delayed quarterly report and federal inquiry",
-   "explanation": "Shares of Nvidia declined in pre-market trading following a delay to its quarterly financial report and growing investor scrutiny over its historical accounting. Federal prosecutors and the Justice Department are actively investigating the company, though U.S. Attorney General Todd Blanche stated there is no evidence of criminal activity to date. Investors are seeking official confirmation that the semiconductor maker's audited financial statements remain accurate.",
-   "why_it_matters": "As one of the world's most valuable companies, any accounting uncertainty or regulatory investigation involving Nvidia can spill over into the broader technology sector.",
+   "title": "Nvidia faces pressure amid reports of financial filing delay and executive compliance searches",
+   "explanation": "Nvidia shares fell further following reports that a delay to the chipmaker's quarterly report and financial filing was tied to policy violations and an affair involving CEO Jensen Huang. Additionally, the company retained a recruitment firm to find its first-ever chief compliance officer amid ongoing congressional hearings and investor scrutiny.",
+   "why_it_matters": "Nvidia is a central pillar of the artificial intelligence boom, and leadership or reporting complications at the company can trigger broader downward pressure across the entire tech sector.",
    "tickers": [
     "NVDA"
    ],
-   "beat": "markets",
+   "beat": "tech",
    "headline_ids": [
+    "h9b6061cc",
     "h256a0168",
-    "hab3860f6",
-    "h48638c74",
-    "hbb996a8b"
+    "ha7de7ea9",
+    "hc8bdbc12",
+    "h853ca689"
    ]
   },
   {
-   "title": "Fresh tanker attacks near the Strait of Hormuz disrupt Gulf oil shipments",
-   "explanation": "Crude oil prices edged higher following new military attacks on commercial tankers near the Strait of Hormuz and off the coast of Fujairah in the United Arab Emirates. The U.S. military also disabled a commercial vessel attempting to breach a blockade on Iranian ports as regional peace talks stalled. Industry analysts warn that persistent security threats along key shipping chokepoints could permanently alter global energy transport routes.",
-   "why_it_matters": "Shipping disruptions in major oil supply corridors increase global transportation costs and can lead to higher gas prices for businesses and consumers.",
+   "title": "Major U.S. stock exchanges transition to near-continuous trading hours",
+   "explanation": "Five major U.S. stock exchanges have begun shifting toward extended trading hours, introducing 23-hour-a-day trading across five days a week. The move is driven by competition for liquidity from global retail trading apps and round-the-clock asset classes like cryptocurrency and foreign exchange.",
+   "why_it_matters": "Extended trading hours alter how and when retail and institutional investors manage risk, bringing new liquidity and volatility considerations to traditional equity markets.",
+   "tickers": [],
+   "beat": "world",
+   "headline_ids": [
+    "hfe77762f",
+    "h346ad1ba",
+    "h5b7ca63d",
+    "he7fa9159",
+    "h86ca1858"
+   ]
+  },
+  {
+   "title": "New York Times agrees to acquire film review platform Letterboxd for $330 million",
+   "explanation": "The New York Times Company has entered into an agreement to acquire Letterboxd, a popular social platform for film tracking and reviews, for $330 million. The companies announced that the platform will remain free to access while maintaining its existing paid subscription options, with the deal expected to close in early 2027.",
+   "why_it_matters": "This acquisition represents a major digital expansion for traditional media publisher The New York Times into social media and community-driven entertainment content.",
+   "tickers": [
+    "NYT"
+   ],
+   "beat": "world",
+   "headline_ids": [
+    "ha0cbbc69",
+    "h8b5ae237",
+    "h85004016",
+    "h1098e083"
+   ]
+  },
+  {
+   "title": "U.S. military disables commercial tanker attempting to breach Iran blockade",
+   "explanation": "The U.S. Central Command reported that the military used precision munitions to strike and disable a commercial liquefied petroleum gas tanker that attempted to breach the U.S. blockade against Iranian ports. The incident occurred as Gulf mediators struggled to revive stalled peace talks and tensions persisted in the Middle East.",
+   "why_it_matters": "Geopolitical conflicts and disruptions in vital shipping lanes like the Middle East can directly threaten global energy supplies and drive up commodity prices.",
    "tickers": [],
    "beat": "energy",
    "headline_ids": [
-    "h5e8b1f55",
-    "hd3baf89e",
     "h82f24df9",
-    "hc356e2a8"
-   ]
-  },
-  {
-   "title": "Cyberattack forces LG Energy Solution to temporarily halt global production",
-   "explanation": "South Korean battery manufacturer LG Energy Solution suspended production across its global facilities after cybercriminals targeted its cloud-based computer network. The company later reported that it was able to resume operations at roughly half of its manufacturing plants as IT recovery efforts progressed. The cyber incident is part of a broader series of security breaches affecting international industrial supply chains.",
-   "why_it_matters": "Cyberattacks on key component suppliers can create manufacturing bottlenecks for major automotive and electronics manufacturers worldwide.",
-   "tickers": [],
-   "beat": "tech",
-   "headline_ids": [
-    "hd2bada90",
-    "h12dd0fd6",
-    "hae700ab7",
-    "h061caf6c"
-   ]
-  },
-  {
-   "title": "European Union proposes tariffs and export curbs to reduce dependency on China",
-   "explanation": "The European Union has unveiled plans to implement tariffs, import quotas, minimum price requirements, and export restrictions on foreign suppliers. The proposed trade measures specifically target critical goods and services from high-risk countries like China to safeguard essential European supply chains. The initiative forms part of a broader regulatory push by European leaders to foster domestic industrial competitors.",
-   "why_it_matters": "New trade restrictions between major global economies can increase import costs for businesses and alter global corporate supply chain strategies.",
-   "tickers": [],
-   "beat": "policy",
-   "headline_ids": [
-    "he5ce3f6e",
-    "h15062d96"
-   ]
-  },
-  {
-   "title": "Blue Origin raises $10 billion in funding round backed by Amazon",
-   "explanation": "Rocket developer Blue Origin completed its first outside financing round, raising $10 billion at a valuation of approximately $140 billion. The round included financial backing from Amazon as Blue Origin seeks to expand its satellite launch operations and compete directly with SpaceX. Founder Jeff Bezos had previously funded the commercial space startup primarily through sales of his personal Amazon equity.",
-   "why_it_matters": "Large capital investments into private space ventures highlight growing commercial demand for commercial satellite deployment and launch infrastructure.",
-   "tickers": [
-    "AMZN"
-   ],
-   "beat": "tech",
-   "headline_ids": [
-    "h6a2b1bb8",
-    "hda41d30d"
-   ]
-  },
-  {
-   "title": "AI research labs address encryption vulnerabilities to calm crypto market panic",
-   "explanation": "Artificial intelligence developers OpenAI and Anthropic announced accelerated security measures after discovering potential vulnerabilities in standard internet cryptography during internal testing. The initial security disclosures triggered sharp sell-offs across digital asset markets over fears of AI-driven cybersecurity breaches. Bitcoin subsequently recovered back above $48,000 after both labs moved to reassure investors and patch potential exploits.",
-   "why_it_matters": "Emerging cybersecurity risks identified by advanced AI models can temporarily disrupt digital asset prices and financial network security assumptions.",
-   "tickers": [],
-   "beat": "tech",
-   "headline_ids": [
-    "h2496486b",
-    "hf745dddf"
+    "hb6e87396"
    ]
   }
  ],
  "headlines": {
-  "h6a2b1bb8": {
-   "id": "h6a2b1bb8",
-   "source": "Financial Times",
-   "beat": "world",
-   "title": "Amazon backs founder Bezos\u2019s Blue Origin at $140bn valuation",
-   "blurb": "Rocket company raises additional $10bn in push to challenge SpaceX\u2019s dominance of launch market",
-   "url": "https://www.ft.com/content/5cc089ff-ccc6-4e43-ad3d-cf637b1c13a3?syn-25a6b1a6=1",
-   "published": "2026-12-07T10:30"
-  },
-  "h5e8b1f55": {
-   "id": "h5e8b1f55",
+  "h9de1b22a": {
+   "id": "h9de1b22a",
    "source": "OilPrice.com",
    "beat": "energy",
-   "title": "Tanker Attacks Beyond Hormuz Threaten Gulf Oil Export Recovery",
-   "blurb": "The tanker attacks near the Strait of Hormuz have expanded to areas outside the chokepoint and offshore Fujairah in the United Arab Emirates (UAE), in what could be the next big threat to oil exports from the Gulf region. Thanks to its strategic position on the east coast of the\u2026",
-   "url": "https://oilprice.com/Latest-Energy-News/World-News/Tanker-Attacks-Beyond-Hormuz-Threaten-Gulf-Oil-Export-Recovery.html",
-   "published": "2026-12-07T09:45"
+   "title": "Tesla and SpaceX Call Off Merger Over Valuation",
+   "blurb": "Tesla and SpaceX have ended talks on a merger that would have been the largest corporate deal in history, after the special committees negotiating for each company failed to agree on terms, Tesla said in a securities filing on Monday. The committees \"have been unable to reach\u2026",
+   "url": "https://oilprice.com/Energy/Energy-General/Tesla-and-SpaceX-Call-Off-Merger-Over-Valuation.html",
+   "published": "2026-12-07T18:00"
   },
-  "he5ce3f6e": {
-   "id": "he5ce3f6e",
-   "source": "Bloomberg Politics",
-   "beat": "policy",
-   "title": "EU Plans Tariffs, Export Curbs to Reduce Dependence on China",
-   "blurb": "The European Union will propose using a mix of tariffs, quotas, minimum prices and export restrictions to reduce reliance on high-risk foreign suppliers of critical goods and services, particularly those from China. Bloomberg's Oliver Crook reports from Brussels. (Source:\u2026",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-07/eu-plans-tariffs-export-curbs-to-cut-china-dependence-video",
-   "published": "2026-12-07T10:44"
+  "h9b6061cc": {
+   "id": "h9b6061cc",
+   "source": "BBC Business",
+   "beat": "world",
+   "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+   "blurb": "The chipmaker said those weaknesses related to Huang's affair and other policy violations.",
+   "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-07T17:49"
+  },
+  "hc9a07b9d": {
+   "id": "hc9a07b9d",
+   "source": "WSJ Markets",
+   "beat": "markets",
+   "title": "Stocks Decline, Tesla Shares Slide After SpaceX Merger Talks End",
+   "blurb": "U.S. stocks fell as tech stocks continued their slide after Tesla and SpaceX ended their merger talks.",
+   "url": "https://www.wsj.com/finance/commodities-futures/u-s-stock-indexes-steady-as-23-hour-trade-arrives-9852b1ca?mod=rss_markets_main",
+   "published": "2026-12-07T17:36"
   },
   "h256a0168": {
    "id": "h256a0168",
    "source": "Financial Times",
    "beat": "world",
-   "title": "Nvidia shares fall 3.5% in pre-market trading after delay to quarterly report",
-   "blurb": "Chipmaker\u2019s decline puts pressure on tech stocks in first extended pre-market session for Wall Street exchanges",
+   "title": "Nvidia shares fall 5% after delay to quarterly report",
+   "blurb": "Chipmaker\u2019s decline puts pressure on US tech stocks",
    "url": "https://www.ft.com/content/54af2c26-88e7-4e4a-8371-a02648bab32a?syn-25a6b1a6=1",
-   "published": "2026-12-07T10:28"
+   "published": "2026-12-07T17:19"
+  },
+  "h82f24df9": {
+   "id": "h82f24df9",
+   "source": "CNBC Energy",
+   "beat": "energy",
+   "title": "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall",
+   "blurb": "The U.S. disabled a commercial tanker for trying to breach its blockade of Iranian ports, as Gulf mediators struggled to revive stalled peace talks.",
+   "url": "https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html",
+   "published": "2026-12-07T16:12"
+  },
+  "h2b670a08": {
+   "id": "h2b670a08",
+   "source": "The Guardian Business",
+   "beat": "world",
+   "title": "Elon Musk\u2019s Tesla and SpaceX end merger talks",
+   "blurb": "Carmaker reveals valuation was a sticking point as it says tech companies were \u2018unable to reach agreement\u2019 The billionaire Elon Musk\u2019s Tesla and SpaceX ventures have abruptly abandoned talks about a mooted mega merger that would have created one of the world\u2019s biggest companies.\u2026",
+   "url": "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks",
+   "published": "2026-12-07T15:55"
+  },
+  "ha0cbbc69": {
+   "id": "ha0cbbc69",
+   "source": "The Guardian Business",
+   "beat": "world",
+   "title": "New York Times agrees to acquire film platform Letterboxd for $330m",
+   "blurb": "Times Company says platform to log and review films will remain free to access with paid subscription models The New York Times company has entered into an agreement to acquire Letterboxd, the popular social network for film enthusiasts, for $330m, the companies announced on\u2026",
+   "url": "https://www.theguardian.com/media/2026/dec/07/letterboxd-new-york-times-acquisition",
+   "published": "2026-12-07T14:36"
+  },
+  "hfe77762f": {
+   "id": "hfe77762f",
+   "source": "NPR Business",
+   "beat": "world",
+   "title": "Why 5 major U.S. stock exchanges are extending trading hours",
+   "blurb": "NPR's Michel Martin speaks with Bloomberg equities reporter Yiqin Shen about why five major U.S. stock exchanges are switching to trading 23 hours a day, five days a week.",
+   "url": "https://www.npr.org/2026/12/07/nx-s1-6065202/why-5-major-u-s-stock-exchanges-are-extending-trading-hours",
+   "published": "2026-12-07T09:43"
+  },
+  "hd47625a3": {
+   "id": "hd47625a3",
+   "source": "The Verge",
+   "beat": "tech",
+   "title": "The $3.5 trillion SpaceX-Tesla megamerger is dead before it even really started",
+   "blurb": "The largest corporate merger in history is officially DOA. In a filing today with the Securities and Exchange Commission, Tesla and SpaceX confirmed that their special committees failed to agree on terms and have formally ended their talks. It was a strangely anticlimactic end\u2026",
+   "url": "https://www.theverge.com/transportation/1051196/tesla-spacex-merger-ends-elon-musk-conflict",
+   "published": "2026-12-07T15:44"
+  },
+  "h8b5ae237": {
+   "id": "h8b5ae237",
+   "source": "TechCrunch",
+   "beat": "tech",
+   "title": "The New York Times is acquiring Letterboxd for $330M",
+   "blurb": "Letterboxd, a popular social platform where users can rate and discuss films, will remain free to access with paid subscription options, as it is today.",
+   "url": "https://techcrunch.com/2026/12/07/the-new-york-times-is-acquiring-letterboxd-for-330m/",
+   "published": "2026-12-07T14:35"
+  },
+  "h346ad1ba": {
+   "id": "h346ad1ba",
+   "source": "The Guardian Business",
+   "beat": "world",
+   "title": "Wall Street\u2019s opening bell sounds a different tune as 23 hours-a-day trading begins",
+   "blurb": "Move prompted by popularity of global retail trading apps and 24-hour dealing in assets such as crypto and FX The ringing of the opening and closing bell has marked the start and end of trading on Wall Street for more than 100 years . But those chimes will become less\u2026",
+   "url": "https://www.theguardian.com/business/2026/dec/06/wall-street-23-hour-trading-begins",
+   "published": "2026-12-06T14:39"
+  },
+  "h85004016": {
+   "id": "h85004016",
+   "source": "CNBC",
+   "beat": "markets",
+   "title": "New York Times to acquire film review platform Letterboxd",
+   "blurb": "The New York Times Co. announced it will acquire the film-focused social platform Letterboxd for $330 million in a deal set to close in early 2027.",
+   "url": "https://www.cnbc.com/2026/12/07/new-york-times-letterboxd-acquisition.html",
+   "published": "2026-12-07T17:15"
+  },
+  "h1098e083": {
+   "id": "h1098e083",
+   "source": "The Verge",
+   "beat": "tech",
+   "title": "The New York Times is buying Letterboxd for $330 million",
+   "blurb": "The New York Times is acquiring Letterboxd, the social platform where you can track and talk about the films you've watched, for $330 million. Under the deal, Letterboxd will remain free to access, while offering the same subscription options. The NYT says Letterboxd will\u2026",
+   "url": "https://www.theverge.com/entertainment/1051175/new-york-times-letterboxd-acquisition",
+   "published": "2026-12-07T13:38"
+  },
+  "hc8bdbc12": {
+   "id": "hc8bdbc12",
+   "source": "Bloomberg Technology",
+   "beat": "tech",
+   "title": "Nvidia Hires Russell Reynolds to Find Its First-Ever Chief Compliance Officer",
+   "blurb": "Nvidia Corp. has tapped executive recruitment and leadership advisory firm Russell Reynolds Associates in the hunt for its first-ever chief compliance officer.",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-hires-russell-reynolds-to-find-its-first-ever-chief-compliance-officer",
+   "published": "2026-12-07T17:06"
+  },
+  "h5b7ca63d": {
+   "id": "h5b7ca63d",
+   "source": "BBC Business",
+   "beat": "world",
+   "title": "New 23-hour-a-day Wall Street trading kicks off",
+   "blurb": "Investors in key Asian financial hubs can now more easily trade US shares during their own working day.",
+   "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-07T11:56"
+  },
+  "ha7de7ea9": {
+   "id": "ha7de7ea9",
+   "source": "Bloomberg Technology",
+   "beat": "tech",
+   "title": "Stocks Slide as Pressure on Nvidia Keeps Mounting",
+   "blurb": "US stocks started the week on a downbeat note as fears of further turmoil around Nvidia Corp. heaped fresh pressure on the artificial intelligence trade. Paisley Nardini, Head: Investment Strategy at Tema ETFs, gives her market outlook and discusses Wall Street's new 23-hour\u2026",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-07/stocks-slide-as-pressure-on-nvidia-keeps-mounting-video",
+   "published": "2026-12-07T17:01"
+  },
+  "h853ca689": {
+   "id": "h853ca689",
+   "source": "WSJ Markets",
+   "beat": "markets",
+   "title": "Nvidia Shares Extend Losses as Accounts, Huang Future in Focus",
+   "blurb": "Nvidia stock fell sharply as investors scrutinized the chip company\u2019s accounts and the congressional appearances of its leader, Jensen Huang.",
+   "url": "https://www.wsj.com/finance/stocks/nvidia-shares-extend-losses-as-accounts-huang-future-in-focus-902697d6?mod=rss_markets_main",
+   "published": "2026-12-07T13:20"
   },
   "he7fa9159": {
    "id": "he7fa9159",
@@ -138,41 +239,23 @@
    "url": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html",
    "published": "2026-12-06T14:19"
   },
-  "hd2bada90": {
-   "id": "hd2bada90",
-   "source": "OilPrice.com",
-   "beat": "energy",
-   "title": "Cyberattack Forces LG Energy Solution to Halt Battery Production Worldwide",
-   "blurb": "LG Energy Solution has suspended battery production worldwide following a cyberattack, the company said today in a regulatory filing, as quoted by Reuters. The cyberattack was detected early on Sunday. Cybercriminals targeted LG Energy Solution\u2019s cloud-based PC systems, the\u2026",
-   "url": "https://oilprice.com/Latest-Energy-News/World-News/Cyberattack-Forces-LG-Energy-Solution-to-Halt-Battery-Production-Worldwide.html",
-   "published": "2026-12-07T08:30"
-  },
-  "hc9a07b9d": {
-   "id": "hc9a07b9d",
-   "source": "WSJ Markets",
-   "beat": "markets",
-   "title": "U.S. Stock Indexes Steady as 23-Hour Trade Arrives",
-   "blurb": "U.S. stock indexes steadied though concerns around Nvidia\u2019s uncertain role at the center of the artificial-intelligence ecosystem dragged sentiment.",
-   "url": "https://www.wsj.com/finance/commodities-futures/u-s-stock-indexes-steady-as-23-hour-trade-arrives-9852b1ca?mod=rss_markets_main",
-   "published": "2026-12-07T10:04"
-  },
-  "hab3860f6": {
-   "id": "hab3860f6",
+  "hf2ab2569": {
+   "id": "hf2ab2569",
    "source": "TechCrunch",
    "beat": "tech",
-   "title": "Attorney General Todd Blanche doesn\u2019t think Nvidia committed any crimes",
-   "blurb": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
-   "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
-   "published": "2026-12-06T20:29"
+   "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+   "blurb": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
+   "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+   "published": "2026-12-07T14:09"
   },
-  "hda41d30d": {
-   "id": "hda41d30d",
-   "source": "CNBC",
-   "beat": "markets",
-   "title": "Bezos' Blue Origin valued at roughly $140 billion after closing first outside funding round",
-   "blurb": "Jeff Bezos, who founded Blue Origin in 2000, has historically funded the company via sales of his Amazon stock.",
-   "url": "https://www.cnbc.com/2026/12/07/blue-origin-funding-round-valuation.html",
-   "published": "2026-12-07T10:30"
+  "hb6e87396": {
+   "id": "hb6e87396",
+   "source": "OilPrice.com",
+   "beat": "energy",
+   "title": "U.S. Strikes Tanker Trying to Breach Blockade Against Iran",
+   "blurb": "The U.S. military has struck with precision munitions a tanker with liquefied petroleum gas (LPG) in the Gulf of Oman, disabling the vessel that was attempting to breach the U.S. blockade against Iran, the U.S. Central Command (CENTCOM) said. The U.S. Army\u2019s Central Command\u2026",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/US-Strikes-Tanker-Trying-to-Breach-Blockade-Against-Iran.html",
+   "published": "2026-12-07T13:30"
   },
   "h86ca1858": {
    "id": "h86ca1858",
@@ -181,218 +264,119 @@
    "title": "Wall Street begins 23-hour trading",
    "blurb": "Start of US stock exchange activity moves up to Asia morning",
    "url": "https://www.ft.com/content/091cb611-555f-4ff0-b295-cfec7b645651?syn-25a6b1a6=1",
-   "published": "2026-12-07T08:45"
-  },
-  "h12dd0fd6": {
-   "id": "h12dd0fd6",
-   "source": "Bloomberg Technology",
-   "beat": "tech",
-   "title": "Standard Chartered Suffers Outage, LG Energy Hit by Cyberattack",
-   "blurb": "A cyberattack on LG Energy forced the South Korean battery maker to suspend its global output on Monday. It later said it had resumed production at around half of its global facilities. Separately, Standard Chartered suffered one of its most extensive digital banking service\u2026",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-07/stanchart-suffers-outage-lg-energy-hit-by-cyberattack-video",
-   "published": "2026-12-07T09:39"
-  },
-  "hd3baf89e": {
-   "id": "hd3baf89e",
-   "source": "OilPrice.com",
-   "beat": "energy",
-   "title": "Oil Prices Edge Higher as Fresh Tanker Attacks Rattle Markets",
-   "blurb": "Crude oil prices ticked slightly higher at the start of the week, after a series of losses reflecting expectations of a continued rebound in exports from the Middle East. Fresh reports of attacks on tankers in and around the Strait of Hormuz supported prices, too. At the time of\u2026",
-   "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Edge-Higher-as-Fresh-Tanker-Attacks-Rattle-Markets.html",
-   "published": "2026-12-07T05:40"
-  },
-  "h2496486b": {
-   "id": "h2496486b",
-   "source": "CNBC",
-   "beat": "markets",
-   "title": "Bitcoin rebounds past $48,000 as AI labs calm encryption panic, but choppy trading ahead",
-   "blurb": "Analysts say the cryptocurrency is primed for a short-term relief rally after plunging to its most oversold levels on record last week.",
-   "url": "https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html",
-   "published": "2026-12-07T07:26"
-  },
-  "h15062d96": {
-   "id": "h15062d96",
-   "source": "Bloomberg Politics",
-   "beat": "policy",
-   "title": "EU to Launch Tariff, Export Curb Plan to Break China Dependence",
-   "blurb": "The European Union will propose using a mix of tariffs, quotas, minimum prices and export restrictions to reduce reliance on high-risk foreign suppliers of critical goods and services, particularly those from China.",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-07/eu-to-launch-tariff-export-curb-plan-to-break-china-dependence",
-   "published": "2026-12-07T08:49"
-  },
-  "hf745dddf": {
-   "id": "hf745dddf",
-   "source": "WSJ Markets",
-   "beat": "markets",
-   "title": "Bitcoin Rises as AI Companies Seek to Ease Encryption Fears",
-   "blurb": "Bitcoin recovered after OpenAI and Anthropic sought to ease concerns over newly discovered weaknesses in cryptography that have rattled digital-asset markets.",
-   "url": "https://www.wsj.com/finance/investing/bitcoin-rallies-as-ai-companies-seek-to-ease-encryption-fears-e383ba55?mod=rss_markets_main",
-   "published": "2026-12-07T08:09"
-  },
-  "hae700ab7": {
-   "id": "hae700ab7",
-   "source": "Bloomberg Technology",
-   "beat": "tech",
-   "title": "Cyberattacks Force LG Energy Outage, Foil Largest Japan IPO",
-   "blurb": "A spate of cyberattacks forced South Korea\u2019s biggest battery maker to suspend global production, led to the shelving of this year\u2019s biggest Japanese IPO and spurred a South African logistics company to declare force majeure, a sign of growing security threats in the AI era.",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-07/cyberattacks-cause-lg-energy-shutdown-derail-biggest-japan-ipo",
-   "published": "2026-12-07T08:34"
-  },
-  "hc356e2a8": {
-   "id": "hc356e2a8",
-   "source": "OilPrice.com",
-   "beat": "energy",
-   "title": "How the Iran War Is Permanently Reshaping Global Energy Markets",
-   "blurb": "Several international organisations and energy experts now expect long-term change in the global energy landscape in response to the closure of the Strait of Hormuz and ongoing geopolitical challenges. While limitations on trade through the waterway were initially expected to\u2026",
-   "url": "https://oilprice.com/Energy/Energy-General/How-the-Iran-War-Is-Permanently-Reshaping-Global-Energy-Markets.html",
-   "published": "2026-12-06T16:00"
-  },
-  "h82f24df9": {
-   "id": "h82f24df9",
-   "source": "CNBC",
-   "beat": "markets",
-   "title": "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall",
-   "blurb": "The U.S. disabled a commercial tanker for trying to breach its blockade of Iranian ports, as Gulf mediators struggled to revive stalled peace talks.",
-   "url": "https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html",
-   "published": "2026-12-07T02:47"
-  },
-  "h48638c74": {
-   "id": "h48638c74",
-   "source": "CNBC",
-   "beat": "markets",
-   "title": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
-   "blurb": "Prosecutors are investigating Nvidia, but to date the chipmaker has been a good corporate citizen, Blanche said.",
-   "url": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html",
-   "published": "2026-12-06T20:23"
-  },
-  "hbb996a8b": {
-   "id": "hbb996a8b",
-   "source": "WSJ Markets",
-   "beat": "markets",
-   "title": "Why Jensen Huang\u2019s Affair Is Now an Accounting Nightmare for Nvidia",
-   "blurb": "Investors are looking for assurances that the chip maker\u2019s historical numbers are still solid, and that its auditor stands behind them.",
-   "url": "https://www.wsj.com/business/why-jensen-huangs-affair-is-now-an-accounting-nightmare-for-nvidia-4d1b3e27?mod=rss_markets_main",
-   "published": "2026-12-06T10:30"
-  },
-  "h061caf6c": {
-   "id": "h061caf6c",
-   "source": "Bloomberg Technology",
-   "beat": "tech",
-   "title": "Battery Maker LG Energy Halts Global Output After Cyberattack",
-   "blurb": "South Korean battery maker LG Energy Solution Ltd. resumed production at around half of its global facilities after halting output due to a cyberattack, an incident that raised concerns about a recent spate of AI-led security breaches spilling over into manufacturing.",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-07/lg-energy-halts-all-global-output-after-cyberattack-shares-drop",
-   "published": "2026-12-07T01:27"
+   "published": "2026-12-07T11:22"
   }
  },
  "latest": [
   {
-   "id": "hfcd6c8e2",
-   "source": "CNBC",
-   "beat": "markets",
-   "title": "Asset managers have bet big on the dollar. The surprise jobs miss could upend the trade",
-   "blurb": "Asset managers entered Fed week heavily long the dollar, but November payrolls fell by 6,000, raising questions about the 2027 rate path.",
-   "url": "https://www.cnbc.com/2026/12/07/dollar-rally-fed-jobs-report.html",
-   "published": "2026-12-07T11:01"
-  },
-  {
-   "id": "ha5d6e3b1",
-   "source": "OilPrice.com",
-   "beat": "energy",
-   "title": "UK Power Grid Issues Fresh Warning as Wind Generation Slumps",
-   "blurb": "The UK power grid operator has issued a new warning of tight power margins for Monday, in yet another instance since colder temperatures settled in Europe this autumn. The UK\u2019s National Energy System Operator (NESO) updated early on Monday an electricity margin notice first\u2026",
-   "url": "https://oilprice.com/Latest-Energy-News/World-News/UK-Power-Grid-Issues-Fresh-Warning-as-Wind-Generation-Slumps.html",
-   "published": "2026-12-07T11:00"
-  },
-  {
-   "id": "h3f297a18",
-   "source": "Bloomberg Politics",
-   "beat": "policy",
-   "title": "German AfD Is Set to Inflict Another Blow on Merz as Job Losses Mount",
-   "blurb": "The chancellor remains deeply unpopular as Germany\u2019s industrial pain mounts, yet there are faint signs of light ahead.",
-   "url": "https://www.bloomberg.com/news/newsletters/2026-12-07/german-afd-is-set-to-inflict-another-blow-on-merz-as-job-losses-mount",
-   "published": "2026-12-07T10:59"
-  },
-  {
-   "id": "h350a17ef",
-   "source": "CNBC",
-   "beat": "markets",
-   "title": "Bain-backed software firm WHI pulls IPO after cyberattack",
-   "blurb": "WHI Holdings said on Monday it \u2060has pulled its initial public offering, as the human resources software firm is focusing \u200bon its response \u200bto a cyberattack.",
-   "url": "https://www.cnbc.com/2026/12/07/cyberattack-disrupts-bain-backed-software-firm-whis-ipo-plan-sources-say.html",
-   "published": "2026-12-07T10:53"
-  },
-  {
-   "id": "he5ce3f6e",
-   "source": "Bloomberg Politics",
-   "beat": "policy",
-   "title": "EU Plans Tariffs, Export Curbs to Reduce Dependence on China",
-   "blurb": "The European Union will propose using a mix of tariffs, quotas, minimum prices and export restrictions to reduce reliance on high-risk foreign suppliers of critical goods and services, particularly those from China. Bloomberg's Oliver Crook reports from Brussels. (Source:\u2026",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-07/eu-plans-tariffs-export-curbs-to-cut-china-dependence-video",
-   "published": "2026-12-07T10:44"
-  },
-  {
-   "id": "hc8532099",
+   "id": "ha14443e7",
    "source": "Bloomberg Markets",
    "beat": "markets",
-   "title": "UK Government Lays Out Road Map for Tokenizing Financial Markets",
-   "blurb": "The UK unveiled plans to expand the use of digital assets in its wholesale financial markets, stepping up efforts to keep London competitive as new technologies transform global finance.",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-07/uk-government-lays-out-road-map-for-tokenizing-financial-markets",
-   "published": "2026-12-07T10:41"
-  },
-  {
-   "id": "ha7820d94",
-   "source": "Bloomberg Politics",
-   "beat": "policy",
-   "title": "China Picks Vice Premier to Replace Shanghai Chief Under Probe",
-   "blurb": "China named Vice Premier Zhang Guoqing as the Communist Party chief of Shanghai, to succeed Chen Jining whose investigation broadened the biggest leadership shakeup in decades.",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-07/china-picks-vice-premier-to-replace-shanghai-chief-under-probe",
-   "published": "2026-12-07T10:40"
+   "title": "Deuda de la IA presiona tasas hipotecarias y bonos de EE.UU.",
+   "blurb": "\u00bfPuede la fiebre de la IA encarecer las hipotecas? La avalancha de bonos corporativos compite por el dinero de los inversionistas y amenaza con elevar los costos de financiamiento en EE.UU.",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-07/deuda-de-la-ia-presiona-tasas-hipotecarias-y-bonos-de-ee-uu-mxdkto8u",
+   "published": "2026-12-07T18:01"
   },
   {
    "id": "hb7380888",
    "source": "CNBC",
    "beat": "markets",
-   "title": "Nasdaq futures fall as traders eye tech trade and wait for Fed rate decision: Live updates",
-   "blurb": "Traders are watching for fresh signals on the path of interest rates in 2027.",
+   "title": "Stocks fall as Tesla and SpaceX scrap merger talks, Nvidia pressured again: Live updates",
+   "blurb": "Traders are watching for fresh signals for the path of interest rates in 2027.",
    "url": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html",
-   "published": "2026-12-07T10:38"
+   "published": "2026-12-07T18:01"
   },
   {
-   "id": "hd950a1db",
-   "source": "MarketWatch",
-   "beat": "markets",
-   "title": "Goldman Sachs says the next big AI winners won\u2019t be tech stocks. Look at these sectors instead.",
-   "blurb": "Goldman Sachs thinks $1 trillion dollar buyback years will become the new norm for the S&P 500 and investors will increasingly focus on those corporates with the robust cash flow to conduct them",
-   "url": "https://www.marketwatch.com/story/goldman-sachs-says-the-next-big-ai-winners-wont-be-tech-stocks-look-at-these-sectors-instead-1160b4d6?mod=mw_rss_topstories",
-   "published": "2026-12-07T10:38"
-  },
-  {
-   "id": "hd947eca3",
-   "source": "Bloomberg Markets",
-   "beat": "markets",
-   "title": "Bollor\u00e9 Faces French Bribery Trial Over African Port Deals",
-   "blurb": "Billionaire Vincent Bollor\u00e9 will fight bribery allegations linked to a Togo port contract at a Paris trial on Monday, having initially sought a deal to plead guilty that ultimately fell apart.",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-07/bollore-faces-french-bribery-trial-over-african-port-deals",
-   "published": "2026-12-07T10:34"
-  },
-  {
-   "id": "hda41d30d",
+   "id": "h6fbe96b4",
    "source": "CNBC",
    "beat": "markets",
-   "title": "Bezos' Blue Origin valued at roughly $140 billion after closing first outside funding round",
-   "blurb": "Jeff Bezos, who founded Blue Origin in 2000, has historically funded the company via sales of his Amazon stock.",
-   "url": "https://www.cnbc.com/2026/12/07/blue-origin-funding-round-valuation.html",
-   "published": "2026-12-07T10:30"
+   "title": "AMD is under scrutiny over China, but analysts say it\u2019s not another Nvidia",
+   "blurb": "AMD faces questions over revenue from China, as Nvidia CEO Jensen Huang's testimony shines light on the complicated chip supply chain.",
+   "url": "https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html",
+   "published": "2026-12-07T18:00"
   },
   {
-   "id": "h56d92350",
-   "source": "WSJ Markets",
+   "id": "h9de1b22a",
+   "source": "OilPrice.com",
+   "beat": "energy",
+   "title": "Tesla and SpaceX Call Off Merger Over Valuation",
+   "blurb": "Tesla and SpaceX have ended talks on a merger that would have been the largest corporate deal in history, after the special committees negotiating for each company failed to agree on terms, Tesla said in a securities filing on Monday. The committees \"have been unable to reach\u2026",
+   "url": "https://oilprice.com/Energy/Energy-General/Tesla-and-SpaceX-Call-Off-Merger-Over-Valuation.html",
+   "published": "2026-12-07T18:00"
+  },
+  {
+   "id": "h1c48facf",
+   "source": "CNBC Markets",
    "beat": "markets",
-   "title": "Cybersecurity Stocks Have Their Own Vulnerabilities",
-   "blurb": "Growing competition and sky-high valuations leave the industry\u2019s biggest names little room for error.",
-   "url": "https://www.wsj.com/finance/stocks/cybersecurity-stocks-have-their-own-vulnerabilities-e6e64ab8?mod=rss_markets_main",
-   "published": "2026-12-07T10:30"
+   "title": "This pharmaceutical stock could be a big winner in 2027",
+   "blurb": "Merck's chart suggests the pharmaceutical stock could climb higher in 2027, says Jay Woods.",
+   "url": "https://www.cnbc.com/2026/12/07/this-pharmaceutical-stock-could-be-a-big-winner-in-2027.html",
+   "published": "2026-12-07T17:58"
+  },
+  {
+   "id": "hdfee031c",
+   "source": "SEC",
+   "beat": "markets",
+   "title": "SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme",
+   "blurb": "The Securities and Exchange Commission today charged Viacheslav Slabenko, a Russian national who was recently extradited to the United States, for his alleged role in a long-running fraudulent scheme that used websites offering fake certificates of\u2026",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-124-sec-charges-recently-extradited-russian-national-40-million-fake-cd-investment-scheme",
+   "published": "2026-12-07T17:58"
+  },
+  {
+   "id": "h3bef621b",
+   "source": "The Verge",
+   "beat": "tech",
+   "title": "Xbox now lets you sign-in with a Google or Apple account",
+   "blurb": "Xbox is making it easier to create a profile without having to register and use a Microsoft account. Starting this week, a new option to use an existing Apple or Google account is being enabled, letting you create and sign into an Xbox profile without having to create or use a\u2026",
+   "url": "https://www.theverge.com/news/1051349/xbox-account-google-apple-support-sign-in",
+   "published": "2026-12-07T17:57"
+  },
+  {
+   "id": "h0ab8ce76",
+   "source": "Ars Technica",
+   "beat": "tech",
+   "title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
+   "blurb": "Admission highlights how Steam's AI disclosure rules can be insufficient.",
+   "url": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
+   "published": "2026-12-07T17:52"
+  },
+  {
+   "id": "ha76af7be",
+   "source": "Bloomberg Markets",
+   "beat": "markets",
+   "title": "Lilly\u2019s Next Obesity Shot Outperformed Blockbuster Zepbound",
+   "blurb": "Eli Lilly & Co.\u2019s experimental obesity drug helped patients lose more weight than its blockbuster shot Zepbound in a head-to-head study, raising the bar for what the next generation of weight-loss medicines can achieve. Bloomberg's Madison Muller joins to discuss. (Source:\u2026",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-07/lilly-s-next-obesity-shot-outperformed-zepbound-video",
+   "published": "2026-12-07T17:50"
+  },
+  {
+   "id": "h18ae4bbf",
+   "source": "Bloomberg Markets",
+   "beat": "markets",
+   "title": "Lilly Plans Up to $30 Billion Buyback as Obesity Drug Sales Soar",
+   "blurb": "Eli Lilly & Co. will buy back as much as $30 billion in common stock as the drugmaker returns some of its windfall from obesity drugs to investors.",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-07/eli-lilly-to-buy-back-30-billion-in-stock-after-glp-1-windfall",
+   "published": "2026-12-07T17:49"
+  },
+  {
+   "id": "h9b6061cc",
+   "source": "BBC Business",
+   "beat": "world",
+   "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+   "blurb": "The chipmaker said those weaknesses related to Huang's affair and other policy violations.",
+   "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-07T17:49"
+  },
+  {
+   "id": "ha7509e10",
+   "source": "CNBC",
+   "beat": "markets",
+   "title": "SpaceX and Tesla terminate merger talks after valuation clash",
+   "blurb": "SpaceX and Tesla ended potential merger talks after their special committees failed to agree on terms, including valuation.",
+   "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
+   "published": "2026-12-07T17:45"
   }
  ],
  "feeds": 27,
- "scanned": 163
+ "scanned": 225
 }

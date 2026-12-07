@@ -1,0 +1,116 @@
+{
+ "id": "wsj-whats-news-741f33b060",
+ "source_id": "wsj-whats-news",
+ "source_name": "WSJ What's News",
+ "kind": "podcast",
+ "title": "The End of the Road for Netanyahu?",
+ "url": "https://www.wsj.com/podcasts/whats-news",
+ "media_url": "https://dowjones.simplecastaudio.com/3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b/episodes/25fb23f2-1e85-46e2-9429-57090115ba84/audio/128/default.mp3?aid=rss_feed&awCollectionId=3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b&awEpisodeId=25fb23f2-1e85-46e2-9429-57090115ba84&feed=BA5QWI2p",
+ "published": "2026-12-07",
+ "duration": 840,
+ "digest_date": "2026-12-07",
+ "backend": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "summary": {
+  "segments": [
+   "Israel opposition forms coalition",
+   "Mike Waltz named White House press secretary",
+   "Chuck Schumer steps down in 2028",
+   "Democrats target social security tax cap",
+   "US stocks launch 23-hour trading",
+   "AI fuels ad revenue and drone delivery",
+   "Banks restrict AI agents over security"
+  ],
+  "headline": "Israel opposition forms new coalition; US stocks launch 23-hour trading",
+  "tldr": "Israel's opposition has formed a coalition to challenge Prime Minister Benjamin Netanyahu, while US stock exchanges have launched 23-hour trading to accommodate overnight international demand and crypto-native investors. Meanwhile, political shifts are underway with Chuck Schumer declining reelection in 2028, and major advertising and tech sectors adapt to rapid AI integration.",
+  "key_points": [
+   {
+    "point": "Israel's opposition leader Gadi Eisenkot announced he has formed a coalition of Jewish opposition parties to challenge Prime Minister Benjamin Netanyahu.",
+    "why_it_matters": "Eisenkot faces a parliamentary vote within a week and may need to rely on Arab-Israeli party support, introducing a new political dynamic and a more moderate stance on international issues like Iran."
+   },
+   {
+    "point": "US stocks are now available for trading 23 hours a day, 5 days a week.",
+    "why_it_matters": "This allows overseas investors and younger, crypto-native generations to react to breaking events instantly, though it risks wider price spreads and volatility during overnight hours."
+   },
+   {
+    "point": "New York Democratic Senator Chuck Schumer announced he will not seek reelection in 2028.",
+    "why_it_matters": "This opens up a high-profile Senate seat and leadership contest, potentially setting up a race involving progressive figures like Alexandria Ocasio-Cortez."
+   },
+   {
+    "point": "Democrats are considering eliminating or restructuring the cap on the Social Security payroll tax.",
+    "why_it_matters": "According to tax policy reporter Richard Rubin, removing the cap entirely without adding benefits for high earners could solve 58% of the program's long-term funding gap and extend solvency by 25 years."
+   },
+   {
+    "point": "Ad conglomerate WPP forecasts global ad revenue to rise 11% this year, driven by AI platforms like ChatGPT and Google's AI overviews.",
+    "why_it_matters": "Brands must shift strategies to ensure AI search engines specifically recommend them as traditional television ad spending continues to pull back."
+   },
+   {
+    "point": "Major banks including JPMorgan, Citigroup, Bank of America, and Capital One are restricting AI agents from accessing consumer deposit accounts.",
+    "why_it_matters": "Financial institutions are upgrading cybersecurity and limiting automated AI access to protect personal consumer information against emerging cryptography vulnerabilities."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "19 out of 120",
+    "context": "The number of seats won by Arab-Israeli parties in the Knesset, the Israeli Parliament."
+   },
+   {
+    "figure": "$192,300",
+    "context": "The wage and self-employment earnings cap on the Social Security payroll tax for 2027."
+   },
+   {
+    "figure": "58%",
+    "context": "The portion of Social Security's long-term funding gap that could be solved by eliminating the payroll tax cap without adding corresponding benefits."
+   },
+   {
+    "figure": "11%",
+    "context": "The expected increase in global advertising revenue this year, driven largely by AI platforms."
+   },
+   {
+    "figure": "16%",
+    "context": "The expected rise in streaming ad revenue, contrasting with a 7% pullback in traditional TV ad spending."
+   }
+  ],
+  "lesson": "When market demand shifts toward continuous access\u2014driven by global participants or alternative asset classes like crypto\u2014traditional exchanges adapt with extended trading hours to capture volume and compete with digital-native platforms.",
+  "opinions_and_predictions": [
+   "Anat Peled believes Netanyahu's attempts to delegitimize Arab parties will peak before the parliamentary vote and that Eisenkot would adopt a more moderate international stance.",
+   "Ken Thomas predicts Chuck Schumer's retirement will spark competitive contests for both his Senate seat and Senate leadership in 2028.",
+   "Richard Rubin notes that while removing the Social Security tax cap raises significant revenue, it could alienate higher-income voters and alter the core link between taxes paid and benefits received.",
+   "Vicky Ge Huang notes that extended trading hours are unlikely to create major shifts in overall trade flows initially because many institutional investors will likely sit out overnight sessions."
+  ],
+  "tickers": [
+   "Nvidia (NVDA)"
+  ],
+  "glossary": [
+   {
+    "term": "coalition",
+    "definition": "An alliance of distinct political parties formed to govern together or achieve a specific legislative goal.",
+    "example": "Eisenkot gathered Jewish opposition parties to form a coalition to unseat Benjamin Netanyahu."
+   },
+   {
+    "term": "solvency",
+    "definition": "The ability of a company, program, or institution to meet its long-term financial obligations.",
+    "example": "Changes to the payroll tax cap are proposed to extend Social Security's solvency by 25 years."
+   },
+   {
+    "term": "tokenized stocks",
+    "definition": "Digital tokens representing shares of a company that are issued and traded on a blockchain.",
+    "example": "Wall Street firms are racing to offer tokenized stocks that trade 24/7."
+   },
+   {
+    "term": "cryptography",
+    "definition": "Techniques for secure communication and data protection, heavily used in digital currencies and banking security.",
+    "example": "OpenAI and Anthropic addressed newly discovered weaknesses in cryptography that rattled crypto markets."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "geopolitics",
+   "markets",
+   "tax policy",
+   "artificial intelligence"
+  ],
+  "quality_note": "The source features reporting from WSJ journalists and specialists on political, regulatory, and financial developments, combining factual reporting with analytical forecasts.",
+  "worth_reading": true
+ }
+}

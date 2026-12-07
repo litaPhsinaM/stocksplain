@@ -1,0 +1,106 @@
+{
+ "id": "bloomberg-surveillance-3884435158",
+ "source_id": "bloomberg-surveillance",
+ "source_name": "Bloomberg Surveillance",
+ "kind": "podcast",
+ "title": "Bloomberg Surveillance TV: December 7th, 2026",
+ "url": "https://omny.fm/shows/bloomberg-surveillance/bloomberg-surveillance-tv-december-7th-2026",
+ "media_url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8e704079-ca57-4eac-9741-ae27003e2b7f/c093aa61-acad-4c06-90ff-b5190117d2cd/audio.mp3?utm_source=Podcast&in_playlist=9739700c-72c3-4176-ae55-ae27003e2b96",
+ "published": "2026-12-07",
+ "duration": 1236,
+ "digest_date": "2026-12-07",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "Market outlook and economic instability",
+   "Tech earnings estimates and market performance",
+   "Inflation data and Fed policy expectations",
+   "Capital raising and market competition",
+   "US-China chip export controls"
+  ],
+  "headline": "Market instability persists as tech earnings growth slows; US-China chip tensions rise",
+  "tldr": "The market faces ongoing instability driven by economic uncertainty and slowing tech earnings growth. While the Fed's policy path remains a key focus, companies are navigating a competitive environment for capital amidst heightened US-China trade tensions.",
+  "key_points": [
+   {
+    "point": "The market is experiencing a period of instability, with tech stocks causing volatility and clouding the outlook.",
+    "why_it_matters": "Understanding the drivers of market volatility helps in assessing the risks associated with tech-heavy portfolios."
+   },
+   {
+    "point": "Tech earnings estimates have seen an extreme move upward, but this growth is now expected to decelerate.",
+    "why_it_matters": "Slowing earnings growth can lead to downward pressure on stock prices, especially for companies with high valuations."
+   },
+   {
+    "point": "The Fed is expected to hike rates this week, with further increases likely in the first quarter of 2027.",
+    "why_it_matters": "Interest rate hikes generally increase borrowing costs and can dampen economic activity, impacting company profitability."
+   },
+   {
+    "point": "US-China chip export controls remain a source of friction, with bipartisan pressure for answers on how advanced chips reached China.",
+    "why_it_matters": "Geopolitical tensions and trade restrictions can disrupt global supply chains and impact the revenue of semiconductor companies."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "6%",
+    "context": "The nominal GDP is running around 6% year-over-year."
+   },
+   {
+    "figure": "90%",
+    "context": "Forward earnings estimates for tech on a blended 12-month basis reached above 90% year-over-year."
+   },
+   {
+    "figure": "200",
+    "context": "The Fed has hiked rates by 200 basis points, according to Ted Mortonson (Baird)."
+   }
+  ],
+  "lesson": "When a market's growth is heavily concentrated in a single sector, such as tech, the broader market becomes disproportionately sensitive to that sector's earnings performance and regulatory risks.",
+  "opinions_and_predictions": [
+   "Kevin Gordon (Charles Schwab) believes the era of instability is likely to persist.",
+   "Kevin Gordon (Charles Schwab) predicts that while the market may be weighed down by larger tech players, the rest of the market could perform relatively well.",
+   "Ted Mortonson (Baird) expects the Fed to continue hiking rates, with further increases likely in the first quarter of 2027.",
+   "Ted Mortonson (Baird) suggests that the nature of security is changing, draining budgets and impacting tech companies.",
+   "Kate Kalutkiewicz (Geopolitical Strategy) notes that Congress is looking for a scapegoat regarding how advanced chips reached China."
+  ],
+  "tickers": [
+   "Charles Schwab (SCHW)",
+   "Nvidia (NVDA)",
+   "CrowdStrike (CRWD)",
+   "Cloudflare (NET)",
+   "Palo Alto Networks (PANW)",
+   "Microsoft (MSFT)",
+   "Anthropic",
+   "OpenAI"
+  ],
+  "glossary": [
+   {
+    "term": "Whipsaw",
+    "definition": "A situation where a stock price moves sharply in one direction and then quickly reverses, often causing losses for traders.",
+    "example": "Tech stocks have continued to whipsaw investors."
+   },
+   {
+    "term": "Base effect",
+    "definition": "The impact of the price level from the same period in the previous year on the current inflation rate calculation.",
+    "example": "The earnings growth is moving off of a base effect that was already positive in the prior year."
+   },
+   {
+    "term": "Mean reversion",
+    "definition": "The theory that asset prices and historical returns eventually return to their long-term average or mean level.",
+    "example": "There is some mean reversion and some deceleration in earnings."
+   },
+   {
+    "term": "Scapegoat",
+    "definition": "A person or group blamed for the mistakes or faults of others.",
+    "example": "Congress is looking for a scapegoat regarding how advanced chips reached China."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "market volatility",
+   "tech earnings",
+   "fed policy",
+   "geopolitics"
+  ],
+  "quality_note": "The source features analysts and strategists providing market and geopolitical analysis, which is a mix of data-backed observation and expert opinion.",
+  "worth_reading": true
+ }
+}

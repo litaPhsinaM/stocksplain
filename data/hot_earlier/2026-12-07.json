@@ -1,0 +1,398 @@
+{
+ "date": "2026-12-07",
+ "edition": "am",
+ "updated": "6:04 am ET",
+ "topics": [
+  {
+   "title": "Major US stock exchanges launch 23-hour weekday trading",
+   "explanation": "Major U.S. stock exchanges including Nasdaq and NYSE Arca have officially launched 23-hour weekday trading sessions running from Sunday evening to Friday evening. The extended schedule aims to capture global liquidity by allowing investors in Asia and Europe to trade U.S. equities during their local business hours. Initial extended sessions saw steady major stock indexes alongside wider bid-ask spreads in heavily traded technology stocks.",
+   "why_it_matters": "Extended trading hours allow investors to react to market-moving news around the clock, though overnight sessions can carry higher price volatility due to lower trading volume.",
+   "tickers": [],
+   "beat": "markets",
+   "headline_ids": [
+    "he7fa9159",
+    "h86ca1858",
+    "hc9a07b9d"
+   ]
+  },
+  {
+   "title": "Nvidia faces pressure over delayed quarterly report and federal inquiry",
+   "explanation": "Shares of Nvidia declined in pre-market trading following a delay to its quarterly financial report and growing investor scrutiny over its historical accounting. Federal prosecutors and the Justice Department are actively investigating the company, though U.S. Attorney General Todd Blanche stated there is no evidence of criminal activity to date. Investors are seeking official confirmation that the semiconductor maker's audited financial statements remain accurate.",
+   "why_it_matters": "As one of the world's most valuable companies, any accounting uncertainty or regulatory investigation involving Nvidia can spill over into the broader technology sector.",
+   "tickers": [
+    "NVDA"
+   ],
+   "beat": "markets",
+   "headline_ids": [
+    "h256a0168",
+    "hab3860f6",
+    "h48638c74",
+    "hbb996a8b"
+   ]
+  },
+  {
+   "title": "Fresh tanker attacks near the Strait of Hormuz disrupt Gulf oil shipments",
+   "explanation": "Crude oil prices edged higher following new military attacks on commercial tankers near the Strait of Hormuz and off the coast of Fujairah in the United Arab Emirates. The U.S. military also disabled a commercial vessel attempting to breach a blockade on Iranian ports as regional peace talks stalled. Industry analysts warn that persistent security threats along key shipping chokepoints could permanently alter global energy transport routes.",
+   "why_it_matters": "Shipping disruptions in major oil supply corridors increase global transportation costs and can lead to higher gas prices for businesses and consumers.",
+   "tickers": [],
+   "beat": "energy",
+   "headline_ids": [
+    "h5e8b1f55",
+    "hd3baf89e",
+    "h82f24df9",
+    "hc356e2a8"
+   ]
+  },
+  {
+   "title": "Cyberattack forces LG Energy Solution to temporarily halt global production",
+   "explanation": "South Korean battery manufacturer LG Energy Solution suspended production across its global facilities after cybercriminals targeted its cloud-based computer network. The company later reported that it was able to resume operations at roughly half of its manufacturing plants as IT recovery efforts progressed. The cyber incident is part of a broader series of security breaches affecting international industrial supply chains.",
+   "why_it_matters": "Cyberattacks on key component suppliers can create manufacturing bottlenecks for major automotive and electronics manufacturers worldwide.",
+   "tickers": [],
+   "beat": "tech",
+   "headline_ids": [
+    "hd2bada90",
+    "h12dd0fd6",
+    "hae700ab7",
+    "h061caf6c"
+   ]
+  },
+  {
+   "title": "European Union proposes tariffs and export curbs to reduce dependency on China",
+   "explanation": "The European Union has unveiled plans to implement tariffs, import quotas, minimum price requirements, and export restrictions on foreign suppliers. The proposed trade measures specifically target critical goods and services from high-risk countries like China to safeguard essential European supply chains. The initiative forms part of a broader regulatory push by European leaders to foster domestic industrial competitors.",
+   "why_it_matters": "New trade restrictions between major global economies can increase import costs for businesses and alter global corporate supply chain strategies.",
+   "tickers": [],
+   "beat": "policy",
+   "headline_ids": [
+    "he5ce3f6e",
+    "h15062d96"
+   ]
+  },
+  {
+   "title": "Blue Origin raises $10 billion in funding round backed by Amazon",
+   "explanation": "Rocket developer Blue Origin completed its first outside financing round, raising $10 billion at a valuation of approximately $140 billion. The round included financial backing from Amazon as Blue Origin seeks to expand its satellite launch operations and compete directly with SpaceX. Founder Jeff Bezos had previously funded the commercial space startup primarily through sales of his personal Amazon equity.",
+   "why_it_matters": "Large capital investments into private space ventures highlight growing commercial demand for commercial satellite deployment and launch infrastructure.",
+   "tickers": [
+    "AMZN"
+   ],
+   "beat": "tech",
+   "headline_ids": [
+    "h6a2b1bb8",
+    "hda41d30d"
+   ]
+  },
+  {
+   "title": "AI research labs address encryption vulnerabilities to calm crypto market panic",
+   "explanation": "Artificial intelligence developers OpenAI and Anthropic announced accelerated security measures after discovering potential vulnerabilities in standard internet cryptography during internal testing. The initial security disclosures triggered sharp sell-offs across digital asset markets over fears of AI-driven cybersecurity breaches. Bitcoin subsequently recovered back above $48,000 after both labs moved to reassure investors and patch potential exploits.",
+   "why_it_matters": "Emerging cybersecurity risks identified by advanced AI models can temporarily disrupt digital asset prices and financial network security assumptions.",
+   "tickers": [],
+   "beat": "tech",
+   "headline_ids": [
+    "h2496486b",
+    "hf745dddf"
+   ]
+  }
+ ],
+ "headlines": {
+  "h6a2b1bb8": {
+   "id": "h6a2b1bb8",
+   "source": "Financial Times",
+   "beat": "world",
+   "title": "Amazon backs founder Bezos\u2019s Blue Origin at $140bn valuation",
+   "blurb": "Rocket company raises additional $10bn in push to challenge SpaceX\u2019s dominance of launch market",
+   "url": "https://www.ft.com/content/5cc089ff-ccc6-4e43-ad3d-cf637b1c13a3?syn-25a6b1a6=1",
+   "published": "2026-12-07T10:30"
+  },
+  "h5e8b1f55": {
+   "id": "h5e8b1f55",
+   "source": "OilPrice.com",
+   "beat": "energy",
+   "title": "Tanker Attacks Beyond Hormuz Threaten Gulf Oil Export Recovery",
+   "blurb": "The tanker attacks near the Strait of Hormuz have expanded to areas outside the chokepoint and offshore Fujairah in the United Arab Emirates (UAE), in what could be the next big threat to oil exports from the Gulf region. Thanks to its strategic position on the east coast of the\u2026",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/Tanker-Attacks-Beyond-Hormuz-Threaten-Gulf-Oil-Export-Recovery.html",
+   "published": "2026-12-07T09:45"
+  },
+  "he5ce3f6e": {
+   "id": "he5ce3f6e",
+   "source": "Bloomberg Politics",
+   "beat": "policy",
+   "title": "EU Plans Tariffs, Export Curbs to Reduce Dependence on China",
+   "blurb": "The European Union will propose using a mix of tariffs, quotas, minimum prices and export restrictions to reduce reliance on high-risk foreign suppliers of critical goods and services, particularly those from China. Bloomberg's Oliver Crook reports from Brussels. (Source:\u2026",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-07/eu-plans-tariffs-export-curbs-to-cut-china-dependence-video",
+   "published": "2026-12-07T10:44"
+  },
+  "h256a0168": {
+   "id": "h256a0168",
+   "source": "Financial Times",
+   "beat": "world",
+   "title": "Nvidia shares fall 3.5% in pre-market trading after delay to quarterly report",
+   "blurb": "Chipmaker\u2019s decline puts pressure on tech stocks in first extended pre-market session for Wall Street exchanges",
+   "url": "https://www.ft.com/content/54af2c26-88e7-4e4a-8371-a02648bab32a?syn-25a6b1a6=1",
+   "published": "2026-12-07T10:28"
+  },
+  "he7fa9159": {
+   "id": "he7fa9159",
+   "source": "CNBC Tech",
+   "beat": "tech",
+   "title": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market",
+   "blurb": "Nasdaq and NYSE Arca start 23/5 trading Sunday at 9 p.m. ET, adding overnight exchange sessions as competition for liquidity grows.",
+   "url": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html",
+   "published": "2026-12-06T14:19"
+  },
+  "hd2bada90": {
+   "id": "hd2bada90",
+   "source": "OilPrice.com",
+   "beat": "energy",
+   "title": "Cyberattack Forces LG Energy Solution to Halt Battery Production Worldwide",
+   "blurb": "LG Energy Solution has suspended battery production worldwide following a cyberattack, the company said today in a regulatory filing, as quoted by Reuters. The cyberattack was detected early on Sunday. Cybercriminals targeted LG Energy Solution\u2019s cloud-based PC systems, the\u2026",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/Cyberattack-Forces-LG-Energy-Solution-to-Halt-Battery-Production-Worldwide.html",
+   "published": "2026-12-07T08:30"
+  },
+  "hc9a07b9d": {
+   "id": "hc9a07b9d",
+   "source": "WSJ Markets",
+   "beat": "markets",
+   "title": "U.S. Stock Indexes Steady as 23-Hour Trade Arrives",
+   "blurb": "U.S. stock indexes steadied though concerns around Nvidia\u2019s uncertain role at the center of the artificial-intelligence ecosystem dragged sentiment.",
+   "url": "https://www.wsj.com/finance/commodities-futures/u-s-stock-indexes-steady-as-23-hour-trade-arrives-9852b1ca?mod=rss_markets_main",
+   "published": "2026-12-07T10:04"
+  },
+  "hab3860f6": {
+   "id": "hab3860f6",
+   "source": "TechCrunch",
+   "beat": "tech",
+   "title": "Attorney General Todd Blanche doesn\u2019t think Nvidia committed any crimes",
+   "blurb": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+   "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+   "published": "2026-12-06T20:29"
+  },
+  "hda41d30d": {
+   "id": "hda41d30d",
+   "source": "CNBC",
+   "beat": "markets",
+   "title": "Bezos' Blue Origin valued at roughly $140 billion after closing first outside funding round",
+   "blurb": "Jeff Bezos, who founded Blue Origin in 2000, has historically funded the company via sales of his Amazon stock.",
+   "url": "https://www.cnbc.com/2026/12/07/blue-origin-funding-round-valuation.html",
+   "published": "2026-12-07T10:30"
+  },
+  "h86ca1858": {
+   "id": "h86ca1858",
+   "source": "Financial Times",
+   "beat": "world",
+   "title": "Wall Street begins 23-hour trading",
+   "blurb": "Start of US stock exchange activity moves up to Asia morning",
+   "url": "https://www.ft.com/content/091cb611-555f-4ff0-b295-cfec7b645651?syn-25a6b1a6=1",
+   "published": "2026-12-07T08:45"
+  },
+  "h12dd0fd6": {
+   "id": "h12dd0fd6",
+   "source": "Bloomberg Technology",
+   "beat": "tech",
+   "title": "Standard Chartered Suffers Outage, LG Energy Hit by Cyberattack",
+   "blurb": "A cyberattack on LG Energy forced the South Korean battery maker to suspend its global output on Monday. It later said it had resumed production at around half of its global facilities. Separately, Standard Chartered suffered one of its most extensive digital banking service\u2026",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-07/stanchart-suffers-outage-lg-energy-hit-by-cyberattack-video",
+   "published": "2026-12-07T09:39"
+  },
+  "hd3baf89e": {
+   "id": "hd3baf89e",
+   "source": "OilPrice.com",
+   "beat": "energy",
+   "title": "Oil Prices Edge Higher as Fresh Tanker Attacks Rattle Markets",
+   "blurb": "Crude oil prices ticked slightly higher at the start of the week, after a series of losses reflecting expectations of a continued rebound in exports from the Middle East. Fresh reports of attacks on tankers in and around the Strait of Hormuz supported prices, too. At the time of\u2026",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Edge-Higher-as-Fresh-Tanker-Attacks-Rattle-Markets.html",
+   "published": "2026-12-07T05:40"
+  },
+  "h2496486b": {
+   "id": "h2496486b",
+   "source": "CNBC",
+   "beat": "markets",
+   "title": "Bitcoin rebounds past $48,000 as AI labs calm encryption panic, but choppy trading ahead",
+   "blurb": "Analysts say the cryptocurrency is primed for a short-term relief rally after plunging to its most oversold levels on record last week.",
+   "url": "https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html",
+   "published": "2026-12-07T07:26"
+  },
+  "h15062d96": {
+   "id": "h15062d96",
+   "source": "Bloomberg Politics",
+   "beat": "policy",
+   "title": "EU to Launch Tariff, Export Curb Plan to Break China Dependence",
+   "blurb": "The European Union will propose using a mix of tariffs, quotas, minimum prices and export restrictions to reduce reliance on high-risk foreign suppliers of critical goods and services, particularly those from China.",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-07/eu-to-launch-tariff-export-curb-plan-to-break-china-dependence",
+   "published": "2026-12-07T08:49"
+  },
+  "hf745dddf": {
+   "id": "hf745dddf",
+   "source": "WSJ Markets",
+   "beat": "markets",
+   "title": "Bitcoin Rises as AI Companies Seek to Ease Encryption Fears",
+   "blurb": "Bitcoin recovered after OpenAI and Anthropic sought to ease concerns over newly discovered weaknesses in cryptography that have rattled digital-asset markets.",
+   "url": "https://www.wsj.com/finance/investing/bitcoin-rallies-as-ai-companies-seek-to-ease-encryption-fears-e383ba55?mod=rss_markets_main",
+   "published": "2026-12-07T08:09"
+  },
+  "hae700ab7": {
+   "id": "hae700ab7",
+   "source": "Bloomberg Technology",
+   "beat": "tech",
+   "title": "Cyberattacks Force LG Energy Outage, Foil Largest Japan IPO",
+   "blurb": "A spate of cyberattacks forced South Korea\u2019s biggest battery maker to suspend global production, led to the shelving of this year\u2019s biggest Japanese IPO and spurred a South African logistics company to declare force majeure, a sign of growing security threats in the AI era.",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-07/cyberattacks-cause-lg-energy-shutdown-derail-biggest-japan-ipo",
+   "published": "2026-12-07T08:34"
+  },
+  "hc356e2a8": {
+   "id": "hc356e2a8",
+   "source": "OilPrice.com",
+   "beat": "energy",
+   "title": "How the Iran War Is Permanently Reshaping Global Energy Markets",
+   "blurb": "Several international organisations and energy experts now expect long-term change in the global energy landscape in response to the closure of the Strait of Hormuz and ongoing geopolitical challenges. While limitations on trade through the waterway were initially expected to\u2026",
+   "url": "https://oilprice.com/Energy/Energy-General/How-the-Iran-War-Is-Permanently-Reshaping-Global-Energy-Markets.html",
+   "published": "2026-12-06T16:00"
+  },
+  "h82f24df9": {
+   "id": "h82f24df9",
+   "source": "CNBC",
+   "beat": "markets",
+   "title": "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall",
+   "blurb": "The U.S. disabled a commercial tanker for trying to breach its blockade of Iranian ports, as Gulf mediators struggled to revive stalled peace talks.",
+   "url": "https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html",
+   "published": "2026-12-07T02:47"
+  },
+  "h48638c74": {
+   "id": "h48638c74",
+   "source": "CNBC",
+   "beat": "markets",
+   "title": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
+   "blurb": "Prosecutors are investigating Nvidia, but to date the chipmaker has been a good corporate citizen, Blanche said.",
+   "url": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html",
+   "published": "2026-12-06T20:23"
+  },
+  "hbb996a8b": {
+   "id": "hbb996a8b",
+   "source": "WSJ Markets",
+   "beat": "markets",
+   "title": "Why Jensen Huang\u2019s Affair Is Now an Accounting Nightmare for Nvidia",
+   "blurb": "Investors are looking for assurances that the chip maker\u2019s historical numbers are still solid, and that its auditor stands behind them.",
+   "url": "https://www.wsj.com/business/why-jensen-huangs-affair-is-now-an-accounting-nightmare-for-nvidia-4d1b3e27?mod=rss_markets_main",
+   "published": "2026-12-06T10:30"
+  },
+  "h061caf6c": {
+   "id": "h061caf6c",
+   "source": "Bloomberg Technology",
+   "beat": "tech",
+   "title": "Battery Maker LG Energy Halts Global Output After Cyberattack",
+   "blurb": "South Korean battery maker LG Energy Solution Ltd. resumed production at around half of its global facilities after halting output due to a cyberattack, an incident that raised concerns about a recent spate of AI-led security breaches spilling over into manufacturing.",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-07/lg-energy-halts-all-global-output-after-cyberattack-shares-drop",
+   "published": "2026-12-07T01:27"
+  }
+ },
+ "latest": [
+  {
+   "id": "hfcd6c8e2",
+   "source": "CNBC",
+   "beat": "markets",
+   "title": "Asset managers have bet big on the dollar. The surprise jobs miss could upend the trade",
+   "blurb": "Asset managers entered Fed week heavily long the dollar, but November payrolls fell by 6,000, raising questions about the 2027 rate path.",
+   "url": "https://www.cnbc.com/2026/12/07/dollar-rally-fed-jobs-report.html",
+   "published": "2026-12-07T11:01"
+  },
+  {
+   "id": "ha5d6e3b1",
+   "source": "OilPrice.com",
+   "beat": "energy",
+   "title": "UK Power Grid Issues Fresh Warning as Wind Generation Slumps",
+   "blurb": "The UK power grid operator has issued a new warning of tight power margins for Monday, in yet another instance since colder temperatures settled in Europe this autumn. The UK\u2019s National Energy System Operator (NESO) updated early on Monday an electricity margin notice first\u2026",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/UK-Power-Grid-Issues-Fresh-Warning-as-Wind-Generation-Slumps.html",
+   "published": "2026-12-07T11:00"
+  },
+  {
+   "id": "h3f297a18",
+   "source": "Bloomberg Politics",
+   "beat": "policy",
+   "title": "German AfD Is Set to Inflict Another Blow on Merz as Job Losses Mount",
+   "blurb": "The chancellor remains deeply unpopular as Germany\u2019s industrial pain mounts, yet there are faint signs of light ahead.",
+   "url": "https://www.bloomberg.com/news/newsletters/2026-12-07/german-afd-is-set-to-inflict-another-blow-on-merz-as-job-losses-mount",
+   "published": "2026-12-07T10:59"
+  },
+  {
+   "id": "h350a17ef",
+   "source": "CNBC",
+   "beat": "markets",
+   "title": "Bain-backed software firm WHI pulls IPO after cyberattack",
+   "blurb": "WHI Holdings said on Monday it \u2060has pulled its initial public offering, as the human resources software firm is focusing \u200bon its response \u200bto a cyberattack.",
+   "url": "https://www.cnbc.com/2026/12/07/cyberattack-disrupts-bain-backed-software-firm-whis-ipo-plan-sources-say.html",
+   "published": "2026-12-07T10:53"
+  },
+  {
+   "id": "he5ce3f6e",
+   "source": "Bloomberg Politics",
+   "beat": "policy",
+   "title": "EU Plans Tariffs, Export Curbs to Reduce Dependence on China",
+   "blurb": "The European Union will propose using a mix of tariffs, quotas, minimum prices and export restrictions to reduce reliance on high-risk foreign suppliers of critical goods and services, particularly those from China. Bloomberg's Oliver Crook reports from Brussels. (Source:\u2026",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-07/eu-plans-tariffs-export-curbs-to-cut-china-dependence-video",
+   "published": "2026-12-07T10:44"
+  },
+  {
+   "id": "hc8532099",
+   "source": "Bloomberg Markets",
+   "beat": "markets",
+   "title": "UK Government Lays Out Road Map for Tokenizing Financial Markets",
+   "blurb": "The UK unveiled plans to expand the use of digital assets in its wholesale financial markets, stepping up efforts to keep London competitive as new technologies transform global finance.",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-07/uk-government-lays-out-road-map-for-tokenizing-financial-markets",
+   "published": "2026-12-07T10:41"
+  },
+  {
+   "id": "ha7820d94",
+   "source": "Bloomberg Politics",
+   "beat": "policy",
+   "title": "China Picks Vice Premier to Replace Shanghai Chief Under Probe",
+   "blurb": "China named Vice Premier Zhang Guoqing as the Communist Party chief of Shanghai, to succeed Chen Jining whose investigation broadened the biggest leadership shakeup in decades.",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-07/china-picks-vice-premier-to-replace-shanghai-chief-under-probe",
+   "published": "2026-12-07T10:40"
+  },
+  {
+   "id": "hb7380888",
+   "source": "CNBC",
+   "beat": "markets",
+   "title": "Nasdaq futures fall as traders eye tech trade and wait for Fed rate decision: Live updates",
+   "blurb": "Traders are watching for fresh signals on the path of interest rates in 2027.",
+   "url": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html",
+   "published": "2026-12-07T10:38"
+  },
+  {
+   "id": "hd950a1db",
+   "source": "MarketWatch",
+   "beat": "markets",
+   "title": "Goldman Sachs says the next big AI winners won\u2019t be tech stocks. Look at these sectors instead.",
+   "blurb": "Goldman Sachs thinks $1 trillion dollar buyback years will become the new norm for the S&P 500 and investors will increasingly focus on those corporates with the robust cash flow to conduct them",
+   "url": "https://www.marketwatch.com/story/goldman-sachs-says-the-next-big-ai-winners-wont-be-tech-stocks-look-at-these-sectors-instead-1160b4d6?mod=mw_rss_topstories",
+   "published": "2026-12-07T10:38"
+  },
+  {
+   "id": "hd947eca3",
+   "source": "Bloomberg Markets",
+   "beat": "markets",
+   "title": "Bollor\u00e9 Faces French Bribery Trial Over African Port Deals",
+   "blurb": "Billionaire Vincent Bollor\u00e9 will fight bribery allegations linked to a Togo port contract at a Paris trial on Monday, having initially sought a deal to plead guilty that ultimately fell apart.",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-07/bollore-faces-french-bribery-trial-over-african-port-deals",
+   "published": "2026-12-07T10:34"
+  },
+  {
+   "id": "hda41d30d",
+   "source": "CNBC",
+   "beat": "markets",
+   "title": "Bezos' Blue Origin valued at roughly $140 billion after closing first outside funding round",
+   "blurb": "Jeff Bezos, who founded Blue Origin in 2000, has historically funded the company via sales of his Amazon stock.",
+   "url": "https://www.cnbc.com/2026/12/07/blue-origin-funding-round-valuation.html",
+   "published": "2026-12-07T10:30"
+  },
+  {
+   "id": "h56d92350",
+   "source": "WSJ Markets",
+   "beat": "markets",
+   "title": "Cybersecurity Stocks Have Their Own Vulnerabilities",
+   "blurb": "Growing competition and sky-high valuations leave the industry\u2019s biggest names little room for error.",
+   "url": "https://www.wsj.com/finance/stocks/cybersecurity-stocks-have-their-own-vulnerabilities-e6e64ab8?mod=rss_markets_main",
+   "published": "2026-12-07T10:30"
+  }
+ ],
+ "feeds": 27,
+ "scanned": 163
+}
