@@ -1,0 +1,99 @@
+{
+ "id": "bloomberg-surveillance-374e533cbd",
+ "source_id": "bloomberg-surveillance",
+ "source_name": "Bloomberg Surveillance",
+ "kind": "podcast",
+ "title": "Markets and Taxes",
+ "url": "https://omny.fm/shows/bloomberg-surveillance/markets-and-taxes",
+ "media_url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8e704079-ca57-4eac-9741-ae27003e2b7f/1798eadd-5f62-41cc-81a0-b51a00ef41e5/audio.mp3?utm_source=Podcast&in_playlist=9739700c-72c3-4176-ae55-ae27003e2b96",
+ "published": "2026-12-08",
+ "duration": 1725,
+ "digest_date": "2026-12-08",
+ "backend": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "summary": {
+  "segments": [
+   "New York tax policy and national politics",
+   "Congress agenda and Nvidia scandal",
+   "Compounding and free cash flow in AI",
+   "Labor market"
+  ],
+  "headline": "New York tax policy trends, AI capital spending returns, and Federal Reserve rate path",
+  "tldr": "Guests on Bloomberg Surveillance discussed progressive state tax policies aimed at millionaires, the long-term returns on heavy AI capital expenditures, and labor market and interest rate expectations ahead of a Federal Reserve meeting.",
+  "key_points": [
+   {
+    "point": "Henrietta Trays noted that New York's new tax policy targets millionaires, billionaires, and hedge funds directly, skipping over middle-income brackets.",
+    "why_it_matters": "Tax policies directed at high earners can influence state migration patterns and serve as a bellwether for national Democratic tax strategies."
+   },
+   {
+    "point": "Michael Mobison explained that while free cash flow is the ultimate lifeblood of corporate value, negative free cash flow can be desirable temporarily if return on investment is sufficient.",
+    "why_it_matters": "Investors must evaluate whether heavy corporate spending on AI infrastructure will eventually generate adequate returns."
+   },
+   {
+    "point": "Michael Mobison stated that consensus expectations show return on capital and incremental capital declining initially before recovering.",
+    "why_it_matters": "It illustrates how markets price future profitability and capital efficiency for capital-intensive technologies."
+   },
+   {
+    "point": "Lindsay Piegza raised concerns over American population growth and labor market replenishment, emphasizing the need for skilled immigration.",
+    "why_it_matters": "Demographic trends dictate long-term labor supply and economic capacity."
+   },
+   {
+    "point": "Lindsay Piegza stated that energy costs are up 25% in the Consumer Price Index and 35% in the Producer Price Index, creating broader cost pressures.",
+    "why_it_matters": "Persistent cost pressures challenge the central bank's ability to lower inflation without risking economic slowdown."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "-31%",
+    "context": "The decline in the percentage of millionaires in New York State over a 12-year period, according to Henrietta Trays citing Laura Nahmias."
+   },
+   {
+    "figure": "25%",
+    "context": "The increase in energy costs within the Consumer Price Index, as cited by Lindsay Piegza."
+   },
+   {
+    "figure": "35%",
+    "context": "The increase in energy costs within the Producer Price Index, as cited by Lindsay Piegza."
+   }
+  ],
+  "lesson": "When companies increase capital spending dramatically for a new technology, the viability of the investment depends entirely on whether the future return on capital exceeds the cost of that capital.",
+  "opinions_and_predictions": [
+   "Henrietta Trays believes that New York's tax policy is directional for federal races and that everything happening now is geared toward 2028.",
+   "Henrietta Trays thinks the Democratic Party nationally will be ruled by the center in order to win red and purple states.",
+   "Michael Mobison argues that time is important for compounding money by sitting around and doing as little as possible, whereas the mind requires continuous learning and more engagement.",
+   "Lindsay Piegza would like a message of whatever it takes from the Federal Reserve and would not be displeased with a 50 basis point increase to prevent inflation from becoming ingrained."
+  ],
+  "tickers": [],
+  "glossary": [
+   {
+    "term": "Free cash flow",
+    "definition": "The cash a company generates after accounting for cash outflows to support operations and maintain its capital assets.",
+    "example": "A company uses free cash flow to pay dividends or buy back shares."
+   },
+   {
+    "term": "Return on capital",
+    "definition": "A financial metric that measures how effectively a company uses its capital to generate profits.",
+    "example": "Higher return on capital indicates a more efficient business."
+   },
+   {
+    "term": "Basis point",
+    "definition": "One hundredth of a percentage point, commonly used in finance to describe changes in interest rates.",
+    "example": "A 50 basis point increase equals a 0.50% rate hike."
+   },
+   {
+    "term": "Consumer Price Index (CPI)",
+    "definition": "A measure that examines the weighted average of prices of a basket of consumer goods and services.",
+    "example": "CPI is widely used to track inflation in the economy."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "tax policy",
+   "artificial intelligence",
+   "interest rates",
+   "labor market"
+  ],
+  "quality_note": "The source features interviews with financial analysts, tax policy experts, and economists discussing policy and market trends, blending reported data with expert opinion.",
+  "worth_reading": true
+ }
+}

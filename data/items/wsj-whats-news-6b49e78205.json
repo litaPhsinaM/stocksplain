@@ -1,0 +1,95 @@
+{
+ "id": "wsj-whats-news-6b49e78205",
+ "source_id": "wsj-whats-news",
+ "source_name": "WSJ What's News",
+ "kind": "podcast",
+ "title": "Another Government Shutdown Looms",
+ "url": "https://www.wsj.com/podcasts/whats-news",
+ "media_url": "https://dowjones.simplecastaudio.com/3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b/episodes/f84bd1bc-3ff9-4f90-9f50-4c0ed5ec5b5f/audio/128/default.mp3?aid=rss_feed&awCollectionId=3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b&awEpisodeId=f84bd1bc-3ff9-4f90-9f50-4c0ed5ec5b5f&feed=BA5QWI2p",
+ "published": "2026-12-08",
+ "duration": 731,
+ "digest_date": "2026-12-08",
+ "backend": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "summary": {
+  "segments": [
+   "Government Shutdown Looms",
+   "Auto Chips & Market Impact",
+   "Fed Rate Hikes & Inflation",
+   "China Trade Surplus",
+   "Japan Economic Slowdown",
+   "Europe Space Industry"
+  ],
+  "headline": "Government shutdown threatens Ukraine aid; Fed expected to hike rates; Europe builds space race",
+  "tldr": "Defense Secretary Pete Hegseth threatens to halt Ukraine aid and pull troops if Congress fails to fund the government. Meanwhile, the Federal Reserve is expected to raise interest rates to combat high inflation, while Europe steps up its space industry with a new rocket factory to catch up to global superpowers.",
+  "key_points": [
+   {
+    "point": "Defense Secretary Pete Hegseth is prepared to halt all support to Ukraine and pull thousands of troops out of Europe if Congress fails to fund the government ahead of a Friday deadline.",
+    "why_it_matters": "A government shutdown could drastically disrupt military support and intelligence sharing with international allies."
+   },
+   {
+    "point": "The Federal Reserve is widely expected to raise interest rates by a quarter point to address higher inflation and slow wage growth.",
+    "why_it_matters": "Higher borrowing costs affect consumers and businesses across the board, impacting everything from mortgages to corporate investments."
+   },
+   {
+    "point": "China reported a record trade surplus after exports jumped by more than 30% in November, driven by big gains in Europe and the US.",
+    "why_it_matters": "Strong Chinese exports may stir trade tensions and put pressure on local industries in importing countries."
+   },
+   {
+    "point": "Japan's economy contracted in the third quarter, with GDP shrinking by an annualized 0.8%, following a steep 2% growth in the previous quarter.",
+    "why_it_matters": "This slowdown complicates the Bank of Japan's plans to continue tightening monetary policy to fight inflation."
+   },
+   {
+    "point": "Isar Aerospace became the first company to launch a rocket into orbit from continental Europe outside of Russia, opening a new factory in Munich.",
+    "why_it_matters": "Europe is attempting to catch up to global superpowers like the US and China in the commercial space industry."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "0.8%",
+    "context": "Japan's annualized GDP contraction in the third quarter."
+   },
+   {
+    "figure": "4.9%",
+    "context": "The inflation rate in the country in October."
+   },
+   {
+    "figure": "30%",
+    "context": "The jump in China's exports in November compared to a year earlier."
+   },
+   {
+    "figure": "$300",
+    "context": "The estimated addition to the cost of a new car by next year, according to Mobility Global."
+   }
+  ],
+  "lesson": "When critical government funding or international supply chains face sudden disruptions, related stocks and sectors react quickly to the increased risk.",
+  "opinions_and_predictions": [
+   "Chelsea Delaney (Economics Reporter) notes that Fed Chairman Kevin Warsh wants the Fed to talk less and focus on market data.",
+   "Joshua Drameson (WSJ) believes a narrow extension of funding until March is the most likely outcome to avoid a government shutdown."
+  ],
+  "tickers": [
+   "SpaceX"
+  ],
+  "glossary": [
+   {
+    "term": "trade surplus",
+    "definition": "When a country exports more goods and services than it imports.",
+    "example": "China reported a record trade surplus in November."
+   },
+   {
+    "term": "D-RAM",
+    "definition": "Dynamic random-access memory, a type of semiconductor memory that is crucial for advanced technologies.",
+    "example": "Automakers are buying D-RAM chips directly from makers to avoid shortages."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "economy",
+   "interest rates",
+   "space industry",
+   "geopolitics"
+  ],
+  "quality_note": "Features reporting from Wall Street Journal journalists covering macroeconomic data, defense policy, and global industry updates.",
+  "worth_reading": true
+ }
+}

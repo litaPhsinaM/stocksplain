@@ -1,0 +1,92 @@
+{
+ "id": "squawk-pod-2729eecc24",
+ "source_id": "squawk-pod",
+ "source_name": "Squawk Pod (CNBC)",
+ "kind": "podcast",
+ "title": "New Rules: AI Frameworks, NYC Taxes, Alts in 401(k)s",
+ "url": "https://www.cnbc.com",
+ "media_url": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/2abef7ca-625f-4c74-9157-968d7da67c81/episodes/4fc2000f-a0ab-4758-998e-1c0b3539c91d/audio/128/default.mp3?aid=rss_feed&awCollectionId=2abef7ca-625f-4c74-9157-968d7da67c81&awEpisodeId=4fc2000f-a0ab-4758-998e-1c0b3539c91d&feed=VHAcgaw_",
+ "published": "2026-12-08",
+ "duration": 2300,
+ "digest_date": "2026-12-08",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "Microsoft AI safety framework",
+   "Labor Department 401(k) alternative assets",
+   "Nvidia CEO testimony controversy",
+   "Nvidia 10Q filing delay"
+  ],
+  "headline": "Nvidia CEO testimony sparks governance concerns; Labor Department eyes 401(k) alternatives",
+  "tldr": "Nvidia's leadership faces scrutiny after testimony from its General Counsel contradicted the CEO's statements regarding chip sales and corporate conduct. Meanwhile, regulators are exploring ways to expand access to alternative assets within 401(k) plans to improve diversification.",
+  "key_points": [
+   {
+    "point": "Nvidia General Counsel Tim Teter provided testimony to Congress that contradicted CEO Jensen Huang's account of blocked chip sales.",
+    "why_it_matters": "Discrepancies between executive and legal leadership testimony can signal internal instability and potential regulatory risks for a company."
+   },
+   {
+    "point": "Nvidia is currently working to finalize its 10Q filing after missing the initial deadline.",
+    "why_it_matters": "Missing SEC filing deadlines can trigger penalties or restrictions on capital activities like stock buybacks, making timely reporting critical for compliance."
+   },
+   {
+    "point": "The Department of Labor is considering new standards to allow more alternative assets in 401(k) plans.",
+    "why_it_matters": "Currently, 97% of 401(k) assets are not in alternatives, and this initiative aims to increase diversification and fairness for retirement savers."
+   },
+   {
+    "point": "Microsoft President Brad Smith emphasized the necessity of strong corporate governance for managing AI development.",
+    "why_it_matters": "As AI capabilities advance rapidly, robust governance frameworks are essential to ensure safety and ethical deployment."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "99%",
+    "context": "The percentage of public pension market assets currently invested in diversified and alternative assets."
+   },
+   {
+    "figure": "97%",
+    "context": "The percentage of 401(k) assets that are not currently invested in alternative assets."
+   }
+  ],
+  "lesson": "When a company's internal leadership provides conflicting accounts to regulators, it creates significant governance risk that can lead to increased oversight and potential legal consequences.",
+  "opinions_and_predictions": [
+   "JD Vance (Vice President) believes Congress should strengthen US export controls to prevent sensitive technology from reaching the wrong hands.",
+   "Andrew Ross Sorkin (CNBC) suggests that if the General Counsel's testimony is accurate, it creates long-term liability for the CEO and effectively positions the counsel as a whistleblower.",
+   "Brad Smith (Microsoft President) asserts that there is no substitute for strong corporate governance in business."
+  ],
+  "tickers": [
+   "Nvidia (NVDA)",
+   "Microsoft (MSFT)"
+  ],
+  "glossary": [
+   {
+    "term": "10Q",
+    "definition": "A mandatory quarterly report that public companies must file with the SEC to disclose their financial performance.",
+    "example": "Nvidia is working to finalize its 10Q after missing the deadline."
+   },
+   {
+    "term": "Alternative assets",
+    "definition": "Investment assets that fall outside of traditional categories like stocks, bonds, or cash, such as private equity or real estate.",
+    "example": "The Labor Department is looking to bring more of these into 401(k) plans."
+   },
+   {
+    "term": "Corporate governance",
+    "definition": "The system of rules, practices, and processes by which a company is directed and controlled.",
+    "example": "Brad Smith noted that governance is boring until it becomes a critical issue."
+   },
+   {
+    "term": "Export controls",
+    "definition": "Government-imposed regulations that restrict the shipment of certain goods or technologies to specific countries or entities.",
+    "example": "JD Vance suggested strengthening these to protect US technology."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "ai stocks",
+   "corporate governance",
+   "retirement planning"
+  ],
+  "quality_note": "The report features insights from corporate executives and government officials, though the discussion on Nvidia's internal dynamics remains speculative based on leaked testimony.",
+  "worth_reading": true
+ }
+}
