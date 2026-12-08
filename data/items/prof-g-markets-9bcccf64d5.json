@@ -1,0 +1,102 @@
+{
+ "id": "prof-g-markets-9bcccf64d5",
+ "source_id": "prof-g-markets",
+ "source_name": "Prof G Markets",
+ "kind": "podcast",
+ "title": "Nvidia\u2019s Late Filing Is A Red Flag For The Stock",
+ "url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP5843076850.mp3",
+ "media_url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP5843076850.mp3",
+ "published": "2026-12-08",
+ "duration": 2351,
+ "digest_date": "2026-12-08",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "Market decline and tech sell-off",
+   "Nvidia misses SEC filing deadline",
+   "Nvidia internal control weaknesses",
+   "Allegations against CEO Jensen Huang",
+   "Nvidia business model changes"
+  ],
+  "headline": "Nvidia delays 10-Q filing amid internal control probe",
+  "tldr": "Nvidia missed a critical SEC filing deadline due to internal control weaknesses and an investigation into its CEO. The company is facing scrutiny over its China-related revenue and potential related-party transactions, forcing a shift in its business model.",
+  "key_points": [
+   {
+    "point": "Nvidia missed its 10-Q filing deadline for the first time in two decades, citing material weaknesses in its internal controls.",
+    "why_it_matters": "Internal controls ensure the accuracy of financial reporting; weaknesses suggest a risk that financial data could be erroneous."
+   },
+   {
+    "point": "The company is investigating CEO Jensen Huang and former sales lead AJ Perrey regarding potential related-party transactions and export control compliance.",
+    "why_it_matters": "Regulatory scrutiny and potential leadership misconduct can lead to significant legal and financial instability for a company."
+   },
+   {
+    "point": "Nvidia closed a loophole that previously allowed Chinese AI labs to rent high-end GPU capacity through third-party countries.",
+    "why_it_matters": "This change forces a fundamental shift in Nvidia's business model, as a significant portion of its revenue is now legally restricted."
+   },
+   {
+    "point": "Nvidia shares have fallen more than 45% since their October high.",
+    "why_it_matters": "The sharp decline reflects market panic regarding the company's growth prospects and legal standing."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "11%",
+    "context": "The percentage drop in Nvidia's share price on Friday following news of the filing delay."
+   },
+   {
+    "figure": "6%",
+    "context": "The additional decline in Nvidia's stock price on Monday."
+   },
+   {
+    "figure": "45%",
+    "context": "The total decline in Nvidia's stock price since its October high."
+   },
+   {
+    "figure": "$150 million",
+    "context": "The value of a contract canceled by Moonshot AI as a result of shifting export controls."
+   }
+  ],
+  "lesson": "When a company's financial reporting integrity is questioned, the market loses confidence in historical data, leading to volatility; furthermore, when a business model relies on regulatory loopholes, the sudden closure of those loopholes can cause a major revenue disruption.",
+  "opinions_and_predictions": [
+   "Ed Zitron (author, Where's Your Ed @) believes Nvidia is being 'sheepish' about the specific changes and that Wall Street has not fully priced in the fundamental shift in the company's business model.",
+   "Ed Zitron suspects that if there are any financial restatements, even small ones, it will trigger further market panic.",
+   "Ed Zitron predicts that the market will increasingly focus on the illegality of past revenue sources as more evidence emerges."
+  ],
+  "tickers": [
+   "Nvidia (NVDA)",
+   "Tesla (TSLA)",
+   "Super Micro (SMCI)"
+  ],
+  "glossary": [
+   {
+    "term": "10-Q",
+    "definition": "A mandatory, comprehensive report of a company's financial performance that must be filed quarterly with the SEC.",
+    "example": "Nvidia missed its 10-Q filing deadline, which triggered market concern."
+   },
+   {
+    "term": "Internal controls",
+    "definition": "The processes and checks a company uses to ensure its financial reporting is accurate and reliable.",
+    "example": "Nvidia admitted to 'material weaknesses' in these checks, meaning errors could potentially slip through."
+   },
+   {
+    "term": "Related-party transaction",
+    "definition": "A deal or arrangement between two parties who are joined by a pre-existing business or personal relationship.",
+    "example": "Investigators are looking into potential undisclosed transactions between Nvidia's CEO and an associate."
+   },
+   {
+    "term": "Delisted",
+    "definition": "The removal of a company's stock from a stock exchange, such as the Nasdaq, usually for failing to meet financial or regulatory requirements.",
+    "example": "Nvidia could face delisting if it fails to file its required reports."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "tech stocks",
+   "regulation",
+   "corporate governance"
+  ],
+  "quality_note": "The source features a journalist and a newsletter author discussing news reports and filings; the claims regarding the CEO's conduct are based on ongoing investigations and reporting.",
+  "worth_reading": true
+ }
+}

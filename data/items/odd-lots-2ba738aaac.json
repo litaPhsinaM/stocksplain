@@ -1,0 +1,89 @@
+{
+ "id": "odd-lots-2ba738aaac",
+ "source_id": "odd-lots",
+ "source_name": "Odd Lots (Bloomberg)",
+ "kind": "podcast",
+ "title": "Why Everyone Is Sounding the Alarm About Post-Quantum Cryptography",
+ "url": "https://omny.fm/shows/odd-lots/why-everyone-is-sounding-the-alarm-about-post-quantum-cryptography",
+ "media_url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/286e821c-2407-41ff-888c-b51900416d42/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83",
+ "published": "2026-12-07",
+ "duration": 2978,
+ "digest_date": "2026-12-08",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "Bitcoin price and market narratives",
+   "Post-quantum cryptography risks",
+   "Quantum computing vs",
+   "Cryptography and digital security"
+  ],
+  "headline": "Bitcoin's price dip and the looming threat of quantum computing to encryption",
+  "tldr": "Bitcoin's recent price volatility is being linked to broader market narratives, including the potential threat quantum computing poses to current encryption standards. Experts are discussing the need to accelerate the adoption of quantum-resistant cryptography to secure digital systems.",
+  "key_points": [
+   {
+    "point": "Bitcoin's price recently hovered around $50,000.",
+    "why_it_matters": "Bitcoin's price movements are often influenced by shifting market narratives and broader economic factors."
+   },
+   {
+    "point": "Quantum computing poses a theoretical threat to modern encryption schemes.",
+    "why_it_matters": "If quantum computers become powerful enough, they could potentially break the cryptographic protocols that secure everything from digital banking to private communications."
+   },
+   {
+    "point": "Gorian Alagic (University of Maryland) explains that quantum computers leverage quantum mechanics to perform certain computations much faster than classical computers.",
+    "why_it_matters": "Understanding the fundamental difference between classical and quantum computing is essential for assessing the timeline and severity of the threat to current security standards."
+   },
+   {
+    "point": "The U.S. National Security Agency has urged operators of security systems to accelerate the adoption of cryptography that can withstand quantum attacks.",
+    "why_it_matters": "Proactive migration to quantum-resistant algorithms is necessary to protect sensitive data against future decryption capabilities."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "$50,000",
+    "context": "The approximate price level where Bitcoin was trading."
+   },
+   {
+    "figure": "7%",
+    "context": "The percentage of enterprises that have deployed quantum-safe cryptography at a meaningful scale."
+   }
+  ],
+  "lesson": "When a technology's security relies on mathematical problems that are difficult for current computers to solve, the development of a new type of computer that can solve those problems efficiently renders the old security measures obsolete.",
+  "opinions_and_predictions": [
+   "Gorian Alagic (University of Maryland) believes that while current quantum computers are limited and noisy, they will likely pose a threat to cryptography in the coming years.",
+   "Gorian Alagic (University of Maryland) suggests that the right course of action is to hedge against the risk of quantum attacks happening sooner rather than later."
+  ],
+  "tickers": [],
+  "glossary": [
+   {
+    "term": "Cryptography",
+    "definition": "The practice of securing information by transforming it into a format that is unreadable without a specific key.",
+    "example": "Modern digital security relies on cryptography to protect data."
+   },
+   {
+    "term": "Quantum Computing",
+    "definition": "A type of computing that uses quantum-mechanical phenomena to perform calculations that are beyond the reach of classical computers.",
+    "example": "Quantum computers could potentially break current encryption methods."
+   },
+   {
+    "term": "Classical Computing",
+    "definition": "Traditional computing that uses bits (0s and 1s) to process information, which is what current laptops and phones use.",
+    "example": "Your laptop is a classical computer."
+   },
+   {
+    "term": "P vs NP",
+    "definition": "A fundamental problem in computer science concerning whether every problem whose solution can be quickly verified can also be quickly solved.",
+    "example": "The P vs NP question is central to understanding the limits of computation and cryptography."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "bitcoin",
+   "cryptography",
+   "quantum computing",
+   "cybersecurity"
+  ],
+  "quality_note": "The episode features a mix of market commentary and technical discussion with an academic expert, providing a balanced view on the risks of quantum computing.",
+  "worth_reading": true
+ }
+}

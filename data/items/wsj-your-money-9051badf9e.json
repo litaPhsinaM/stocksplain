@@ -1,0 +1,110 @@
+{
+ "id": "wsj-your-money-9051badf9e",
+ "source_id": "wsj-your-money",
+ "source_name": "WSJ Your Money Briefing",
+ "kind": "podcast",
+ "title": "What\u2019s News in Markets: Nvidia Chief Faces Congress, AI Warning Weighs on Crypto, SpaceX and Tesla to Merge?",
+ "url": "https://www.wsj.com/podcasts/your-money-matters",
+ "media_url": "https://dowjones.simplecastaudio.com/6549bd7e-b1b3-4333-8a34-08c1efc472c9/episodes/0fd35387-f51d-408c-a147-675019ba39fc/audio/128/default.mp3?aid=rss_feed&awCollectionId=6549bd7e-b1b3-4333-8a34-08c1efc472c9&awEpisodeId=0fd35387-f51d-408c-a147-675019ba39fc&feed=VYCXJ_UH",
+ "published": "2026-12-05",
+ "duration": 321,
+ "digest_date": "2026-12-08",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "Nvidia CEO Capitol Hill testimony",
+   "Bitcoin drops on AI security warning",
+   "US jobs report shows unexpected loss",
+   "Warren Buffett passes away at 96",
+   "Tesla and SpaceX merger talks"
+  ],
+  "headline": "Nvidia CEO grilled by Congress; Tesla and SpaceX discuss merger",
+  "tldr": "Nvidia's CEO faced intense congressional scrutiny regarding supply chain compliance and personal conduct, leading to a stock decline. Meanwhile, Bitcoin fell on encryption concerns, and Tesla and SpaceX are reportedly negotiating a massive merger to consolidate Elon Musk's AI and robotics efforts.",
+  "key_points": [
+   {
+    "point": "Nvidia CEO Jensen Huang faced bipartisan questioning in the Senate regarding chip exports to China and his personal conduct.",
+    "why_it_matters": "When a company's leadership faces intense political scrutiny, it can create uncertainty about future operations and regulatory risks."
+   },
+   {
+    "point": "The NSA warned that AI research has identified weaknesses in encryption, causing Bitcoin to drop 18.5%.",
+    "why_it_matters": "New technological threats can rapidly devalue assets that rely on specific security protocols, such as digital currencies."
+   },
+   {
+    "point": "The US economy lost 6,000 jobs last month, missing the expected gain of 86,000.",
+    "why_it_matters": "Employment data is a primary indicator of economic health, and unexpected losses can shift market sentiment regarding growth."
+   },
+   {
+    "point": "Tesla and SpaceX are in talks for an all-stock merger that could create a company worth $3.4 trillion.",
+    "why_it_matters": "Consolidating companies under one entity can significantly change the risk profile and strategic direction for shareholders."
+   },
+   {
+    "point": "Warren Buffett, the longtime CEO of Berkshire Hathaway, died at age 96.",
+    "why_it_matters": "The passing of a legendary leader often prompts a re-evaluation of a company's long-term strategy and succession planning."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "-6,000",
+    "context": "The number of jobs lost in the US last month, missing the expected gain of 86,000."
+   },
+   {
+    "figure": "-7.8%",
+    "context": "The weekly decline in Nvidia shares following the CEO's testimony."
+   },
+   {
+    "figure": "-18.5%",
+    "context": "The weekly drop in Bitcoin value following the NSA's encryption warning."
+   },
+   {
+    "figure": "$3.4 trillion",
+    "context": "The estimated value of the combined entity if Tesla and SpaceX merge."
+   }
+  ],
+  "lesson": "When a company's operations are highly centralized around a single leader, the stock price becomes sensitive to that leader's personal and professional reputation, a concept known as key-person risk.",
+  "opinions_and_predictions": [
+   "Senators suggested that their scrutiny of Nvidia is only beginning."
+  ],
+  "tickers": [
+   "Nvidia (NVDA)",
+   "AMD (AMD)",
+   "Coinbase (COIN)",
+   "Cloudflare (NET)",
+   "CrowdStrike (CRWD)",
+   "Palo Alto Networks (PANW)",
+   "Tesla (TSLA)",
+   "Berkshire Hathaway (BRK.A)"
+  ],
+  "glossary": [
+   {
+    "term": "Bipartisan",
+    "definition": "Supported by both major political parties.",
+    "example": "The Senate Banking Committee gave the CEO a bipartisan grilling."
+   },
+   {
+    "term": "Encryption",
+    "definition": "The process of converting information into a code to prevent unauthorized access.",
+    "example": "The NSA warned that AI could potentially crack the encryption used by digital currencies."
+   },
+   {
+    "term": "All-stock agreement",
+    "definition": "A merger where the acquiring company pays for the target company using its own shares rather than cash.",
+    "example": "Tesla and SpaceX are discussing an all-stock agreement for their potential merger."
+   },
+   {
+    "term": "GPU",
+    "definition": "A specialized electronic circuit designed to manipulate and alter memory to accelerate the creation of images or complex data processing.",
+    "example": "Nvidia controls a large share of the market for GPUs used to train AI models."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "artificial intelligence",
+   "mergers and acquisitions",
+   "cryptocurrency",
+   "labor market"
+  ],
+  "quality_note": "The report relies on Wall Street Journal reporting, including interviews with people familiar with corporate matters and public congressional testimony.",
+  "worth_reading": true
+ }
+}

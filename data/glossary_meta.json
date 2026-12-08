@@ -169,11 +169,17 @@
  "benchmark rate": {
   "topic": "economy"
  },
+ "beta": {
+  "topic": "trading"
+ },
  "bid": {
   "topic": "trading"
  },
  "bid-ask spread": {
   "topic": "trading"
+ },
+ "bipartisan": {
+  "topic": "policy"
  },
  "blacklisting": {
   "topic": "policy"
@@ -192,6 +198,9 @@
  },
  "bond market": {
   "topic": "bonds"
+ },
+ "bonded warehouse": {
+  "topic": "policy"
  },
  "book value": {
   "topic": "companies"
@@ -275,6 +284,10 @@
  "churn rate": {
   "topic": "companies"
  },
+ "cigar butt": {
+  "topic": "stocks",
+  "same_as": "cigar butt investing"
+ },
  "cigar butt investing": {
   "topic": "stocks"
  },
@@ -301,6 +314,9 @@
  },
  "class action lawsuit": {
   "topic": "policy"
+ },
+ "classical computing": {
+  "topic": "tech"
  },
  "clearing event": {
   "topic": "trading"
@@ -338,6 +354,9 @@
  "comparable store sales": {
   "topic": "companies"
  },
+ "competitive advantage": {
+  "topic": "companies"
+ },
  "compliance officer": {
   "topic": "policy"
  },
@@ -358,6 +377,9 @@
   "topic": "stocks"
  },
  "conglomerate": {
+  "topic": "companies"
+ },
+ "conglomerate discount": {
   "topic": "companies"
  },
  "consolidated volume": {
@@ -495,8 +517,14 @@
  "deepfake": {
   "topic": "tech"
  },
+ "default": {
+  "topic": "banking"
+ },
  "defensive briefing": {
   "topic": "other"
+ },
+ "delisted": {
+  "topic": "stocks"
  },
  "demilitarization": {
   "topic": "other"
@@ -614,6 +642,10 @@
  },
  "effective spread": {
   "topic": "trading"
+ },
+ "efficient market hypothesis": {
+  "topic": "stocks",
+  "same_as": "efficient-market hypothesis"
  },
  "efficient-market hypothesis": {
   "topic": "stocks"
@@ -736,6 +768,9 @@
  },
  "final-mile delivery": {
   "topic": "energy"
+ },
+ "first-mover advantage": {
+  "topic": "companies"
  },
  "fix and flip loan": {
   "topic": "banking"
@@ -1014,10 +1049,16 @@
  "insurability": {
   "topic": "banking"
  },
+ "insurance float": {
+  "topic": "companies"
+ },
  "interest rates": {
   "topic": "economy"
  },
  "interim ceo": {
+  "topic": "companies"
+ },
+ "internal controls": {
   "topic": "companies"
  },
  "interoperability": {
@@ -1357,6 +1398,9 @@
  "oversubscribed": {
   "topic": "stocks"
  },
+ "p vs np": {
+  "topic": "tech"
+ },
  "p/e ratio": {
   "topic": "stocks"
  },
@@ -1397,6 +1441,10 @@
  },
  "pestel": {
   "topic": "companies"
+ },
+ "pharmacy benefit manager": {
+  "topic": "companies",
+  "same_as": "pharmacy benefit manager (pbm)"
  },
  "pharmacy benefit manager (pbm)": {
   "topic": "companies"
@@ -1572,8 +1620,14 @@
  "redundancy": {
   "topic": "tech"
  },
+ "refinance": {
+  "topic": "banking"
+ },
  "refining capacity": {
   "topic": "energy"
+ },
+ "related-party transaction": {
+  "topic": "companies"
  },
  "reshoring": {
   "topic": "economy"
@@ -1951,6 +2005,9 @@
  "usb stick": {
   "topic": "tech"
  },
+ "utility": {
+  "topic": "energy"
+ },
  "utility cost": {
   "topic": "energy"
  },
@@ -1990,6 +2047,9 @@
  },
  "venture capital": {
   "topic": "stocks"
+ },
+ "vertical integration": {
+  "topic": "companies"
  },
  "vibe coding": {
   "topic": "tech"
