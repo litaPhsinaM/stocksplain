@@ -1,0 +1,113 @@
+{
+ "id": "wsj-whats-news-dd4eb0806c",
+ "source_id": "wsj-whats-news",
+ "source_name": "WSJ What's News",
+ "kind": "podcast",
+ "title": "It\u2019s Fed Day. Don\u2019t Hold Your Breath",
+ "url": "https://www.wsj.com/podcasts/whats-news",
+ "media_url": "https://dowjones.simplecastaudio.com/3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b/episodes/2434c87b-fa15-45e3-a92d-2d332f555fd4/audio/128/default.mp3?aid=rss_feed&awCollectionId=3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b&awEpisodeId=2434c87b-fa15-45e3-a92d-2d332f555fd4&feed=BA5QWI2p",
+ "published": "2026-12-09",
+ "duration": 886,
+ "digest_date": "2026-12-09",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "Fed rate hike expectations",
+   "Supreme Court third country deportations",
+   "Elizabeth Warren AI regulation push",
+   "NYC tax increase proposals",
+   "Saudi Arabia infrastructure attack",
+   "Iran government-ordered shutdown",
+   "Rio Tinto copper mine investment",
+   "OECD report on strategic sector investment"
+  ],
+  "headline": "Fed rate hike expected; OECD reports strategic investment pullback",
+  "tldr": "Markets anticipate further interest rate hikes as the Federal Reserve meets today. Meanwhile, new data suggests a cooling in global investment for strategic sectors like electric vehicles and data centers, even as the semiconductor industry continues to grow.",
+  "key_points": [
+   {
+    "point": "Money markets have priced in roughly 80 basis points of tightening by June.",
+    "why_it_matters": "This indicates that the market expects two additional interest rate hikes in the first half of next year."
+   },
+   {
+    "point": "Senator Elizabeth Warren is pushing for tighter AI regulation, including government inspectors in development rooms.",
+    "why_it_matters": "This signals a potential shift toward stricter oversight of tech companies and their financial backers in the upcoming Congress."
+   },
+   {
+    "point": "Investment into strategic sectors like batteries and data centers dropped by 25% in 2026.",
+    "why_it_matters": "This suggests a loss of momentum in the post-pandemic rush to build out critical infrastructure, despite continued growth in semiconductor manufacturing."
+   },
+   {
+    "point": "Rio Tinto plans to spend nearly $3 billion to extend the life of its Utah copper mine until 2041.",
+    "why_it_matters": "The investment reflects long-term expectations for rising copper demand driven by global electrification."
+   },
+   {
+    "point": "The Supreme Court is reviewing the legality of the Trump administration's third-country deportation policy.",
+    "why_it_matters": "The case could determine the extent of judicial oversight allowed over executive deportation actions."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "80 basis points",
+    "context": "The amount of monetary tightening markets have priced in by June."
+   },
+   {
+    "figure": "25%",
+    "context": "The decline in investment into strategic sectors like batteries and data centers in 2026."
+   },
+   {
+    "figure": "$3 billion",
+    "context": "The amount Rio Tinto intends to spend to extend its Utah copper mine operations."
+   },
+   {
+    "figure": "80%",
+    "context": "The portion of tokens developers are now spending on open-weight AI models."
+   }
+  ],
+  "lesson": "When industries face repeated supply chain shocks, businesses often become more resilient and adaptable, which can lead to economic outcomes that defy traditional forecasts of fragility.",
+  "opinions_and_predictions": [
+   "Economists at Bank of America believe Fed Chairman Kevin Warsh's press conferences often amount to 30 minutes of non-communication.",
+   "Senator Elizabeth Warren argues that the Jensen Huang saga demonstrates that tech billionaires cannot effectively self-regulate.",
+   "Paul Hannon (Dow Jones) suggests that the semiconductor industry is becoming the 'new oil' for government economic protection strategies.",
+   "Paul Hannon (Dow Jones) notes that businesses are becoming better at adapting to shocks, which may require economists to factor in less vulnerability when modeling the global economy."
+  ],
+  "tickers": [
+   "Nvidia (NVDA)",
+   "Rio Tinto (RIO)",
+   "OpenAI",
+   "Anthropic",
+   "Google"
+  ],
+  "glossary": [
+   {
+    "term": "Basis points",
+    "definition": "A common unit of measure for interest rates and other percentages in finance; one basis point is equal to 0.01%.",
+    "example": "Markets priced in 80 basis points of tightening, meaning an 0.80% increase in rates."
+   },
+   {
+    "term": "Open-weight AI models",
+    "definition": "AI models where the internal parameters are made publicly available, allowing anyone to download and run them independently.",
+    "example": "Developers are shifting away from closed-source products toward these accessible models."
+   },
+   {
+    "term": "Strategic sectors",
+    "definition": "Industries deemed critical to a nation's economic security, such as energy, semiconductors, or defense.",
+    "example": "The OECD report analyzed investment trends in batteries and data centers as strategic sectors."
+   },
+   {
+    "term": "Tightening",
+    "definition": "Actions taken by a central bank to slow economic growth and curb inflation, usually by raising interest rates.",
+    "example": "Markets expect 80 basis points of tightening by June."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "interest rates",
+   "ai stocks",
+   "global economy",
+   "regulation"
+  ],
+  "quality_note": "The source features reports from journalists and analysts, providing a mix of factual economic data and political commentary from government officials.",
+  "worth_reading": true
+ }
+}

@@ -1,0 +1,411 @@
+{
+ "date": "2026-12-09",
+ "edition": "am",
+ "updated": "5:52 am ET",
+ "topics": [
+  {
+   "title": "Federal Reserve expected to raise interest rates amid White House pressure",
+   "explanation": "The Federal Reserve is widely expected to implement a 25-basis-point interest rate hike this week to combat persistent inflation. President Trump has escalated his efforts to influence the central bank's policy, reportedly emailing board members directly to demand lower rates.",
+   "why_it_matters": "Interest rate hikes increase borrowing costs for businesses and consumers, which can slow economic growth and typically put downward pressure on stock prices.",
+   "tickers": [],
+   "beat": "economy",
+   "headline_ids": [
+    "h40322b6c",
+    "h4b8af7d8",
+    "h0d24f864",
+    "h769b309a",
+    "h88fe124b"
+   ]
+  },
+  {
+   "title": "Nvidia faces governance scrutiny and legal challenges over China chip diversion",
+   "explanation": "Nvidia is under pressure as it prepares to file a delayed quarterly report amid an unsealed U.S. Justice Department indictment. The case alleges that an executive worked to divert advanced Nvidia chips to China, while governance concerns surrounding CEO Jensen Huang have led to credit rating reviews.",
+   "why_it_matters": "Regulatory and governance issues can significantly impact a company's stock price and its ability to operate in key international markets like China.",
+   "tickers": [
+    "NVDA"
+   ],
+   "beat": "markets",
+   "headline_ids": [
+    "hb2ec5540",
+    "hb839149e",
+    "ha2c35f26",
+    "h8433b21d",
+    "hbbc82080"
+   ]
+  },
+  {
+   "title": "Microsoft and AI labs face growing calls for regulation as safety concerns mount",
+   "explanation": "Microsoft's president has warned that humanity is losing control over AI, calling for immediate legislative action and safety regulations. Meanwhile, Anthropic has updated its policies to prevent its Claude AI from being used to research vulnerabilities in encryption.",
+   "why_it_matters": "Increased regulation could limit the development speed and profitability of AI companies, which have been a major driver of recent market performance.",
+   "tickers": [
+    "MSFT"
+   ],
+   "beat": "tech",
+   "headline_ids": [
+    "h20245a4e",
+    "h4904b6c2"
+   ]
+  },
+  {
+   "title": "Spotify announces 5% workforce reduction as part of organizational shake-up",
+   "explanation": "Spotify is cutting approximately 400 jobs, representing 5% of its global workforce, with potential for further reductions in 2027. The company is reorganizing to concentrate its offices in fewer locations.",
+   "why_it_matters": "Layoffs are often viewed by investors as a sign that a company is attempting to cut costs and improve profitability in a challenging economic environment.",
+   "tickers": [
+    "SPOT"
+   ],
+   "beat": "tech",
+   "headline_ids": [
+    "ha536c741",
+    "h8efb77c0",
+    "h3b562abf"
+   ]
+  },
+  {
+   "title": "Middle East tensions and tanker attacks drive oil price volatility",
+   "explanation": "Crude oil prices have climbed back above $90 per barrel following reports of attacks on tankers in the Strait of Hormuz. While some shipping companies have adapted, the ongoing conflict continues to create risk premiums and supply concerns.",
+   "why_it_matters": "Higher oil prices can increase inflation and transportation costs, impacting both corporate margins and consumer spending power.",
+   "tickers": [],
+   "beat": "energy",
+   "headline_ids": [
+    "hd5bffe40",
+    "h7d5e4e68",
+    "hc31c710a",
+    "h3f63dd01"
+   ]
+  },
+  {
+   "title": "Alexandria Ocasio-Cortez announces 2028 U.S. Senate bid",
+   "explanation": "Progressive Representative Alexandria Ocasio-Cortez has officially announced her intention to run for the U.S. Senate in 2028 to succeed Chuck Schumer. This move ends speculation regarding a potential presidential run.",
+   "why_it_matters": "Political shifts in the Senate can influence future legislative agendas, tax policies, and regulatory environments that affect various sectors of the economy.",
+   "tickers": [],
+   "beat": "policy",
+   "headline_ids": [
+    "h633f2c39",
+    "hd03c534c",
+    "h6607fe66",
+    "ha5950d74"
+   ]
+  }
+ ],
+ "headlines": {
+  "ha536c741": {
+   "id": "ha536c741",
+   "source": "The Verge",
+   "beat": "tech",
+   "title": "Spotify is cutting 5 percent of its global workforce",
+   "blurb": "Spotify has announced that it's laying off roughly 400 employees, which it says make up around 5 percent of its global workforce. A further 250 employees could lose their jobs next year, with those cuts subject to workers council consultation. Spotify co-CEOs Alex Norstr\u00f6m and\u2026",
+   "url": "https://www.theverge.com/entertainment/1052696/spotify-layoffs-5-percent-global-workforce",
+   "published": "2026-12-09T09:03"
+  },
+  "h40322b6c": {
+   "id": "h40322b6c",
+   "source": "CNBC Economy",
+   "beat": "economy",
+   "title": "Trump demands lowest rates \u2018of any Country\u2019 ahead of Fed policy verdict",
+   "blurb": "The Fed is expected to raise rates by 25 basis points to 4%-4.25% as it seeks to tame above-target inflation.",
+   "url": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
+   "published": "2026-12-09T03:15"
+  },
+  "hb2ec5540": {
+   "id": "hb2ec5540",
+   "source": "CNBC Markets",
+   "beat": "markets",
+   "title": "Nvidia's credit rating could be next casualty of Jensen Huang scandal",
+   "blurb": "S&P is reviewing Nvidia\u2019s AA credit rating as governance scrutiny around CEO Jensen Huang weighs on bonds and credit spreads.",
+   "url": "https://www.cnbc.com/2026/12/08/nvidia-credit-rating-jensen-huang.html",
+   "published": "2026-12-08T22:56"
+  },
+  "h8efb77c0": {
+   "id": "h8efb77c0",
+   "source": "CNBC",
+   "beat": "markets",
+   "title": "Spotify to cut 5% of its workforce, sees more reductions in 2027",
+   "blurb": "Spotify is set to reduce its workforce by about 5%, as part of a broader shake-up of its organization which could see further cuts next year.",
+   "url": "https://www.cnbc.com/2026/12/09/spotify-layoff-workforce-job-cuts.html",
+   "published": "2026-12-09T10:33"
+  },
+  "hd5bffe40": {
+   "id": "hd5bffe40",
+   "source": "CNBC Energy",
+   "beat": "energy",
+   "title": "LNG tanker attacked in Hormuz as Vance says U.S. not eyeing \u2018major combat operations\u2019 against Iran",
+   "blurb": "Any escalation of military action in the Strait of Hormuz would lead to a decline in oil flows and put pressure on rates while boosting risk premia on vessels.",
+   "url": "https://www.cnbc.com/2026/12/08/trump-iran-war-hormuz-oil.html",
+   "published": "2026-12-08T07:53"
+  },
+  "h20245a4e": {
+   "id": "h20245a4e",
+   "source": "TechCrunch",
+   "beat": "tech",
+   "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
+   "blurb": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
+   "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+   "published": "2026-12-08T23:06"
+  },
+  "h3f63dd01": {
+   "id": "h3f63dd01",
+   "source": "OilPrice.com",
+   "beat": "energy",
+   "title": "Goldman Sachs Sees Gulf Oil Exports Recovering Despite Tanker Attacks",
+   "blurb": "Companies involved in shipping oil from the Persian Gulf have adapted to frequent Iranian attacks on tankers, Goldman Sachs has suggested, estimating that Gulf oil exports in November reached 88% of their average daily level in 2025. However, the bank\u2019s analysts noted that \u201cWe\u2026",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/Goldman-Sachs-Sees-Gulf-Oil-Exports-Recovering-Despite-Tanker-Attacks.html",
+   "published": "2026-12-09T07:00"
+  },
+  "h4b8af7d8": {
+   "id": "h4b8af7d8",
+   "source": "MarketWatch",
+   "beat": "markets",
+   "title": "Trump reportedly emailed Fed board members \u2014 but there\u2019s still one line he hasn\u2019t crossed",
+   "blurb": "President Donald Trump reportedly took a new tack in his efforts to sway Federal Reserve interest-rate policy by directly emailing board members of his monetary-policy views.",
+   "url": "https://www.marketwatch.com/story/trump-reportedly-emailed-fed-board-members-but-theres-still-one-line-he-hasnt-crossed-62ad23ab?mod=mw_rss_topstories",
+   "published": "2026-12-09T09:19"
+  },
+  "h7d5e4e68": {
+   "id": "h7d5e4e68",
+   "source": "OilPrice.com",
+   "beat": "energy",
+   "title": "Brent Climbs Back Above $90 as Middle East Tensions Rise",
+   "blurb": "Crude oil prices reversed a dip from earlier this week after more reports about tankers hitting mines in the Strait of Hormuz and one LNG tanker getting targeted with a projectile. At the time of writing, Brent crude was trading at $90.89 per barrel, and West Texas Intermediate\u2026",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/Brent-Climbs-Back-Above-90-as-Middle-East-Tensions-Rise.html",
+   "published": "2026-12-09T06:00"
+  },
+  "hc31c710a": {
+   "id": "hc31c710a",
+   "source": "CNBC",
+   "beat": "markets",
+   "title": "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions",
+   "blurb": "A Houthi projectile struck Riyadh's landmark Kingdom Centre tower in the latest escalation in their fight with Saudi Arabia.",
+   "url": "https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html",
+   "published": "2026-12-09T06:24"
+  },
+  "h3b562abf": {
+   "id": "h3b562abf",
+   "source": "Bloomberg Technology",
+   "beat": "tech",
+   "title": "Spotify to Cut at Least 5% of Workforce in Reorganization",
+   "blurb": "Spotify Technology SA will cut about 400 jobs, or some 5% of its workforce, with additional reductions possible next year, as the world\u2019s biggest music streaming company moves to concentrate its offices in fewer locations.",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-09/spotify-to-cut-at-least-5-of-workforce-in-reorganization",
+   "published": "2026-12-09T08:31"
+  },
+  "hb839149e": {
+   "id": "hb839149e",
+   "source": "Bloomberg Technology",
+   "beat": "tech",
+   "title": "DOJ Case Heaps Scrutiny on Nvidia Ahead of 10-Q Filing",
+   "blurb": "Nvidia is rushing to complete its quarterly financials by end of day Wednesday. An unsealed indictment by the US Justice Department, accusing an executive working on behalf of Singapore\u2019s Megaspeed of attempting to illegally divert Nvidia products to China, could hamper efforts\u2026",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-09/doj-case-heaps-scrutiny-on-nvidia-ahead-of-10-q-filing-video",
+   "published": "2026-12-09T08:03"
+  },
+  "h633f2c39": {
+   "id": "h633f2c39",
+   "source": "NPR Politics",
+   "beat": "policy",
+   "title": "How AOC 'exploded the possibility' of who can be in politics",
+   "blurb": "NPR's Sacha Pfeiffer talks with journalist Rebecca Traister, who has covered Alexandria Ocasio-Cortez in Congress, about the announcement that she will run for Senate in 2028.",
+   "url": "https://www.npr.org/2026/12/08/nx-s1-6069485/how-aoc-exploded-the-possibility-of-who-can-be-in-politics",
+   "published": "2026-12-08T20:58"
+  },
+  "hd03c534c": {
+   "id": "hd03c534c",
+   "source": "CNBC Politics",
+   "beat": "policy",
+   "title": "Progressive Ocasio-Cortez launches bid to succeed Schumer in U.S. Senate",
+   "blurb": "The New York Democrat's decision sets a course for one of the party's most prominent progressives, dashing speculation of a 2028 White House bid.",
+   "url": "https://www.cnbc.com/2026/12/08/progressive-ocasio-cortez-launches-bid-to-succeed-schumer-in-us-senate.html",
+   "published": "2026-12-08T14:35"
+  },
+  "h6607fe66": {
+   "id": "h6607fe66",
+   "source": "NPR Politics",
+   "beat": "policy",
+   "title": "Alexandria Ocasio-Cortez announces plans for 2028 Senate bid",
+   "blurb": "Alexandria Ocasio Cortez put an end to speculation about her political future on Tuesday, announcing her plans to run for U.S. Senate in 2028.",
+   "url": "https://www.npr.org/2026/12/08/nx-s1-6069461/alexandria-ocasio-cortez-announces-plans-for-2028-senate-bid",
+   "published": "2026-12-08T20:58"
+  },
+  "ha2c35f26": {
+   "id": "ha2c35f26",
+   "source": "The Verge",
+   "beat": "tech",
+   "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+   "blurb": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed today, builds on a federal case against\u2026",
+   "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+   "published": "2026-12-08T19:40"
+  },
+  "hbbc82080": {
+   "id": "hbbc82080",
+   "source": "BBC Business",
+   "beat": "world",
+   "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+   "blurb": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
+   "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-08T18:58"
+  },
+  "h8433b21d": {
+   "id": "h8433b21d",
+   "source": "CNBC",
+   "beat": "markets",
+   "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
+   "blurb": "The criminal case in the Southern District of New York is the first known prosecution related to the diversion of Nvidia's GPUs to China.",
+   "url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
+   "published": "2026-12-09T03:22"
+  },
+  "ha5950d74": {
+   "id": "ha5950d74",
+   "source": "NPR Politics",
+   "beat": "policy",
+   "title": "Alexandria Ocasio-Cortez says she will run for U.S. Senate",
+   "blurb": "The New York Democrat and progressive superstar said she would run to succeed Chuck Schumer when his Senate term ends at the end of 2028.",
+   "url": "https://www.npr.org/2026/12/08/nx-s1-6069286/alexandria-ocasio-cortez-to-run-for-senate",
+   "published": "2026-12-08T13:58"
+  },
+  "h769b309a": {
+   "id": "h769b309a",
+   "source": "Financial Times",
+   "beat": "world",
+   "title": "Trump aide Natalie Harp emailed Fed officials to demand rate cut",
+   "blurb": "Attempt set to reignite concerns that US central bank\u2019s independence is under threat from White House",
+   "url": "https://www.ft.com/content/b7038898-3d17-49fd-a619-8093cab65a36?syn-25a6b1a6=1",
+   "published": "2026-12-09T04:51"
+  },
+  "h88fe124b": {
+   "id": "h88fe124b",
+   "source": "CNBC",
+   "beat": "markets",
+   "title": "Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts",
+   "blurb": "Natalie Harp\u2019s email to Fed governors conveying Trump\u2019s views on interest rates shows the president escalating efforts to influence the central bank.",
+   "url": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
+   "published": "2026-12-09T03:01"
+  },
+  "h4904b6c2": {
+   "id": "h4904b6c2",
+   "source": "The Verge",
+   "beat": "tech",
+   "title": "Microsoft says \u2018humanity has lost control\u2019 of AI, and it\u2019s time to do something about it",
+   "blurb": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift legislative action as Congress' balance of power shifts.\u2026",
+   "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+   "published": "2026-12-08T18:21"
+  },
+  "h0d24f864": {
+   "id": "h0d24f864",
+   "source": "Bloomberg Economics",
+   "beat": "economy",
+   "title": "Trump Demands Rate Cut in Reported Email Appeal to Fed Governors",
+   "blurb": "President Donald Trump wrote directly to members of the Federal Reserve\u2019s Board of Governors urging them to lower rates, CNBC and the New York Times reported, escalating his ongoing pressure campaign to get the US central bank to abandon what\u2019s widely expected to be a rate hike\u2026",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-09/trump-scolds-us-federal-reserve-on-eve-of-expected-rate-hike",
+   "published": "2026-12-09T01:09"
+  }
+ },
+ "latest": [
+  {
+   "id": "h6f0a9c07",
+   "source": "CNBC",
+   "beat": "markets",
+   "title": "Auto giant Stellantis shares hit lowest level since 2021 merger as investors question its comeback",
+   "blurb": "Moody\u2019s recently lowered its outlook on Stellantis\u2019 bond ratings to negative, warning that continued cash burn in 2027 could strain its balance sheet.",
+   "url": "https://www.cnbc.com/2026/12/09/stellantis-shares-turnaround-plan.html",
+   "published": "2026-12-09T10:48"
+  },
+  {
+   "id": "h13063bd5",
+   "source": "Bloomberg Markets",
+   "beat": "markets",
+   "title": "KKR's Wood Sees 'Deployment Problem,' Not Exit Issue",
+   "blurb": "\"We're not waiting for the next private equity fund to raise capital, raise their next fund to then come buy one of our companies,\" KKR Partner Alisa Wood says. \"The day you buy a company, that's the day the exit starts,\" she explains during a panel discussion at Bloomberg\u2019s\u2026",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-09/kkr-s-wood-sees-deployment-problem-not-exit-issue-video",
+   "published": "2026-12-09T10:41"
+  },
+  {
+   "id": "h1208958e",
+   "source": "Bloomberg Markets",
+   "beat": "markets",
+   "title": "Ghana\u2019s Economy Expands 6.9% in Third Quarter from Year Ago",
+   "blurb": "Ghana\u2019s economy advanced 6.9% on an annual basis in the three months through September, Government Statistician Alhassan Iddrisu told reporters in the capital, Accra, on Wednesday. That compared with a previously reported 6% in the prior quarter.",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-09/ghana-s-economy-expands-6-9-in-third-quarter-from-year-ago",
+   "published": "2026-12-09T10:40"
+  },
+  {
+   "id": "h8efb77c0",
+   "source": "CNBC",
+   "beat": "markets",
+   "title": "Spotify to cut 5% of its workforce, sees more reductions in 2027",
+   "blurb": "Spotify is set to reduce its workforce by about 5%, as part of a broader shake-up of its organization which could see further cuts next year.",
+   "url": "https://www.cnbc.com/2026/12/09/spotify-layoff-workforce-job-cuts.html",
+   "published": "2026-12-09T10:33"
+  },
+  {
+   "id": "hd3e3855b",
+   "source": "Bloomberg Markets",
+   "beat": "markets",
+   "title": "Trabuco Honeymoon Unlikely to Spur Brazil Rate Cut: Day Guide",
+   "blurb": "Brazil\u2019s central bank is likely to keep interest rates unchanged in its final decision of the year, as persistent inflation pressures and concerns about President Luiz In\u00e1cio Lula da Silva\u2019s fiscal policy outweigh mounting evidence that Latin America\u2019s largest economy is losing\u2026",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-09/trabuco-honeymoon-unlikely-to-spur-brazil-rate-cut-day-guide",
+   "published": "2026-12-09T10:30"
+  },
+  {
+   "id": "h3a205d89",
+   "source": "WSJ Markets",
+   "beat": "markets",
+   "title": "Rory McIlroy-Backed Golf-Course Operator Strikes Nearly $2 Billion Deal",
+   "blurb": "Clearlake has agreed to buy Troon Golf from fellow private-equity firms TPG and Leonard Green, according to people familiar with the matter.",
+   "url": "https://www.wsj.com/business/deals/rory-mcilroy-backed-golf-course-operator-strikes-nearly-2-billion-deal-8efc6744?mod=rss_markets_main",
+   "published": "2026-12-09T10:30"
+  },
+  {
+   "id": "h49058a82",
+   "source": "Bloomberg Technology",
+   "beat": "tech",
+   "title": "Our Reporter Tested AI agents. Here\u2019s How They Compare",
+   "blurb": "Bloomberg\u2019s Natalie Lung spent a month testing agents from OpenAI, Anthropic, Meta, Google and SpaceXSI to see how well they automate online tasks. Here\u2019s how they compare. (Source: Bloomberg)",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-09/our-reporter-tested-ai-agents-here-s-how-they-compare",
+   "published": "2026-12-09T10:30"
+  },
+  {
+   "id": "h79517319",
+   "source": "Bloomberg Technology",
+   "beat": "tech",
+   "title": "ChatGPT, Muse, Gemini Compete as Personal Assistants: Best AI Agents for You",
+   "blurb": "From managing inboxes to tracking subscriptions, AI agents promise to handle your online chores. Our reporter spent a month putting them to the test.",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-09/chatgpt-muse-gemini-compete-as-personal-assistants-best-ai-agents-for-you",
+   "published": "2026-12-09T10:30"
+  },
+  {
+   "id": "h1162ff5b",
+   "source": "CNBC",
+   "beat": "markets",
+   "title": "Volkswagen offers \u2018sprint\u2019 bonus of around $54,000 to speed up voluntary job cuts",
+   "blurb": "The offer is part of a push to cut costs in Germany as Volkswagen faces fierce competition from Chinese carmakers and high production and energy costs.",
+   "url": "https://www.cnbc.com/2026/12/09/volkswagen-vw-autos-bonus-job-cuts.html",
+   "published": "2026-12-09T10:27"
+  },
+  {
+   "id": "h81b8331c",
+   "source": "Bloomberg Politics",
+   "beat": "policy",
+   "title": "AI Impact on Middle East Investment Landscape",
+   "blurb": "AI jitters have returned to the markets, as investors assess the sustainability of the AI buildout. Alina Truhina, Founding and Managing Partner at UTOPIA, a venture platform based in Qatar, joined Stephen Carroll on Bloomberg Daybreak Europe to discuss key areas of focus in the\u2026",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-09/ai-impact-on-middle-east-investment-landscape-video",
+   "published": "2026-12-09T10:26"
+  },
+  {
+   "id": "h7a3c5e26",
+   "source": "Bloomberg Markets",
+   "beat": "markets",
+   "title": "Franklin\u2019s Johnson Says Nvidia Shows CEOs Must Follow HR Rules",
+   "blurb": "The ongoing scandal at Nvidia Corp. shows why corporate leaders need to follow human resources rules and have a succession plan in place, according to Franklin Templeton Chief Executive Officer Jenny Johnson.",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-09/franklin-s-johnson-says-nvidia-shows-ceos-must-follow-hr-rules",
+   "published": "2026-12-09T10:20"
+  },
+  {
+   "id": "h6216cf39",
+   "source": "Bloomberg Economics",
+   "beat": "economy",
+   "title": "Swiss National Bank Is Set to End 2026 on More Hawkish Footing",
+   "blurb": "The Swiss National Bank is likely to raise its alert on inflation this week while holding off again from joining a global wave of tightening.",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-09/swiss-national-bank-is-set-to-end-2026-on-more-hawkish-footing",
+   "published": "2026-12-09T10:19"
+  }
+ ],
+ "feeds": 27,
+ "scanned": 248
+}

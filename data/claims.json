@@ -1908,5 +1908,41 @@
   "target": null,
   "deadline": "2026-12-31",
   "status": "open"
+ },
+ {
+  "id": "wsj-whats-news-dd4eb0806c-0",
+  "item_id": "wsj-whats-news-dd4eb0806c",
+  "source": "WSJ What's News",
+  "episode": "It\u2019s Fed Day. Don\u2019t Hold Your Breath",
+  "url": "https://www.wsj.com/podcasts/whats-news",
+  "said_on": "2026-12-09",
+  "speaker": "Luke Vargas",
+  "role": "Bloomberg host",
+  "quote": "money markets have priced in just shy of 80 basis points of tightening by June, implying two further hikes across the first half of next year.",
+  "claim": "The Fed will implement two additional rate hikes during the first half of 2027.",
+  "kind": "rate_hike",
+  "subject": "Fed funds rate",
+  "symbol": null,
+  "target": 0.8,
+  "deadline": "2027-06-30",
+  "status": "open"
+ },
+ {
+  "id": "bloomberg-surveillance-bc8576b1ec-0",
+  "item_id": "bloomberg-surveillance-bc8576b1ec",
+  "source": "Bloomberg Surveillance",
+  "episode": "Fed Preview, Export Controls, and Housing",
+  "url": "https://omny.fm/shows/bloomberg-surveillance/fed-preview-export-controls-and-housing",
+  "said_on": "2026-12-09",
+  "speaker": "Henrietta Trace",
+  "role": "Political strategist",
+  "quote": "I think first six months, that's going to happen.",
+  "claim": "The US will rejoin the USMCA within the first six months of the new administration.",
+  "kind": "other",
+  "subject": "USMCA",
+  "symbol": null,
+  "target": null,
+  "deadline": "2027-07-09",
+  "status": "open"
  }
 ]

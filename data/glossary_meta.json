@@ -523,6 +523,10 @@
  "de-grossing": {
   "topic": "trading"
  },
+ "debt ceiling": {
+  "topic": "policy",
+  "same_as": "debt limit"
+ },
  "debt limit": {
   "topic": "policy"
  },
@@ -653,6 +657,9 @@
   "topic": "companies"
  },
  "earnings estimate": {
+  "topic": "companies"
+ },
+ "earnings growth": {
   "topic": "companies"
  },
  "economic insecurity shock": {
@@ -1181,6 +1188,9 @@
  "liquidation risk": {
   "topic": "trading"
  },
+ "liquidations": {
+  "topic": "trading"
+ },
  "liquidity": {
   "topic": "trading"
  },
@@ -1207,6 +1217,9 @@
  },
  "margin": {
   "topic": "companies"
+ },
+ "margin call": {
+  "topic": "trading"
  },
  "margin financing": {
   "topic": "trading"
@@ -1390,6 +1403,10 @@
  "open-source": {
   "topic": "tech",
   "same_as": "open source"
+ },
+ "open-weight ai models": {
+  "topic": "tech",
+  "same_as": "open-weight model"
  },
  "open-weight model": {
   "topic": "tech",
@@ -1923,6 +1940,9 @@
  "strategic asset allocation": {
   "topic": "stocks"
  },
+ "strategic sectors": {
+  "topic": "policy"
+ },
  "structured product": {
   "topic": "stocks",
   "same_as": "structured products"
@@ -2005,6 +2025,9 @@
  },
  "third space": {
   "topic": "other"
+ },
+ "tightening": {
+  "topic": "economy"
  },
  "time horizon": {
   "topic": "personal"

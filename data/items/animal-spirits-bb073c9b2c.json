@@ -1,0 +1,100 @@
+{
+ "id": "animal-spirits-bb073c9b2c",
+ "source_id": "animal-spirits",
+ "source_name": "Animal Spirits",
+ "kind": "podcast",
+ "title": "Is Bitcoin Really Dead This Time? (EP. 494)",
+ "url": "https://pdst.fm/e/mgln.ai/e/309/traffic.megaphone.fm/TCP3884792752.mp3",
+ "media_url": "https://pdst.fm/e/mgln.ai/e/309/traffic.megaphone.fm/TCP3884792752.mp3",
+ "published": "2026-12-09",
+ "duration": 4160,
+ "digest_date": "2026-12-09",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "Quantum computing and crypto security concerns",
+   "Hosts' personal history with Bitcoin",
+   "Recent crypto market liquidations and leverage",
+   "Bitcoin's historical bear market patterns"
+  ],
+  "headline": "Quantum computing fears and Bitcoin's ongoing volatility",
+  "tldr": "Major tech companies recently supported US guidance on post-quantum cryptography, sparking concerns about the long-term security of blockchain assets. Amid this uncertainty, the hosts discuss their personal history with Bitcoin and the persistent volatility that continues to define the asset class.",
+  "key_points": [
+   {
+    "point": "Major tech firms including Amazon, Google, and Meta issued a joint statement supporting US guidance on post-quantum cryptography.",
+    "why_it_matters": "This signals a coordinated industry effort to prepare for future computing power that could theoretically threaten current encryption standards used in finance and crypto."
+   },
+   {
+    "point": "The hosts noted $2.6 billion in crypto liquidations occurred over a single weekend.",
+    "why_it_matters": "High levels of leverage in the crypto market can lead to rapid, forced selling and extreme price swings when market conditions shift."
+   },
+   {
+    "point": "Bitcoin has experienced a 68% peak-to-trough decline over the last 425 days.",
+    "why_it_matters": "This highlights the asset's historical tendency to undergo severe, multi-year bear markets, which test the conviction of long-term holders."
+   },
+   {
+    "point": "The hosts emphasized that the Federal Reserve acts as a backstop for the banking system but not for decentralized crypto assets.",
+    "why_it_matters": "This distinction explains why systemic risks in crypto can lead to more immediate panic compared to traditional financial institutions."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "$2.6B",
+    "context": "The total value of crypto liquidations that occurred over a single weekend."
+   },
+   {
+    "figure": "68%",
+    "context": "The peak-to-trough decline of Bitcoin over the 425 days since its last high."
+   },
+   {
+    "figure": "$105M",
+    "context": "Customer funds stranded during a lending crisis tied to a crypto token."
+   }
+  ],
+  "lesson": "When a new technology emerges that could potentially break existing security protocols, the market often reacts to the perceived existential risk before the threat is fully understood or realized.",
+  "opinions_and_predictions": [
+   "The hosts speculate that if enough tech-savvy people believe AI could eventually compromise Bitcoin, it might reduce the asset's historical premium.",
+   "The hosts suggest that gold currently feels like a safer hedge than Bitcoin regarding systemic financial risk.",
+   "The hosts estimate a 10% chance of an existential risk to Bitcoin due to quantum computing concerns."
+  ],
+  "tickers": [
+   "Amazon (AMZN)",
+   "Apple (AAPL)",
+   "Meta (META)",
+   "Microsoft (MSFT)",
+   "Nvidia (NVDA)",
+   "Oracle (ORCL)"
+  ],
+  "glossary": [
+   {
+    "term": "Post-quantum cryptography",
+    "definition": "Encryption methods designed to be secure against the advanced computing power of future quantum computers.",
+    "example": "Tech companies are transitioning to these standards to protect national security systems."
+   },
+   {
+    "term": "Liquidations",
+    "definition": "The forced closing of a trader's position by an exchange when they can no longer meet margin requirements.",
+    "example": "The weekend saw $2.6 billion in liquidations as prices dropped rapidly."
+   },
+   {
+    "term": "Leverage",
+    "definition": "Using borrowed capital to increase the potential return of an investment, which also increases the risk of loss.",
+    "example": "The hosts expressed confusion over why so much leverage remains in the crypto system."
+   },
+   {
+    "term": "Margin call",
+    "definition": "A demand from a broker for a trader to deposit additional money or securities to cover potential losses.",
+    "example": "Trump Media was reportedly hit by a margin call on a Bitcoin-backed loan."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "cryptocurrency",
+   "quantum computing",
+   "market volatility"
+  ],
+  "quality_note": "The hosts are financial commentators providing personal anecdotes and market observations; their views on crypto's existential risks are speculative.",
+  "worth_reading": true
+ }
+}
