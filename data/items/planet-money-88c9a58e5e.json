@@ -1,0 +1,112 @@
+{
+ "id": "planet-money-88c9a58e5e",
+ "source_id": "planet-money",
+ "source_name": "Planet Money",
+ "kind": "podcast",
+ "title": "The most important number in the economy is acting weird right now",
+ "url": "https://www.npr.org/2026/12/09/nx-s1-6069798/10-year-treasury-interest-rates",
+ "media_url": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/a72c922e-c027-44a2-8109-11a0ae7e5ad9/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=a72c922e-c027-44a2-8109-11a0ae7e5ad9&feed=hvWWWzRv&t=podcast&e=nx-s1-6069798&p=510289&d=1297&size=20758427",
+ "published": "2026-12-09",
+ "duration": 1297,
+ "digest_date": "2026-12-09",
+ "backend": "gemini",
+ "model": "gemini-3.5-flash",
+ "summary": {
+  "segments": [
+   "10-year Treasury yield role and spike",
+   "Treasury Borrowing Advisory Committee functions",
+   "Theory 1",
+   "Theory 2",
+   "Theory 3",
+   "Term premium"
+  ],
+  "headline": "10-year Treasury yield spikes past 5.3% driven by AI optimism, oil shocks, and term premium",
+  "tldr": "The 10-year Treasury yield recently spiked to over 5.3%, driving up borrowing costs for mortgages, auto loans, and student debt. Planet Money examines why long-term rates surged, evaluating theories around inflation expectations, AI tech spending, oil price shocks, and the term premium. Data from inflation-protected bonds and debt insurance indicates that while economic uncertainty pushed yields higher, investors still view US Treasuries as safe assets.",
+  "key_points": [
+   {
+    "point": "The 10-year Treasury yield spiked from around 4% at the start of the year to over 5.3% in October, reaching levels not seen in two decades.",
+    "why_it_matters": "The 10-year Treasury yield serves as the primary benchmark for consumer and corporate borrowing rates across the US economy."
+   },
+   {
+    "point": "Deirdre Dunn detailed how the Treasury Borrowing Advisory Committee (TBAC), composed of top Wall Street executives, holds quarterly embargoed meetings to advise the US Treasury on debt sales.",
+    "why_it_matters": "Managing tens of trillions of dollars in annual government debt issuance relies directly on real-time market feedback from major financial institutions."
+   },
+   {
+    "point": "Yields on 10-year Treasury Inflation-Protected Securities (TIPS) rose alongside standard Treasuries, showing that spiraling long-term inflation expectations were not the driver of the yield spike.",
+    "why_it_matters": "Comparing regular Treasuries with TIPS allows analysts to isolate real market interest rate demands from pure inflation fears."
+   },
+   {
+    "point": "Tech companies borrowed over $680 billion this year for AI infrastructure, but TBAC concluded this corporate debt did not directly crowd out government borrowing.",
+    "why_it_matters": "While current AI spending is not absorbing all available loan capital, long-term economic optimism surrounding AI could raise the neutral interest rate (R-star)."
+   },
+   {
+    "point": "Spikes in oil prices following Middle East shipping disruptions pushed up long-term yields because investors expected the Fed to maintain higher short-term rates to fight energy inflation.",
+    "why_it_matters": "Geopolitical commodity shocks alter long-term bond yields by influencing expectations of central bank policy actions."
+   },
+   {
+    "point": "Rising economic unpredictability and federal debt expansion increased the term premium, though credit default swap prices show low market concern regarding US default.",
+    "why_it_matters": "The extra yield lenders demand for locking up capital over 10 years reflects economic uncertainty rather than default risk."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "5.3%",
+    "context": "The peak yield reached by the 10-year Treasury bond in October, the highest level in two decades."
+   },
+   {
+    "figure": "4%",
+    "context": "The approximate level of the 10-year Treasury yield at the start of the year before surging."
+   },
+   {
+    "figure": "$680B",
+    "context": "Estimated total amount borrowed by tech companies this year to fund AI data centers and microchips."
+   },
+   {
+    "figure": "5%",
+    "context": "The 10-year Treasury yield level recorded during the episode recording after pulling back from October highs."
+   }
+  ],
+  "lesson": "When uncertainty regarding future inflation, government debt, or economic growth increases, lenders demand higher interest yields to lock up money for long durations, raising borrowing costs across the economy.",
+  "opinions_and_predictions": [
+   "Deirdre Dunn (Citi) and Planet Money hosts note that market participants expect interest rates to remain higher for an extended period due to AI growth prospects and energy market pressures.",
+   "Planet Money hosts state that recent declines in Treasury yields were triggered by market nervousness following a sudden crash in AI stocks."
+  ],
+  "tickers": [],
+  "glossary": [
+   {
+    "term": "10-year Treasury yield",
+    "definition": "The annual interest rate the US government pays to investors who lend it money for a ten-year term.",
+    "example": "The 10-year Treasury yield sets the baseline for 30-year home mortgage rates."
+   },
+   {
+    "term": "TIPS (Treasury Inflation-Protected Securities)",
+    "definition": "US government bonds whose principal value rises and falls based on official inflation rates.",
+    "example": "Yields on 10-year TIPS rose alongside nominal Treasuries, indicating real rates were increasing."
+   },
+   {
+    "term": "R-star (Neutral Interest Rate)",
+    "definition": "The theoretical interest rate that keeps the economy growing at full employment without triggering inflation.",
+    "example": "Heavy borrowing to build AI infrastructure could raise R-star across the financial system."
+   },
+   {
+    "term": "Term Premium",
+    "definition": "The additional yield an investor demands for holding a long-term bond instead of a series of short-term bonds.",
+    "example": "Uncertainty about future government borrowing pushed up the term premium on 10-year debt."
+   },
+   {
+    "term": "Credit Default Swap",
+    "definition": "A financial derivative contract that acts as insurance against a borrower defaulting on its debt obligations.",
+    "example": "Low prices on US credit default swaps indicate investors consider Treasury bonds safe."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "interest rates",
+   "treasury bonds",
+   "inflation",
+   "monetary policy"
+  ],
+  "quality_note": "Reported by NPR journalists featuring interview input from Deirdre Dunn, head of global rates at Citi and former chair of the Treasury Borrowing Advisory Committee (TBAC).",
+  "worth_reading": true
+ }
+}

@@ -1,0 +1,106 @@
+{
+ "id": "wsj-whats-news-95d435d135",
+ "source_id": "wsj-whats-news",
+ "source_name": "WSJ What's News",
+ "kind": "podcast",
+ "title": "The Risky Bets Driving the Stock Market\u2019s Huge Swings",
+ "url": "https://www.wsj.com/podcasts/whats-news",
+ "media_url": "https://dowjones.simplecastaudio.com/3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b/episodes/d491e753-ea50-4f95-99b9-6c0084f1f3e7/audio/128/default.mp3?aid=rss_feed&awCollectionId=3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b&awEpisodeId=d491e753-ea50-4f95-99b9-6c0084f1f3e7&feed=BA5QWI2p",
+ "published": "2026-12-08",
+ "duration": 761,
+ "digest_date": "2026-12-09",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "Chinese executive charged in Nvidia chip smuggling",
+   "AOC announces 2028 Senate run",
+   "SNAP program changes reduce child enrollment",
+   "Automated trading strategies increase market volatility",
+   "Tesla market cap drops after merger news",
+   "German state elects far-right governor",
+   "McCormick names Hojicha flavor of the year"
+  ],
+  "headline": "Nvidia chip smuggling charges; AOC announces 2028 Senate bid",
+  "tldr": "Federal prosecutors charged a Chinese executive with smuggling Nvidia chips, while Representative Alexandria Ocasio-Cortez announced a 2028 Senate run. Meanwhile, automated trading strategies and leveraged funds are contributing to increased stock market volatility.",
+  "key_points": [
+   {
+    "point": "Shuwei Shou was charged with illegally diverting Nvidia chips to China for Megaspeed, a company linked to the Chinese government.",
+    "why_it_matters": "This highlights the ongoing enforcement of U.S. export controls on advanced technology."
+   },
+   {
+    "point": "Automated trading bots and leveraged ETFs are exacerbating market swings by reacting to news and headlines in nanoseconds.",
+    "why_it_matters": "These strategies can amplify price movements regardless of a company's fundamental value."
+   },
+   {
+    "point": "New SNAP program requirements, including a 6% error rate penalty for states, have led to a decline in child enrollment.",
+    "why_it_matters": "Changes in administrative policy can have significant real-world impacts on social safety net access."
+   },
+   {
+    "point": "Tesla's market cap fell by over $180 billion following the cancellation of its merger with SpaceX.",
+    "why_it_matters": "Major corporate restructuring news can cause massive shifts in company valuation."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "6%",
+    "context": "The error rate threshold for states in the SNAP program before facing financial penalties."
+   },
+   {
+    "figure": "1.4%",
+    "context": "The average daily swing for the S&P 500 last month."
+   },
+   {
+    "figure": "2%",
+    "context": "The average daily swing for the Nasdaq last month."
+   },
+   {
+    "figure": "$180 billion",
+    "context": "The amount of market cap wiped off Tesla following its scrapped merger."
+   }
+  ],
+  "lesson": "When trading strategies are automated and rely on leverage, they create feedback loops where buying or selling pressure is amplified, causing prices to move more aggressively than fundamental news alone would dictate.",
+  "opinions_and_predictions": [
+   "Shivonne Hughes (Congressional reporter) believes AOC is the frontrunner to win the Democratic primary for the Senate seat.",
+   "Jack Pitcher (Markets reporter) suggests that the growth of automated strategies is likely exacerbating market moves.",
+   "Adam Chandler (Food trends columnist) predicts Hojicha will become a widespread food trend similar to Pumpkin Spice."
+  ],
+  "tickers": [
+   "Nvidia (NVDA)",
+   "Tesla (TSLA)",
+   "SpaceX",
+   "McCormick (MKC)"
+  ],
+  "glossary": [
+   {
+    "term": "Leveraged ETF",
+    "definition": "An investment fund that uses debt or derivatives to multiply the daily returns of an underlying index.",
+    "example": "A 2x leveraged fund aims to return double the daily percentage change of the Nasdaq."
+   },
+   {
+    "term": "Momentum strategy",
+    "definition": "A trading approach that buys assets that are rising in price and sells those that are falling.",
+    "example": "Trading bots using momentum will automatically buy more of a stock as its price increases."
+   },
+   {
+    "term": "Market cap",
+    "definition": "The total dollar market value of a company's outstanding shares of stock.",
+    "example": "Tesla's market cap dropped by $180 billion after the merger news."
+   },
+   {
+    "term": "Options contract",
+    "definition": "A financial derivative that gives the buyer the right, but not the obligation, to buy or sell an asset at a set price.",
+    "example": "Increased retail trading of options forces banks to hedge by buying or selling the underlying shares."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "market volatility",
+   "geopolitics",
+   "tech regulation",
+   "food industry"
+  ],
+  "quality_note": "The report relies on a mix of factual reporting on legal/political events and analysis from journalists regarding market mechanics and consumer trends.",
+  "worth_reading": true
+ }
+}

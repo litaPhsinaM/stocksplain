@@ -1,0 +1,88 @@
+{
+ "id": "indicator-723b10d4a2",
+ "source_id": "indicator",
+ "source_name": "The Indicator from Planet Money",
+ "kind": "podcast",
+ "title": "Would you let an AI agent read your emails to save $54?",
+ "url": "https://www.npr.org/2026/12/09/nx-s1-6069926/would-you-let-an-ai-agent-read-your-emails-to-save-54",
+ "media_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/8fffed2f-790d-411f-8109-7170bdb270fd/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=8fffed2f-790d-411f-8109-7170bdb270fd&feed=IFy3imsg&t=podcast&e=nx-s1-6069926&p=510325&d=569&size=9113248",
+ "published": "2026-12-09",
+ "duration": 569,
+ "digest_date": "2026-12-09",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "AI agent saves user $54",
+   "How AI agents reduce search costs",
+   "Trust and privacy risks with AI",
+   "Retailers blocking AI shopping bots"
+  ],
+  "headline": "AI agents lower consumer search costs; retailers push back",
+  "tldr": "AI agents are emerging as tools that can automate shopping and price negotiations by scanning personal data. While they can effectively reduce search costs for consumers, they face challenges regarding privacy, accuracy, and resistance from major retailers.",
+  "key_points": [
+   {
+    "point": "AI agents can scan personal emails to identify price-match opportunities, as demonstrated by an agent securing a $54.11 refund for a user.",
+    "why_it_matters": "This shows how automation can capture savings that consumers might otherwise miss due to time constraints or lack of attention."
+   },
+   {
+    "point": "Economists define the time and effort spent comparing prices as 'search costs,' which AI can theoretically reduce to near zero.",
+    "why_it_matters": "Lowering these costs could fundamentally shift consumer behavior and how people interact with online marketplaces."
+   },
+   {
+    "point": "Major retailers like Amazon and eBay are blocking AI agents because they do not identify as bots and bypass ad-supported browsing.",
+    "why_it_matters": "Retailers have a financial incentive to protect their ad revenue, creating a conflict between consumer-side automation and platform business models."
+   },
+   {
+    "point": "Using AI agents requires granting access to personal data, which introduces risks regarding privacy and potential mishandling of sensitive information.",
+    "why_it_matters": "Users must weigh the convenience of automated savings against the security trade-offs of sharing personal communication and financial data."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "$54.11",
+    "context": "The total amount of money an AI agent saved a user by negotiating a price match on previously purchased shirts."
+   },
+   {
+    "figure": "2,400",
+    "context": "The number of emails the AI agent scanned to find the purchase receipt and subsequent sale advertisement."
+   }
+  ],
+  "lesson": "When a new technology reduces the friction of performing a task (like searching for lower prices), it shifts the balance of power between consumers and sellers, often triggering defensive responses from incumbents to protect their existing revenue models.",
+  "opinions_and_predictions": [
+   "Paymon Jahidi (MIT PhD student) believes that if AI agent usage scales, it could lead to a significant shift in how people shop.",
+   "Stephen Vaha (NPR reporter) notes that search costs remain high because users must still spend time verifying the accuracy of AI recommendations.",
+   "Paymon Jahidi suggests that while AI agents are not yet reliable for major purchases like homes, they are becoming useful for smaller, routine transactions."
+  ],
+  "tickers": [
+   "Meta (META)",
+   "Amazon (AMZN)",
+   "eBay (EBAY)"
+  ],
+  "glossary": [
+   {
+    "term": "AI agent",
+    "definition": "A software program designed to perform specific tasks or chores autonomously on behalf of a user.",
+    "example": "Muse is an AI agent that can scan emails and negotiate refunds."
+   },
+   {
+    "term": "Search cost",
+    "definition": "The time, effort, and money a buyer or seller spends to find information or complete a transaction.",
+    "example": "Comparing prices across five different websites is a high search cost."
+   },
+   {
+    "term": "Price match",
+    "definition": "A policy where a retailer agrees to lower the price of an item to match a competitor's or a later sale price.",
+    "example": "The user got a refund because the shirt he bought went on sale later."
+   }
+  ],
+  "level": "beginner",
+  "topics": [
+   "artificial intelligence",
+   "consumer economics",
+   "retail"
+  ],
+  "quality_note": "The report features a mix of anecdotal user experience and academic perspective on economic theory, though it acknowledges that AI agent usage remains a very small fraction of total online shopping.",
+  "worth_reading": true
+ }
+}

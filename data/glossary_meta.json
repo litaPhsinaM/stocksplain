@@ -3,6 +3,9 @@
   "topic": "companies",
   "same_as": "10q"
  },
+ "10-year treasury yield": {
+  "topic": "bonds"
+ },
  "10q": {
   "topic": "companies"
  },
@@ -34,6 +37,9 @@
   "topic": "tech"
  },
  "agentic commerce": {
+  "topic": "tech"
+ },
+ "agentic offensive frameworks": {
   "topic": "tech"
  },
  "aggregate number": {
@@ -165,6 +171,9 @@
  },
  "behavioral economics": {
   "topic": "economy"
+ },
+ "behind-the-meter": {
+  "topic": "energy"
  },
  "bellwether": {
   "topic": "stocks"
@@ -502,6 +511,12 @@
  "daily digest": {
   "topic": "other"
  },
+ "dais": {
+  "topic": "other"
+ },
+ "data diode": {
+  "topic": "tech"
+ },
  "de-globalization": {
   "topic": "economy"
  },
@@ -681,6 +696,9 @@
   "topic": "companies"
  },
  "equal-weighted index": {
+  "topic": "stocks"
+ },
+ "equity": {
   "topic": "stocks"
  },
  "espionage": {
@@ -1092,6 +1110,9 @@
  "ipo (initial public offering)": {
   "topic": "stocks"
  },
+ "irr": {
+  "topic": "companies"
+ },
  "jevons paradox": {
   "topic": "economy"
  },
@@ -1263,8 +1284,14 @@
  "momentum (factor)": {
   "topic": "trading"
  },
+ "momentum strategy": {
+  "topic": "trading"
+ },
  "monetary policy": {
   "topic": "economy"
+ },
+ "monoculture": {
+  "topic": "other"
  },
  "mortgage interest deduction": {
   "topic": "policy"
@@ -1383,6 +1410,9 @@
  "options": {
   "topic": "trading"
  },
+ "options contract": {
+  "topic": "trading"
+ },
  "outage": {
   "topic": "tech"
  },
@@ -1404,6 +1434,9 @@
  "oversubscribed": {
   "topic": "stocks"
  },
+ "overweight": {
+  "topic": "stocks"
+ },
  "p vs np": {
   "topic": "tech"
  },
@@ -1412,6 +1445,9 @@
  },
  "panic selling": {
   "topic": "trading"
+ },
+ "pce (personal consumption expenditures)": {
+  "topic": "economy"
  },
  "pce index": {
   "topic": "economy",
@@ -1503,6 +1539,9 @@
  "price gouging": {
   "topic": "economy"
  },
+ "price match": {
+  "topic": "personal"
+ },
  "price takers": {
   "topic": "trading"
  },
@@ -1578,7 +1617,13 @@
  "quantum computing": {
   "topic": "tech"
  },
+ "quid pro quo": {
+  "topic": "other"
+ },
  "quit rate": {
+  "topic": "economy"
+ },
+ "r-star (neutral interest rate)": {
   "topic": "economy"
  },
  "rainmakers": {
@@ -1729,6 +1774,9 @@
  "scapegoat": {
   "topic": "other"
  },
+ "search cost": {
+  "topic": "economy"
+ },
  "second derivative": {
   "topic": "trading"
  },
@@ -1869,6 +1917,9 @@
  "strait of hormuz": {
   "topic": "energy"
  },
+ "stranded capital": {
+  "topic": "energy"
+ },
  "strategic asset allocation": {
   "topic": "stocks"
  },
@@ -1958,6 +2009,9 @@
  "time horizon": {
   "topic": "personal"
  },
+ "tips (treasury inflation-protected securities)": {
+  "topic": "bonds"
+ },
  "token": {
   "topic": "crypto"
  },
@@ -1981,6 +2035,9 @@
  },
  "transshipment": {
   "topic": "energy"
+ },
+ "trapdoor function": {
+  "topic": "tech"
  },
  "treasury bill": {
   "topic": "bonds"
@@ -2010,6 +2067,9 @@
  "ultra-processed foods": {
   "topic": "energy",
   "same_as": "ultra-processed food"
+ },
+ "unit labor costs": {
+  "topic": "economy"
  },
  "upwelling": {
   "topic": "other"
