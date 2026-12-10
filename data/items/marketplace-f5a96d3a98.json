@@ -1,0 +1,107 @@
+{
+ "id": "marketplace-f5a96d3a98",
+ "source_id": "marketplace",
+ "source_name": "Marketplace",
+ "kind": "podcast",
+ "title": "After a Fed rate hike, what happens to borrowers?",
+ "url": "https://www.marketplace.org/episode/2026/12/09/after-a-fed-rate-hike-what-happens-to-borrowers",
+ "media_url": "https://pscrb.fm/rss/p/mgln.ai/e/5/dts.podtrac.com/redirect.mp3/tracking.swap.fm/track/VnCzW2iO9G8z4eDWfXCd/play.publicradio.org/podcast/o/marketplace/pm/2026/12/09/pm_20261209_PM_Podcast_64.mp3?awCollectionId=mkp-MKP-PM&awEpisodeId=01M9ECVFKJDJ0JGH02KB78BVAX",
+ "published": "2026-12-09",
+ "duration": 1517,
+ "digest_date": "2026-12-10",
+ "backend": "gemini",
+ "model": "gemini-3.5-flash",
+ "summary": {
+  "segments": [
+   "Fed raises interest rate",
+   "Bank loan demand amid rising interest rates",
+   "Wholesale vs retail electricity price disconnect",
+   "Working parents managing without childcare",
+   "Wildfire home hardening and insurance coverage",
+   "Baklava manufacturer handles rising ingredient costs"
+  ],
+  "headline": "Fed hikes rates 0.25% while bank borrowers adapt; retail power bills rise despite falling wholesale costs",
+  "tldr": "The Federal Reserve raised its benchmark interest rate by a quarter point to combat ongoing inflation, with local bank lenders reporting mixed impacts on small business loan demand. Meanwhile, electricity customers face higher utility bills due to grid infrastructure upgrades even as wholesale power prices fall, and California homeowners seek wildfire retrofits to maintain insurance coverage.",
+  "key_points": [
+   {
+    "point": "The Federal Reserve raised its benchmark interest rate as inflation remains above target.",
+    "why_it_matters": "Higher benchmark rates raise borrowing costs across the economy for business lines of credit, commercial real estate, and personal loans."
+   },
+   {
+    "point": "Small business borrowers show mixed reactions to rising bank interest rates, with some continuing to borrow due to solid revenue while others face financial stress.",
+    "why_it_matters": "Nathan Roggy of First Pacific Bank reported credit line rates up and real estate loans up 1%, though borrowers who feel profitable continue to borrow; Chris Duncan of La Salle State Bank noted loan demand picked up after dropping 5-6% as rate clarity emerged."
+   },
+   {
+    "point": "Wholesale power prices are projected to fall 6% this winter due to cheaper natural gas, but retail home electricity bills continue to climb.",
+    "why_it_matters": "Average home electricity bills rose about $35 per month over the last 5 years because utility companies pass on the costs of upgrading aging grid transmission lines and wildfire prevention."
+   },
+   {
+    "point": "Pew Research Center data shows 6% of U.S. families with two full-time working parents and a child age five or under operate without traditional childcare.",
+    "why_it_matters": "High childcare costs\u2014such as $14,000 annually for a four-year-old in Maryland\u2014force parents to stagger work hours across seven days or bring young children to work."
+   },
+   {
+    "point": "California homeowners are using free wildfire hazard assessments to retrofit properties and retain private property insurance.",
+    "why_it_matters": "Environmental economist Judson Boomhower notes that while structural retrofits (like replacing wooden siding or single-pane windows) are costly, reducing wildfire risk is often necessary just to stay insured."
+   },
+   {
+    "point": "Baklava maker Rita Migaldi of Sheer Ambrosia Bakery faces severe ingredient inflation, with pistachio bags rising from $14.99 to $24.99.",
+    "why_it_matters": "Small specialty manufacturers must expand wholesale distribution and test product freezing to build scale when raw input costs surge."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "-6%",
+    "context": "EIA forecasted drop in wholesale electricity prices this winter."
+   },
+   {
+    "figure": "$35",
+    "context": "Average monthly increase in household electricity bills over the past 5 years."
+   },
+   {
+    "figure": "6%",
+    "context": "Share of US families with two working parents and a young child having no daycare or nanny."
+   },
+   {
+    "figure": "$24.99",
+    "context": "Price of a 1.5 lb bag of pistachios for a bakery, up from $14.99."
+   }
+  ],
+  "lesson": "When fixed distribution and capital replacement expenses exceed raw material price savings, end-consumer prices can increase even while underlying commodity costs fall.",
+  "opinions_and_predictions": [
+   "Chris Duncan (La Salle State Bank chief lending officer) expects bank loan demand to keep improving at least a little over the next year.",
+   "Judson Boomhower (UC San Diego environmental economist) thinks the primary financial reward for hardening homes against wildfires in California is retaining private insurance coverage rather than direct cost savings."
+  ],
+  "tickers": [],
+  "glossary": [
+   {
+    "term": "wholesale electricity price",
+    "definition": "The price utility companies pay power plants to generate electricity before distributing it to end users.",
+    "example": "Wholesale power prices dropped 6% because natural gas was cheaper."
+   },
+   {
+    "term": "transmission grid",
+    "definition": "The network of high-voltage power lines and towers that delivers electricity from power plants to local distribution systems.",
+    "example": "Utilities pass grid upgrade costs on to consumer electricity bills."
+   },
+   {
+    "term": "line of credit",
+    "definition": "A flexible borrowing facility with a financial institution that allows a business to draw down and repay funds up to a set limit.",
+    "example": "First Pacific Bank saw interest rates on credit lines rise about half a percent."
+   },
+   {
+    "term": "home hardening",
+    "definition": "Modifying a house's building materials and surrounding land to reduce susceptibility to wildfire damage.",
+    "example": "Replacing vents with ember-resistant screens and clearing roof debris hardens a home."
+   }
+  ],
+  "level": "beginner",
+  "topics": [
+   "interest rates",
+   "inflation",
+   "energy prices",
+   "small business"
+  ],
+  "quality_note": "This episode features reporting from Marketplace journalists Kai Rysdal, Justin Ho, Caitlyn Tan, Stephanie Hughes, and Kaylee Wells, featuring firsthand accounts from bank executives, economists, homeowners, and small business owners.",
+  "worth_reading": true
+ }
+}

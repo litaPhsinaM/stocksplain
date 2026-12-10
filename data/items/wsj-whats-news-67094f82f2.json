@@ -1,0 +1,104 @@
+{
+ "id": "wsj-whats-news-67094f82f2",
+ "source_id": "wsj-whats-news",
+ "source_name": "WSJ What's News",
+ "kind": "podcast",
+ "title": "Fed Raises Interest Rates, Signals More Hikes To Come",
+ "url": "https://www.wsj.com/podcasts/whats-news",
+ "media_url": "https://dowjones.simplecastaudio.com/3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b/episodes/d39a097c-c1fd-469a-ae53-f99b23e1b668/audio/128/default.mp3?aid=rss_feed&awCollectionId=3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b&awEpisodeId=d39a097c-c1fd-469a-ae53-f99b23e1b668&feed=BA5QWI2p",
+ "published": "2026-12-09",
+ "duration": 551,
+ "digest_date": "2026-12-10",
+ "backend": "gemini",
+ "model": "gemini-3-flash-preview",
+ "summary": {
+  "segments": [
+   "Fed raises interest rates and signals hikes",
+   "Housing market hits decade low",
+   "House passes short-term government funding bill",
+   "FBI Director Cash Patel visits Moscow",
+   "Apollo Global Management appoints new CEO",
+   "Princess Diana revenge dress sells at auction"
+  ],
+  "headline": "Fed raises interest rates by a quarter point, home sales fall to decade low, and government funding bill passes House",
+  "tldr": "The Federal Reserve raised its key interest rate by a quarter percentage point and signaled two more rate hikes next year, while home sales dropped to their lowest level since 2010. Meanwhile, the House passed a bill to avert a government shutdown, and an auction set a record for Princess Diana's revenge dress.",
+  "key_points": [
+   {
+    "point": "The Federal Reserve raised its key interest rate by a quarter percentage point to a range between 4 and 4 and 1/4 percent.",
+    "why_it_matters": "Higher interest rates increase borrowing costs across the economy in an effort to fight persistent inflation."
+   },
+   {
+    "point": "Home sales fell 6.2% in November to an annual rate that represents the lowest level since 2010.",
+    "why_it_matters": "Elevated mortgage rates above 7% and high home prices have severely strained the housing market and kept buyers sidelined."
+   },
+   {
+    "point": "The House passed a short-term bill to fund the government through March, while Senate negotiations continue ahead of a potential shutdown.",
+    "why_it_matters": "Legislative action is required to prevent a federal government shutdown before the weekend deadline."
+   },
+   {
+    "point": "FBI Director Cash Patel made an unannounced trip to Moscow for counterpart engagements, marking the first known visit to Russia by an FBI director since 2013.",
+    "why_it_matters": "It signals continued high-level engagement between the U.S. national security apparatus and Moscow."
+   },
+   {
+    "point": "Apollo Global Management appointed John Zito as CEO of its asset management business.",
+    "why_it_matters": "The appointment positions Zito as a potential successor to co-founder and CEO Mark Rowan."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "4 and 1/4 percent",
+    "context": "The upper bound of the Federal Reserve's key interest rate range following the quarter-point hike."
+   },
+   {
+    "figure": "-6.2%",
+    "context": "The drop in home sales in November from the previous month."
+   },
+   {
+    "figure": "3 and a half million",
+    "context": "The annual rate of home sales following the November decline."
+   },
+   {
+    "figure": "$7.2 million",
+    "context": "The auction price for Princess Diana's revenge dress, setting a new record."
+   }
+  ],
+  "lesson": "When central banks raise interest rates to combat inflation, borrowing-sensitive sectors like housing experience sharp declines in activity as mortgage rates rise.",
+  "opinions_and_predictions": [
+   "Greg Ip (WSJ Chief Economics Commentator) thinks that stronger economic growth, potentially driven by AI, goes hand-in-hand with higher interest rates and could support further rate increases.",
+   "Greg Ip (WSJ Chief Economics Commentator) believes that stubborn inflation that is getting entrenched around current levels requires a much firmer response by the Fed.",
+   "Nicholas Miller (WSJ Real Estate Reporter) says economists are not expecting the housing market to get any better next year because elevated mortgage rates will persist as the Fed fights inflation."
+  ],
+  "tickers": [],
+  "glossary": [
+   {
+    "term": "Federal Reserve",
+    "definition": "The central bank of the United States that sets monetary policy, regulates banks, and aims for stable prices and maximum employment.",
+    "example": "The Federal Reserve raised its key interest rate by a quarter percentage point."
+   },
+   {
+    "term": "inflation",
+    "definition": "The general increase in prices and fall in the purchasing value of money over time.",
+    "example": "Inflation is running well above the Fed's 2% target."
+   },
+   {
+    "term": "mortgage rate",
+    "definition": "The interest rate charged on a loan used to purchase real estate.",
+    "example": "Real estate agents say that mortgage rates above 7% effectively shut down the market this fall."
+   },
+   {
+    "term": "median home price",
+    "definition": "The midpoint price where half of the homes sold for more and half sold for less in a given market.",
+    "example": "The median home price last month actually fell a bit by 0.1%."
+   }
+  ],
+  "level": "beginner",
+  "topics": [
+   "interest rates",
+   "housing market",
+   "economy",
+   "government"
+  ],
+  "quality_note": "The report combines official statements from Fed officials and economic commentators with real estate market data, economic reporting, and current events coverage.",
+  "worth_reading": true
+ }
+}

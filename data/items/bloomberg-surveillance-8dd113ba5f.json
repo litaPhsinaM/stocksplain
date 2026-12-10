@@ -1,0 +1,91 @@
+{
+ "id": "bloomberg-surveillance-8dd113ba5f",
+ "source_id": "bloomberg-surveillance",
+ "source_name": "Bloomberg Surveillance",
+ "kind": "podcast",
+ "title": "Instant Reaction: Kevin Warsh on Fed Policy",
+ "url": "https://omny.fm/shows/bloomberg-surveillance/instant-reaction-kevin-warsh-on-fed-policy",
+ "media_url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8e704079-ca57-4eac-9741-ae27003e2b7f/a6b33509-e629-499e-8010-b51b016163fa/audio.mp3?utm_source=Podcast&in_playlist=9739700c-72c3-4176-ae55-ae27003e2b96",
+ "published": "2026-12-09",
+ "duration": 1033,
+ "digest_date": "2026-12-10",
+ "backend": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "summary": {
+  "segments": [
+   "Fed policy and financial conditions",
+   "Data center buildout and AI spending",
+   "Fed rate-hike risks and inflation headwinds",
+   "Nvidia market role and capex outlook"
+  ],
+  "headline": "Kevin Warsh on Fed tightening, data center boom, and Nvidia's market role",
+  "tldr": "Kevin Warsh discusses how tighter financial conditions have helped reduce inflation pressures, though risks around AI infrastructure spending and Fed policy remain. The conversation also covers Nvidia's massive capital expenditure commitments and the shifting dynamics of economic growth and inflation.",
+  "key_points": [
+   {
+    "point": "Financial conditions have tightened, which has helped reduce inflationary pressures on the margin.",
+    "why_it_matters": "Tighter financial conditions make it more expensive to borrow and invest, slowing economic activity to combat inflation."
+   },
+   {
+    "point": "Kevin Warsh argues that the Fed's aim is to make the period of expansion more durable and full-reaching rather than rushing to cut rates.",
+    "why_it_matters": "A slower, more durable approach prioritizes long-term economic stability over short-term growth stimulation."
+   },
+   {
+    "point": "Nvidia has commitments of $688B in total financing for data centers and AI spending.",
+    "why_it_matters": "Massive capital expenditure in artificial intelligence underpins current growth but introduces risks if demand slows."
+   },
+   {
+    "point": "The risk of a Fed policy error is growing because of fine-tuning pressures and potential over-tightening relative to inflation.",
+    "why_it_matters": "Over-tightening monetary policy can slow down economic growth more than necessary."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "-4.3%",
+    "context": "Equity recovery percentage mentioned during the news conference."
+   },
+   {
+    "figure": "4.2%",
+    "context": "Projected unemployment rate cited for upcoming periods."
+   },
+   {
+    "figure": "$688B",
+    "context": "Total financing commitments made by Nvidia for data centers and AI."
+   }
+  ],
+  "lesson": "When capital expenditure in a single dominant sector like AI drives economic growth, any shift in spending priorities creates systemic risk across broader financial markets.",
+  "opinions_and_predictions": [
+   "Kevin Warsh believes that the Fed's goal is to make the period of expansion more durable and full-reaching.",
+   "A guest suggests that the Fed may be over-tightening financial conditions and risking an unnecessary slowdown.",
+   "A guest predicts that data center buildouts will face scaling challenges and potential deceleration in coming quarters."
+  ],
+  "tickers": [
+   "Nvidia (NVDA)"
+  ],
+  "glossary": [
+   {
+    "term": "Quantitative Tightening",
+    "definition": "A monetary policy used by central banks to decrease the money supply by selling government bonds or letting them mature.",
+    "example": "The Fed reducing its balance sheet by letting bonds mature."
+   },
+   {
+    "term": "Capital Expenditures (CAPEX)",
+    "definition": "Funds used by a company to acquire, upgrade, and maintain physical assets such as property, industrial buildings, or equipment.",
+    "example": "Nvidia's $688B spent on building out data centers."
+   },
+   {
+    "term": "Credit Spreads",
+    "definition": "The difference in yield between corporate bonds and government bonds of the same maturity.",
+    "example": "Spreads widening as borrowing becomes riskier and more expensive."
+   }
+  ],
+  "level": "advanced",
+  "topics": [
+   "fed policy",
+   "inflation",
+   "ai stocks",
+   "data centers"
+  ],
+  "quality_note": "Interviews and market analysis featuring Kevin Warsh and Bloomberg macro reporters discussing Federal Reserve policy, economic data, and corporate capital expenditures.",
+  "worth_reading": true
+ }
+}

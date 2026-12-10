@@ -3,6 +3,9 @@
   "topic": "companies",
   "same_as": "10q"
  },
+ "10-q filing": {
+  "topic": "companies"
+ },
  "10-year treasury yield": {
   "topic": "bonds"
  },
@@ -254,6 +257,9 @@
   "topic": "companies"
  },
  "capital allocation": {
+  "topic": "companies"
+ },
+ "capital expenditures (capex)": {
   "topic": "companies"
  },
  "capital gain": {
@@ -779,6 +785,9 @@
  "federal funds rate": {
   "topic": "economy"
  },
+ "federal reserve": {
+  "topic": "economy"
+ },
  "feedback loop": {
   "topic": "other"
  },
@@ -909,6 +918,10 @@
  "gpu": {
   "topic": "tech"
  },
+ "grand jury subpoena": {
+  "topic": "policy",
+  "same_as": "subpoena"
+ },
  "gridlock": {
   "topic": "policy"
  },
@@ -981,6 +994,9 @@
  },
  "home bias": {
   "topic": "stocks"
+ },
+ "home hardening": {
+  "topic": "other"
  },
  "honeypot": {
   "topic": "tech"
@@ -1185,6 +1201,9 @@
  "limit order": {
   "topic": "trading"
  },
+ "line of credit": {
+  "topic": "banking"
+ },
  "liquidation risk": {
   "topic": "trading"
  },
@@ -1249,6 +1268,9 @@
  "mass timber": {
   "topic": "energy"
  },
+ "material weakness": {
+  "topic": "companies"
+ },
  "maturity": {
   "topic": "bonds"
  },
@@ -1260,6 +1282,9 @@
  },
  "media rights": {
   "topic": "companies"
+ },
+ "median home price": {
+  "topic": "economy"
  },
  "medicaid": {
   "topic": "policy"
@@ -1463,6 +1488,9 @@
  "panic selling": {
   "topic": "trading"
  },
+ "pass-through entity": {
+  "topic": "policy"
+ },
  "pce (personal consumption expenditures)": {
   "topic": "economy"
  },
@@ -1628,6 +1656,9 @@
  "qe trade": {
   "topic": "trading"
  },
+ "quantitative tightening": {
+  "topic": "economy"
+ },
  "quantum computer": {
   "topic": "tech"
  },
@@ -1702,6 +1733,9 @@
  },
  "resource economist": {
   "topic": "economy"
+ },
+ "restricted stock units": {
+  "topic": "personal"
  },
  "return": {
   "topic": "stocks"
@@ -2056,6 +2090,9 @@
  "transfer stations": {
   "topic": "other"
  },
+ "transmission grid": {
+  "topic": "energy"
+ },
  "transshipment": {
   "topic": "energy"
  },
@@ -2181,6 +2218,9 @@
  },
  "white label business": {
   "topic": "companies"
+ },
+ "wholesale electricity price": {
+  "topic": "energy"
  },
  "yield": {
   "topic": "bonds"
