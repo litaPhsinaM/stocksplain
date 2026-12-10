@@ -1,17 +1,17 @@
 {
  "date": "2026-12-10",
- "fetched": "2026-12-10T10:55+00:00",
+ "fetched": "2026-12-10T17:58+00:00",
  "indicators": [
   {
    "id": "CPIAUCSL",
    "label": "Inflation (this month)",
    "vs": "last month",
-   "change": "down from +0.6% last month",
-   "value": 0.35,
-   "prev": 0.649,
-   "text": "+0.4%",
+   "change": "down from +0.4% last month",
+   "value": -0.083,
+   "prev": 0.35,
+   "text": "-0.1%",
    "unit": "%",
-   "date": "2026-10-01",
+   "date": "2026-11-01",
    "explain": "How much prices rose in the latest month (consumer price index). The yearly rate can't be calculated because the government didn't publish data for the same month last year.",
    "url": "https://fred.stlouisfed.org/series/CPIAUCSL"
   },

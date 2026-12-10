@@ -1,0 +1,97 @@
+{
+ "id": "wsj-whats-news-f05a4c6929",
+ "source_id": "wsj-whats-news",
+ "source_name": "WSJ What's News",
+ "kind": "podcast",
+ "title": "Nvidia\u2019s Disclosure Day",
+ "url": "https://www.wsj.com/podcasts/whats-news",
+ "media_url": "https://dowjones.simplecastaudio.com/3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b/episodes/ab15d985-8232-44d5-bb8e-0c0db07a579f/audio/128/default.mp3?aid=rss_feed&awCollectionId=3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b&awEpisodeId=ab15d985-8232-44d5-bb8e-0c0db07a579f&feed=BA5QWI2p",
+ "published": "2026-12-10",
+ "duration": 918,
+ "digest_date": "2026-12-10",
+ "backend": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "summary": {
+  "segments": [
+   "Nvidia's SEC filings and governance issues",
+   "USDA meatpacker antitrust investigation",
+   "ABA accreditation stripped by Education Department",
+   "NYC delivery bill targeting Amazon",
+   "Warren Buffett philanthropy and billionaire giving"
+  ],
+  "headline": "Nvidia faces SEC probe and executive scrutiny; NYC targets Amazon with delivery bill",
+  "tldr": "Nvidia filed a delayed quarterly report highlighting internal control weaknesses, CEO compensation scrutiny, and ongoing government investigations. Meanwhile, USDA launched an antitrust inquiry into major meatpackers, NYC advanced a delivery bill against Amazon, and reporters discussed the limits of billionaire philanthropy following Warren Buffett's giving.",
+  "key_points": [
+   {
+    "point": "Nvidia submitted a delayed quarterly report to the SEC revealing material weaknesses in internal controls stemming from the conduct of CEO Jensen Huang, alongside shareholder lawsuits and subpoenas regarding chip diversion to a Singaporean company named Mega Speed.",
+    "why_it_matters": "Key-person risk and compliance failures at major technology companies can trigger extensive regulatory investigations and shake investor confidence."
+   },
+   {
+    "point": "Nvidia-backed AI data center builder N-Scale paused a project in West Virginia, signaling a potential pullback by Nvidia on massive financial guarantees for AI infrastructure.",
+    "why_it_matters": "A reduction in circular financing by chipmakers can stall major data center projects, pending IPOs, and broader tech sector expansions."
+   },
+   {
+    "point": "The US Department of Agriculture launched an antitrust investigation into meatpackers JBS and National Beef under a 1921 law to examine market consolidation and food security risks.",
+    "why_it_matters": "Increased regulatory scrutiny on consolidated industries can alter business practices and spark pushback from industry trade groups over consumer food prices."
+   },
+   {
+    "point": "New York City Mayor Zohran Mamdani and the city council agreed on a delivery protection bill that imposes stricter safety standards and employee benefits on companies using subcontractors like Amazon.",
+    "why_it_matters": "Local legislation targeting gig-work models can force large logistics companies to change operational structures or face local cost and legal pressures."
+   },
+   {
+    "point": "Warren Buffett's lifetime and planned philanthropic giving is expected to top $200 billion by the end of 2034, though critics point out that philanthropic pledges lack legal binding and debate whether private charity suffices amid rising wealth inequality.",
+    "why_it_matters": "Shifting norms around billionaire giving and mounting wealth gaps are driving legislative proposals and ballot measures for higher wealth taxes."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "$200 billion",
+    "context": "Expected total of Warren Buffett's charitable giving through his lifetime and planned distributions by the end of 2034."
+   }
+  ],
+  "lesson": "When a company's operations and compliance are heavily centralized under a single leader without adequate succession planning or internal controls, corporate governance failures can invite widespread regulatory investigations and legal liabilities.",
+  "opinions_and_predictions": [
+   "Angela Mancini (Dow Jones) thinks that Nvidia is dealing with poor business resilience due to a lack of succession planning, 60 direct reports to the CEO, employee retention issues, and a massive wave of upcoming investigations.",
+   "Angela Mancini (Dow Jones) believes that interest rates rising and potential further rate hikes in 2027 increase the cost of capital for data center companies.",
+   "Brooke Rollins (Ag Secretary) stated that the consolidation of the US beef market is a significant risk to food security and national security.",
+   "The Meat Institute called the USDA meatpacker investigation counterproductive and said it would not help Americans struggling to pay for food.",
+   "Amazon has argued that New York City's delivery protection bill would lead to price increases for customers, raise consumer prices, and risk thousands of jobs.",
+   "Juliet Chung (WSJ reporter) noted that the billionaire wealth gap has increased exponentially since the s, leading to a more critical eye on fortunes and new legislative proposals.",
+   "Chuck Collins (progressive tax advocate and Oscar Meyer heir) criticized the giving pledge, arguing that moral commitments are not legally binding and much of the money goes to pledgers' own foundations or donor-advised funds."
+  ],
+  "tickers": [
+   "Amazon (AMZN)"
+  ],
+  "glossary": [
+   {
+    "term": "internal controls",
+    "definition": "Policies and procedures put in place by a company's management to ensure financial reporting reliability and compliance with laws.",
+    "example": "Nvidia submitted a delayed report due to material weaknesses in its internal controls stemming from the conduct of its CEO."
+   },
+   {
+    "term": "subpoena",
+    "definition": "A writ ordering a person or company to attend court or produce documents for an investigation.",
+    "example": "Federal authorities issued a subpoena to Nvidia seeking information about Mega Speed."
+   },
+   {
+    "term": "antitrust law",
+    "definition": "Legislation designed to promote competition and prevent monopolies or unfair business practices.",
+    "example": "The US launched an investigation into Brazilian meatpackers over compliance with a 1921 antitrust law."
+   },
+   {
+    "term": "donor-advised fund",
+    "definition": "A charitable giving vehicle administered by a public charity that allows donors to make a charitable contribution, receive an immediate tax deduction, and recommend grants from the fund over time.",
+    "example": "Critics pointed out that money from billionaire pledges has often gone to donor-advised funds rather than immediate social needs."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "corporate governance",
+   "antitrust",
+   "philanthropy",
+   "labor regulations"
+  ],
+  "quality_note": "The report features insights from financial journalists, risk analysts, government officials, and advocacy representatives, combining reported SEC filings and legislative facts with expert analysis and stakeholder commentary.",
+  "worth_reading": true
+ }
+}

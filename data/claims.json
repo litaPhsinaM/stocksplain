@@ -1944,5 +1944,41 @@
   "target": null,
   "deadline": "2027-07-09",
   "status": "open"
+ },
+ {
+  "id": "wsj-whats-news-f05a4c6929-0",
+  "item_id": "wsj-whats-news-f05a4c6929",
+  "source": "WSJ What's News",
+  "episode": "Nvidia\u2019s Disclosure Day",
+  "url": "https://www.wsj.com/podcasts/whats-news",
+  "said_on": "2026-12-10",
+  "speaker": "Angela Mancini",
+  "role": "VP for Global Risk Insights at Dow Jones",
+  "quote": "interest rates just rose and they're expected to rise one or two more times potentially in 2027",
+  "claim": "Interest rates are expected to rise one or two more times in 2027.",
+  "kind": "rate_hike",
+  "subject": "Fed funds rate",
+  "symbol": null,
+  "target": null,
+  "deadline": "2027-12-31",
+  "status": "open"
+ },
+ {
+  "id": "prof-g-markets-7b9c93ec73-0",
+  "item_id": "prof-g-markets-7b9c93ec73",
+  "source": "Prof G Markets",
+  "episode": "Jensen Huang\u2019s Salary Just Got Reduced To $1",
+  "url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6364023655.mp3",
+  "said_on": "2026-12-10",
+  "speaker": "Mike Gaypin",
+  "role": "managing director and chief US economist at Morgan Stanley",
+  "quote": "the Fed is projecting or at least guiding markets to at least two additional rate hikes in 2027",
+  "claim": "The Federal Reserve will implement at least two additional rate hikes in 2027.",
+  "kind": "rate_hike",
+  "subject": "Fed funds rate",
+  "symbol": null,
+  "target": null,
+  "deadline": "2027-12-31",
+  "status": "open"
  }
 ]

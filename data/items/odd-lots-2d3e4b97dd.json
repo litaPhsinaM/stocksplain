@@ -1,0 +1,87 @@
+{
+ "id": "odd-lots-2d3e4b97dd",
+ "source_id": "odd-lots",
+ "source_name": "Odd Lots (Bloomberg)",
+ "kind": "podcast",
+ "title": "How Bloomberg Economics Built a Totally New Way to Track Inflation",
+ "url": "https://omny.fm/shows/odd-lots/how-bloomberg-economics-built-a-totally-new-way-to-track-inflation",
+ "media_url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/587b26f7-970f-4b72-90db-b51b0142968b/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83",
+ "published": "2026-12-10",
+ "duration": 2654,
+ "digest_date": "2026-12-10",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "Inflation data collection challenges",
+   "The Bloomberg Price Project",
+   "Alternative data sources for inflation",
+   "The role of computer software in inflation"
+  ],
+  "headline": "Bloomberg Economics' new approach to tracking inflation",
+  "tldr": "Bloomberg Economics has developed a real-time, high-frequency inflation tracking project using alternative data sources. This initiative aims to provide a more granular view of inflation by analyzing millions of price points monthly, offering an alternative to traditional government metrics.",
+  "key_points": [
+   {
+    "point": "Bloomberg Economics created the Bloomberg Price Project to measure inflation using real-time, high-frequency alternative data.",
+    "why_it_matters": "This project offers a more dynamic and potentially more accurate view of inflation than traditional, slower government reports."
+   },
+   {
+    "point": "The project collects millions of price points each month to recreate the US Consumer Price Index (CPI) methodology.",
+    "why_it_matters": "By using a massive dataset, the project can provide more detailed insights into price changes across various sectors."
+   },
+   {
+    "point": "The project incorporates diverse data sources, including credit and debit card transactions, grocery prices from the USDA, and regulatory filings.",
+    "why_it_matters": "These varied data sources allow for a more comprehensive understanding of inflationary pressures across different parts of the economy."
+   },
+   {
+    "point": "Computer software has emerged as a significant, AI-driven component of inflation, with its impact being tracked by the project.",
+    "why_it_matters": "Understanding the role of technology in inflation helps explain recent price trends that traditional metrics might miss."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "87%",
+    "context": "The percentage of the existing CPI basket covered by the Bloomberg Price Project."
+   },
+   {
+    "figure": "1.2%",
+    "context": "The increase in computer software prices observed in the Personal Consumption Expenditures (PCE) index."
+   },
+   {
+    "figure": "3.96%",
+    "context": "The year-over-year inflation rate for November as estimated by the Bloomberg Price Project."
+   }
+  ],
+  "lesson": "When official economic data is slow or limited, private sector initiatives can provide valuable, high-frequency alternatives by leveraging large, diverse datasets to track complex trends like inflation.",
+  "opinions_and_predictions": [
+   "Anna Wong (Bloomberg Economics) believes the Bloomberg Price Project provides a unique, real-time perspective on inflation that complements official data.",
+   "Anna Wong (Bloomberg Economics) notes that computer software is a key driver of AI-related inflation."
+  ],
+  "tickers": [],
+  "glossary": [
+   {
+    "term": "CPI (Consumer Price Index)",
+    "definition": "A measure that examines the weighted average of prices of a basket of consumer goods and services.",
+    "example": "The Bloomberg Price Project aims to recreate the US CPI methodology."
+   },
+   {
+    "term": "PCE (Personal Consumption Expenditures)",
+    "definition": "A measure of the prices that people living in the United States pay for goods and services.",
+    "example": "Computer software prices showed a 1.2% increase in the PCE index."
+   },
+   {
+    "term": "Hedonic adjustment",
+    "definition": "A statistical method used to adjust price indexes for changes in the quality of goods.",
+    "example": "The project uses hedonic adjustments to account for quality changes in items like women's apparel."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "inflation",
+   "economics",
+   "data analysis"
+  ],
+  "quality_note": "The source features a professional economist from Bloomberg providing detailed insights into a proprietary research project, with claims supported by the methodology described.",
+  "worth_reading": true
+ }
+}

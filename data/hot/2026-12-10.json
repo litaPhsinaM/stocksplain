@@ -1,101 +1,222 @@
 {
  "date": "2026-12-10",
- "edition": "am",
- "updated": "5:55 am ET",
+ "edition": "pm",
+ "updated": "12:58 pm ET",
  "topics": [
   {
-   "title": "Federal Reserve raises interest rates despite pressure from President Trump",
-   "explanation": "The Federal Reserve voted to raise its benchmark interest rate by a quarter percentage point and projected additional rate increases ahead to combat high inflation. Fed Chair Kevin Warsh proceeded with the tightening action despite direct calls and emails from Trump administration aides urging borrowing cost cuts. Financial markets reacted to the central bank's hawkish stance, with stock futures falling and Treasury yields adjusting.",
-   "why_it_matters": "Higher interest rates elevate borrowing costs across the economy for mortgages, loans, and corporate debt, which can slow economic growth and compress stock valuations.",
+   "title": "US inflation rate holds at 3.7% as Federal Reserve raises interest rates",
+   "explanation": "Newly released data indicates that annual US inflation remained at 3.7% in November, driven down slightly by cheaper gasoline despite persistent price pressures. In response to the ongoing inflation, the Federal Reserve voted to raise interest rates for the second time this year and signaled further increases ahead.",
+   "why_it_matters": "Higher interest rates make borrowing more expensive for consumers and businesses, which can slow economic growth and weigh on stock market valuations.",
    "tickers": [],
    "beat": "economy",
    "headline_ids": [
-    "h891fbb56",
-    "h7bd338e5",
-    "h462f1084",
-    "h42c9ab53"
+    "hd0764ec9",
+    "h4a07b11c",
+    "h2beb31d7",
+    "hdb797943"
    ]
   },
   {
-   "title": "Nvidia discloses federal investigations and slashes CEO Jensen Huang's salary to $1",
-   "explanation": "Nvidia submitted its delayed quarterly filing, revealing that the SEC, Department of Justice, and Commerce Department are investigating the company over export control matters and its ties to vendor Megaspeed. Following an executive scandal and national security concerns, CEO Jensen Huang forfeited $189 million in stock awards and agreed to a $1 annual salary. The company warned investors to expect ongoing stock price volatility and potential material financial penalties.",
-   "why_it_matters": "Federal probes and leadership turmoil at the world's chief AI chipmaker create uncertainty across the entire technology sector and broader stock market.",
+   "title": "Nvidia CEO Jensen Huang testifies on Capitol Hill amid regulatory investigations",
+   "explanation": "Nvidia CEO Jensen Huang is facing closed-door questioning by the House Intelligence Committee regarding national security concerns and chip shipments to China. The company also disclosed in a delayed 10-Q filing that it is facing multiple investigations by the SEC, DOJ, and Commerce Department, prompting Huang to take a $1 salary and forfeit unvested stock awards.",
+   "why_it_matters": "Regulatory scrutiny and export controls on artificial intelligence hardware can significantly impact the operations and growth prospects of leading semiconductor companies.",
    "tickers": [
     "NVDA"
    ],
    "beat": "tech",
    "headline_ids": [
+    "h610d70e0",
     "he35a23af",
-    "ha0b29d4c",
-    "hecbea206",
-    "hfc1e3575"
+    "hc116a397",
+    "h48ce606b",
+    "ha0b29d4c"
    ]
   },
   {
-   "title": "Broadcom stock rallies after reporting 245% growth in quarterly AI chip sales",
-   "explanation": "Semiconductor maker Broadcom posted strong quarterly earnings and issued an upbeat financial outlook driven by a 245% jump in AI chip sales. The company projected its total revenue to double as enterprise demand for artificial intelligence infrastructure remains elevated. The strong results provided relief to tech investors worried about a potential cooling in enterprise hardware spending.",
-   "why_it_matters": "Surging revenue at key hardware suppliers indicates that major corporations are continuing to invest heavily in artificial intelligence infrastructure.",
+   "title": "Stock markets tumble as investors fret over AI infrastructure financing and rate hikes",
+   "explanation": "Major stock indexes experienced a sharp sell-off on Wall Street as investors grew increasingly concerned about the high costs of the artificial intelligence buildout and the prospect of sticky inflation. Adding to the sector's jitters, infrastructure provider Nscale paused construction on a major data center project intended for Anthropic due to a cash crunch.",
+   "why_it_matters": "Doubts surrounding the profitability and financing of artificial intelligence infrastructure can trigger broader market pullbacks in technology and industrial stocks.",
    "tickers": [
-    "AVGO"
+    "CAT"
    ],
    "beat": "markets",
    "headline_ids": [
-    "ha0a9334d",
-    "he761496d"
+    "h36778c7f",
+    "h3c0c4593",
+    "h598d6f7b",
+    "heae504c1"
    ]
   },
   {
-   "title": "Oil prices slip as supply glut fears offset Middle East shipping disruptions",
-   "explanation": "Crude oil prices fell as market expectations of an upcoming global supply surplus overshadowed recent security threats in the Middle East. Meanwhile, the U.S. Department of Energy is working with commodity traders to maintain crude exports past transit risks in the Strait of Hormuz. India is also seeking to position its ports as safer alternative hubs for ship-to-ship oil transfers in the region.",
-   "why_it_matters": "Energy prices directly influence fuel costs for businesses and consumers, serving as a primary driver of overall inflation trends.",
+   "title": "Rivian and Uber partner to launch a driverless rideshare vehicle",
+   "explanation": "Rivian CEO RJ Scaringe announced plans for the company to launch a point-to-point driverless rideshare vehicle in partnership with Uber. The announcement comes alongside positive market reception for Rivian's upcoming vehicle lineup.",
+   "why_it_matters": "Strategic partnerships between electric vehicle manufacturers and ride-hailing networks represent a major push into autonomous commercial transport.",
+   "tickers": [
+    "RIVN",
+    "UBER"
+   ],
+   "beat": "tech",
+   "headline_ids": [
+    "h0e439c15",
+    "h6e153b26"
+   ]
+  },
+  {
+   "title": "Venezuela nears deal to hand major oilfield operations to foreign energy firms",
+   "explanation": "Reports indicate that European and Asian energy companies, including Repsol, Reliance Industries, and ONGC Videsh, are close to signing an agreement to take over operations at Venezuela's Petrocarabobo 1 oil project. Meanwhile, US officials have issued warnings to the Venezuelan political opposition against canceling existing energy deals.",
+   "why_it_matters": "Shifts in control over major international oil projects can influence global commodity supplies and affect the operational footprints of multinational energy corporations.",
    "tickers": [],
    "beat": "energy",
    "headline_ids": [
-    "h02d87824",
-    "h5cb68ba7",
-    "h723d7e31"
-   ]
-  },
-  {
-   "title": "Gadi Eisenkot nears approval in Israeli parliament to replace Prime Minister Netanyahu",
-   "explanation": "Israeli opposition leader Gadi Eisenkot reached a coalition agreement with the United Torah Judaism party, clearing the path to form a government and succeed Benjamin Netanyahu as prime minister. The impending political transition comes as parliament prepares for a final confidence vote. Analysts anticipate the new administration could pivot toward domestic fiscal consolidation and modified foreign policies.",
-   "why_it_matters": "Leadership shifts in key geopolitical regions can impact diplomatic relations, defense spending, and regional economic stability.",
-   "tickers": [],
-   "beat": "policy",
-   "headline_ids": [
-    "h92ff518c",
-    "h0bb3886d",
-    "h1bf468de"
+    "h528dfde8",
+    "hb3faf903"
    ]
   }
  ],
  "headlines": {
-  "h723d7e31": {
-   "id": "h723d7e31",
+  "h36778c7f": {
+   "id": "h36778c7f",
+   "source": "CNBC",
+   "beat": "markets",
+   "title": "Dow drops 1,300 points as sell-off intensifies on AI buildout and interest rate worries: Live updates",
+   "blurb": "Stocks tumbled on Thursday, as a combination of fears around the artificial intelligence buildout and sticky inflation rattled Wall Street.",
+   "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html",
+   "published": "2026-12-10T17:51"
+  },
+  "h0e439c15": {
+   "id": "h0e439c15",
+   "source": "Bloomberg Technology",
+   "beat": "tech",
+   "title": "Rivian to Launch Driverless Rideshare Vehicle with Uber",
+   "blurb": "Rivian CEO RJ Scaringe discusses the company's self-driving efforts, including their 'point-to-point' driving feature and the launch of their driverless rideshare vehicle in partnership with Uber. He speaks with Bloomberg Tech Host Ed Ludlow. (Source: Bloomberg)",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-10/rivian-to-launch-driverless-rideshare-vehicle-with-uber-video",
+   "published": "2026-12-10T17:36"
+  },
+  "h528dfde8": {
+   "id": "h528dfde8",
    "source": "OilPrice.com",
    "beat": "energy",
-   "title": "India Seeks to Become a Safe Haven for Gulf Oil Transfers",
-   "blurb": "India is moving to position its waters as an alternative to ship-to-ship (STS) transfers of cargoes that have safely exited the Strait of Hormuz, amid rising threats to navigation in the top STS locations in the Gulf of Oman. Last week, the Port Authority of Kochi in\u2026",
-   "url": "https://oilprice.com/Latest-Energy-News/World-News/India-Seeks-to-Become-a-Safe-Haven-for-Gulf-Oil-Transfers.html",
-   "published": "2026-12-10T10:15"
+   "title": "Venezuela Nears Deal to Hand Major Oilfield to Foreign Operators",
+   "blurb": "Spain's Repsol and India's Reliance Industries and ONGC Videsh are close to signing an agreement to take over operations at Venezuela's Petrocarabobo 1 oil project, according to anonymous sources who spoke to Bloomberg. The deal could be announced before the end of December,\u2026",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/Venezuela-Nears-Deal-to-Hand-Major-Oilfield-to-Foreign-Operators.html",
+   "published": "2026-12-10T17:30"
   },
-  "h891fbb56": {
-   "id": "h891fbb56",
+  "hd0764ec9": {
+   "id": "hd0764ec9",
+   "source": "The Guardian Business",
+   "beat": "world",
+   "title": "US stocks tumble amid fears over AI overspending and higher interest rates",
+   "blurb": "New data showed inflation remained stubbornly high in November as economy saw annual inflation rise to 3.7% US stocks took a tumble on Thursday amid renewed fears of AI overspending and higher interest rates, as new data showed inflation remained stubbornly elevated in November.\u2026",
+   "url": "https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise",
+   "published": "2026-12-10T17:20"
+  },
+  "h4a07b11c": {
+   "id": "h4a07b11c",
+   "source": "Financial Times",
+   "beat": "world",
+   "title": "US inflation lodged at 3.7% as price rises pulse across American economy",
+   "blurb": "Persistent cost pressures bolster bets on further interest rate increases by Federal Reserve",
+   "url": "https://www.ft.com/content/4e3aaec2-9a2c-4f4a-b178-18f5a59efe8d?syn-25a6b1a6=1",
+   "published": "2026-12-10T16:51"
+  },
+  "h610d70e0": {
+   "id": "h610d70e0",
+   "source": "NPR Politics",
+   "beat": "policy",
+   "title": "How Nvidia has tried to influence congressional regulation",
+   "blurb": "Nvidia's embattled CEO Jensen Huang is back in Congress Thursday, testifying in a classified, closed-door hearing in front of the House intelligence committee.",
+   "url": "https://www.npr.org/2026/12/10/nx-s1-6071580/nvidia-lobbying-congressional-regulation",
+   "published": "2026-12-10T14:13"
+  },
+  "h2beb31d7": {
+   "id": "h2beb31d7",
    "source": "NPR Business",
    "beat": "world",
-   "title": "The Federal Reserve raises key interest rate despite pressure from Trump to cut",
-   "blurb": "The Federal Reserve raised its benchmark interest rate by a quarter percentage point in an effort to bring rising prices under control \u2014 despite President Trump's call for lower rates.",
-   "url": "https://www.npr.org/2026/12/09/nx-s1-6068232/federal-reserve-trump-interest-rate-inflation",
-   "published": "2026-12-09T19:05"
+   "title": "Inflation stays high at 3.7% in November even as gas prices fall",
+   "blurb": "While falling gasoline prices gave drivers some relief in recent weeks, the overall cost of living is still climbing, according to a report from the Labor Department.",
+   "url": "https://www.npr.org/2026/12/10/nx-s1-6068281/inflation-consumer-prices-economy-federal-reserve",
+   "published": "2026-12-10T13:40"
   },
-  "h92ff518c": {
-   "id": "h92ff518c",
+  "h598d6f7b": {
+   "id": "h598d6f7b",
    "source": "Bloomberg Politics",
    "beat": "policy",
-   "title": "Israel\u2019s Eisenkot Set to Replace Netanyahu as Knesset Vote Nears",
-   "blurb": "Israeli opposition leader Gadi Eisenkot is expected to get parliament\u2019s approval for his coalition government on Thursday, allowing him to replace Benjamin Netanyahu as prime minister following weeks of fraught horse-trading.",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-10/israel-s-eisenkot-set-to-replace-netanyahu-as-knesset-vote-nears",
-   "published": "2026-12-10T08:59"
+   "title": "Nscale Pauses Work on Anthropic Data Hub After Cash Crunch",
+   "blurb": "Nscale Plc is pausing construction on a crucial data center project in West Virginia that will support Anthropic PBC, drawing attention to a deepening cash crunch at the once high-flying AI infrastructure provider. Bloomberg's Ed Ludlow joins to discuss. (Source: Bloomberg)",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-10/nscale-pauses-work-on-anthropic-data-hub-video",
+   "published": "2026-12-10T17:24"
+  },
+  "h3c0c4593": {
+   "id": "h3c0c4593",
+   "source": "Bloomberg Technology",
+   "beat": "tech",
+   "title": "Stocks Fall on AI Financing Jitters, Threat of More Fed Rate Hikes",
+   "blurb": "Peter Tchir of Academy Securities joins Bloomberg Surveillance to discuss renewed AI financing concerns and the Federal Reserve outlook for 2027. (Source: Bloomberg)",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-10/stocks-fall-on-ai-financing-jitters-video",
+   "published": "2026-12-10T16:47"
+  },
+  "h6e153b26": {
+   "id": "h6e153b26",
+   "source": "Ars Technica",
+   "beat": "tech",
+   "title": "The 2027 Rivian R2 more than lives up to the hype",
+   "blurb": "The electric midsize SUV goes right to the head of the pack.",
+   "url": "https://arstechnica.com/cars/2026/12/the-2027-rivian-r2-is-the-best-suv-weve-driven-this-year/",
+   "published": "2026-12-10T16:19"
+  },
+  "hdb797943": {
+   "id": "hdb797943",
+   "source": "The Guardian Business",
+   "beat": "world",
+   "title": "Fed votes to raise interest rates for second time this year in bid to curb inflation",
+   "blurb": "Board hikes rates by quarter-percentage point despite pressure from Trump and signals more hikes next year The US Federal Reserve voted to raise interest rates for the second time this year and signaled more rate hikes next year as the central bank attempts to curb inflation\u2026",
+   "url": "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation",
+   "published": "2026-12-09T22:49"
+  },
+  "he35a23af": {
+   "id": "he35a23af",
+   "source": "CNBC Tech",
+   "beat": "tech",
+   "title": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
+   "blurb": "The Nvidia finance team was working overnight to meet the filing deadline, according to a person familiar with the matter.",
+   "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
+   "published": "2026-12-10T15:54"
+  },
+  "hb3faf903": {
+   "id": "hb3faf903",
+   "source": "CNBC Energy",
+   "beat": "energy",
+   "title": "Rubio warns Venezuela opposition against cancelling U.S. oil deals",
+   "blurb": "The Trump administration has been working closely with acting President Delcy Rodriguez, a senior insider in the authoritarian Maduro regime.",
+   "url": "https://www.cnbc.com/2026/12/09/venezuela-oil-machado-rubio-trump-nabep.html",
+   "published": "2026-12-09T20:26"
+  },
+  "hc116a397": {
+   "id": "hc116a397",
+   "source": "CNBC Tech",
+   "beat": "tech",
+   "title": "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
+   "blurb": "Nvidia shares rose after the company belatedly filed its quarterly financials, but now CEO Jensen Huang heads back to Capitol Hill.",
+   "url": "https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html",
+   "published": "2026-12-10T15:41"
+  },
+  "h48ce606b": {
+   "id": "h48ce606b",
+   "source": "Bloomberg Politics",
+   "beat": "policy",
+   "title": "Nvidia CEO to Be Grilled by Congress Behind Closed Doors",
+   "blurb": "Nvidia CEO Jensen Huang is set to testify before the House Intelligence Committee today. He'll be in a secure room, under the Capitol building, where they can discuss classified information. Lawmakers will be asking about national security, sending chips to China and his\u2026",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-10/nvidia-ceo-to-be-grilled-by-congress-behind-closed-doors-video",
+   "published": "2026-12-10T16:55"
+  },
+  "heae504c1": {
+   "id": "heae504c1",
+   "source": "Bloomberg Economics",
+   "beat": "economy",
+   "title": "Stocks Fall as NScale Pauses Anthropic Data Center; Fed Put Questioned Ahead of CPI",
+   "blurb": "US equity futures fall after Nscale pauses construction on an Anthropic data center caused by funding struggles. Markets await the latest CPI data following the Federal Reserve's unanimous rate hike. US Ambassador to the EU Andrew Puzder talks to Bloomberg's Oliver Crook in\u2026",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-10/bloomberg-brief-12-10-2026-video",
+   "published": "2026-12-10T12:59"
   },
   "ha0b29d4c": {
    "id": "ha0b29d4c",
@@ -105,226 +226,118 @@
    "blurb": "In a regulatory filing, the company said Huang also forfeited $189 million in shares and that multiple federal and state investigations are underway as a national security scandal grows.",
    "url": "https://www.npr.org/2026/12/09/nx-s1-6071012/nvidia-jensen-huang-salary",
    "published": "2026-12-09T23:47"
-  },
-  "hfc1e3575": {
-   "id": "hfc1e3575",
-   "source": "Financial Times",
-   "beat": "world",
-   "title": "Nvidia says it was subpoenaed over Megaspeed in delayed financial filing",
-   "blurb": "Chip giant missed 10-Q filing deadline after flagging \u2018material weaknesses\u2019 following revelations of its CEO\u2019s affairs",
-   "url": "https://www.ft.com/content/041d7b36-cafd-47fc-a019-d8868226479c?syn-25a6b1a6=1",
-   "published": "2026-12-10T05:27"
-  },
-  "h5cb68ba7": {
-   "id": "h5cb68ba7",
-   "source": "OilPrice.com",
-   "beat": "energy",
-   "title": "Oil Prices Slip as Glut Fears Overshadow Middle East Tensions",
-   "blurb": "Expectations of an oil glut continue to weigh on prices, leading to a reversal of an earlier climb as traders dismiss the latest Houthi attacks on Saudi Arabia and the absence of any progress in negotiations between the United States and Iran. At the time of writing, Brent crude\u2026",
-   "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slip-as-Glut-Fears-Overshadow-Middle-East-Tensions.html",
-   "published": "2026-12-10T05:40"
-  },
-  "he35a23af": {
-   "id": "he35a23af",
-   "source": "CNBC Tech",
-   "beat": "tech",
-   "title": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
-   "blurb": "The Nvidia finance team was working overnight to meet the filing deadline, according to a person familiar with the matter.",
-   "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
-   "published": "2026-12-09T23:53"
-  },
-  "ha0a9334d": {
-   "id": "ha0a9334d",
-   "source": "MarketWatch",
-   "beat": "markets",
-   "title": "Broadcom\u2019s stock rises as the chip maker expects revenue to double \u2014 as analyst says SpaceX is mystery client",
-   "blurb": "Broadcom issued an upbeat forecast that comes on the heels of 245% growth in its AI chip revenue for the latest quarter.",
-   "url": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories",
-   "published": "2026-12-10T09:28"
-  },
-  "h7bd338e5": {
-   "id": "h7bd338e5",
-   "source": "BBC Business",
-   "beat": "world",
-   "title": "Fed raises interest rates as Trump demands a cut - here's what it means",
-   "blurb": "The Federal Reserve's interest rate decisions affect everything from mortgages to car loans",
-   "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-09T21:05"
-  },
-  "h02d87824": {
-   "id": "h02d87824",
-   "source": "OilPrice.com",
-   "beat": "energy",
-   "title": "U.S. Turns to Oil Traders to Keep Middle East Crude Flowing",
-   "blurb": "The United States is reportedly seeking help from commodity traders to boost the outflow of crude from the Middle East amid continuing tanker attacks in the Strait of Hormuz. The report comes from Bloomberg and cites an unnamed Department of Energy official, in fresh evidence\u2026",
-   "url": "https://oilprice.com/Energy/Crude-Oil/US-Turns-to-Oil-Traders-to-Keep-Middle-East-Crude-Flowing.html",
-   "published": "2026-12-09T23:00"
-  },
-  "h1bf468de": {
-   "id": "h1bf468de",
-   "source": "CNBC Politics",
-   "beat": "policy",
-   "title": "Israel is one vote away from a post-Netanyahu era. Here's what could change",
-   "blurb": "From fiscal consolidation at home to a retreat from military aggression abroad, potential new leader Gadi Eisenkot's ambitions may clash with political reality.",
-   "url": "https://www.cnbc.com/2026/12/09/israel-eisenkot-government-policy.html",
-   "published": "2026-12-09T13:26"
-  },
-  "h42c9ab53": {
-   "id": "h42c9ab53",
-   "source": "Bloomberg Economics",
-   "beat": "economy",
-   "title": "Warsh Shrugs Off Trump and Delivers Strong Message on Inflation",
-   "blurb": "The man handpicked by Donald Trump to steer the Federal Reserve showed on Wednesday he can tune the president out.",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-10/warsh-shrugs-off-trump-and-delivers-strong-message-on-inflation",
-   "published": "2026-12-10T01:12"
-  },
-  "h0bb3886d": {
-   "id": "h0bb3886d",
-   "source": "Bloomberg Politics",
-   "beat": "policy",
-   "title": "Israel's Eisenkot Nears Power After Deal With UTJ Party",
-   "blurb": "Israel\u2019s Prime Minister-designate Gadi Eisenkot secured a deal with a key ultra-Orthodox party, United Torah Judaism, to join his proposed government, putting him on track to replace Benjamin Netanyahu as the country\u2019s leader. Bloomberg's Galit Altstein reports. (Source:\u2026",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-10/israel-s-eisenkot-nears-power-after-deal-with-utj-party-video",
-   "published": "2026-12-10T06:39"
-  },
-  "hecbea206": {
-   "id": "hecbea206",
-   "source": "MarketWatch",
-   "beat": "markets",
-   "title": "Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q",
-   "blurb": "Nvidia was able to get the much-anticipated filing out by its extended deadline.",
-   "url": "https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667?mod=mw_rss_topstories",
-   "published": "2026-12-10T01:05"
-  },
-  "he761496d": {
-   "id": "he761496d",
-   "source": "CNBC",
-   "beat": "markets",
-   "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
-   "blurb": "Broadcom's earnings report lands as AI buildout concerns continue to spark an extended selloff.",
-   "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
-   "published": "2026-12-09T23:12"
-  },
-  "h462f1084": {
-   "id": "h462f1084",
-   "source": "Financial Times",
-   "beat": "world",
-   "title": "Fed defies Trump with interest rate rise and \u2018hawkish\u2019 projections",
-   "blurb": "Central bank increases borrowing costs for second time in 2026 despite president\u2019s demands for deep cuts",
-   "url": "https://www.ft.com/content/15c39cff-b87a-4f08-8e9f-67baf2901f96?syn-25a6b1a6=1",
-   "published": "2026-12-09T21:48"
   }
  },
  "latest": [
   {
-   "id": "h3d644b1a",
+   "id": "h36778c7f",
    "source": "CNBC",
    "beat": "markets",
-   "title": "Assassin\u2019s Creed maker Ubisoft jumps 18% as Tencent pledges to help refinance its debt",
-   "blurb": "Assassin's Creed maker Ubisoft has soared after Chinese tech giant Tencent pledged to help refinance the company's debt.",
-   "url": "https://www.cnbc.com/2026/12/10/assassins-creed-maker-ubisoft.html",
-   "published": "2026-12-10T10:45"
+   "title": "Dow drops 1,300 points as sell-off intensifies on AI buildout and interest rate worries: Live updates",
+   "blurb": "Stocks tumbled on Thursday, as a combination of fears around the artificial intelligence buildout and sticky inflation rattled Wall Street.",
+   "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html",
+   "published": "2026-12-10T17:51"
   },
   {
-   "id": "hb381e410",
+   "id": "h43ffd3f1",
    "source": "MarketWatch",
    "beat": "markets",
-   "title": "Gold has plunged a third from its record high. Why Morgan Stanley and the World Gold Council still see potential for a rebound.",
-   "blurb": "Central bank buying, cleaner positioning and government debt concerns all favor gold, say Morgan Stanley commodity strategists.",
-   "url": "https://www.marketwatch.com/story/gold-has-plunged-a-third-from-its-record-high-why-morgan-stanley-and-the-world-gold-council-still-see-potential-for-a-rebound-d8cd1536?mod=mw_rss_topstories",
-   "published": "2026-12-10T10:42"
+   "title": "Why the bull market is likely to survive the Fed\u2019s latest interest-rate hike",
+   "blurb": "You may be surprised by the stock market\u2019s average return in the wake of past rate hikes",
+   "url": "https://www.marketwatch.com/story/why-the-bull-market-is-likely-to-survive-the-feds-latest-interest-rate-hike-38b44967?mod=mw_rss_topstories",
+   "published": "2026-12-10T17:46"
   },
   {
-   "id": "h6e503813",
+   "id": "h6f71bd9c",
+   "source": "Bloomberg Politics",
+   "beat": "policy",
+   "title": "White House Keeps Monday Hearing on Fed\u2019s Cook Despite Rebuff",
+   "blurb": "The White House is proceeding with a hearing on Monday into allegations of unproven mortgage fraud against Federal Reserve Governor Lisa Cook even after she declined to participate.",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-10/white-house-keeps-monday-hearing-on-fed-s-cook-despite-rebuff",
+   "published": "2026-12-10T17:46"
+  },
+  {
+   "id": "hc73a33f6",
+   "source": "CNBC",
+   "beat": "markets",
+   "title": "Sullivan: Four power-related stocks to play the next stage of the AI buildout",
+   "blurb": "Many - including some on Wall Street - disagree with my $60 oil theory.",
+   "url": "https://www.cnbc.com/2026/12/10/sullivan-power-insider-four-power-ai-stocks.html",
+   "published": "2026-12-10T17:43"
+  },
+  {
+   "id": "h6dddcadd",
+   "source": "CNBC",
+   "beat": "markets",
+   "title": "Unemployment cyberattacks disrupt state benefits websites. What jobless workers should know",
+   "blurb": "Cyberattacks have disrupted state unemployment sites. Here\u2019s how to file a claim, protect your benefits and keep your data safe during the outage, experts say.",
+   "url": "https://www.cnbc.com/2026/12/10/unemployment-cyberattacks-state-sites.html",
+   "published": "2026-12-10T17:39"
+  },
+  {
+   "id": "h0477f71a",
    "source": "WSJ Markets",
    "beat": "markets",
-   "title": "AI Selloff Creates Opportunity in Uranium Stocks",
-   "blurb": "Plays on the nuclear fuel have fallen with tech stocks, even as long-term demand remains robust.",
-   "url": "https://www.wsj.com/finance/investing/ai-selloff-creates-opportunity-in-uranium-stocks-d3a83d19?mod=rss_markets_main",
-   "published": "2026-12-10T10:30"
+   "title": "The Fed Finalizes Bank Capital Rules Over Rare Dissent",
+   "blurb": "Three Democratic-appointed governors questioned the rule, which will allow America\u2019s banks to hold billions of dollars less in capital to protect against economic downturns.",
+   "url": "https://www.wsj.com/finance/the-fed-is-set-to-finalize-bank-capital-rules-over-rare-dissent-3f1e6108?mod=rss_markets_main",
+   "published": "2026-12-10T17:38"
   },
   {
-   "id": "h56ea5c8a",
-   "source": "BBC Business",
-   "beat": "world",
-   "title": "UK government drops JCB from event after claims it sold diggers to Russia",
-   "blurb": "The company said it opposes Russia's war in Ukraine and has acted within 'the letter and the spirit of the law'.",
-   "url": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-10T10:26"
+   "id": "h0e439c15",
+   "source": "Bloomberg Technology",
+   "beat": "tech",
+   "title": "Rivian to Launch Driverless Rideshare Vehicle with Uber",
+   "blurb": "Rivian CEO RJ Scaringe discusses the company's self-driving efforts, including their 'point-to-point' driving feature and the launch of their driverless rideshare vehicle in partnership with Uber. He speaks with Bloomberg Tech Host Ed Ludlow. (Source: Bloomberg)",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-10/rivian-to-launch-driverless-rideshare-vehicle-with-uber-video",
+   "published": "2026-12-10T17:36"
   },
   {
-   "id": "h96f03ec2",
-   "source": "Bloomberg Markets",
+   "id": "h86d7f58a",
+   "source": "WSJ Markets",
    "beat": "markets",
-   "title": "Opium Fields Expand in Myanmar as Civil War Rages, UN Says",
-   "blurb": "The amount of land used for growing opium poppies in Myanmar has hit a more than two-decade peak, even as farmers\u2019 yields have fallen, the United Nations Office on Drugs and Crime said in its latest report.",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-10/opium-fields-expand-in-myanmar-as-civil-war-rages-un-says",
-   "published": "2026-12-10T10:25"
+   "title": "Auto & Transport Roundup: Market Talk",
+   "blurb": "Gain insight on airfare increases in Europe, VW and more in the latest Market Talks covering the auto and transport sector.",
+   "url": "https://www.wsj.com/finance/investing/auto-transport-roundup-market-talk-7dce3a0f?mod=rss_markets_main",
+   "published": "2026-12-10T17:32"
   },
   {
-   "id": "h1ff1eda3",
-   "source": "Bloomberg Markets",
-   "beat": "markets",
-   "title": "China Signals Stable Economic Course With More Focus on Jobs, AI",
-   "blurb": "China largely reaffirmed its fiscal and monetary policy stances at a key meeting to sketch out economic policies for 2027, while putting greater focus on employment and risks around AI development.",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-10/china-reaffirms-pledges-to-cut-rates-maintain-fiscal-deficit",
-   "published": "2026-12-10T10:19"
-  },
-  {
-   "id": "h9a8b624d",
-   "source": "MarketWatch",
-   "beat": "markets",
-   "title": "\u2018I work full-time\u2019: I\u2019m 69, have a $4,000-a-month income and $146,000 in debt. How do I recover?",
-   "blurb": "\u201cI have $164,000 in equity in my home and own a piece of land valued at $60,000.\u201d",
-   "url": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
-   "published": "2026-12-10T10:16"
-  },
-  {
-   "id": "h4a46cfa2",
+   "id": "h9ffe4df5",
    "source": "CNBC",
    "beat": "markets",
-   "title": "Unemployment insurance websites down in several U.S. states after suspected cyberattack",
-   "blurb": "Labor department systems supporting unemployment benefits were unavailable in at least eight states.",
-   "url": "https://www.cnbc.com/2026/12/10/unemployment-insurance-websites-down-in-several-us-states-after-suspected-cyberattack.html",
-   "published": "2026-12-10T10:15"
+   "title": "Nvidia\u2019s China problem: A map through the indictments",
+   "blurb": "It began as a question about where Nvidia's AI chips were going. The answers led to a Singapore chip buyer, a reported affair with an alleged Chinese spy and political turmoil in Washington and Beijing that sent shockwaves across markets and the tech industry.",
+   "url": "https://www.cnbc.com/2026/12/10/nvidias-china-problem.html",
+   "published": "2026-12-10T17:31"
   },
   {
-   "id": "h723d7e31",
-   "source": "OilPrice.com",
-   "beat": "energy",
-   "title": "India Seeks to Become a Safe Haven for Gulf Oil Transfers",
-   "blurb": "India is moving to position its waters as an alternative to ship-to-ship (STS) transfers of cargoes that have safely exited the Strait of Hormuz, amid rising threats to navigation in the top STS locations in the Gulf of Oman. Last week, the Port Authority of Kochi in\u2026",
-   "url": "https://oilprice.com/Latest-Energy-News/World-News/India-Seeks-to-Become-a-Safe-Haven-for-Gulf-Oil-Transfers.html",
-   "published": "2026-12-10T10:15"
-  },
-  {
-   "id": "hd8bd90ba",
-   "source": "Financial Times",
-   "beat": "world",
-   "title": "Nestl\u00e9 hit by cyber attack",
-   "blurb": "Hackers have accessed some employee and customer data, says Swiss food group",
-   "url": "https://www.ft.com/content/81919f0a-c7a1-4fc8-b209-e398bf685cff?syn-25a6b1a6=1",
-   "published": "2026-12-10T10:14"
-  },
-  {
-   "id": "h7cd768f9",
-   "source": "BBC Business",
-   "beat": "world",
-   "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-   "blurb": "Huang's conduct has led to several investigations into Nvidia's operations.",
-   "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-10T10:10"
-  },
-  {
-   "id": "h007143ad",
+   "id": "ha84f35ba",
    "source": "MarketWatch",
    "beat": "markets",
-   "title": "One more rate hike, two or three? Wall Street economists split after Kevin Warsh\u2019s Fed press conference.",
-   "blurb": "Leading Wall Street economists were divided Thursday in how to react to the press conference from Federal Reserve Chairman Kevin Warsh after the central bank hiked interest rates and pointed toward two more rate increases next year.",
-   "url": "https://www.marketwatch.com/story/one-more-rate-hike-two-or-three-wall-street-economists-split-after-kevin-warshs-fed-press-conference-516939e6?mod=mw_rss_topstories",
-   "published": "2026-12-10T10:09"
+   "title": "\u2018I\u2019m tired of being gouged\u2019: Buying an SUV could break my \u2018rate lock\u2019 and double my $1,700 car insurance. What can I do?",
+   "blurb": "\u201cWe have been under a rate lock with a major car-insurance company for a couple of years.\u201d",
+   "url": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories",
+   "published": "2026-12-10T17:30"
+  },
+  {
+   "id": "h528dfde8",
+   "source": "OilPrice.com",
+   "beat": "energy",
+   "title": "Venezuela Nears Deal to Hand Major Oilfield to Foreign Operators",
+   "blurb": "Spain's Repsol and India's Reliance Industries and ONGC Videsh are close to signing an agreement to take over operations at Venezuela's Petrocarabobo 1 oil project, according to anonymous sources who spoke to Bloomberg. The deal could be announced before the end of December,\u2026",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/Venezuela-Nears-Deal-to-Hand-Major-Oilfield-to-Foreign-Operators.html",
+   "published": "2026-12-10T17:30"
+  },
+  {
+   "id": "h0847f2b1",
+   "source": "WSJ Markets",
+   "beat": "markets",
+   "title": "Energy & Utilities Roundup: Market Talk",
+   "blurb": "Find insight on Aker and more in the latest Market Talks covering Energy and Utilities.",
+   "url": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-958754c2?mod=rss_markets_main",
+   "published": "2026-12-10T17:26"
   }
  ],
  "feeds": 27,
- "scanned": 243
+ "scanned": 264
 }

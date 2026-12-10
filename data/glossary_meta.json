@@ -95,6 +95,9 @@
  "antisense oligonucleotide (aso)": {
   "topic": "tech"
  },
+ "antitrust law": {
+  "topic": "policy"
+ },
  "apec": {
   "topic": "policy"
  },
@@ -265,6 +268,10 @@
  "capital gain": {
   "topic": "personal"
  },
+ "capital rules (capex)": {
+  "topic": "companies",
+  "same_as": "capex"
+ },
  "capitulation": {
   "topic": "trading"
  },
@@ -432,6 +439,9 @@
  },
  "convertible notes": {
   "topic": "bonds"
+ },
+ "core cpi": {
+  "topic": "economy"
  },
  "core inflation": {
   "topic": "economy"
@@ -610,6 +620,9 @@
   "topic": "economy"
  },
  "dollar-cost averaging": {
+  "topic": "personal"
+ },
+ "donor-advised fund": {
   "topic": "personal"
  },
  "dot plot": {
@@ -976,6 +989,9 @@
  "hedge fund": {
   "topic": "trading"
  },
+ "hedonic adjustment": {
+  "topic": "economy"
+ },
  "high arousal negative content": {
   "topic": "other"
  },
@@ -997,6 +1013,9 @@
  },
  "home hardening": {
   "topic": "other"
+ },
+ "home production": {
+  "topic": "personal"
  },
  "honeypot": {
   "topic": "tech"
@@ -1225,6 +1244,9 @@
  "long-term care": {
   "topic": "personal"
  },
+ "longitudinal household survey": {
+  "topic": "economy"
+ },
  "lump sum investing": {
   "topic": "personal"
  },
@@ -1258,6 +1280,9 @@
  },
  "market perform": {
   "topic": "stocks"
+ },
+ "market production": {
+  "topic": "economy"
  },
  "market stabilization fund": {
   "topic": "policy"
@@ -1406,6 +1431,10 @@
  },
  "neurodevelopmental disorder": {
   "topic": "other"
+ },
+ "neutral rate of interest": {
+  "topic": "economy",
+  "same_as": "r-star (neutral interest rate)"
  },
  "nimby": {
   "topic": "policy"
