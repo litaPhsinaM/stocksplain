@@ -1,0 +1,97 @@
+{
+ "id": "rational-reminder-e95bc96591",
+ "source_id": "rational-reminder",
+ "source_name": "Rational Reminder (Ben Felix)",
+ "kind": "podcast",
+ "title": "How Fidelity Builds its Factor ETFs (Bobby Barnes) | #439",
+ "url": "https://rationalreminder.libsyn.com/how-fidelity-builds-its-factor-etfs-bobby-barnes-439",
+ "media_url": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/rationalreminder/RRP_-_EP._439_Bobby_Barnes_-_AUDIO_V1.mp3?dest-id=763774",
+ "published": "2026-12-10",
+ "duration": 3190,
+ "digest_date": "2026-12-11",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "Bobby Barnes' path from NASA to finance",
+   "Quant versus fundamental active management",
+   "Scalability of quantitative investment strategies",
+   "Complementary nature of quant and fundamental styles",
+   "Importance of robust portfolio construction"
+  ],
+  "headline": "Bobby Barnes on blending quantitative and fundamental investment strategies",
+  "tldr": "Bobby Barnes, head of quantitative index solutions at Fidelity, explains how quantitative and fundamental investing are increasingly overlapping. He argues that combining both approaches creates more robust, diversified portfolios by balancing objective data signals with subjective human insight.",
+  "key_points": [
+   {
+    "point": "Quantitative investing uses data to find predictive signals, while fundamental management involves meeting management and forecasting financials.",
+    "why_it_matters": "Understanding these distinct methodologies helps clarify how different asset managers arrive at their investment decisions."
+   },
+   {
+    "point": "Quant strategies are highly scalable, allowing a small team to manage over 120 strategies, whereas fundamental analysts typically cover only 20 to 30 stocks.",
+    "why_it_matters": "Scalability allows firms to maintain a smaller footprint while managing a broader range of investment products."
+   },
+   {
+    "point": "Quant models are objective and disciplined, but they can miss context, such as a company's secular decline or lack of capital expenditure.",
+    "why_it_matters": "Relying solely on models can lead to blind spots that human fundamental analysis is better equipped to identify."
+   },
+   {
+    "point": "Many traditional active managers struggle with portfolio construction, often ignoring unintended risks by simply equally weighting their best ideas.",
+    "why_it_matters": "Effective portfolio construction requires managing how stocks interact with each other, not just picking individual winners."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "120",
+    "context": "The number of different strategies managed by Bobby Barnes' quantitative team."
+   },
+   {
+    "figure": "20 to 30",
+    "context": "The typical number of stocks a fundamental analyst can effectively cover."
+   }
+  ],
+  "lesson": "When building a portfolio, focusing only on individual stock selection without considering how assets interact leads to unintended risks; true diversification requires a systematic approach to managing those interactions.",
+  "opinions_and_predictions": [
+   "Bobby Barnes argues that quantitative and fundamental investing are much more similar than historically perceived.",
+   "Bobby Barnes believes that to be a world-class asset manager, a firm must possess both quantitative and fundamental skill sets.",
+   "Bobby Barnes contends that quantitative teams are generally better at portfolio construction than traditional active managers."
+  ],
+  "tickers": [
+   "Fidelity"
+  ],
+  "glossary": [
+   {
+    "term": "Quantitative investing",
+    "definition": "An investment strategy that uses mathematical models and data analysis to identify and select securities.",
+    "example": "Using credit card data to predict which companies will report higher sales."
+   },
+   {
+    "term": "Fundamental management",
+    "definition": "An investment style that relies on analyzing a company's financial health, management team, and industry position to determine its value.",
+    "example": "Meeting with company executives to forecast future financial performance."
+   },
+   {
+    "term": "Free cash flow yield",
+    "definition": "A financial ratio that measures the cash a company generates relative to its share price, often used to identify undervalued stocks.",
+    "example": "Bobby Barnes uses this as a key factor in his quantitative models."
+   },
+   {
+    "term": "Cap-ex",
+    "definition": "Capital expenditures, which are funds used by a company to acquire, upgrade, and maintain physical assets like property or equipment.",
+    "example": "A company in secular decline may stop investing in cap-ex, which a quant model might misinterpret as being 'cheap'."
+   },
+   {
+    "term": "Secular decline",
+    "definition": "A long-term, structural downward trend in a company or industry that is not caused by temporary economic cycles.",
+    "example": "A company failing to invest in its future because its core business model is becoming obsolete."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "quantitative investing",
+   "portfolio construction",
+   "asset management"
+  ],
+  "quality_note": "The source features an industry expert providing insights into his firm's methodology, blending professional experience with conceptual explanations.",
+  "worth_reading": true
+ }
+}

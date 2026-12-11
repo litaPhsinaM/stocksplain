@@ -1,0 +1,111 @@
+{
+ "id": "bloomberg-surveillance-b784095238",
+ "source_id": "bloomberg-surveillance",
+ "source_name": "Bloomberg Surveillance",
+ "kind": "podcast",
+ "title": "Bloomberg Surveillance TV: December 11th, 2026",
+ "url": "https://omny.fm/shows/bloomberg-surveillance/bloomberg-surveillance-tv-december-11th-2026",
+ "media_url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8e704079-ca57-4eac-9741-ae27003e2b7f/492a9f47-b708-4996-917e-b51d011852a4/audio.mp3?utm_source=Podcast&in_playlist=9739700c-72c3-4176-ae55-ae27003e2b96",
+ "published": "2026-12-11",
+ "duration": 1142,
+ "digest_date": "2026-12-11",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "Tech sell-off and AI funding fears",
+   "Market valuations and buying opportunities",
+   "Federal Reserve policy and inflation outlook",
+   "AI impact on entry-level hiring",
+   "Labor market wage pressure and hiring trends"
+  ],
+  "headline": "Tech sell-off sparks AI debate; labor market shows wage pressure",
+  "tldr": "Markets are experiencing volatility as investors weigh AI-related funding fears against attractive valuations. Meanwhile, labor data shows persistent wage pressure in specific sectors, complicating the Federal Reserve's path for interest rate policy.",
+  "key_points": [
+   {
+    "point": "The S&P 500 is trading at 17.6 times earnings, which is nearly one standard deviation below its 10-year average.",
+    "why_it_matters": "Lower valuations relative to historical averages can signal potential entry points for long-term equity investors."
+   },
+   {
+    "point": "Semiconductor stocks have seen a 30% peak-to-trough decline, with some analysts noting that similar historical cycles have reached 50%.",
+    "why_it_matters": "This suggests that the current correction in high-growth tech sectors may have further room to run before stabilizing."
+   },
+   {
+    "point": "Nila Richardson of ADP reports that new hires in trade, transportation, and warehousing are seeing wage growth of approximately 10%.",
+    "why_it_matters": "Strong wage growth in specific sectors can contribute to broader inflationary pressures, influencing the Federal Reserve's interest rate decisions."
+   },
+   {
+    "point": "Goldman Sachs is considering a 10% reduction in its incoming investment banking analyst class, citing AI's ability to handle entry-level tasks.",
+    "why_it_matters": "This reflects a broader corporate trend of re-evaluating entry-level roles as AI technology transforms traditional workflows."
+   },
+   {
+    "point": "The Federal Reserve eased rates three times in 2025 and tightened twice in 2026, with market expectations pointing toward one additional hike in 2027.",
+    "why_it_matters": "Understanding the central bank's policy trajectory is essential for gauging the cost of capital and economic growth prospects."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "17.6x",
+    "context": "The current price-to-earnings ratio for the S&P 500."
+   },
+   {
+    "figure": "10%",
+    "context": "The wage growth rate for new hires in the trade, transportation, and warehousing sector."
+   },
+   {
+    "figure": "3.7%",
+    "context": "The current Consumer Price Index (CPI) reading."
+   },
+   {
+    "figure": "3%",
+    "context": "The normalized wage growth rate for the typical worker."
+   }
+  ],
+  "lesson": "When a new technology disrupts a labor market, the demand for entry-level tasks often shifts, forcing companies to redesign job roles rather than simply reducing headcount; this evolution is a slow change management process rather than an immediate technological fix.",
+  "opinions_and_predictions": [
+   "Barbara Reinhard (Voya Investment Management) believes the current market fear presents a buying opportunity for equities on a 12 to 18-month horizon.",
+   "Barbara Reinhard (Voya Investment Management) predicts inflation will cool in 2027 as oil prices and tariff impacts anniversary.",
+   "Nila Richardson (ADP) suggests that while hiring is decelerating, companies remain willing to pay premiums for talent in critical infrastructure sectors."
+  ],
+  "tickers": [
+   "Goldman Sachs (GS)",
+   "S&P 500"
+  ],
+  "glossary": [
+   {
+    "term": "Cyclical sectors",
+    "definition": "Industries that are highly sensitive to the business cycle and economic performance.",
+    "example": "Sectors like retail or transportation often perform well when the economy is growing."
+   },
+   {
+    "term": "Credit spreads",
+    "definition": "The difference in yield between a corporate bond and a government bond of the same maturity.",
+    "example": "Widening credit spreads often indicate that investors perceive higher risk of default."
+   },
+   {
+    "term": "Anniversary",
+    "definition": "In financial data, this refers to the point when a specific event or price change from a year ago is no longer included in the year-over-year calculation.",
+    "example": "When a high oil price from last year drops out of the 12-month inflation comparison."
+   },
+   {
+    "term": "Policy accommodation",
+    "definition": "Central bank actions, such as lowering interest rates, intended to stimulate economic growth.",
+    "example": "The Federal Reserve easing rates in 2025 to support the economy."
+   },
+   {
+    "term": "Standard deviation",
+    "definition": "A statistical measure of how much a value varies from its average.",
+    "example": "Trading at one standard deviation below the average suggests the current valuation is historically cheap."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "interest rates",
+   "labor market",
+   "ai stocks",
+   "inflation"
+  ],
+  "quality_note": "The source features professional analysts and economists providing data-backed insights alongside market sentiment analysis.",
+  "worth_reading": true
+ }
+}

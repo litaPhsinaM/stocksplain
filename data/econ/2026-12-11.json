@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "fetched": "2026-12-11T10:54+00:00",
+ "fetched": "2026-12-11T17:43+00:00",
  "indicators": [
   {
    "id": "CPIAUCSL",
@@ -46,11 +46,11 @@
    "label": "Fed interest rate",
    "vs": "",
    "change": "",
-   "value": 4.0,
-   "prev": 4.0,
-   "text": "4.00%",
+   "value": 4.25,
+   "prev": 4.25,
+   "text": "4.25%",
    "unit": "%",
-   "date": "2026-12-09",
+   "date": "2026-12-11",
    "explain": "The top of the Federal Reserve's target rate. Higher rates make borrowing costlier and can cool prices.",
    "url": "https://fred.stlouisfed.org/series/DFEDTARU"
   },

@@ -1,0 +1,102 @@
+{
+ "id": "wsj-whats-news-435723e49a",
+ "source_id": "wsj-whats-news",
+ "source_name": "WSJ What's News",
+ "kind": "podcast",
+ "title": "Markets\u2019 Freaky Friday",
+ "url": "https://www.wsj.com/podcasts/whats-news",
+ "media_url": "https://dowjones.simplecastaudio.com/3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b/episodes/5b31f15f-b72c-4da3-808e-a60532093ff0/audio/128/default.mp3?aid=rss_feed&awCollectionId=3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b&awEpisodeId=5b31f15f-b72c-4da3-808e-a60532093ff0&feed=BA5QWI2p",
+ "published": "2026-12-11",
+ "duration": 728,
+ "digest_date": "2026-12-11",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "Global AI market sell-off",
+   "US government shutdown averted",
+   "Trump-Xi G20 meeting preparations",
+   "Upcoming Plaid and AEG IPOs",
+   "Weekly arts and culture roundup"
+  ],
+  "headline": "Global markets slide on AI skepticism; US government avoids shutdown",
+  "tldr": "Global stock markets are declining as investors grow skeptical of the AI boom, evidenced by stalled data center projects and credit concerns. Meanwhile, the US Senate is set to pass a bill to keep the government funded through mid-March.",
+  "key_points": [
+   {
+    "point": "Global equities are selling off due to waning belief in the AI trade and concerns over stalled data center projects.",
+    "why_it_matters": "The AI sector has been a primary driver of market gains; signs of slowing investment or credit stress in this sector can trigger broader market volatility."
+   },
+   {
+    "point": "Credit markets are showing stress, with credit default swaps implying a 64% default probability for CoreWeave.",
+    "why_it_matters": "Rising default risk in AI-focused companies suggests that the capital-intensive nature of the AI build-out is becoming harder to sustain."
+   },
+   {
+    "point": "The US Senate is expected to pass a House-approved bill to fund the government through March 19th.",
+    "why_it_matters": "Avoiding a government shutdown removes a short-term source of economic uncertainty for the markets."
+   },
+   {
+    "point": "Plaid and AEG are planning IPOs for next year, targeting valuations of $15 billion and $20 billion, respectively.",
+    "why_it_matters": "Despite recent market volatility and poor performance of some recent IPOs, large companies continue to prepare for public market debuts."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "64%",
+    "context": "The implied probability of default for CoreWeave based on its credit default swaps."
+   },
+   {
+    "figure": "$15 billion",
+    "context": "The target valuation for the upcoming Plaid IPO."
+   },
+   {
+    "figure": "$20 billion",
+    "context": "The target valuation for the upcoming AEG IPO."
+   },
+   {
+    "figure": "30%",
+    "context": "The year-to-date stock price increase for Live Nation."
+   }
+  ],
+  "lesson": "When a sector experiences rapid capital-intensive growth, market sentiment shifts from broad optimism to scrutiny of individual company earnings and creditworthiness, often leading to a correction when project timelines or financing conditions tighten.",
+  "opinions_and_predictions": [
+   "Joe Stoner (Dow Jones) believes the sell-off is serious because companies do not pause major projects or delay IPOs lightly.",
+   "A fund manager at Franklin Templeton told Joe Stoner that belief in the AI trade and company growth promises is waning.",
+   "Joe Stoner notes that while the broader macro economy remains healthy, equity investors are specifically worried about potential slowing of earnings growth at the company level."
+  ],
+  "tickers": [
+   "Oracle (ORCL)",
+   "Live Nation (LYV)"
+  ],
+  "glossary": [
+   {
+    "term": "Credit default swaps",
+    "definition": "A financial derivative that acts as insurance against a borrower defaulting on their debt.",
+    "example": "The high cost of credit default swaps for CoreWeave indicates that the market expects a high chance of default."
+   },
+   {
+    "term": "IPO",
+    "definition": "Initial Public Offering; the process by which a private company offers shares to the public for the first time.",
+    "example": "Plaid and AEG are both eyeing IPOs for next year to raise capital from public markets."
+   },
+   {
+    "term": "Hawkish",
+    "definition": "A term describing a central bank policy that favors higher interest rates to combat inflation.",
+    "example": "The market is reacting to a hawkish Federal Reserve that has been raising interest rates."
+   },
+   {
+    "term": "Liquidity",
+    "definition": "The ease with which an asset can be bought or sold in the market without affecting its price.",
+    "example": "Joe Stoner noted that market liquidity is thin as people prepare for the holidays, which can exacerbate price swings."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "ai stocks",
+   "interest rates",
+   "ipo",
+   "geopolitics"
+  ],
+  "quality_note": "The report relies on market data and interviews with reporters and analysts; claims about market sentiment are attributed to specific sources.",
+  "worth_reading": true
+ }
+}

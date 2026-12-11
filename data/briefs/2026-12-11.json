@@ -1,63 +1,58 @@
 {
  "date": "2026-12-11",
- "big_picture": "U.S. stock indexes fell 3% after consumer price data showed sticky inflation and the Federal Reserve raised interest rates. Meanwhile, tech valuations faced pressure from slowing data center construction, regulatory scrutiny, and high-profile executive compensation shifts at companies like Nvidia.",
+ "big_picture": "The Federal Reserve raised the federal funds rate by 25 basis points to a 4.00%-4.25% target range as core inflation remained persistent at 2.9%. Major stock market indexes dropped 3% following persistent inflation data and growing skepticism around capital-intensive AI data center projects. Meanwhile, the U.S. Senate moved to pass a short-term funding bill to keep the federal government open through March 19th.",
  "themes": [
   {
-   "title": "Sticky inflation and Federal Reserve rate hikes drive stock market sell-off",
-   "explanation": "Consumer price reports showed that headline inflation cooled slightly while core inflation remained elevated at 2.9% and 3.7% year-over-year. In response, the Federal Reserve raised interest rates by 25 basis points, pushing borrowing costs higher and triggering a 3% drop across major U.S. stock indexes as the Dow fell over 1,500 points in marketplace-829cc8a3e6, bloomberg-surveillance-2d8a4ffac2, wsj-whats-news-5f696cee70, and squawk-pod-8354133574.",
+   "title": "Fed rate hike and persistent inflation trigger market sell-off",
+   "explanation": "The Federal Reserve voted to raise the federal funds rate by 25 basis points to 4.00%-4.25% despite pushback from the White House. November Consumer Price Index data showed core inflation holding at 2.9% year-over-year, which pushed borrowing costs higher on consumer credit cards near 20% and sparked a 1,586-point decline in the Dow Jones Industrial Average.",
    "item_ids": [
+    "squawk-pod-8354133574",
     "marketplace-829cc8a3e6",
-    "bloomberg-surveillance-2d8a4ffac2",
     "wsj-whats-news-5f696cee70",
-    "squawk-pod-8354133574"
+    "bloomberg-surveillance-b784095238"
    ]
   },
   {
-   "title": "Nvidia faces regulatory investigations, export constraints, and executive pay cuts",
-   "explanation": "Nvidia filed delayed quarterly reports disclosing active investigations by the SEC, DOJ, and Commerce Department into customer relationships and export controls. Amid falling share prices and supply chain scrutiny, CEO Jensen Huang cut his base salary to $1 and surrendered $190 million in unvested equity, while telling Congress the company will adopt stricter standards to prevent unauthorized processor shipments in marketplace-829cc8a3e6, wsj-whats-news-5f696cee70, prof-g-markets-c9fceef05b, and squawk-pod-8354133574.",
+   "title": "AI infrastructure slowdown and regulatory scrutiny hit tech valuations",
+   "explanation": "High-growth tech stocks faced selling pressure as 10x Cloud paused data center construction and credit default swaps signaled a 64% default probability for CoreWeave. Additionally, Nvidia disclosed active investigations by the SEC, DOJ, and Commerce Department, while investor George Noble warned the stock could fall 77% to $30 due to ecosystem funding delays and circular financing risks.",
    "item_ids": [
-    "marketplace-829cc8a3e6",
-    "wsj-whats-news-5f696cee70",
     "prof-g-markets-c9fceef05b",
-    "squawk-pod-8354133574"
-   ]
-  },
-  {
-   "title": "Infrastructure permitting reform and tech infrastructure funding adjustments",
-   "explanation": "The Bipartisan American Affordability and Jobs Act was introduced to speed up infrastructure permitting and shift grid upgrade costs from regular ratepayers to data center developers. Simultaneously, high interest rates caused firms like 10x Cloud to pause data center construction due to funding delays in bloomberg-surveillance-2d8a4ffac2 and indicator-65d617a0b8.",
-   "item_ids": [
     "bloomberg-surveillance-2d8a4ffac2",
-    "indicator-65d617a0b8"
+    "bloomberg-surveillance-e15b902f3d",
+    "wsj-whats-news-435723e49a"
    ]
   },
   {
-   "title": "Australia social media ban acts as a behavioral nudge for youth",
-   "explanation": "Early data from Australia's social media ban for children under 16 showed that usage dropped modestly from 86% to 81.5% over a four-week period. Economists noted that the rule functions primarily as a behavioral nudge altering family choices rather than relying on direct enforcement in indicator-65d617a0b8.",
+   "title": "State intervention redefines corporate governance and property rights",
+   "explanation": "Governments are taking a more active role in altering corporate rights and bank regulations for strategic national priorities. The Dutch government seized semiconductor maker Nexperia under a 1952 Cold War law to prevent intellectual property transfer, while the Federal Reserve approved a 4-3 vote allowing U.S. banks to hold billions less in required capital reserves.",
    "item_ids": [
-    "indicator-65d617a0b8"
+    "odd-lots-95fefde202",
+    "wsj-whats-news-5f696cee70"
    ]
   },
   {
-   "title": "GameStop lists massive memorabilia collection on eBay",
-   "explanation": "GameStop listed a 14,000-piece memorabilia collection called the Game Informer Vault on eBay, which quickly hit a $100 million bidding limit following prior takeover attempts in indicator-65d617a0b8.",
+   "title": "Combining quantitative analysis and fundamental stock picking",
+   "explanation": "Bobby Barnes of Fidelity detailed how combining computer-driven quantitative models with traditional fundamental analysis helps fund managers address portfolio risk. While quantitative strategies scale efficiently to manage over 120 strategies per team, fundamental analysts provide deep qualitative context for 20 to 30 individual stocks.",
    "item_ids": [
-    "indicator-65d617a0b8"
+    "rational-reminder-e95bc96591"
    ]
   },
   {
-   "title": "Principal Financial Group experiences major cyber outage affecting 401(k) accounts",
-   "explanation": "A cyber outage at Principal Financial Group blocked access for 83 million global customers, highlighting that retirement accounts lack the federal deposit insurance protections of traditional bank deposits in squawk-pod-8354133574.",
+   "title": "Policy shifts in infrastructure permitting and mental healthcare",
+   "explanation": "The Bipartisan American Affordability and Jobs Act aims to accelerate energy permitting by requiring tech companies to fund grid upgrades, saving households $50 to $80 annually by 2040. In healthcare, historical Medicaid reimbursement rules incentivized states to move patients out of state mental hospitals into alternative care facilities as adult therapy participation grew by nearly 50% since 2019.",
    "item_ids": [
-    "squawk-pod-8354133574"
+    "freakonomics-3e3049a604",
+    "indicator-65d617a0b8"
    ]
   }
  ],
  "concept_of_the_day": {
   "concept": "Operating leverage",
-  "explanation": "Operating leverage measures how a company's fixed and variable costs affect its operating income when revenues change. High operating leverage means a firm has large fixed costs relative to variable costs, causing profits to magnify rapidly when sales rise. However, it works in reverse when sales contract; if revenue drops, profits fall much faster because fixed costs remain constant. This dynamic was highlighted regarding Nvidia, where analysts noted that slowing revenue growth or a drop in sales could severely decimate profit margins."
+  "explanation": "Operating leverage measures how a company's ratio of fixed to variable costs affects its earnings relative to revenue changes. Companies with high fixed costs must cover constant expenses regardless of sales volume, meaning additional sales quickly increase operating profit. However, if sales decline, fixed costs remain unchanged, causing profits to drop far more rapidly than revenue. In today's sources, George Noble cited operating leverage to explain how a minor drop in Nvidia's top-line revenue could cause its profits to fall by up to 75%."
  },
  "watch_for": [
-  "January Fed meeting rate decision and probability of further hikes",
-  "April Fed meeting interest rate expectations"
+  "March 19th: Expiration date for U.S. government funding under the Senate short-term bill",
+  "Next year: Target timeframe for Plaid IPO at a $15 billion valuation",
+  "Next year: Target timeframe for AEG IPO at a $20 billion valuation"
  ]
 }

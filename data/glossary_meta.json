@@ -92,6 +92,9 @@
  "amortize": {
   "topic": "banking"
  },
+ "anniversary": {
+  "topic": "other"
+ },
  "annualized revenue": {
   "topic": "companies"
  },
@@ -112,6 +115,9 @@
  },
  "article 5": {
   "topic": "policy"
+ },
+ "asic": {
+  "topic": "tech"
  },
  "ask": {
   "topic": "trading"
@@ -199,6 +205,9 @@
  "bid-ask spread": {
   "topic": "trading"
  },
+ "biomarkers": {
+  "topic": "other"
+ },
  "bipartisan": {
   "topic": "policy"
  },
@@ -226,6 +235,9 @@
  "book value": {
   "topic": "companies"
  },
+ "bottom-up": {
+  "topic": "stocks"
+ },
  "breakout / false breakout": {
   "topic": "trading"
  },
@@ -252,6 +264,10 @@
  },
  "cap table": {
   "topic": "companies"
+ },
+ "cap-ex": {
+  "topic": "companies",
+  "same_as": "capex"
  },
  "cape ratio": {
   "topic": "stocks"
@@ -524,6 +540,9 @@
  "cyclical": {
   "topic": "stocks"
  },
+ "cyclical sectors": {
+  "topic": "stocks"
+ },
  "d-ram": {
   "topic": "tech"
  },
@@ -565,6 +584,9 @@
   "topic": "banking"
  },
  "defensive briefing": {
+  "topic": "other"
+ },
+ "deinstitutionalization": {
   "topic": "other"
  },
  "delisted": {
@@ -718,6 +740,12 @@
  "endpoint security": {
   "topic": "tech"
  },
+ "entity list": {
+  "topic": "policy"
+ },
+ "epidemiology": {
+  "topic": "other"
+ },
  "eps": {
   "topic": "companies"
  },
@@ -792,8 +820,14 @@
   "topic": "policy",
   "same_as": "export controls"
  },
+ "expropriation": {
+  "topic": "policy"
+ },
  "factor": {
   "topic": "stocks"
+ },
+ "falling knife": {
+  "topic": "trading"
  },
  "fast entry": {
   "topic": "trading"
@@ -878,6 +912,9 @@
  "free cash flow": {
   "topic": "companies"
  },
+ "free cash flow yield": {
+  "topic": "stocks"
+ },
  "freight recession": {
   "topic": "economy"
  },
@@ -896,6 +933,9 @@
  },
  "fully diluted market capitalization": {
   "topic": "stocks"
+ },
+ "fundamental management": {
+  "topic": "companies"
  },
  "fungible": {
   "topic": "crypto"
@@ -1448,6 +1488,9 @@
   "topic": "economy",
   "same_as": "r-star (neutral interest rate)"
  },
+ "new institutional economics": {
+  "topic": "economy"
+ },
  "nimby": {
   "topic": "policy"
  },
@@ -1596,6 +1639,9 @@
  "plutocratic index": {
   "topic": "economy"
  },
+ "policy accommodation": {
+  "topic": "economy"
+ },
  "politburo": {
   "topic": "other"
  },
@@ -1707,6 +1753,9 @@
  "qe trade": {
   "topic": "trading"
  },
+ "quantitative investing": {
+  "topic": "stocks"
+ },
  "quantitative tightening": {
   "topic": "economy"
  },
@@ -1784,6 +1833,9 @@
  },
  "resource economist": {
   "topic": "economy"
+ },
+ "resource nationalism": {
+  "topic": "policy"
  },
  "restricted stock units": {
   "topic": "personal"
@@ -1897,6 +1949,9 @@
  "secular": {
   "topic": "economy"
  },
+ "secular decline": {
+  "topic": "economy"
+ },
  "securitization": {
   "topic": "banking"
  },
@@ -2007,6 +2062,9 @@
  },
  "spread": {
   "topic": "trading"
+ },
+ "ssris": {
+  "topic": "other"
  },
  "stablecoin": {
   "topic": "crypto"
@@ -2188,6 +2246,9 @@
  },
  "unit labor costs": {
   "topic": "economy"
+ },
+ "universal bank": {
+  "topic": "banking"
  },
  "upwelling": {
   "topic": "other"
