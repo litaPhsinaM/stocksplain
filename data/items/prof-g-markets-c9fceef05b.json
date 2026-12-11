@@ -1,0 +1,102 @@
+{
+ "id": "prof-g-markets-c9fceef05b",
+ "source_id": "prof-g-markets",
+ "source_name": "Prof G Markets",
+ "kind": "podcast",
+ "title": "George Noble: Nvidia Could Fall Another 75%",
+ "url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP3071080106.mp3",
+ "media_url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP3071080106.mp3",
+ "published": "2026-12-11",
+ "duration": 3404,
+ "digest_date": "2026-12-11",
+ "backend": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "summary": {
+  "segments": [
+   "Nvidia's China exposure and regulatory risks",
+   "Bubble expansion in AI and leverage risks",
+   "Operating leverage and margin compression",
+   "Tesla valuation and robotaxi skepticism"
+  ],
+  "headline": "Nvidia faces 75% downside risk amid circular financing concerns, says George Noble",
+  "tldr": "George Noble, founder of Noble Capital Advisors, warns that Nvidia's stock could face a dramatic drop due to slowing expansion in the AI ecosystem, high reliance on China, and circular financing risks. He also shares a deeply bearish view on Tesla, arguing its valuation defies standard business metrics.",
+  "key_points": [
+   {
+    "point": "George Noble (Noble Capital Advisors) believes Nvidia (NVDA) stock could fall to $30, representing a potential drop of around 77% from recent highs of approximately $130, due to slowing liquidity expansion in the AI ecosystem.",
+    "why_it_matters": "A massive slowdown in capital expenditure by AI giants could drastically impact Nvidia's growth and profit margins."
+   },
+   {
+    "point": "Noble highlights that Nvidia's cash flow is negative when factoring in ecosystem requirements, and around 30% of its sales historically went to China.",
+    "why_it_matters": "High geographic concentration and reliance on debt-fueled spending make tech stocks vulnerable to sudden regulatory changes and slowing demand."
+   },
+   {
+    "point": "Operating leverage works both ways: when sales rise by 10%, profits can rise by 80%, but a similar drop in sales can decimate profits.",
+    "why_it_matters": "Companies with high fixed costs see extreme profit volatility when revenue growth slows down or turns negative."
+   },
+   {
+    "point": "George Noble (Noble Capital Advisors) is very short on Tesla (TSLA), arguing it is drastically overvalued compared to traditional automakers and that robotaxis are an unproven concept.",
+    "why_it_matters": "High-flying growth stocks with lofty P/E ratios can experience severe corrections if sentiment shifts."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "$30",
+    "context": "George Noble's downside price target for Nvidia stock."
+   },
+   {
+    "figure": "-30%",
+    "context": "The estimated portion of Nvidia's sales that historically went to China."
+   },
+   {
+    "figure": "80%",
+    "context": "The amplified profit growth rate in the speaker's example when sales increase by 10% under high operating leverage."
+   },
+   {
+    "figure": "$1.25",
+    "context": "The hypothetical share price used in the speaker's simplified income statement example."
+   }
+  ],
+  "lesson": "When a company's revenue growth relies heavily on a booming sector funded by debt and circular financing, a slowdown in customer spending causes profits to fall much faster than revenues due to high operating leverage.",
+  "opinions_and_predictions": [
+   "George Noble (Noble Capital Advisors) thinks Nvidia (NVDA) stock could fall to $30.",
+   "George Noble (Noble Capital Advisors) predicts the volume of liquidity expansion in the AI ecosystem is going to slow massively if not contract.",
+   "George Noble (Noble Capital Advisors) believes that a 30% sales drop in China would result in a 75% loss of profit for Nvidia.",
+   "George Noble (Noble Capital Advisors) thinks Tesla is massively overvalued and that robotaxis and self-driving cars are over-hyped."
+  ],
+  "tickers": [
+   "Nvidia (NVDA)",
+   "Tesla (TSLA)"
+  ],
+  "glossary": [
+   {
+    "term": "Operating leverage",
+    "definition": "A measure of how revenue growth translates into growth in operating income, driven by high fixed costs.",
+    "example": "If a company has high fixed costs, a 10% increase in sales can lead to an 80% increase in profits."
+   },
+   {
+    "term": "P/E ratio",
+    "definition": "Price-to-earnings ratio, a valuation metric calculated by dividing a company's stock price by its earnings per share.",
+    "example": "Comparing a company's stock price to its per-share profits to see if it is overvalued or undervalued."
+   },
+   {
+    "term": "Shorting",
+    "definition": "An investment strategy where an investor borrows a stock and sells it, hoping to buy it back later at a lower price to return it.",
+    "example": "Betting that a company's stock price will fall."
+   },
+   {
+    "term": "Circular financing",
+    "definition": "A situation where companies fund each other's purchases, artificially inflating demand and revenue.",
+    "example": "Tech firms investing in AI startups that use those exact funds to buy chips from the original firm."
+   }
+  ],
+  "level": "advanced",
+  "topics": [
+   "ai stocks",
+   "valuation",
+   "short selling",
+   "semiconductors"
+  ],
+  "quality_note": "The source features an experienced investor sharing highly critical bearish views on major tech stocks like Nvidia and Tesla, backed by custom financial modeling examples but focused heavily on speculative macro risks.",
+  "worth_reading": true
+ }
+}

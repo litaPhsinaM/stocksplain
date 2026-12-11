@@ -1,0 +1,94 @@
+{
+ "id": "indicator-65d617a0b8",
+ "source_id": "indicator",
+ "source_name": "The Indicator from Planet Money",
+ "kind": "podcast",
+ "title": "Less red tape for the grid, no more TikTok for the kids, and a crazy eBay bid",
+ "url": "https://www.npr.org/2026/12/11/nx-s1-6072957/less-red-tape-for-the-grid-no-more-tiktok-for-the-kids-and-a-crazy-ebay-bid",
+ "media_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/67921109-eaa1-4f79-b1ee-242fc3ca22be/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=67921109-eaa1-4f79-b1ee-242fc3ca22be&feed=IFy3imsg&t=podcast&e=nx-s1-6072957&p=510325&d=533&size=8531449",
+ "published": "2026-12-11",
+ "duration": 533,
+ "digest_date": "2026-12-11",
+ "backend": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "summary": {
+  "segments": [
+   "Bipartisan American Affordability and Jobs Act",
+   "Australia social media ban for under 16s",
+   "GameStop $100 million eBay auction"
+  ],
+  "headline": "Bipartisan infrastructure bill, Australia's youth social media ban, and GameStop's $100M eBay auction",
+  "tldr": "The hosts examine three weekly indicators: a new permitting reform bill projected to lower electricity bills, an early report on Australia's social media ban for children under 16 acting as a behavioral nudge, and GameStop's unusual $100 million eBay auction of video game memorabilia tied to a prior takeover attempt.",
+  "key_points": [
+   {
+    "point": "The Bipartisan American Affordability and Jobs Act is a permitting reform bill designed to speed up infrastructure projects like highways, wind farms, and data centers.",
+    "why_it_matters": "Streamlining project approvals aims to reduce the time it takes to connect clean energy and data centers to the grid, which Ben King of the Rhodium Group estimates will save consumers $50 to $80 a year by 2040."
+   },
+   {
+    "point": "The bill shifts costs away from regular ratepayers by requiring tech companies behind data centers to pay for necessary grid upgrades.",
+    "why_it_matters": "It protects everyday consumers from absorbing the infrastructure costs associated with high-demand tech facilities."
+   },
+   {
+    "point": "Australia's social media ban for children under 16 saw usage drop slightly from 86% to 81.5% over a four-week period in early data.",
+    "why_it_matters": "While raw numbers shifted marginally and kids can still lie about their age, economists view the rule as a behavioral 'nudge' that alters family choices rather than relying on direct enforcement."
+   },
+   {
+    "point": "GameStop listed a 14,000-piece memorabilia collection called the Game Informer Vault on eBay, which quickly hit a $100 million bid limit.",
+    "why_it_matters": "The high-profile auction follows GameStop's earlier attempt to acquire eBay and CEO Ryan Cohen's brief suspension from the site, creating a curious saga that GameStop even referenced in an SEC filing."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "50 to 80 dollars",
+    "context": "Estimated annual electricity bill savings per household by 2040 under the new permitting bill, according to Ben King."
+   },
+   {
+    "figure": "86%",
+    "context": "Percentage of kids in Australia using social media over a four-week period before the under-16 ban."
+   },
+   {
+    "figure": "81.5%",
+    "context": "Percentage of kids in Australia using social media over a four-week period after the under-16 ban went into effect."
+   },
+   {
+    "figure": "100 million dollars",
+    "context": "The maximum bidding limit reached on eBay for the GameStop Game Informer Vault memorabilia collection."
+   }
+  ],
+  "lesson": "When regulatory processes or company actions create bottlenecks, changing the underlying rules or menus can alter behavior through a nudge rather than direct force.",
+  "opinions_and_predictions": [
+   "Ben King (Rhodium Group) is confident that the Bipartisan American Affordability and Jobs Act will reduce electricity bills by somewhere between 50 and about 80 dollars a year in 2040.",
+   "Ricky Movi thinks that even though raw usage numbers for Australia's social media ban seem close, the policy functions meaningfully as a behavioral nudge for families."
+  ],
+  "tickers": [
+   "GameStop (GME)",
+   "eBay (EBAY)"
+  ],
+  "glossary": [
+   {
+    "term": "Permitting",
+    "definition": "The legal process of getting government approval to build infrastructure projects like highways, power lines, or data centers.",
+    "example": "It can take 8 to 10 years to get a highway off the ground because of permitting."
+   },
+   {
+    "term": "Grid",
+    "definition": "The interconnected network that delivers electricity from power plants to consumers.",
+    "example": "Data centers are desperate to get connected onto the grid."
+   },
+   {
+    "term": "Nudge",
+    "definition": "A concept in economics where changing the menu of choices alters the decisions people make without using direct force.",
+    "example": "Australia's social media ban acts as a nudge by requiring kids to lie about their age to access platforms."
+   }
+  ],
+  "level": "beginner",
+  "topics": [
+   "infrastructure",
+   "tech policy",
+   "retail",
+   "energy"
+  ],
+  "quality_note": "The hosts report on news items and policy reports, supported by expert commentary from a clean energy research director and official regulatory data.",
+  "worth_reading": true
+ }
+}

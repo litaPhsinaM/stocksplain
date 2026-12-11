@@ -1493,7 +1493,7 @@
   "symbol": null,
   "target": null,
   "deadline": "2026-12-10",
-  "status": "open"
+  "status": "awaiting_check"
  },
  {
   "id": "goldman-exchanges-5cd8a0051a-0",
@@ -1979,6 +1979,24 @@
   "symbol": null,
   "target": null,
   "deadline": "2027-12-31",
+  "status": "open"
+ },
+ {
+  "id": "marketplace-829cc8a3e6-0",
+  "item_id": "marketplace-829cc8a3e6",
+  "source": "Marketplace",
+  "episode": "What'll it take to un-stick inflation?",
+  "url": "https://www.marketplace.org/episode/2026/12/10/whatll-it-take-to-unstick-inflation",
+  "said_on": "2026-12-10",
+  "speaker": "Fergus Mccormick",
+  "role": "with the Conference Board",
+  "quote": "yesterday's rate hike by the Federal Reserve should help, but I think we can expect the Fed to continue to hike rates in the coming months.",
+  "claim": "Fergus Mccormick expects the Federal Reserve to continue to hike interest rates in the coming months.",
+  "kind": "rate_hike",
+  "subject": "Fed funds rate",
+  "symbol": null,
+  "target": null,
+  "deadline": "2027-06-10",
   "status": "open"
  }
 ]

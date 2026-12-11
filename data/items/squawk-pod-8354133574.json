@@ -1,0 +1,108 @@
+{
+ "id": "squawk-pod-8354133574",
+ "source_id": "squawk-pod",
+ "source_name": "Squawk Pod (CNBC)",
+ "kind": "podcast",
+ "title": "A Fed Hike, AI Cybersecurity, & Your 401(k)",
+ "url": "https://www.cnbc.com",
+ "media_url": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/2abef7ca-625f-4c74-9157-968d7da67c81/episodes/f610e763-d32f-4077-8f6a-80fad943398f/audio/128/default.mp3?aid=rss_feed&awCollectionId=2abef7ca-625f-4c74-9157-968d7da67c81&awEpisodeId=f610e763-d32f-4077-8f6a-80fad943398f&feed=VHAcgaw_",
+ "published": "2026-12-10",
+ "duration": 2195,
+ "digest_date": "2026-12-11",
+ "backend": "gemini",
+ "model": "gemini-3.5-flash",
+ "summary": {
+  "segments": [
+   "Fed hikes rates 25 basis points",
+   "Nscale pauses West Virginia data center",
+   "Cyberattacks target state unemployment systems",
+   "Nvidia discloses SEC and DOJ probes",
+   "Jared Cohen on AI swing states",
+   "Principal Financial 401(k) cyber outage"
+  ],
+  "headline": "Fed raises rates to 4-4.25%; Nvidia discloses SEC probe while Principal suffers 401(k) outage",
+  "tldr": "The Federal Open Market Committee voted unanimously to raise the federal funds rate by 25 basis points to a 4.00%-4.25% target range, signaling further rate hikes in 2027. Meanwhile, Nvidia disclosed ongoing SEC, DOJ, and Commerce Department investigations in a delayed regulatory filing, while cyber threats disrupted state unemployment systems and Principal Financial Group's 401(k) infrastructure.",
+  "key_points": [
+   {
+    "point": "The Fed raised the federal funds rate by 25 basis points to 4.00%-4.25% and signaled at least two more hikes next year.",
+    "why_it_matters": "Fed Chair Kevin Warsh demonstrated monetary independence by hiking rates to control inflation despite direct pushback from the White House requesting rate cuts."
+   },
+   {
+    "point": "Nvidia filed its delayed quarterly report, revealing active investigations by the SEC, DOJ, and Commerce Department into customer relationships and export controls.",
+    "why_it_matters": "CEO Jensen Huang surrendered $190M in unvested equity to take a $1 salary while facing potential material fines over semiconductor deliveries to Taiwan."
+   },
+   {
+    "point": "Middle-tier nations holding specialized energy, capital, or manufacturing tech are emerging as influential 'AI swing states'.",
+    "why_it_matters": "Countries like the Netherlands, South Korea, and Gulf states leverage critical supply chain choke points to extract economic and strategic terms from both the U.S. and China."
+   },
+   {
+    "point": "A major cyber outage at Principal Financial Group blocked access for 83M global customers, highlighting 401(k) security gaps.",
+    "why_it_matters": "Unlike bank deposits protected by FDIC or brokerage assets under SIPC, there is no federal guarantee reimbursing 401(k) retirement accounts lost directly to cyber theft."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "+0.25%",
+    "context": "The interest rate increase approved by the Fed, bringing the federal funds rate target to 4.00%-4.25%."
+   },
+   {
+    "figure": "$190M",
+    "context": "The value of unvested equity awards forfeited by Nvidia CEO Jensen Huang as he agreed to take a $1 annual salary."
+   },
+   {
+    "figure": "17",
+    "context": "The number of state unemployment systems hit by recent cyberattacks, forcing 7 states to take systems offline."
+   },
+   {
+    "figure": "108 GW",
+    "context": "The estimated annual power capacity needed globally for AI data centers by 2030, according to Goldman Sachs."
+   },
+   {
+    "figure": "83M",
+    "context": "The global customer base affected by Principal Financial Group's week-long systems outage following suspicious network activity."
+   }
+  ],
+  "lesson": "When critical global supply chains depend on rare specialized components or infrastructure, smaller key supplier nations gain disproportionate bargaining power over major economic superpowers.",
+  "opinions_and_predictions": [
+   "Steve Liesman (CNBC) notes that financial markets expect stiffer Fed policy ahead, pricing a 76% probability of a January rate hike and a 67% chance of another by April.",
+   "Jared Cohen (Goldman Sachs) predicts that non-superpower nations with key AI inputs will use their leverage to avoid taking sides in a U.S.-China tech conflict.",
+   "Jamie Dimon (JPMorgan Chase CEO) warned that cyber risks to global financial institutions are accelerating as malicious actors adopt autonomous AI agents."
+  ],
+  "tickers": [
+   "Nvidia (NVDA)",
+   "Principal Financial Group (PFG)",
+   "ASML Holding (ASML)"
+  ],
+  "glossary": [
+   {
+    "term": "Federal Funds Rate",
+    "definition": "The benchmark interest rate at which commercial banks lend extra reserves to each other overnight.",
+    "example": "The FOMC raised the federal funds rate target to 4-4.25% to curb persistent inflation."
+   },
+   {
+    "term": "AI Swing States",
+    "definition": "Nations that hold critical AI infrastructure, power, capital, or manufacturing tech and can bargain between major powers.",
+    "example": "South Korea and the Netherlands act as AI swing states due to their control over memory chips and lithography machines."
+   },
+   {
+    "term": "Agentic AI",
+    "definition": "Artificial intelligence systems capable of autonomously planning, taking actions, and executing multi-step tasks to reach a goal.",
+    "example": "Hackers are using agentic AI to automate complex cyberattacks on state government networks."
+   },
+   {
+    "term": "ERISA",
+    "definition": "The Employee Retirement Income Security Act, a federal law setting standards for voluntarily established retirement plans.",
+    "example": "ERISA sets fiduciary standards for 401(k) plan sponsors but does not explicitly insure retirement funds against cyber fraud."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "monetary policy",
+   "cybersecurity",
+   "ai supply chain",
+   "corporate governance"
+  ],
+  "quality_note": "Includes reporting from CNBC journalists alongside direct commentary from Goldman Sachs executive Jared Cohen and statements from financial leaders.",
+  "worth_reading": true
+ }
+}

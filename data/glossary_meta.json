@@ -60,6 +60,9 @@
  "ai ecosystem": {
   "topic": "tech"
  },
+ "ai swing states": {
+  "topic": "other"
+ },
  "ai trade": {
   "topic": "tech"
  },
@@ -727,6 +730,9 @@
  "equity": {
   "topic": "stocks"
  },
+ "erisa": {
+  "topic": "policy"
+ },
  "espionage": {
   "topic": "policy"
  },
@@ -935,6 +941,9 @@
   "topic": "policy",
   "same_as": "subpoena"
  },
+ "grid": {
+  "topic": "energy"
+ },
  "gridlock": {
   "topic": "policy"
  },
@@ -954,6 +963,9 @@
   "topic": "stocks"
  },
  "growth scare": {
+  "topic": "economy"
+ },
+ "growthflation": {
   "topic": "economy"
  },
  "guidance": {
@@ -1445,6 +1457,9 @@
  "nonfarm payrolls": {
   "topic": "economy"
  },
+ "nudge": {
+  "topic": "personal"
+ },
  "off-balance sheet loans": {
   "topic": "banking"
  },
@@ -1549,6 +1564,10 @@
  "permissionless": {
   "topic": "crypto"
  },
+ "permitting": {
+  "topic": "policy",
+  "same_as": "permitting process"
+ },
  "permitting process": {
   "topic": "policy"
  },
@@ -1627,6 +1646,9 @@
  },
  "priced in": {
   "topic": "trading"
+ },
+ "pricing power": {
+  "topic": "companies"
  },
  "primary market": {
   "topic": "stocks"
@@ -1839,6 +1861,9 @@
   "topic": "policy",
   "same_as": "s-1 filing"
  },
+ "safe haven asset": {
+  "topic": "stocks"
+ },
  "salary cap": {
   "topic": "other"
  },
@@ -1922,6 +1947,10 @@
   "topic": "trading"
  },
  "short-selling": {
+  "topic": "trading",
+  "same_as": "short selling"
+ },
+ "shorting": {
   "topic": "trading",
   "same_as": "short selling"
  },
@@ -2226,6 +2255,10 @@
  },
  "volatility drag": {
   "topic": "trading"
+ },
+ "volatility index": {
+  "topic": "trading",
+  "same_as": "vix"
  },
  "volatility shock": {
   "topic": "trading"

@@ -1,0 +1,63 @@
+{
+ "date": "2026-12-11",
+ "big_picture": "U.S. stock indexes fell 3% after consumer price data showed sticky inflation and the Federal Reserve raised interest rates. Meanwhile, tech valuations faced pressure from slowing data center construction, regulatory scrutiny, and high-profile executive compensation shifts at companies like Nvidia.",
+ "themes": [
+  {
+   "title": "Sticky inflation and Federal Reserve rate hikes drive stock market sell-off",
+   "explanation": "Consumer price reports showed that headline inflation cooled slightly while core inflation remained elevated at 2.9% and 3.7% year-over-year. In response, the Federal Reserve raised interest rates by 25 basis points, pushing borrowing costs higher and triggering a 3% drop across major U.S. stock indexes as the Dow fell over 1,500 points in marketplace-829cc8a3e6, bloomberg-surveillance-2d8a4ffac2, wsj-whats-news-5f696cee70, and squawk-pod-8354133574.",
+   "item_ids": [
+    "marketplace-829cc8a3e6",
+    "bloomberg-surveillance-2d8a4ffac2",
+    "wsj-whats-news-5f696cee70",
+    "squawk-pod-8354133574"
+   ]
+  },
+  {
+   "title": "Nvidia faces regulatory investigations, export constraints, and executive pay cuts",
+   "explanation": "Nvidia filed delayed quarterly reports disclosing active investigations by the SEC, DOJ, and Commerce Department into customer relationships and export controls. Amid falling share prices and supply chain scrutiny, CEO Jensen Huang cut his base salary to $1 and surrendered $190 million in unvested equity, while telling Congress the company will adopt stricter standards to prevent unauthorized processor shipments in marketplace-829cc8a3e6, wsj-whats-news-5f696cee70, prof-g-markets-c9fceef05b, and squawk-pod-8354133574.",
+   "item_ids": [
+    "marketplace-829cc8a3e6",
+    "wsj-whats-news-5f696cee70",
+    "prof-g-markets-c9fceef05b",
+    "squawk-pod-8354133574"
+   ]
+  },
+  {
+   "title": "Infrastructure permitting reform and tech infrastructure funding adjustments",
+   "explanation": "The Bipartisan American Affordability and Jobs Act was introduced to speed up infrastructure permitting and shift grid upgrade costs from regular ratepayers to data center developers. Simultaneously, high interest rates caused firms like 10x Cloud to pause data center construction due to funding delays in bloomberg-surveillance-2d8a4ffac2 and indicator-65d617a0b8.",
+   "item_ids": [
+    "bloomberg-surveillance-2d8a4ffac2",
+    "indicator-65d617a0b8"
+   ]
+  },
+  {
+   "title": "Australia social media ban acts as a behavioral nudge for youth",
+   "explanation": "Early data from Australia's social media ban for children under 16 showed that usage dropped modestly from 86% to 81.5% over a four-week period. Economists noted that the rule functions primarily as a behavioral nudge altering family choices rather than relying on direct enforcement in indicator-65d617a0b8.",
+   "item_ids": [
+    "indicator-65d617a0b8"
+   ]
+  },
+  {
+   "title": "GameStop lists massive memorabilia collection on eBay",
+   "explanation": "GameStop listed a 14,000-piece memorabilia collection called the Game Informer Vault on eBay, which quickly hit a $100 million bidding limit following prior takeover attempts in indicator-65d617a0b8.",
+   "item_ids": [
+    "indicator-65d617a0b8"
+   ]
+  },
+  {
+   "title": "Principal Financial Group experiences major cyber outage affecting 401(k) accounts",
+   "explanation": "A cyber outage at Principal Financial Group blocked access for 83 million global customers, highlighting that retirement accounts lack the federal deposit insurance protections of traditional bank deposits in squawk-pod-8354133574.",
+   "item_ids": [
+    "squawk-pod-8354133574"
+   ]
+  }
+ ],
+ "concept_of_the_day": {
+  "concept": "Operating leverage",
+  "explanation": "Operating leverage measures how a company's fixed and variable costs affect its operating income when revenues change. High operating leverage means a firm has large fixed costs relative to variable costs, causing profits to magnify rapidly when sales rise. However, it works in reverse when sales contract; if revenue drops, profits fall much faster because fixed costs remain constant. This dynamic was highlighted regarding Nvidia, where analysts noted that slowing revenue growth or a drop in sales could severely decimate profit margins."
+ },
+ "watch_for": [
+  "January Fed meeting rate decision and probability of further hikes",
+  "April Fed meeting interest rate expectations"
+ ]
+}

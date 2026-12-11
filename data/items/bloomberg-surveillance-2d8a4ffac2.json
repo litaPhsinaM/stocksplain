@@ -1,0 +1,101 @@
+{
+ "id": "bloomberg-surveillance-2d8a4ffac2",
+ "source_id": "bloomberg-surveillance",
+ "source_name": "Bloomberg Surveillance",
+ "kind": "podcast",
+ "title": "Bloomberg Surveillance TV: December 10th, 2026",
+ "url": "https://omny.fm/shows/bloomberg-surveillance/bloomberg-surveillance-tv-december-10th-2026",
+ "media_url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8e704079-ca57-4eac-9741-ae27003e2b7f/43068f1d-778f-4606-bc74-b51c0121819e/audio.mp3?utm_source=Podcast&in_playlist=9739700c-72c3-4176-ae55-ae27003e2b96",
+ "published": "2026-12-10",
+ "duration": 2110,
+ "digest_date": "2026-12-11",
+ "backend": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "summary": {
+  "segments": [
+   "Stocks fall on slowing data",
+   "Fed policy and rate outlook",
+   "Market valuations and cash generation",
+   "Tech capex and AI outlook",
+   "Federal Reserve rate decisions"
+  ],
+  "headline": "Stocks slide on tech capex and rate outlook",
+  "tldr": "Markets face headwinds as tech capex plans stall, rate cuts remain uncertain due to high inflation, and structural debt pressures impact the economy. Analysts debate the true impact of AI productivity and the long-term outlook for equities versus credit.",
+  "key_points": [
+   {
+    "point": "Stocks fell, led by a selloff in tech and cloud companies as companies like 10x Cloud announced pausing construction on high-stakes data centers due to funding delays.",
+    "why_it_matters": "Demonstrates the ripple effect of funding constraints and high interest rates on major infrastructure projects."
+   },
+   {
+    "point": "Rick Rieder (BlackRock) noted that the overnight funds rate remains too high as a response to core PCE above target, while housing and rental costs drive inflation higher.",
+    "why_it_matters": "Explains why monetary policy remains restrictive despite cooling in other sectors of the economy."
+   },
+   {
+    "point": "Productivity is surging, growing at a 6x greater influence in the economy today due to early pre-AI, pre-automation, and pre-robotics adoption.",
+    "why_it_matters": "Suggests that structural efficiency gains may help lower inflation without requiring severe economic contraction."
+   },
+   {
+    "point": "Equity valuations remain rich compared to credit, and companies are issuing a record amount of equity, reducing reliance on debt.",
+    "why_it_matters": "Shows how companies are adapting to higher borrowing costs by shifting capital structures."
+   },
+   {
+    "point": "The Federal Reserve cut rates by 25 basis points, but the dot plot suggests a cautious path forward for further cuts.",
+    "why_it_matters": "Highlights the delicate balance central bankers must strike between supporting growth and controlling inflation."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "-2%",
+    "context": "Labor costs dropped by 2%, signaling a productivity surge in the economy."
+   },
+   {
+    "figure": "$145B",
+    "context": "The Treasury's cost of 100 basis point hikes on the debt."
+   },
+   {
+    "figure": "40%",
+    "context": "Of S&P 500 earnings are concentrated in just 10 names."
+   }
+  ],
+  "lesson": "When a company's borrowing costs rise, it shifts away from debt and toward equity issuance, altering its capital structure and changing stock market dynamics.",
+  "opinions_and_predictions": [
+   "Rick Rieder (BlackRock) thinks the overnight funds rate is not a terrible effective tool for managing velocity.",
+   "Rick Rieder (BlackRock) believes that inflation will naturally come down as productivity surges.",
+   "A guest thinks equities are overvalued and credit offers better risk-adjusted returns."
+  ],
+  "tickers": [
+   "BlackRock (BLK)"
+  ],
+  "glossary": [
+   {
+    "term": "Capex",
+    "definition": "Money spent by a company to acquire, upgrade, and maintain physical assets such as property, buildings, or equipment.",
+    "example": "A tech company spending billions on building data centers."
+   },
+   {
+    "term": "Core PCE",
+    "definition": "The Personal Consumption Expenditures price index excluding food and energy, closely watched by the Federal Reserve for inflation trends.",
+    "example": "The Fed uses core PCE to gauge underlying inflation pressures."
+   },
+   {
+    "term": "Dot plot",
+    "definition": "A chart published by the Federal Reserve showing each official's projection for the future path of interest rates.",
+    "example": "The dot plot shows policymakers expect two more rate cuts this year."
+   },
+   {
+    "term": "Productivity",
+    "definition": "The measure of output per worker per hour, indicating how efficiently an economy produces goods and services.",
+    "example": "A 2% drop in labor costs signals a surge in productivity."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "interest rates",
+   "ai stocks",
+   "inflation",
+   "economy"
+  ],
+  "quality_note": "The episode features substantive analysis from institutional investors and market strategists, backed by economic data and earnings reports.",
+  "worth_reading": true
+ }
+}

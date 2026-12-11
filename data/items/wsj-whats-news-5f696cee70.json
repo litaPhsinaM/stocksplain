@@ -1,0 +1,102 @@
+{
+ "id": "wsj-whats-news-5f696cee70",
+ "source_id": "wsj-whats-news",
+ "source_name": "WSJ What's News",
+ "kind": "podcast",
+ "title": "Indexes Slide 3% on Worries That Fed Could Tank Market Rally",
+ "url": "https://www.wsj.com/podcasts/whats-news",
+ "media_url": "https://dowjones.simplecastaudio.com/3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b/episodes/66fc6a06-7619-444a-a0ce-2af4cd117d34/audio/128/default.mp3?aid=rss_feed&awCollectionId=3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b&awEpisodeId=66fc6a06-7619-444a-a0ce-2af4cd117d34&feed=BA5QWI2p",
+ "published": "2026-12-10",
+ "duration": 760,
+ "digest_date": "2026-12-11",
+ "backend": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "summary": {
+  "segments": [
+   "Inflation and market sell-off",
+   "Israel's new government",
+   "Nvidia's Capitol Hill hearing",
+   "Senate avoids government shutdown",
+   "New Fed rules for US banks",
+   "Brain-based treatments for back pain",
+   "Beer cocktails gain popularity"
+  ],
+  "headline": "US indexes slide 3% on inflation worries; Senate moves to avert government shutdown",
+  "tldr": "US stock indexes fell 3% as persistent inflation raised concerns over potential Federal Reserve rate hikes. Meanwhile, political shifts occurred in Israel, Nvidia's CEO addressed chip supply rules in Congress, the Senate prepared to pass a short-term funding bill, and the Fed relaxed capital requirements for banks.",
+  "key_points": [
+   {
+    "point": "Labor Department data showed that over the past 12 months, prices were up by 3.7% in November, compared to an estimated 4% in October.",
+    "why_it_matters": "While inflation cooled slightly, it remains above the Federal Reserve's 2% target, keeping the possibility of further interest rate hikes alive."
+   },
+   {
+    "point": "All three major stock indexes finished down 3%, the Dow sank over 1,500 points, and the volatility index rose over 20%.",
+    "why_it_matters": "Investors worried that persistent inflation could lead to continued interest rate increases that might derail the multi-year market rally."
+   },
+   {
+    "point": "Israeli lawmakers voted to oust Benjamin Netanyahu as prime minister, with centrist Gadi Eisenkot winning a majority to form a diverse, fragile coalition government.",
+    "why_it_matters": "This marks a major political transition in Israel, bringing in a leader who intends to work with US plans on Gaza and tackle domestic issues."
+   },
+   {
+    "point": "Nvidia CEO Jensen Huang told the House Intelligence Committee that the company will adopt stricter standards and keep ownership of processors to prevent unauthorized chips from going to China.",
+    "why_it_matters": "Tighter supply chain controls address national security and diversion concerns regarding high-end artificial intelligence hardware."
+   },
+   {
+    "point": "The Federal Reserve approved a new set of rules allowing US banks to hold billions of dollars less in capital, with a 4-3 governor vote.",
+    "why_it_matters": "The change rolls back post-2008 crisis requirements to remove burdens, though critics argue it leaves the financial system more vulnerable to volatility."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "3.7%",
+    "context": "Prices were up by this amount over the 12 months ending in November."
+   },
+   {
+    "figure": "-3%",
+    "context": "All three major stock indexes finished down by this percentage following the inflation report."
+   },
+   {
+    "figure": "1,500",
+    "context": "The number of points the Dow sank during the broad market sell-off."
+   },
+   {
+    "figure": "4-3",
+    "context": "The voting margin by Fed governors in favor of the new bank capital rules."
+   }
+  ],
+  "lesson": "When inflation remains above central bank targets, markets react negatively to the prospect of higher interest rates because tighter monetary policy increases borrowing costs and slows economic activity.",
+  "opinions_and_predictions": [
+   "Matt Grossman (Journal Economics reporter) thinks that ongoing consumer spending on travel and dining shows forces sustaining inflation that are concerning for Fed officials looking ahead to next year.",
+   "Analysts say Israel's new coalition government is fragile because it contains many different moving parts and conflicting interests.",
+   "Laura Cooper (Beverages reporter) thinks that beer cocktails will not buoy the entire beer industry, but they serve as a way to initiate new drinkers into beer."
+  ],
+  "tickers": [
+   "Nvidia (NVDA)"
+  ],
+  "glossary": [
+   {
+    "term": "Inflation",
+    "definition": "The general increase in prices and fall in the purchasing value of money over time.",
+    "example": "Prices were up by 3.7% over the past 12 months in November."
+   },
+   {
+    "term": "Volatility index",
+    "definition": "A measure of market expectations of near-term price changes, often referred to as the market's fear gauge.",
+    "example": "The volatility index shot up more than 20% during the stock sell-off."
+   },
+   {
+    "term": "Safe haven asset",
+    "definition": "An investment that is expected to retain or increase in value during times of market turbulence or economic uncertainty.",
+    "example": "The US dollar touched its highest level since early last year as a safe haven asset."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "inflation",
+   "interest rates",
+   "stock market",
+   "banking regulation"
+  ],
+  "quality_note": "The episode features reporting and commentary from Wall Street Journal journalists and editors, alongside official data and direct statements from public figures and executives.",
+  "worth_reading": true
+ }
+}
