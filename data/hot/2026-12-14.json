@@ -1,68 +1,250 @@
 {
  "date": "2026-12-14",
- "edition": "am",
- "updated": "5:42 am ET",
+ "edition": "pm",
+ "updated": "12:38 pm ET",
  "topics": [
   {
-   "title": "BP sells North Sea business in $3.6 billion deal",
-   "explanation": "BP has agreed to sell its UK North Sea oil and gas operations to Serica Energy for $3.6 billion. The divestment marks the end of 60 years of production in the region and is expected to spark debate over Britain's future energy strategy.",
-   "why_it_matters": "Investors are closely watching how BP will deploy the proceeds from this sale, with potential options including debt reduction, further growth investments, or share buybacks.",
+   "title": "G20 summit in Florida brings world leaders together amid trade and geopolitical tensions",
+   "explanation": "World leaders, including President Donald Trump and China's President Xi Jinping, have gathered in Miami for the G20 summit. The meeting is expected to cover critical issues including AI safety, trade policy, and ongoing international conflicts.",
+   "why_it_matters": "The summit serves as a key venue for major economies to negotiate trade deals and address geopolitical risks that directly impact global market stability.",
+   "tickers": [],
+   "beat": "policy",
+   "headline_ids": [
+    "h43997896",
+    "h4cf4d62a",
+    "h8eb2df58",
+    "h3dada397",
+    "h68add8e9"
+   ]
+  },
+  {
+   "title": "Anthropic gains Wall Street support following end of IPO quiet period",
+   "explanation": "Major investment banks, including Citi, JPMorgan, and Morgan Stanley, have initiated coverage on AI company Anthropic with 'buy' ratings. This follows the expiration of the mandatory quiet period after the company's recent stock market debut.",
+   "why_it_matters": "Analyst ratings can significantly influence investor sentiment and trading volume for newly public companies, particularly in the high-growth AI sector.",
+   "tickers": [],
+   "beat": "markets",
+   "headline_ids": [
+    "hc6e0af66",
+    "h7ba9ca62"
+   ]
+  },
+  {
+   "title": "BP to exit North Sea production in $3.6 billion deal",
+   "explanation": "BP has agreed to sell its North Sea oil and gas assets for $3.6 billion. The move marks a significant shift for the energy giant as it reevaluates its long-term production strategy.",
+   "why_it_matters": "Large divestments by major energy companies can signal broader shifts in industry capital allocation and impact regional energy supply strategies.",
    "tickers": [
     "BP"
    ],
-   "beat": "markets",
+   "beat": "energy",
    "headline_ids": [
     "h34746ed6",
-    "hdfc3c1e1",
-    "h39bcacb2"
+    "ha0ccd885",
+    "hdfc3c1e1"
    ]
   },
   {
-   "title": "Anthropic faces market scrutiny following IPO lockup expiry",
-   "explanation": "Shares of AI company Anthropic fell as post-IPO lockup restrictions expired, potentially increasing selling pressure. Meanwhile, the company's CEO Dario Amodei has been vocal about the need for the US to maintain its AI lead over China and the unpredictable nature of the technology.",
-   "why_it_matters": "As a major player in the AI sector, Anthropic's stock performance and its CEO's warnings about AI safety and competition provide insight into the broader risks and volatility currently facing the artificial intelligence industry.",
-   "tickers": [],
+   "title": "Google expands AI agent capabilities to compete with industry rivals",
+   "explanation": "Google is rolling out a new, redesigned Gemini AI agent capable of managing schedules, making purchases, and interacting with other apps. This launch is a direct effort to compete with other AI agents like Meta's Muse and OpenAI's offerings.",
+   "why_it_matters": "The race to develop functional AI agents is a major front in the artificial intelligence sector, with companies vying for dominance in user productivity and digital assistance.",
+   "tickers": [
+    "GOOGL"
+   ],
    "beat": "tech",
    "headline_ids": [
-    "h186970d9",
-    "h7031ef18",
-    "hd58eb75c",
-    "haea43f2c",
-    "hd62b67d0"
+    "hbeb531d9",
+    "h9c625edf",
+    "h9438f0ee",
+    "h46f3f067",
+    "h1bea0156"
    ]
   },
   {
-   "title": "Global cyberattacks disrupt major Australian companies",
-   "explanation": "A wave of cyberattacks has hit several major Australian firms, including supermarket giant Woolworths, Origin Energy, and Monash IVF Group. The incidents have disrupted supply chains and led to the leaking of private patient data.",
-   "why_it_matters": "These attacks highlight the increasing vulnerability of critical infrastructure and large corporations to cyber threats, which can have immediate impacts on business operations and market sentiment.",
-   "tickers": [],
-   "beat": "tech",
+   "title": "Stellantis to idle nine North American plants to manage inventory",
+   "explanation": "Automaker Stellantis announced plans to idle nine of its North American assembly plants for varying durations. The company aims to reduce high inventory levels and cut operational costs.",
+   "why_it_matters": "Production halts at major automakers can indicate slowing consumer demand and have ripple effects on the company's financial performance and supply chain partners.",
+   "tickers": [
+    "STLA"
+   ],
+   "beat": "markets",
    "headline_ids": [
-    "hddbe646f",
-    "hd3ad1759"
+    "hcc93fb84",
+    "h82a6cea3"
    ]
   },
   {
-   "title": "Japan's business confidence hits highest level since 1991",
-   "explanation": "Confidence among large Japanese manufacturers has reached its highest point in over three decades, according to the latest Tankan survey. This optimism is fueling expectations that the Bank of Japan will proceed with interest rate hikes.",
-   "why_it_matters": "Stronger business sentiment and potential rate hikes in Japan could influence global currency markets and the attractiveness of Japanese equities for international investors.",
+   "title": "India's retail inflation rises to 6.17% in November",
+   "explanation": "Retail inflation in India reached 6.17% in November, exceeding the central bank's 6% tolerance threshold for the second consecutive month. The data suggests the Reserve Bank of India may need to consider further interest rate hikes.",
+   "why_it_matters": "Persistent inflation above target levels often forces central banks to maintain higher interest rates, which can slow economic growth and impact emerging market investments.",
    "tickers": [],
    "beat": "economy",
    "headline_ids": [
-    "hfa95b52f",
-    "h3c2c5d55"
+    "h76dedf64",
+    "h29bfc8d9"
    ]
   }
  ],
  "headlines": {
+  "h43997896": {
+   "id": "h43997896",
+   "source": "Bloomberg Politics",
+   "beat": "policy",
+   "title": "Xi Is Next to Trump in G20 Family Photo, Burnham at the Back",
+   "blurb": "For a measure of who\u2019s most in Donald Trump\u2019s good graces, look no further than the \u201cfamily photo\u201d of the Group of 20 leaders.",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-14/xi-is-next-to-trump-in-g20-family-photo-burnham-at-the-back",
+   "published": "2026-12-14T17:23"
+  },
   "h34746ed6": {
    "id": "h34746ed6",
-   "source": "CNBC",
-   "beat": "markets",
-   "title": "BP agrees $3.6 billion deal to end more than 60 years of North Sea production",
+   "source": "CNBC Energy",
+   "beat": "energy",
+   "title": "BP agrees to $3.6 billion deal to exit North Sea production after more than 60 years",
    "blurb": "The deal comes ahead of BP\u2019s Strategy Day, where investors will look for clues on how CEO Meg O\u2019Neill plans to invest the company\u2019s Iran war windfall.",
    "url": "https://www.cnbc.com/2026/12/14/bp-oil-gas-deal-north-sea-production.html",
-   "published": "2026-12-14T10:33"
+   "published": "2026-12-14T12:13"
+  },
+  "h8eb2df58": {
+   "id": "h8eb2df58",
+   "source": "NPR Politics",
+   "beat": "policy",
+   "title": "Trump hosts G20 summit in Florida. And, White House holds a 'hearing' for Lisa Cook",
+   "blurb": "World leaders are expected to talk about key issues, including artificial intelligence, at the summit. And, today's hearing comes after Trump attempted to fire Cook over mortgage fraud allegations.",
+   "url": "https://www.npr.org/2026/12/14/g-s1-159140/up-first-newsletter-g20-summit-congress-lisa-cook-white-house-hearing",
+   "published": "2026-12-14T12:02"
+  },
+  "hbeb531d9": {
+   "id": "hbeb531d9",
+   "source": "The Verge",
+   "beat": "tech",
+   "title": "Gemini AI is getting a Muse-like agentic makeover",
+   "blurb": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here. While Google arguably beat Meta to AI agents with the impressive Gemini Spark earlier this year, that was initially\u2026",
+   "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+   "published": "2026-12-14T17:00"
+  },
+  "hcc93fb84": {
+   "id": "hcc93fb84",
+   "source": "CNBC",
+   "beat": "markets",
+   "title": "Stocks making the biggest moves midday: Stellantis, Skydance, Oracle, Chipotle & more",
+   "blurb": "Follow along as CNBC highlights the biggest stock moves of the day.",
+   "url": "https://www.cnbc.com/2026/12/14/stocks-making-big-moves-today-live-updates.html",
+   "published": "2026-12-14T17:35"
+  },
+  "h4cf4d62a": {
+   "id": "h4cf4d62a",
+   "source": "Bloomberg Politics",
+   "beat": "policy",
+   "title": "Trump, Xi at Odds Over Tariffs as G20 Begins With Cameras On",
+   "blurb": "It didn\u2019t take long for one of the global economy\u2019s biggest fights to spill over onto the public stage at the Group of 20 summit.",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-14/trump-xi-at-odds-over-tariffs-as-g20-begins-with-cameras-on",
+   "published": "2026-12-14T17:03"
+  },
+  "h9c625edf": {
+   "id": "h9c625edf",
+   "source": "TechCrunch",
+   "beat": "tech",
+   "title": "Google\u2019s new Gemini agent takes on Muse and Instinct",
+   "blurb": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
+   "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+   "published": "2026-12-14T17:00"
+  },
+  "hc6e0af66": {
+   "id": "hc6e0af66",
+   "source": "CNBC Markets",
+   "beat": "markets",
+   "title": "Several major banks just initiated coverage of Anthropic. Why they say it's a buy",
+   "blurb": "More than half a dozen major banks, including Citi, JPMorgan and Morgan Stanley, initiated coverage of Anthropic this week.",
+   "url": "https://www.cnbc.com/2026/12/14/anthropic-stock-analyst-ratings-price-targets.html",
+   "published": "2026-12-14T13:53"
+  },
+  "h76dedf64": {
+   "id": "h76dedf64",
+   "source": "CNBC Economy",
+   "beat": "economy",
+   "title": "India\u2019s retail inflation jumps to 6.17% in November, undershooting forecasts",
+   "blurb": "India's retail inflation is expected to remain above the central bank's threshold of 6% for three consecutive quarters, and could lead to two more rate hikes.",
+   "url": "https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html",
+   "published": "2026-12-14T11:07"
+  },
+  "h82a6cea3": {
+   "id": "h82a6cea3",
+   "source": "CNBC",
+   "beat": "markets",
+   "title": "Stellantis plans to idle nine North American plants to cut inventories, costs",
+   "blurb": "Stellantis plans to idle North American assembly plants for varying periods of time as the company attempts to lower inventories and reduce costs.",
+   "url": "https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html",
+   "published": "2026-12-14T17:32"
+  },
+  "h1bea0156": {
+   "id": "h1bea0156",
+   "source": "Ars Technica",
+   "beat": "tech",
+   "title": "The free Gemini Agent begins rolling out in Gemini app today",
+   "blurb": "The Gemini Agent lives in a single continuous chat across mobile, web, macOS, and Windows.",
+   "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+   "published": "2026-12-14T17:00"
+  },
+  "ha0ccd885": {
+   "id": "ha0ccd885",
+   "source": "BBC Business",
+   "beat": "world",
+   "title": "What's happening with BP's sell-off in the North Sea?",
+   "blurb": "BP agrees $3.6bn deal to exit North Sea after 60 years. But what could it mean?",
+   "url": "https://www.bbc.co.uk/news/videos/cm5y15w1x743o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-14T14:38"
+  },
+  "h3dada397": {
+   "id": "h3dada397",
+   "source": "NPR Politics",
+   "beat": "policy",
+   "title": "All eyes are on Trump and Xi at the Miami G20 summit",
+   "blurb": "President Trump will meet China's President Xi Jinping again this week. They will be attending a summit of world leaders in Miami starting Monday.",
+   "url": "https://www.npr.org/2026/12/13/nx-s1-6069878/all-eyes-are-on-trump-and-xi-at-the-miami-g20-summit",
+   "published": "2026-12-13T12:15"
+  },
+  "h46f3f067": {
+   "id": "h46f3f067",
+   "source": "CNBC",
+   "beat": "markets",
+   "title": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
+   "blurb": "Google's redesigned Gemini agent can make purchases, call businesses, and proactively manage users' schedules and inboxes.",
+   "url": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html",
+   "published": "2026-12-14T17:31"
+  },
+  "h7ba9ca62": {
+   "id": "h7ba9ca62",
+   "source": "MarketWatch",
+   "beat": "markets",
+   "title": "The Anthropic post-IPO quiet period is over. Here\u2019s how Wall Street banks are valuing the AI giant.",
+   "blurb": "The Wall Street banks that underwrote Anthropic\u2019s stock-market offering are giving one word of advice now that the post-IPO quiet period is over: buy.",
+   "url": "https://www.marketwatch.com/story/the-quiet-period-on-anthropic-is-over-how-wall-street-banks-are-valuing-the-ai-giant-ce1d67a5?mod=mw_rss_topstories",
+   "published": "2026-12-14T16:11"
+  },
+  "h68add8e9": {
+   "id": "h68add8e9",
+   "source": "Bloomberg Markets",
+   "beat": "markets",
+   "title": "World Leaders Are in Florida for the G20 Summit",
+   "blurb": "Leaders including Donald Trump, Xi Jinping, Sanae Takaichi and Narendra Modi have gathered for the G20 in Florida. (Source: Bloomberg)",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-14/world-leaders-are-in-florida-for-the-g20-summit-video",
+   "published": "2026-12-14T17:09"
+  },
+  "h9438f0ee": {
+   "id": "h9438f0ee",
+   "source": "Bloomberg Technology",
+   "beat": "tech",
+   "title": "Google Launches Gemini AI Agent to Compete With Meta, OpenAI",
+   "blurb": "Google announced a new AI agent designed to help users complete everyday tasks, marking the company\u2019s most direct move yet into a burgeoning new front in the artificial intelligence race.",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-14/google-launches-gemini-ai-agent-to-compete-with-meta-openai",
+   "published": "2026-12-14T17:00"
+  },
+  "h29bfc8d9": {
+   "id": "h29bfc8d9",
+   "source": "Bloomberg Economics",
+   "beat": "economy",
+   "title": "Indian Inflation, Record Trade Deficit Keep RBI Under Pressure",
+   "blurb": "India\u2019s inflation breached the central bank\u2019s 6% upper tolerance limit for a second straight month in November, while the trade deficit widened to a record high, suggesting policymakers still have more work to do.",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-14/indian-inflation-record-trade-deficit-keep-rbi-under-pressure",
+   "published": "2026-12-14T15:25"
   },
   "hdfc3c1e1": {
    "id": "hdfc3c1e1",
@@ -71,209 +253,119 @@
    "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
    "blurb": "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.",
    "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-14T10:01"
-  },
-  "h186970d9": {
-   "id": "h186970d9",
-   "source": "Bloomberg Technology",
-   "beat": "tech",
-   "title": "Anthropic Scores Fresh Wave of Buy Ratings as Research Curbs End",
-   "blurb": "Bullish recommendations on Anthropic PBC are piling up, as new reports from banks that underwrote its record initial public offering tout the artificial intelligence company\u2019s market dominance and strong growth prospects.",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-14/anthropic-scores-fresh-wave-of-buy-ratings-as-research-curbs-end",
-   "published": "2026-12-14T06:52"
-  },
-  "hddbe646f": {
-   "id": "hddbe646f",
-   "source": "Bloomberg Economics",
-   "beat": "economy",
-   "title": "Woolworths Hack Roils Australian Farm Supply Chains at Christmas",
-   "blurb": "Australia\u2019s agriculture sector is struggling to reroute supply chains as a major hack targeting supermarket giant Woolworths Group Ltd. leaves empty shelves in cities and oversupply at farm gates right before the festive season.",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-14/woolworths-hack-roils-australian-farm-supply-chains-at-christmas",
-   "published": "2026-12-14T03:32"
-  },
-  "h39bcacb2": {
-   "id": "h39bcacb2",
-   "source": "Bloomberg Markets",
-   "beat": "markets",
-   "title": "BP Sells North Sea Business to Serica for $3.6 Billion",
-   "blurb": "BP agreed to sell its UK North Sea business for as much as $3.6 billion to Serica, making the British oil major the final global energy giant to dismantle its standalone unit in the aging basin. Bloomberg's James Herron reports. (Source: Bloomberg)",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-14/bp-sells-north-sea-business-to-serica-for-3-6-billion-video",
-   "published": "2026-12-14T08:42"
-  },
-  "h7031ef18": {
-   "id": "h7031ef18",
-   "source": "Bloomberg Markets",
-   "beat": "markets",
-   "title": "Anthropic Shares Drop on IPO Lockup Expiry, New OpenAI Model",
-   "blurb": "Anthropic PBC shares fell in overnight trading ahead of the expiry of post-IPO lockup restrictions that could unleash fresh selling pressure, while rival OpenAI heightened competition with the launch of a new version of its most advanced model.",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-14/anthropic-shares-drop-on-lockup-jitters-new-openai-model",
-   "published": "2026-12-14T05:54"
-  },
-  "hfa95b52f": {
-   "id": "hfa95b52f",
-   "source": "Bloomberg Economics",
-   "beat": "economy",
-   "title": "Tankan Rises to Highest Since 1991, Bolsters Case for BOJ Hike",
-   "blurb": "Confidence among Japan\u2019s large manufacturers rose to the highest level since 1991, reinforcing expectations that the Bank of Japan will raise interest rates later this week, with more to come next year.",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-13/boj-s-key-business-sentiment-gauge-rises-supporting-rate-hike",
-   "published": "2026-12-13T23:57"
-  },
-  "h3c2c5d55": {
-   "id": "h3c2c5d55",
-   "source": "Financial Times",
-   "beat": "world",
-   "title": "Japan Inc reports most bullish sentiment in three decades",
-   "blurb": "Bank of Japan\u2019s quarterly business confidence survey notches longest streak of optimism in 25 years",
-   "url": "https://www.ft.com/content/2b3bebcf-c6f1-499e-a272-aef47725c4e0?syn-25a6b1a6=1",
-   "published": "2026-12-14T02:50"
-  },
-  "hd58eb75c": {
-   "id": "hd58eb75c",
-   "source": "Bloomberg Technology",
-   "beat": "tech",
-   "title": "Anthropic\u2019s Amodei Says US Must Overtake China on AI",
-   "blurb": "Anthropic CEO and cofounder Dario Amodei has told CBS\u2019s 60 Minutes that the US must maintain its lead over China in artificial intelligence, saying dictatorships could deploy the technology for hacking, mass surveillance and military domination. Bloomberg\u2019s Yvonne Man and\u2026",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-14/anthropic-s-amodei-says-us-must-overtake-china-on-ai-video",
-   "published": "2026-12-14T02:49"
-  },
-  "haea43f2c": {
-   "id": "haea43f2c",
-   "source": "Bloomberg Technology",
-   "beat": "tech",
-   "title": "Anthropic CEO Says None of Its AI Too Risky to Release",
-   "blurb": "Anthropic PBC Chief Executive Officer Dario Amodei said the artificial intelligence company has no models that it considers too dangerous or unpredictable to release, as it continues to assess the risks posed by increasingly powerful AI systems.",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-14/anthropic-ceo-says-none-of-its-models-too-dangerous-to-release",
-   "published": "2026-12-14T01:24"
-  },
-  "hd62b67d0": {
-   "id": "hd62b67d0",
-   "source": "CNBC",
-   "beat": "markets",
-   "title": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
-   "blurb": "Anthropic CEO Dario Amodei said people in the chip and software industries, like Jensen Huang and Mark Zuckerberg, don't understand the nature of AI systems.",
-   "url": "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html",
-   "published": "2026-12-13T15:46"
-  },
-  "hd3ad1759": {
-   "id": "hd3ad1759",
-   "source": "Bloomberg Technology",
-   "beat": "tech",
-   "title": "Australia Cyberassault Escalates With Origin Hack, Leaks",
-   "blurb": "The wave of cyberattacks engulfing Australia escalated Monday, as Woolworths Group Ltd. said it\u2019s unable to provide a timeline for online shopping to resume, private details of patients at fertility clinic Monash IVF Group Ltd. were published online, and Origin Energy Ltd.\u2026",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-13/albanese-meets-ai-chiefs-as-fallout-from-cyberattacks-lingers",
-   "published": "2026-12-13T21:19"
+   "published": "2026-12-14T12:31"
   }
  },
  "latest": [
   {
-   "id": "h7383e935",
-   "source": "Bloomberg Politics",
-   "beat": "policy",
-   "title": "EU Trade Chief Sefcovic on China Talks, US Match Act",
-   "blurb": "European Union trade chief Maros Sefcovic comments on talks between EU leaders and Chinese President Xi Jinping, during which Xi acknowledged that China\u2019s trade imbalance with the EU is a problem. Sefcovic also discusses the US Match Act, which would tighten export controls on\u2026",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-14/eu-says-china-s-concession-on-imbalances-is-meaningful-video",
-   "published": "2026-12-14T10:34"
-  },
-  {
-   "id": "h34746ed6",
-   "source": "CNBC",
-   "beat": "markets",
-   "title": "BP agrees $3.6 billion deal to end more than 60 years of North Sea production",
-   "blurb": "The deal comes ahead of BP\u2019s Strategy Day, where investors will look for clues on how CEO Meg O\u2019Neill plans to invest the company\u2019s Iran war windfall.",
-   "url": "https://www.cnbc.com/2026/12/14/bp-oil-gas-deal-north-sea-production.html",
-   "published": "2026-12-14T10:33"
-  },
-  {
-   "id": "h21c43e38",
-   "source": "WSJ Markets",
-   "beat": "markets",
-   "title": "Real Estate Investors Have Found a Neat New Way to Offset Tax: Buy a Carwash",
-   "blurb": "Property owners are buying carwash businesses because their favorable tax treatment under Trump\u2019s tax law helps offset capital gains.",
-   "url": "https://www.wsj.com/finance/investing/real-estate-investors-have-found-a-neat-new-way-to-offset-tax-buy-a-carwash-299b4e3c?mod=rss_markets_main",
-   "published": "2026-12-14T10:30"
-  },
-  {
-   "id": "he87baddf",
-   "source": "WSJ Markets",
-   "beat": "markets",
-   "title": "2027 Will Be the Year of the Chip-Backed Bond",
-   "blurb": "Shorter-term financing backed by chips could help the market adjust.",
-   "url": "https://www.wsj.com/finance/investing/2027-will-be-the-year-of-the-chip-backed-bond-4de4a291?mod=rss_markets_main",
-   "published": "2026-12-14T10:30"
-  },
-  {
-   "id": "he1ce16a4",
-   "source": "OilPrice.com",
-   "beat": "energy",
-   "title": "Iran Claims Three More Oil Tankers Hit Mines Near Hormuz",
-   "blurb": "Three oil tankers hit naval mines and caught fire east of the Strait of Hormuz early on Monday, the Iranian navy said, adding that the vessels were travelling in what Iran has designated as a \u201cprohibited area\u201d in the waters in and near the chokepoint. The three tankers were\u2026",
-   "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Three-More-Oil-Tankers-Hit-Mines-Near-Hormuz.html",
-   "published": "2026-12-14T10:30"
-  },
-  {
-   "id": "h504b3ff2",
-   "source": "Bloomberg Markets",
-   "beat": "markets",
-   "title": "French Premier Survives No-Confidence Vote in Boost for Budget",
-   "blurb": "French Prime Minister S\u00e9bastien Lecornu survived the first of four no-confidence votes on Monday, remaining on track to adopt a 2027 budget after Marine Le Pen\u2019s far-right party backed off threats to topple the government.",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-14/french-premier-survives-no-confidence-vote-in-boost-for-budget",
-   "published": "2026-12-14T10:26"
-  },
-  {
-   "id": "h0653c1f6",
-   "source": "Bloomberg Markets",
-   "beat": "markets",
-   "title": "Herm\u00e8s Gets Rare Sell Call as Barclays Sees More Pain for Luxury",
-   "blurb": "A tough year for Europe\u2019s luxury-goods stocks is unlikely to get any better in 2027, according to Barclays Plc analysts, who cut their view on the industry to negative and downgraded two sector bellwethers.",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-14/hermes-gets-rare-sell-call-as-barclays-sees-more-pain-for-luxury",
-   "published": "2026-12-14T10:25"
-  },
-  {
-   "id": "hce9a9e66",
-   "source": "CNBC",
-   "beat": "markets",
-   "title": "Last-minute revelation in Lisa Cook hearing: There\u2019s no DOJ case against her",
-   "blurb": "The Justice Department is slated to be at Lisa Cook\u2019s hearing Monday. But it isn\u2019t pursuing a case against her.",
-   "url": "https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html",
-   "published": "2026-12-14T10:25"
-  },
-  {
-   "id": "h6cef4946",
-   "source": "CNBC",
-   "beat": "markets",
-   "title": "U.S. Treasury yields edge higher as investors weigh further rates hikes",
-   "blurb": "",
-   "url": "https://www.cnbc.com/2026/12/14/treasury-yields-bonds-fed.html",
-   "published": "2026-12-14T10:18"
+   "id": "hae77276c",
+   "source": "The Verge",
+   "beat": "tech",
+   "title": "Apple CEO John Ternus says he uses AI \u2018many times a day,\u2019 and not just Siri",
+   "blurb": "If you ask John Ternus, Apple isn't \"passive\" on AI - it just doesn't want to \"ship technology for technology's sake.\" Apple's sluggish roll-out of its AI features was one of the biggest problems facing Apple's new CEO when he took over for Tim Cook earlier this year, as the\u2026",
+   "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+   "published": "2026-12-14T17:37"
   },
   {
    "id": "ha0c43680",
    "source": "CNBC",
    "beat": "markets",
-   "title": "Stock futures rise following a losing week for traders: Live updates",
+   "title": "Nasdaq wavers as Wall Street tries to recover from last week\u2019s rout: Live updates",
    "blurb": "The 30-stock Dow dropped 3.5% last week, clocking its second straight weekly decline. The S&P 500 also posted back-to-back weekly losses, sliding 3.2%.",
    "url": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html",
-   "published": "2026-12-14T10:15"
+   "published": "2026-12-14T17:35"
   },
   {
-   "id": "h3f52678e",
-   "source": "MarketWatch",
-   "beat": "markets",
-   "title": "\u2018I\u2019m so stressed\u2019: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who\u2019s right?",
-   "blurb": "\u201cShe makes $40,000 a year, and I make close to $150,000.\u201d",
-   "url": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
-   "published": "2026-12-14T10:15"
-  },
-  {
-   "id": "hc320b2a0",
+   "id": "hcc93fb84",
    "source": "CNBC",
    "beat": "markets",
-   "title": "UK says Russia \u2018almost certainly\u2019 behind energy cyberattack",
-   "blurb": "The impact of the cyberattack was limited and did not threaten Britain's energy supply, but \"the hostile intent was clear,\" the U.K. government said.",
-   "url": "https://www.cnbc.com/2026/12/14/uk-cyberattack-russia-energy.html",
-   "published": "2026-12-14T10:08"
+   "title": "Stocks making the biggest moves midday: Stellantis, Skydance, Oracle, Chipotle & more",
+   "blurb": "Follow along as CNBC highlights the biggest stock moves of the day.",
+   "url": "https://www.cnbc.com/2026/12/14/stocks-making-big-moves-today-live-updates.html",
+   "published": "2026-12-14T17:35"
+  },
+  {
+   "id": "h82a6cea3",
+   "source": "CNBC",
+   "beat": "markets",
+   "title": "Stellantis plans to idle nine North American plants to cut inventories, costs",
+   "blurb": "Stellantis plans to idle North American assembly plants for varying periods of time as the company attempts to lower inventories and reduce costs.",
+   "url": "https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html",
+   "published": "2026-12-14T17:32"
+  },
+  {
+   "id": "h46f3f067",
+   "source": "CNBC",
+   "beat": "markets",
+   "title": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
+   "blurb": "Google's redesigned Gemini agent can make purchases, call businesses, and proactively manage users' schedules and inboxes.",
+   "url": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html",
+   "published": "2026-12-14T17:31"
+  },
+  {
+   "id": "h2f302ba9",
+   "source": "MarketWatch",
+   "beat": "markets",
+   "title": "My wife and I bought a beach house in Orange County 15 years ago. Here\u2019s why I regret it.",
+   "blurb": "\u201cMy wife loves it and calls it her happy place.\u201d",
+   "url": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
+   "published": "2026-12-14T17:31"
+  },
+  {
+   "id": "he3f4ebcd",
+   "source": "OilPrice.com",
+   "beat": "energy",
+   "title": "India\u2019s Midwest Energy to Boost Domestic Rare Earth Output",
+   "blurb": "Indian clean technology company Midwest Energy has just opened India\u2019s first manufacturing site for sintered neodymium-iron-boron magnets, and plans to boost rare earth magnet capacity by 2029. Midwest Energy opened on Monday a manufacturing plant in Hyderabad, India\u2019s first\u2026",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/Indias-Midwest-Energy-to-Boost-Domestic-Rare-Earth-Output.html",
+   "published": "2026-12-14T17:30"
+  },
+  {
+   "id": "hd60aef18",
+   "source": "Bloomberg Markets",
+   "beat": "markets",
+   "title": "Wall Street Regulator Warns Broker-Dealers of Microcap IPO",
+   "blurb": "Broker-dealers that help small foreign companies debut on US stock exchanges need to ensure proper supervision, beef up due diligence, and tighten anti-money laundering controls, the industry\u2019s self-regulator said in a report.",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-14/wall-street-regulator-warns-broker-dealers-of-microcap-ipo",
+   "published": "2026-12-14T17:24"
+  },
+  {
+   "id": "h6480f444",
+   "source": "WSJ Markets",
+   "beat": "markets",
+   "title": "Financial Services Roundup: Market Talk",
+   "blurb": "Find insight on Ebitcoin, European insurance stocks and more in the latest Market Talks covering Financial Services.",
+   "url": "https://www.wsj.com/business/financial-services-roundup-market-talk-756f5a85?mod=rss_markets_main",
+   "published": "2026-12-14T17:24"
+  },
+  {
+   "id": "h4bc9bd32",
+   "source": "WSJ Markets",
+   "beat": "markets",
+   "title": "Tech, Media & Telecom Roundup: Market Talk",
+   "blurb": "Find insight on Enghouse Systems, Anthropic and more in the latest Market Talks covering Technology, Media and Telecom.",
+   "url": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-8b2bfeee?mod=rss_markets_main",
+   "published": "2026-12-14T17:23"
+  },
+  {
+   "id": "h52bfdf89",
+   "source": "WSJ Markets",
+   "beat": "markets",
+   "title": "Energy & Utilities Roundup: Market Talk",
+   "blurb": "Find insight on Serica Energy, BP, Bangchak Corp. and more in the latest Market Talks covering Energy and Utilities.",
+   "url": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-a2e5f7cf?mod=rss_markets_main",
+   "published": "2026-12-14T17:23"
+  },
+  {
+   "id": "h198c5dca",
+   "source": "WSJ Markets",
+   "beat": "markets",
+   "title": "Health Care Roundup: Market Talk",
+   "blurb": "Find insight on AstraZeneca, Novo Nordisk, Bausch Health and more in the latest Market Talks covering Health Care.",
+   "url": "https://www.wsj.com/business/health-care-roundup-market-talk-f9a25083?mod=rss_markets_main",
+   "published": "2026-12-14T17:23"
   }
  ],
  "feeds": 27,
- "scanned": 168
+ "scanned": 204
 }

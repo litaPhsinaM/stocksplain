@@ -1,0 +1,108 @@
+{
+ "id": "wsj-whats-news-861f540f49",
+ "source_id": "wsj-whats-news",
+ "source_name": "WSJ What's News",
+ "kind": "podcast",
+ "title": "Why Deadly Blasts in Serbia Have Europe\u2019s Arms Industry on Edge",
+ "url": "https://www.wsj.com/podcasts/whats-news",
+ "media_url": "https://dowjones.simplecastaudio.com/3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b/episodes/b393940e-3b2a-4ab0-a9fb-4bff57f855fc/audio/128/default.mp3?aid=rss_feed&awCollectionId=3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b&awEpisodeId=b393940e-3b2a-4ab0-a9fb-4bff57f855fc&feed=BA5QWI2p",
+ "published": "2026-12-14",
+ "duration": 883,
+ "digest_date": "2026-12-14",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "Serbian munitions factory explosion",
+   "G20 summit and Trump-Xi meeting",
+   "Israeli PM Eisenkot visits Trump",
+   "US midterm election results",
+   "BP sells UK North Sea business",
+   "Wall Street joins Bitcoin security consortium",
+   "Trump Media merger vote",
+   "Elon Musk data center noise solution"
+  ],
+  "headline": "Serbian factory blast hits Ukraine supply; Wall Street joins Bitcoin security effort",
+  "tldr": "A major explosion at a Serbian explosives factory threatens European ammunition supplies for Ukraine. Meanwhile, financial giants are partnering with developers to protect Bitcoin from future quantum computing threats.",
+  "key_points": [
+   {
+    "point": "A Serbian factory explosion destroyed a key source of TNT for the European defense industry.",
+    "why_it_matters": "The facility was one of only two in Europe producing TNT, creating a potential bottleneck for regional rearmament efforts."
+   },
+   {
+    "point": "BlackRock and Fidelity joined a consortium of nine companies to fund Bitcoin security upgrades.",
+    "why_it_matters": "As Wall Street increases its holdings of Bitcoin through ETFs, these firms are taking a direct role in protecting the network from potential code-breaking threats."
+   },
+   {
+    "point": "BP is selling its UK North Sea oil business to Serica Energy for up to $3.6 billion.",
+    "why_it_matters": "The move reflects a broader trend of major energy companies divesting from complex, mature drilling basins to focus on higher-value projects."
+   },
+   {
+    "point": "Elon Musk's AI company is proposing a 64-foot wall to mitigate noise complaints from a Mississippi data center.",
+    "why_it_matters": "The project highlights the growing tension between the rapid expansion of power-hungry, noisy AI infrastructure and local residential communities."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "$3.6 billion",
+    "context": "The maximum price BP agreed to accept for the sale of its UK North Sea business."
+   },
+   {
+    "figure": "260 to 175",
+    "context": "The final House seat majority for Democrats following the conclusion of midterm runoffs."
+   },
+   {
+    "figure": "-75%",
+    "context": "The approximate decline in Trump Media shares over the current year."
+   },
+   {
+    "figure": "64 feet",
+    "context": "The height of the proposed sound-blocking wall for a Mississippi data center."
+   }
+  ],
+  "lesson": "When a critical node in a global supply chain is disrupted, the scarcity of specialized materials (like TNT) creates ripple effects that impact the production capacity of entire industries.",
+  "opinions_and_predictions": [
+   "Boyan Pancevski (WSJ) suggests the Serbian factory explosion could be sabotage, noting past attacks on Ukrainian supply chain facilities.",
+   "Vicky Ga (WSJ) notes that some investors believe asset managers like BlackRock and Fidelity will gain significant influence over Bitcoin governance through their security investments."
+  ],
+  "tickers": [
+   "BP (BP)",
+   "BlackRock (BLK)",
+   "Fidelity (FNF)",
+   "Coinbase (COIN)",
+   "Galaxy Digital (GLXY)",
+   "Trump Media (DJT)"
+  ],
+  "glossary": [
+   {
+    "term": "Divestment",
+    "definition": "The process of selling off subsidiary assets, investments, or business units.",
+    "example": "BP is divesting its North Sea business to focus on other projects."
+   },
+   {
+    "term": "Exchange Traded Fund (ETF)",
+    "definition": "A type of investment fund that holds assets like stocks or commodities and trades on a stock exchange like a regular share.",
+    "example": "Wall Street firms launched Bitcoin ETFs to allow easier access to the asset."
+   },
+   {
+    "term": "Quantum computing",
+    "definition": "A type of advanced computing that uses quantum mechanics to solve problems much faster than traditional computers.",
+    "example": "There are fears that quantum computing could eventually crack Bitcoin's encryption."
+   },
+   {
+    "term": "Consortium",
+    "definition": "An association of two or more individuals or companies with the objective of participating in a common activity.",
+    "example": "Nine companies formed a consortium to fund Bitcoin security research."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "geopolitics",
+   "energy",
+   "cryptocurrency",
+   "infrastructure"
+  ],
+  "quality_note": "The report relies on a mix of on-the-ground reporting from WSJ correspondents and industry-standard financial news, with clear attribution for speculative claims.",
+  "worth_reading": true
+ }
+}

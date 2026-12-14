@@ -1,0 +1,104 @@
+{
+ "id": "animal-spirits-624bddb86b",
+ "source_id": "animal-spirits",
+ "source_name": "Animal Spirits",
+ "kind": "podcast",
+ "title": "Talk Your Book: Investing Beyond the Agg",
+ "url": "https://pdst.fm/e/mgln.ai/e/309/traffic.megaphone.fm/TCP7737075826.mp3",
+ "media_url": "https://pdst.fm/e/mgln.ai/e/309/traffic.megaphone.fm/TCP7737075826.mp3",
+ "published": "2026-12-14",
+ "duration": 1815,
+ "digest_date": "2026-12-14",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "Bond market interest and diversification",
+   "Active vs index bond management",
+   "Liquidity risk in bond markets",
+   "Agency mortgage-backed securities strategy",
+   "Bond market reaction to AI growth",
+   "Bond portfolio construction and constraints"
+  ],
+  "headline": "Bond market diversification beyond the aggregate index; navigating AI-driven debt supply",
+  "tldr": "Bond managers are increasingly looking beyond traditional aggregate indices to find yield and diversification. The current market environment, characterized by high AI-related debt issuance and shifting economic cycles, requires active management to navigate liquidity risks and credit quality.",
+  "key_points": [
+   {
+    "point": "Active bond management allows for avoiding overexposure to the largest debt issuers, which does not always correlate with the best risk-adjusted returns.",
+    "why_it_matters": "Relying solely on market-cap-weighted bond indices can force investors to hold excessive debt from companies that may struggle during interest rate spikes."
+   },
+   {
+    "point": "Andrew Cisarowski (Eaton Vance) uses agency mortgage-backed securities as a core holding because they offer attractive spreads over Treasuries without credit risk.",
+    "why_it_matters": "These securities provide a stable income source while managers wait for better opportunities in riskier credit sectors."
+   },
+   {
+    "point": "AI hyperscalers are driving massive new bond supply, which has historically crowded out other sectors and pressured bond yields.",
+    "why_it_matters": "The rapid pace of capital raising for AI infrastructure creates a supply-demand imbalance that bond markets must digest over time."
+   },
+   {
+    "point": "Bond managers must account for both credit risk premiums and liquidity premiums to ensure portfolios can withstand market stress events.",
+    "why_it_matters": "Understanding how assets behave during liquidity crunches is essential for maintaining portfolio stability when correlations spike to one."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "46%",
+    "context": "The portion of the portfolio invested in agency residential mortgage-backed securities as of October 31, 2026."
+   },
+   {
+    "figure": "2.6%",
+    "context": "The current level of core CPI inflation mentioned as a benchmark for real yield calculations."
+   },
+   {
+    "figure": "500 basis points",
+    "context": "The magnitude of the interest rate increase that occurred as the Fed raised rates from zero."
+   }
+  ],
+  "lesson": "When a company's growth is funded by massive debt issuance, the bondholder's return is capped at par regardless of the company's equity upside, making credit selection and supply analysis more critical than in equity investing.",
+  "opinions_and_predictions": [
+   "Andrew Cisarowski (Eaton Vance) believes the 2010-2020 period of low yields was an anomaly driven by central bank intervention and financial repression.",
+   "Andrew Cisarowski (Eaton Vance) expects that bond yields will need to remain higher or spreads wider to clear the massive volume of new corporate debt supply.",
+   "Andrew Cisarowski (Eaton Vance) remains cautious on data center and AI-related debt due to political backlash and uncertainty regarding the long-term viability of all current players."
+  ],
+  "tickers": [
+   "Eaton Vance Strategic Income Fund",
+   "XAG"
+  ],
+  "glossary": [
+   {
+    "term": "Aggregate bond index",
+    "definition": "A benchmark that tracks the performance of the broad investment-grade bond market.",
+    "example": "Many investors use the 'ag' as a standard for their fixed income allocation."
+   },
+   {
+    "term": "Spread",
+    "definition": "The difference in yield between a riskier bond and a risk-free benchmark like a Treasury bond.",
+    "example": "Investors demand a wider spread to compensate for the risk of holding corporate debt."
+   },
+   {
+    "term": "Negative convexity",
+    "definition": "A characteristic of bonds where the price does not rise as much as expected when interest rates fall, often due to prepayment risk.",
+    "example": "Mortgage-backed securities often exhibit negative convexity because homeowners refinance when rates drop."
+   },
+   {
+    "term": "Hyperscalers",
+    "definition": "Large technology companies that provide massive cloud computing and data center infrastructure.",
+    "example": "Hyperscalers are currently issuing hundreds of billions in debt to fund AI build-outs."
+   },
+   {
+    "term": "Duration",
+    "definition": "A measure of a bond's sensitivity to changes in interest rates.",
+    "example": "Managing duration helps protect a portfolio when interest rates rise rapidly."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "fixed income",
+   "interest rates",
+   "ai infrastructure",
+   "bond markets"
+  ],
+  "quality_note": "The guest is a professional bond manager at a major firm; his views on market supply and strategy are based on his professional experience managing multi-sector portfolios.",
+  "worth_reading": true
+ }
+}

@@ -1,0 +1,94 @@
+{
+ "id": "bloomberg-surveillance-0fa7eed5e3",
+ "source_id": "bloomberg-surveillance",
+ "source_name": "Bloomberg Surveillance",
+ "kind": "podcast",
+ "title": "G20 and Markets",
+ "url": "https://omny.fm/shows/bloomberg-surveillance/g20-and-markets",
+ "media_url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8e704079-ca57-4eac-9741-ae27003e2b7f/5c2d1565-0514-48b8-baf2-b52000f3855f/audio.mp3?utm_source=Podcast&in_playlist=9739700c-72c3-4176-ae55-ae27003e2b96",
+ "published": "2026-12-14",
+ "duration": 1892,
+ "digest_date": "2026-12-14",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "2027 market outlook and recession fears",
+   "AI sector and infrastructure opportunities",
+   "G20 meeting and US-China trade tensions",
+   "Diversification and bond market yields",
+   "Millennial wealth and housing affordability"
+  ],
+  "headline": "2027 market outlook; US-China trade tensions at G20",
+  "tldr": "Market experts discuss the 2027 economic outlook, dismissing recession fears despite recent volatility. The conversation also covers US-China trade relations at the G20 and the shifting wealth dynamics for millennials.",
+  "key_points": [
+   {
+    "point": "Steve Chiveron (Federated Hermes) expects no recession in 2027, citing strong labor, consumer, and CAPEX data.",
+    "why_it_matters": "This suggests that current market volatility may be driven by sentiment rather than fundamental economic weakness."
+   },
+   {
+    "point": "The AI trade is shifting from chip-makers to 'agentic infrastructure' like networking, switching, and cybersecurity.",
+    "why_it_matters": "It highlights how the focus of AI investment is evolving as the technology matures beyond initial hardware needs."
+   },
+   {
+    "point": "US-China trade relations remain tense due to semiconductor export controls and potential retaliation regarding rare earth materials.",
+    "why_it_matters": "Geopolitical friction in critical supply chains can disrupt global trade and impact multinational corporate operations."
+   },
+   {
+    "point": "High-yield debt and municipal bonds offer attractive starting yields, providing a 'cushion' against equity market volatility.",
+    "why_it_matters": "Higher interest rates have made fixed-income assets more competitive with stocks for the first time in decades."
+   },
+   {
+    "point": "Millennials have accumulated more wealth than Gen X did at the same age, largely due to equity market gains and 401k participation.",
+    "why_it_matters": "This challenges the narrative that millennials are financially behind, though wealth inequality within the generation remains significant."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "22% down",
+    "context": "The KBW Bank Index decline from its mid-August peak."
+   }
+  ],
+  "lesson": "When interest rates rise, the cost of capital increases, forcing a repricing of both bond and equity markets; this makes fixed-income assets more attractive relative to stocks compared to low-rate environments.",
+  "opinions_and_predictions": [
+   "Steve Chiveron (Federated Hermes) believes financials and consumer discretionary stocks are currently undervalued.",
+   "Steve Chiveron (Federated Hermes) predicts inflation will move into the low to mid twos by March or April.",
+   "Sarah Wolf (Morgan Stanley) expects housing affordability pressures to persist for the next 5 to 10 years.",
+   "Sarah Wolf (Morgan Stanley) forecasts that the K-shaped economy will continue to worsen in the baseline outlook."
+  ],
+  "tickers": [
+   "Nvidia (NVDA)"
+  ],
+  "glossary": [
+   {
+    "term": "Agentic infrastructure",
+    "definition": "The underlying technology, such as networking and security, required to support AI systems that can perform tasks autonomously.",
+    "example": "Networking and cybersecurity are considered agentic infrastructure."
+   },
+   {
+    "term": "Earnings yield",
+    "definition": "The earnings per share divided by the share price, representing the annual return on an investment in a stock.",
+    "example": "The 10-year Treasury coupon is currently trading above the S&P 500's earnings yield."
+   },
+   {
+    "term": "K-shaped economy",
+    "definition": "An economic scenario where different sectors or groups recover at vastly different rates, leading to increased inequality.",
+    "example": "The gap between asset owners and those struggling with inflation illustrates a K-shaped economy."
+   },
+   {
+    "term": "Credit spread",
+    "definition": "The difference in yield between a corporate bond and a risk-free government bond of the same maturity.",
+    "example": "Credit spreads are currently elevated but remain relatively well-behaved."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "market outlook",
+   "ai stocks",
+   "interest rates",
+   "geopolitics"
+  ],
+  "quality_note": "The source features professional analysts and strategists providing data-backed arguments alongside market forecasts.",
+  "worth_reading": true
+ }
+}
