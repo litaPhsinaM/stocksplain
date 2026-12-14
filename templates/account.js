@@ -205,8 +205,13 @@
   const DAILY_FLAG = "want_daily_email";
   const flag = (v) => { try { if (v === undefined) return localStorage.getItem(DAILY_FLAG) === "1"; v ? localStorage.setItem(DAILY_FLAG, "1") : localStorage.removeItem(DAILY_FLAG); } catch (e) {} return false; };
   async function setDaily(on) {
-    const { error } = await sb.rpc("set_daily_email", { p_on: on });
-    if (error) { MD.toast("Couldn't update the daily email. Please try again."); return false; }
+    const { data, error } = await sb.rpc("set_daily_email", { p_on: on });
+    // The database answers false when it doesn't see a signed-in user (e.g. the session hasn't arrived yet): that
+    // saved nothing, so don't say "subscribed".
+    if (error || data !== on) {
+      MD.track("daily_email_failed", { on, why: error ? String(error.message).slice(0, 80) : "not signed in" });
+      MD.toast("Couldn't update the daily email. Please sign in and try again."); return false;
+    }
     const box = $("#acct-daily"); if (box) box.checked = on;
     document.querySelectorAll("[data-daily-mail]").forEach((c) => c.classList.toggle("dm-done", on));
     return true;
