@@ -1,0 +1,101 @@
+{
+ "id": "wsj-your-money-22e2a3db8f",
+ "source_id": "wsj-your-money",
+ "source_name": "WSJ Your Money Briefing",
+ "kind": "podcast",
+ "title": "What\u2019s News in Markets: Nvidia\u2019s Rut, Musk\u2019s Failed Mega Merger, Amazon vs. Mamdani",
+ "url": "https://www.wsj.com/podcasts/your-money-matters",
+ "media_url": "https://dowjones.simplecastaudio.com/6549bd7e-b1b3-4333-8a34-08c1efc472c9/episodes/63eb0c0d-65ce-4a2e-a597-c52736344a40/audio/128/default.mp3?aid=rss_feed&awCollectionId=6549bd7e-b1b3-4333-8a34-08c1efc472c9&awEpisodeId=63eb0c0d-65ce-4a2e-a597-c52736344a40&feed=VYCXJ_UH",
+ "published": "2026-12-12",
+ "duration": 295,
+ "digest_date": "2026-12-14",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "Fed rate hike and inflation data",
+   "Nvidia stock drop and legal investigations",
+   "Tesla and SpaceX merger called off",
+   "Amazon faces NYC delivery legislation"
+  ],
+  "headline": "Nvidia, Tesla-SpaceX merger, and Amazon delivery regulation updates",
+  "tldr": "Markets declined this week following a Federal Reserve interest rate hike and higher-than-expected inflation data. Meanwhile, Nvidia faced regulatory scrutiny, the proposed Tesla-SpaceX merger collapsed, and Amazon encountered new legislative challenges in New York City.",
+  "key_points": [
+   {
+    "point": "The Federal Reserve raised interest rates, while the consumer price index reached 3.7%.",
+    "why_it_matters": "Higher interest rates and persistent inflation typically pressure stock prices by increasing borrowing costs and reducing consumer spending power."
+   },
+   {
+    "point": "Nvidia stock fell 8% amid investigations into chip exports to China and a decline in market cap to below $3 trillion.",
+    "why_it_matters": "As a central player in AI infrastructure, Nvidia's regulatory and financial struggles can impact the broader technology sector's growth."
+   },
+   {
+    "point": "Tesla and SpaceX terminated merger negotiations due to disagreements over Tesla's valuation.",
+    "why_it_matters": "The failed merger removes a planned strategy to share the massive capital costs required for AI development between the two companies."
+   },
+   {
+    "point": "New York City is considering legislation that would force Amazon to grant more autonomy to its delivery service partners.",
+    "why_it_matters": "If passed, this could increase operational costs and delivery times for Amazon, potentially setting a precedent for other cities to follow."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "3.7%",
+    "context": "The consumer price index reading, which exceeded the central bank's 2% target."
+   },
+   {
+    "figure": "-8%",
+    "context": "The weekly decline in Nvidia stock price."
+   },
+   {
+    "figure": "-15%",
+    "context": "The weekly decline in Tesla shares following the failed merger announcement."
+   },
+   {
+    "figure": "9.7%",
+    "context": "The weekly gain in SpaceX shares after the merger negotiations ended."
+   }
+  ],
+  "lesson": "When a company relies on a specific business model for efficiency, such as a network of third-party contractors, legislative changes that mandate increased autonomy for those contractors can fundamentally alter the company's cost structure and operational speed.",
+  "opinions_and_predictions": [
+   "Amazon claims that the proposed NYC delivery legislation would slow down deliveries, increase costs for consumers, and threaten local jobs.",
+   "Mayor Zohran Mamdani argues that the proposed legislation would improve safety and provide better protections for delivery drivers."
+  ],
+  "tickers": [
+   "Nvidia (NVDA)",
+   "Tesla (TSLA)",
+   "Amazon (AMZN)"
+  ],
+  "glossary": [
+   {
+    "term": "Consumer Price Index (CPI)",
+    "definition": "A measure that examines the weighted average of prices of a basket of consumer goods and services to track inflation.",
+    "example": "The CPI came in at 3.7%, which was higher than the Fed's target."
+   },
+   {
+    "term": "Market Cap",
+    "definition": "The total dollar market value of a company's outstanding shares of stock.",
+    "example": "Nvidia's market cap fell below $3 trillion this week."
+   },
+   {
+    "term": "Valuation",
+    "definition": "The process of determining the current worth of an asset or a company.",
+    "example": "A major sticking point in the Tesla-SpaceX merger was Tesla's valuation."
+   },
+   {
+    "term": "Delivery Service Partners (DSPs)",
+    "definition": "Independent businesses that contract with a larger company to handle the final stage of package delivery.",
+    "example": "Amazon relies on a network of DSPs to bring packages to customers."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "interest rates",
+   "ai stocks",
+   "mergers and acquisitions",
+   "labor regulation"
+  ],
+  "quality_note": "The report provides factual summaries of market movements and legislative events, though it includes conflicting claims from Amazon and city officials regarding the impact of proposed laws.",
+  "worth_reading": true
+ }
+}

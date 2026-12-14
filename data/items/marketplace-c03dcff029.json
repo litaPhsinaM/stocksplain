@@ -1,0 +1,89 @@
+{
+ "id": "marketplace-c03dcff029",
+ "source_id": "marketplace",
+ "source_name": "Marketplace",
+ "kind": "podcast",
+ "title": "What the sordid history of weather gambling can teach us about prediction markets",
+ "url": "https://www.marketplace.org/episode/2026/12/12/what-the-sordid-history-of-weather-gambling-can-teach-us-about-prediction-markets",
+ "media_url": "https://pscrb.fm/rss/p/mgln.ai/e/5/dts.podtrac.com/redirect.mp3/tracking.swap.fm/track/VnCzW2iO9G8z4eDWfXCd/play.publicradio.org/podcast/o/marketplace/pm/2026/12/12/pm_20261212_HWS_S10E2_History_of_Weather_Betting_64.mp3?awCollectionId=mkp-MKP-PM&awEpisodeId=01M8W9KRY3669X0VC9TGMGSR2N",
+ "published": "2026-12-12",
+ "duration": 1397,
+ "digest_date": "2026-12-14",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "Betting on weather via prediction markets",
+   "History of weather gambling and crime",
+   "Evolution of rain insurance and derivatives",
+   "Ethics of profiting from climate disasters",
+   "Outcome of a tornado prediction bet"
+  ],
+  "headline": "The history and ethics of betting on climate disasters",
+  "tldr": "Weather gambling has evolved from 19th-century underground syndicates to modern digital prediction markets. While these platforms allow users to speculate on catastrophes, critics argue this gamification trivializes disasters and may contribute to climate fatalism.",
+  "key_points": [
+   {
+    "point": "Weather gambling has a long history, appearing in the 19th century as community traditions and later as organized crime syndicates in the early 1900s.",
+    "why_it_matters": "Understanding this history shows that modern prediction markets are a digital evolution of older, often illicit, speculative practices."
+   },
+   {
+    "point": "Modern prediction markets like Kalshi allow users to bet on catastrophes such as hurricanes, earthquakes, and pandemics.",
+    "why_it_matters": "These platforms make it easy to profit from events that cause human suffering, raising significant ethical questions about the normalization of disaster."
+   },
+   {
+    "point": "Jamie Pietruska (Rutgers University) notes that high-frequency trading bots now automate weather betting, potentially creating feedback loops that contribute to climate change through energy-intensive data processing.",
+    "why_it_matters": "The mechanism of these markets may inadvertently accelerate the very climate risks they are used to bet on."
+   },
+   {
+    "point": "Prediction markets are not 'truth machines' and can foster climate fatalism by making it appear that future outcomes are already decided.",
+    "why_it_matters": "Reliance on market consensus as a forecast can discourage public action on climate policy by framing negative outcomes as inevitable."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "$30,000",
+    "context": "The total amount a meteorologist reportedly earned in weather and climate markets over four years."
+   },
+   {
+    "figure": "$1B",
+    "context": "The projected annual trading volume for weather and climate markets on Kalshi."
+   }
+  ],
+  "lesson": "When a speculative market is based on an event that cannot be controlled, it is often viewed as an uncorrelated risk; however, when the act of betting itself requires energy or resources that influence the underlying event, it creates a feedback loop that can alter the probability of the outcome.",
+  "opinions_and_predictions": [
+   "Jamie Pietruska (Rutgers University) believes that the casualization of catastrophe through betting could lead to an erosion of empathy and a sense of social interconnection.",
+   "Jamie Pietruska (Rutgers University) argues that disaster markets create a dystopian scenario where revenue models incentivize the occurrence of more frequent catastrophes."
+  ],
+  "tickers": [],
+  "glossary": [
+   {
+    "term": "Prediction market",
+    "definition": "A marketplace where participants trade contracts that pay out based on the outcome of future events.",
+    "example": "Betting on whether there will be more than 50 tornadoes in a month on Kalshi."
+   },
+   {
+    "term": "Catastrophe bond",
+    "definition": "A high-yield debt instrument designed to raise money for companies in the insurance industry in the event of a natural disaster.",
+    "example": "These bonds allow insurers to transfer the risk of major weather events to investors."
+   },
+   {
+    "term": "Uncorrelated risk",
+    "definition": "An investment or asset whose performance is not influenced by the movements of the broader stock or bond markets.",
+    "example": "Historical weather bets were considered uncorrelated because rain is independent of market volatility."
+   },
+   {
+    "term": "Feedback loop",
+    "definition": "A process where the output of a system is circled back as input, potentially amplifying or diminishing the original effect.",
+    "example": "Trading bots betting on climate change may increase energy usage, which contributes to further climate change."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "prediction markets",
+   "climate change",
+   "behavioral economics"
+  ],
+  "quality_note": "The source features a historian and a weather trader; claims about the history of gambling are factual, while concerns regarding ethics and climate impact are speculative.",
+  "worth_reading": true
+ }
+}

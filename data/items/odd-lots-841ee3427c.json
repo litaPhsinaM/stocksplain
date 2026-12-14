@@ -1,0 +1,76 @@
+{
+ "id": "odd-lots-841ee3427c",
+ "source_id": "odd-lots",
+ "source_name": "Odd Lots (Bloomberg)",
+ "kind": "podcast",
+ "title": "Lina Khan on the Right Way to Regulate AI",
+ "url": "https://omny.fm/shows/odd-lots/lina-khan-on-the-right-way-to-regulate-ai",
+ "media_url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/27b6cda6-59be-434d-a67a-b51d014ebb2d/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83",
+ "published": "2026-12-14",
+ "duration": 1547,
+ "digest_date": "2026-12-14",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "AI regulation and market competition",
+   "Lina Khan on antitrust and AI",
+   "The role of antitrust in innovation"
+  ],
+  "headline": "Lina Khan on AI regulation and market competition",
+  "tldr": "Lina Khan, Chair of the FTC, discusses the challenges of regulating AI while maintaining market competition. She argues that antitrust enforcement is essential to prevent market concentration and ensure that new firms have the opportunity to innovate.",
+  "key_points": [
+   {
+    "point": "Lina Khan argues that antitrust enforcement is critical for maintaining market competition in the AI sector.",
+    "why_it_matters": "Effective regulation can prevent a few dominant firms from controlling the AI landscape, which could stifle innovation and limit consumer choice."
+   },
+   {
+    "point": "Khan notes that the FTC and DOJ have previously provided guidance that industry engagement on safety and cybersecurity does not inherently violate antitrust laws.",
+    "why_it_matters": "This clarifies that firms can collaborate on safety standards without necessarily engaging in anti-competitive behavior."
+   },
+   {
+    "point": "Khan emphasizes that historically, market competition is the primary driver of breakthrough innovation.",
+    "why_it_matters": "This perspective suggests that regulatory frameworks should prioritize keeping markets open to new entrants rather than protecting incumbents."
+   }
+  ],
+  "numbers": [],
+  "lesson": "When a small number of firms dominate an industry, they can use their market power to stifle competition and innovation; effective antitrust regulation aims to keep markets open to new entrants to ensure long-term economic dynamism.",
+  "opinions_and_predictions": [
+   "Lina Khan (FTC Chair) believes that antitrust enforcement is necessary to prevent market concentration in the AI industry.",
+   "Lina Khan (FTC Chair) argues that the idea that firms need significant antitrust exemptions to engage in safety discussions is overstated.",
+   "Lina Khan (FTC Chair) suggests that the most effective way to keep the US competitive globally is to structure markets so that the best ideas and talent can win."
+  ],
+  "tickers": [
+   "Nvidia",
+   "Anthropic",
+   "OpenAI",
+   "AT&T",
+   "Google"
+  ],
+  "glossary": [
+   {
+    "term": "Antitrust",
+    "definition": "Laws designed to prevent monopolies and promote fair competition in the marketplace.",
+    "example": "The FTC uses antitrust laws to investigate whether large tech companies are suppressing competition."
+   },
+   {
+    "term": "Incumbent",
+    "definition": "An existing holder of a position or a company that is already established in a market.",
+    "example": "Incumbent firms often have a significant advantage over new startups due to their existing resources and market share."
+   },
+   {
+    "term": "Market concentration",
+    "definition": "A situation where a small number of firms control a large share of the market.",
+    "example": "High market concentration in the AI industry could lead to reduced competition and innovation."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "ai regulation",
+   "antitrust",
+   "market competition"
+  ],
+  "quality_note": "The source features an interview with Lina Khan, Chair of the FTC, providing an expert perspective on antitrust policy, though the discussion is framed by her specific regulatory philosophy.",
+  "worth_reading": true
+ }
+}

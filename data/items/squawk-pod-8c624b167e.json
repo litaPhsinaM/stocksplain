@@ -1,0 +1,108 @@
+{
+ "id": "squawk-pod-8c624b167e",
+ "source_id": "squawk-pod",
+ "source_name": "Squawk Pod (CNBC)",
+ "kind": "podcast",
+ "title": "Bill Gates & Brad Gerstner: Trust, AI, & American Philanthropy",
+ "url": "https://www.cnbc.com",
+ "media_url": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/2abef7ca-625f-4c74-9157-968d7da67c81/episodes/3fe0652a-60dc-4ef1-a459-44ecd70d4888/audio/128/default.mp3?aid=rss_feed&awCollectionId=2abef7ca-625f-4c74-9157-968d7da67c81&awEpisodeId=3fe0652a-60dc-4ef1-a459-44ecd70d4888&feed=VHAcgaw_",
+ "published": "2026-12-11",
+ "duration": 2625,
+ "digest_date": "2026-12-14",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "Market correction and Fed policy",
+   "Nvidia CEO security scandal",
+   "Israel government change and oil prices",
+   "US government shutdown averted",
+   "Invest America philanthropy initiative",
+   "Bill Gates on AI regulation"
+  ],
+  "headline": "Markets enter correction; Nvidia CEO faces security scrutiny",
+  "tldr": "Major stock indices have entered correction territory following Fed rate hike concerns and geopolitical shifts. Meanwhile, Microsoft founder Bill Gates advocates for urgent AI regulation, and Nvidia's CEO faces intense congressional questioning regarding security lapses.",
+  "key_points": [
+   {
+    "point": "The Dow and S&P 500 have entered correction territory, down more than 10% from all-time highs, while the Nasdaq is down 15.8%.",
+    "why_it_matters": "Significant market pullbacks reflect investor anxiety over interest rate paths and potential delays in AI infrastructure projects."
+   },
+   {
+    "point": "Nvidia CEO Jensen Huang testified behind closed doors regarding an affair with a suspected Chinese spy and security failures at the company.",
+    "why_it_matters": "The scandal has contributed to a 32% year-to-date decline in Nvidia's stock and raised questions about the CEO's future leadership."
+   },
+   {
+    "point": "Bill Gates stated that the 'laissez-faire' approach to AI is untenable and called for a government regulator to oversee powerful models.",
+    "why_it_matters": "As AI development accelerates, the push for mandatory safety reviews and government oversight is becoming a central policy debate."
+   },
+   {
+    "point": "Senate Majority Leader John Thune is moving to pass a narrow bill to fund the government through March 19th, reducing shutdown odds to 9%.",
+    "why_it_matters": "The shift away from a 'mega bill' strategy signals a focus on immediate stability to avoid a federal shutdown."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "-15.8%",
+    "context": "The decline of the Nasdaq from its record high, placing it in correction territory."
+   },
+   {
+    "figure": "$2.7T",
+    "context": "The value lost by Nvidia since its record high in early October."
+   },
+   {
+    "figure": "4.9%",
+    "context": "The yield on the 10-year Treasury note, which has declined from 5.02% the previous week."
+   },
+   {
+    "figure": "9%",
+    "context": "The current market-implied probability of a US government shutdown."
+   }
+  ],
+  "lesson": "When a company's leadership faces a scandal involving national security or sensitive data, the resulting loss of institutional trust can lead to a decline in market value and potential board intervention.",
+  "opinions_and_predictions": [
+   "President Trump claims the Federal Reserve's interest rate policy is 'insane' and responsible for the market sell-off.",
+   "Jim Cramer suggests that if Nvidia's stock price falls to $100, Jensen Huang will likely be ousted as CEO.",
+   "Bill Gates predicts that a government AI regulator will be created to monitor powerful models for safety and security.",
+   "Bill Gates disagrees with David Sachs' argument that AI labs are calling for regulation as a 'machiavellian' attempt to reduce competition."
+  ],
+  "tickers": [
+   "Nvidia (NVDA)"
+  ],
+  "glossary": [
+   {
+    "term": "Correction",
+    "definition": "A decline of 10% or more in the price of a security or market index from its most recent peak.",
+    "example": "The Dow and S&P 500 are now in correction territory after falling more than 10%."
+   },
+   {
+    "term": "Forward guidance",
+    "definition": "Communication from a central bank about the likely future course of monetary policy.",
+    "example": "The Fed uses forward guidance to influence market expectations regarding interest rates."
+   },
+   {
+    "term": "Regulatory capture",
+    "definition": "A form of government failure where a regulatory agency acts in the commercial interest of the industry it is charged with regulating.",
+    "example": "Critics argue that AI labs calling for regulation may be attempting to create a moat around their business."
+   },
+   {
+    "term": "Dot plot",
+    "definition": "A chart published by the Federal Reserve showing where each member expects interest rates to be in the future.",
+    "example": "The Fed's dot plot indicated more rate hikes than the market had anticipated."
+   },
+   {
+    "term": "Laissez-faire",
+    "definition": "An economic policy of letting things take their own course without government interference.",
+    "example": "Bill Gates argued that a laissez-faire approach to AI regulation is no longer tenable."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "market correction",
+   "ai regulation",
+   "federal reserve",
+   "geopolitics"
+  ],
+  "quality_note": "The source features interviews with a high-profile executive and market commentary; claims regarding market movements are factual, while political and corporate leadership assessments are speculative.",
+  "worth_reading": true
+ }
+}

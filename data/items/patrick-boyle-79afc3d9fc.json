@@ -1,0 +1,113 @@
+{
+ "id": "patrick-boyle-79afc3d9fc",
+ "source_id": "patrick-boyle",
+ "source_name": "Patrick Boyle On Finance",
+ "kind": "podcast",
+ "title": "What Happens If AI Breaks the Math Behind Modern Finance?",
+ "url": "https://podcasters.spotify.com/pod/show/patrickboyle/episodes/What-Happens-If-AI-Breaks-the-Math-Behind-Modern-Finance-e3u3eha",
+ "media_url": "https://traffic.megaphone.fm/APO8181029320.mp3",
+ "published": "2026-12-13",
+ "duration": 2120,
+ "digest_date": "2026-12-14",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "The history of unpickable locks",
+   "NSA warning on AI and cryptography",
+   "How modern encryption works",
+   "Real-world security failures",
+   "Banks vs Bitcoin security updates",
+   "The dilemma of freezing Bitcoin"
+  ],
+  "headline": "AI security threats and the vulnerability of modern cryptography",
+  "tldr": "The NSA recently warned that AI has identified potential weaknesses in cryptographic systems, raising concerns about the security of digital finance. While most current systems remain intact, the discovery highlights the difficulty of updating decentralized networks like Bitcoin compared to traditional, centralized banking institutions.",
+  "key_points": [
+   {
+    "point": "The NSA announced that AI labs discovered theoretical weaknesses in cryptographic systems, though they stated there is no immediate, widespread threat.",
+    "why_it_matters": "Modern finance and internet security rely on these mathematical puzzles to protect assets and data; if they are broken, the foundation of digital commerce is at risk."
+   },
+   {
+    "point": "Public key cryptography, including the elliptic curves used by Bitcoin and banking, relies on math problems that are easy to perform but difficult to reverse.",
+    "why_it_matters": "If AI or quantum computing makes these problems easy to solve, current encryption methods could become obsolete."
+   },
+   {
+    "point": "Most real-world security breaches, such as the $6.3 billion theft from Binance, occur due to human error or poor implementation rather than broken math.",
+    "why_it_matters": "Even with perfect encryption, organizations remain vulnerable to phishing, poor key management, and operational mistakes."
+   },
+   {
+    "point": "Centralized banks can update security protocols behind the scenes, but Bitcoin requires consensus from miners and users, making upgrades difficult and controversial.",
+    "why_it_matters": "The lack of a central authority in Bitcoin creates a governance challenge when the network needs to defend against new technological threats."
+   },
+   {
+    "point": "Proposals to secure Bitcoin against future threats, such as freezing vulnerable or lost coins, conflict with the core principle that the ledger is immutable.",
+    "why_it_matters": "Changing the rules to protect the network could undermine the fundamental promise of censorship resistance that attracts many users to Bitcoin."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "$6.3 billion",
+    "context": "The amount stolen from Binance in the largest cyber theft on record."
+   },
+   {
+    "figure": "$25 billion",
+    "context": "The estimated cost for the global banking industry to overhaul security for quantum-resistant encryption."
+   },
+   {
+    "figure": "$50 billion",
+    "context": "The approximate value of the 1.1 million Bitcoin believed to belong to Satoshi Nakamoto."
+   },
+   {
+    "figure": "167 years",
+    "context": "The time the Riemann hypothesis went unsolved before a recent AI-assisted breakthrough."
+   }
+  ],
+  "lesson": "When a system's security relies on a mathematical assumption that has never been formally proven, the risk of a sudden failure increases if a shortcut is discovered; centralized systems mitigate this through human oversight and the ability to force updates, whereas decentralized systems face governance gridlock.",
+  "opinions_and_predictions": [
+   "Patrick Boyle (Host) suggests that the most secure digital signature was historically a bank manager who knew your face and signature.",
+   "Gorjan Aljic (University of Maryland cryptographer) noted that while he previously thought the Riemann hypothesis wouldn't be solved in his lifetime, he can no longer predict when it might be resolved.",
+   "Jamie Dimon (CEO of JP Morgan) compared paying Frontier AI companies to fix security holes exposed by their own AI to buying a fire extinguisher from the arsonist."
+  ],
+  "tickers": [
+   "Palo Alto Networks (PANW)",
+   "Bitcoin",
+   "Ethereum"
+  ],
+  "glossary": [
+   {
+    "term": "Cryptography",
+    "definition": "The practice of using complex math to secure information so that only the intended recipient can read it.",
+    "example": "Public key cryptography allows two strangers to transact securely without sharing a secret key in advance."
+   },
+   {
+    "term": "Elliptic curves",
+    "definition": "A type of mathematical equation used in modern encryption that is easy to calculate in one direction but extremely difficult to reverse.",
+    "example": "Bitcoin and WhatsApp use elliptic curves to protect transactions and messages."
+   },
+   {
+    "term": "P versus NP",
+    "definition": "A famous unsolved problem in mathematics asking if every problem whose answer is easy to check is also easy to solve.",
+    "example": "If P equals NP is proven true, most modern encryption would theoretically stop working."
+   },
+   {
+    "term": "One-time pad",
+    "definition": "A method of encryption that is mathematically unbreakable if a random key is used only once and never repeated.",
+    "example": "Soviet intelligence used one-time pads during WWII, but they were compromised when they accidentally reused key pages."
+   },
+   {
+    "term": "Hard fork",
+    "definition": "A significant change to a blockchain's software that creates a permanent divergence from the previous version.",
+    "example": "Ethereum hard-forked in 2016 to reverse a hack, resulting in the creation of Ethereum Classic."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "cryptography",
+   "artificial intelligence",
+   "cybersecurity",
+   "bitcoin"
+  ],
+  "quality_note": "The host provides a historical and technical overview of cryptography, citing experts and industry reports to support the argument that human error remains a greater threat than mathematical breakthroughs.",
+  "worth_reading": true
+ }
+}

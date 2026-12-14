@@ -1,0 +1,54 @@
+{
+ "date": "2026-12-14",
+ "big_picture": "Major stock indices have entered correction territory as investors weigh persistent inflation and interest rate concerns. Meanwhile, tech giants like Nvidia and OpenAI face significant regulatory scrutiny and leadership instability.",
+ "themes": [
+  {
+   "title": "Market correction and economic pressure",
+   "explanation": "The Dow and S&P 500 are in correction territory, with the Nasdaq down 15.8% from record highs. Persistent inflation at 3.7% and concerns over interest rate paths are pressuring equity valuations, while experts warn that AI-related hype may be masking poor business fundamentals.",
+   "item_ids": [
+    "squawk-pod-8c624b167e",
+    "marketplace-1ea35229ef",
+    "wsj-your-money-22e2a3db8f",
+    "bloomberg-surveillance-d526dd4d25",
+    "prof-g-markets-08f8410d3f",
+    "wsj-whats-news-d3b43b8551"
+   ]
+  },
+  {
+   "title": "Nvidia and OpenAI face operational and leadership challenges",
+   "explanation": "Nvidia's stock has declined 32% year-to-date amid security scandals and regulatory scrutiny, while OpenAI faces flat revenue growth and potential leadership changes. Both companies are central to the AI infrastructure trade, and their struggles are impacting broader market sentiment.",
+   "item_ids": [
+    "squawk-pod-8c624b167e",
+    "wsj-your-money-22e2a3db8f",
+    "bloomberg-surveillance-d526dd4d25",
+    "prof-g-markets-db2c92f34d"
+   ]
+  },
+  {
+   "title": "Regulatory and ethical hurdles in tech and insurance",
+   "explanation": "New York City is considering legislation that could force Amazon to grant more autonomy to delivery partners, while the FTC is focused on preventing AI market concentration. Separately, FEMA's flood insurance policies are creating moral hazards by incentivizing homeowners to wait for total property loss.",
+   "item_ids": [
+    "planet-money-febe72ed8e",
+    "wsj-your-money-22e2a3db8f",
+    "wsj-whats-news-d3b43b8551",
+    "odd-lots-841ee3427c"
+   ]
+  },
+  {
+   "title": "Emerging medical and financial market trends",
+   "explanation": "Compass Pathways is seeking FDA approval for a psilocybin-based depression treatment, which would require specialized clinical infrastructure. Additionally, prediction markets are increasingly allowing speculation on climate disasters, raising ethical concerns about the gamification of catastrophes.",
+   "item_ids": [
+    "indicator-052c72e852",
+    "wsj-whats-news-de82d7e3b6",
+    "marketplace-c03dcff029"
+   ]
+  }
+ ],
+ "concept_of_the_day": {
+  "concept": "Moral Hazard",
+  "explanation": "Moral hazard occurs when an entity has an incentive to increase its exposure to risk because it does not bear the full costs of that risk. In the case of the National Flood Insurance Program, homeowners are financially incentivized to allow their houses to collapse into the sea rather than paying for proactive mitigation, because insurance payouts are only triggered by total destruction. This creates a systemic economic burden where taxpayers cover the costs of debris and disaster recovery. It demonstrates how poorly designed insurance policies can inadvertently encourage destructive behavior rather than risk reduction."
+ },
+ "watch_for": [
+  "US government funding expires March 19th"
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "id": "indicator-052c72e852",
+ "source_id": "indicator",
+ "source_name": "The Indicator from Planet Money",
+ "kind": "podcast",
+ "title": "Does it cost more to be buried next to grandma?",
+ "url": "https://www.npr.org/2026/12/14/nx-s1-6075930/does-it-cost-more-to-be-buried-next-to-grandma",
+ "media_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/65650f76-5243-4621-8e6a-6aa212444bf1/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=65650f76-5243-4621-8e6a-6aa212444bf1&feed=IFy3imsg&t=podcast&e=nx-s1-6075930&p=510325&d=487&size=7800439",
+ "published": "2026-12-14",
+ "duration": 487,
+ "digest_date": "2026-12-14",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "Florida college enrollment trends",
+   "Cemetery plot pricing factors",
+   "Tax loss harvesting vs direct indexing",
+   "Donating appreciated assets to charity"
+  ],
+  "headline": "Florida college enrollment, cemetery pricing, and investment tax strategies",
+  "tldr": "This episode addresses listener questions regarding Florida's rising college enrollment, how cemeteries price burial plots, and the differences between tax loss harvesting and direct indexing. It also highlights strategies for donating appreciated assets to minimize tax liabilities.",
+  "key_points": [
+   {
+    "point": "Florida college enrollment is rising due to affordable in-state tuition and high quality ratings, despite a national decline.",
+    "why_it_matters": "Regional demographic shifts and state-level education policies can create localized exceptions to broader national economic trends."
+   },
+   {
+    "point": "Cemetery plot prices are determined by land value, operating expenses, and physical features like views, but not by emotional proximity to family.",
+    "why_it_matters": "Understanding that burial plots are priced as real estate assets helps clarify why costs vary significantly by location."
+   },
+   {
+    "point": "Tax loss harvesting involves selling losing investments to offset gains, while direct indexing allows investors to build custom portfolios that also automate tax-saving trades.",
+    "why_it_matters": "Distinguishing between these strategies helps individuals manage investment taxes more effectively based on their specific financial goals."
+   },
+   {
+    "point": "Donating shares of investments that have increased in value can help donors avoid capital gains taxes while supporting non-profits.",
+    "why_it_matters": "Donating assets directly rather than selling them first and donating cash can be a more tax-efficient way to give."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "19.8%",
+    "context": "The current acceptance rate at the University of Florida, down from the low 30s five years ago."
+   },
+   {
+    "figure": "$21,000",
+    "context": "The cost of the least expensive single burial plot at a cemetery near Brooklyn, New York."
+   },
+   {
+    "figure": "$750",
+    "context": "The cost of a single burial plot in Boaz, Alabama."
+   }
+  ],
+  "lesson": "When a service or asset has high fixed costs and long-term maintenance requirements, providers use revenue management\u2014adjusting prices based on inventory and physical attributes\u2014to maximize the value of their limited supply.",
+  "opinions_and_predictions": [
+   "John Balden (International Cemetery, Cremation and Funeral Association) notes that while some cemeteries use software for pricing, others rely on informal methods based on property characteristics."
+  ],
+  "tickers": [],
+  "glossary": [
+   {
+    "term": "Tax loss harvesting",
+    "definition": "Selling an investment that has lost value to offset the taxes owed on investments that have gained value.",
+    "example": "Selling a stock at a loss to reduce the total capital gains tax bill for the year."
+   },
+   {
+    "term": "Direct indexing",
+    "definition": "A strategy where an investor owns the individual stocks that make up an index rather than buying a single fund that tracks that index.",
+    "example": "Creating a custom portfolio that excludes oil companies while still tracking the broader market."
+   },
+   {
+    "term": "Revenue management",
+    "definition": "The practice of using data and pricing strategies to sell the right product to the right customer at the right time for the right price.",
+    "example": "A cemetery charging more for a plot with a scenic view compared to one near a highway."
+   },
+   {
+    "term": "Perpetuity",
+    "definition": "A state of lasting forever, often used in finance to describe the ongoing costs of maintaining land or assets indefinitely.",
+    "example": "Cemeteries must account for the long-term operating expenses of maintaining burial grounds in perpetuity."
+   }
+  ],
+  "level": "beginner",
+  "topics": [
+   "education",
+   "real estate",
+   "taxes",
+   "investing"
+  ],
+  "quality_note": "The episode features explanations from industry association representatives and journalists, relying on general industry practices and public data.",
+  "worth_reading": true
+ }
+}

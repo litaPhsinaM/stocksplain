@@ -101,6 +101,10 @@
  "antisense oligonucleotide (aso)": {
   "topic": "tech"
  },
+ "antitrust": {
+  "topic": "policy",
+  "same_as": "antitrust law"
+ },
  "antitrust law": {
   "topic": "policy"
  },
@@ -208,6 +212,9 @@
  "biomarkers": {
   "topic": "other"
  },
+ "biotech": {
+  "topic": "tech"
+ },
  "bipartisan": {
   "topic": "policy"
  },
@@ -216,6 +223,9 @@
  },
  "blind signing": {
   "topic": "crypto"
+ },
+ "blockbuster": {
+  "topic": "other"
  },
  "board of directors": {
   "topic": "companies"
@@ -307,11 +317,17 @@
  "cartel": {
   "topic": "energy"
  },
+ "cash burn": {
+  "topic": "companies"
+ },
  "cash flow positive": {
   "topic": "companies"
  },
  "catalytic converter": {
   "topic": "energy"
+ },
+ "catastrophe bond": {
+  "topic": "bonds"
  },
  "chaebol": {
   "topic": "companies"
@@ -592,6 +608,9 @@
  "delisted": {
   "topic": "stocks"
  },
+ "delivery service partners (dsps)": {
+  "topic": "companies"
+ },
  "demilitarization": {
   "topic": "other"
  },
@@ -612,6 +631,9 @@
   "topic": "tech"
  },
  "dilutive": {
+  "topic": "stocks"
+ },
+ "direct indexing": {
   "topic": "stocks"
  },
  "disaggregate": {
@@ -654,6 +676,9 @@
   "topic": "economy"
  },
  "dow jones industrial average": {
+  "topic": "stocks"
+ },
+ "down round": {
   "topic": "stocks"
  },
  "downside protection": {
@@ -722,6 +747,9 @@
  "efficient-market hypothesis": {
   "topic": "stocks"
  },
+ "elliptic curves": {
+  "topic": "tech"
+ },
  "emergency fund": {
   "topic": "personal"
  },
@@ -751,6 +779,9 @@
  },
  "eps estimates": {
   "topic": "companies"
+ },
+ "equal weight s&p 500": {
+  "topic": "stocks"
  },
  "equal-weighted index": {
   "topic": "stocks"
@@ -862,6 +893,10 @@
  "final-mile delivery": {
   "topic": "energy"
  },
+ "financial derivatives": {
+  "topic": "trading",
+  "same_as": "derivatives"
+ },
  "first-mover advantage": {
   "topic": "companies"
  },
@@ -891,6 +926,10 @@
  },
  "forward earnings": {
   "topic": "companies"
+ },
+ "forward earnings multiple": {
+  "topic": "companies",
+  "same_as": "forward multiple"
  },
  "forward guidance": {
   "topic": "economy"
@@ -1017,6 +1056,9 @@
  "hacker": {
   "topic": "tech"
  },
+ "hard fork": {
+  "topic": "crypto"
+ },
  "hawkish": {
   "topic": "economy"
  },
@@ -1117,6 +1159,9 @@
  "idolatry of the innovator": {
   "topic": "other"
  },
+ "illiquidity premium": {
+  "topic": "stocks"
+ },
  "implicit put": {
   "topic": "trading"
  },
@@ -1128,6 +1173,9 @@
  },
  "impossible trinity": {
   "topic": "economy"
+ },
+ "incumbent": {
+  "topic": "companies"
  },
  "index": {
   "topic": "stocks"
@@ -1239,6 +1287,9 @@
  "lagging indicator": {
   "topic": "economy"
  },
+ "laissez-faire": {
+  "topic": "economy"
+ },
  "lame duck": {
   "topic": "policy"
  },
@@ -1327,6 +1378,9 @@
  "market capitalization": {
   "topic": "stocks"
  },
+ "market concentration": {
+  "topic": "economy"
+ },
  "market order": {
   "topic": "trading"
  },
@@ -1408,6 +1462,9 @@
  "monoculture": {
   "topic": "other"
  },
+ "moral hazard": {
+  "topic": "banking"
+ },
  "mortgage interest deduction": {
   "topic": "policy"
  },
@@ -1451,6 +1508,9 @@
  },
  "nasdaq composite": {
   "topic": "stocks"
+ },
+ "national flood insurance program (nfip)": {
+  "topic": "policy"
  },
  "natural hedge": {
   "topic": "trading"
@@ -1509,6 +1569,9 @@
  "oil glut": {
   "topic": "energy"
  },
+ "one-time pad": {
+  "topic": "tech"
+ },
  "open source": {
   "topic": "tech"
  },
@@ -1566,6 +1629,10 @@
  "overweight": {
   "topic": "stocks"
  },
+ "p versus np": {
+  "topic": "tech",
+  "same_as": "p vs np"
+ },
  "p vs np": {
   "topic": "tech"
  },
@@ -1616,6 +1683,12 @@
  },
  "perpetual futures": {
   "topic": "trading"
+ },
+ "perpetuity": {
+  "topic": "bonds"
+ },
+ "perverse incentives": {
+  "topic": "economy"
  },
  "pestel": {
   "topic": "companies"
@@ -1698,6 +1771,9 @@
  },
  "primary market": {
   "topic": "stocks"
+ },
+ "private credit": {
+  "topic": "banking"
  },
  "private equity": {
   "topic": "stocks"
@@ -1825,8 +1901,14 @@
  "refining capacity": {
   "topic": "energy"
  },
+ "regulatory capture": {
+  "topic": "policy"
+ },
  "related-party transaction": {
   "topic": "companies"
+ },
+ "rems": {
+  "topic": "policy"
  },
  "reshoring": {
   "topic": "economy"
@@ -1847,6 +1929,9 @@
   "topic": "companies"
  },
  "revenue": {
+  "topic": "companies"
+ },
+ "revenue management": {
   "topic": "companies"
  },
  "revenue run rate": {
@@ -1931,6 +2016,9 @@
  "scapegoat": {
   "topic": "other"
  },
+ "schedule i drug": {
+  "topic": "policy"
+ },
  "search cost": {
   "topic": "economy"
  },
@@ -1967,6 +2055,9 @@
  },
  "senior unsecured debt": {
   "topic": "bonds"
+ },
+ "services inflation": {
+  "topic": "economy"
  },
  "share (stock)": {
   "topic": "stocks"
@@ -2124,6 +2215,9 @@
  "survivorship bias": {
   "topic": "trading"
  },
+ "systemic problem": {
+  "topic": "other"
+ },
  "systemic risk": {
   "topic": "stocks"
  },
@@ -2243,6 +2337,9 @@
  "ultra-processed foods": {
   "topic": "energy",
   "same_as": "ultra-processed food"
+ },
+ "uncorrelated risk": {
+  "topic": "stocks"
  },
  "unit labor costs": {
   "topic": "economy"

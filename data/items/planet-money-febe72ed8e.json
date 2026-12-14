@@ -1,0 +1,87 @@
+{
+ "id": "planet-money-febe72ed8e",
+ "source_id": "planet-money",
+ "source_name": "Planet Money",
+ "kind": "podcast",
+ "title": "Beach houses are falling into the ocean. And you\u2019re paying for it",
+ "url": "https://www.npr.org/2026/12/11/nx-s1-6076356/beach-houses-homes-collapse-sea-level-rise-fema-nfip",
+ "media_url": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/c6216096-981f-435e-b58a-2a2cb2596c3b/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=c6216096-981f-435e-b58a-2a2cb2596c3b&feed=hvWWWzRv&t=podcast&e=nx-s1-6076356&p=510289&d=1584&size=25347619",
+ "published": "2026-12-12",
+ "duration": 1584,
+ "digest_date": "2026-12-14",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "Beach houses collapsing into the ocean",
+   "The mystery of the falling houses",
+   "Flood insurance and moral hazard",
+   "The Upton Jones amendment history",
+   "Climate change and insurance system failures"
+  ],
+  "headline": "Why federal flood insurance incentivizes homeowners to let houses fall into the sea",
+  "tldr": "Many coastal homeowners are trapped in a policy paradox where they cannot afford to move their homes before they collapse, yet they only receive insurance payouts once the houses are destroyed. This system, managed by FEMA, creates a moral hazard that leads to environmental damage and significant taxpayer costs.",
+  "key_points": [
+   {
+    "point": "The National Flood Insurance Program (NFIP) only pays out claims for total losses after a home has collapsed into the ocean.",
+    "why_it_matters": "This creates a perverse incentive where homeowners are financially better off waiting for their property to be destroyed rather than paying to relocate it."
+   },
+   {
+    "point": "Insurance policies provide higher payouts if a home is filled with furniture and appliances when it collapses.",
+    "why_it_matters": "This encourages owners to leave personal property inside, which then becomes ocean debris that taxpayers must pay to clean up."
+   },
+   {
+    "point": "The Upton Jones amendment, active from 1988 to 1994, previously allowed homeowners to receive early payouts to move or demolish threatened structures.",
+    "why_it_matters": "Congress repealed the law because FEMA found the early payouts too expensive, leaving current homeowners without a proactive financial path to mitigate risks."
+   },
+   {
+    "point": "The National Park Service collected over 480 tons of home debris from beaches in the last 18 months.",
+    "why_it_matters": "The cost of cleaning up these disasters is largely borne by taxpayers, highlighting the systemic economic burden of current insurance policies."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "$250,000",
+    "context": "The maximum coverage amount for a residential flood insurance policy under the NFIP."
+   },
+   {
+    "figure": "$100,000",
+    "context": "The additional insurance payout available if a home is filled with personal belongings when it collapses."
+   },
+   {
+    "figure": "480 tons",
+    "context": "The amount of home debris collected by the National Park Service from beaches over the last 18 months."
+   }
+  ],
+  "lesson": "When insurance policies are designed to cover only catastrophic outcomes rather than mitigation, they create a moral hazard where the rational economic choice is to allow a disaster to occur rather than preventing it.",
+  "opinions_and_predictions": [
+   "Rebecca Hersher (NPR) believes the current insurance system is built for a world that no longer exists and lacks the flexibility to adjust to modern climate realities."
+  ],
+  "tickers": [],
+  "glossary": [
+   {
+    "term": "Moral hazard",
+    "definition": "A situation where someone takes more risks because they know they are protected from the consequences, usually by insurance.",
+    "example": "Homeowners leaving their houses full of furniture to maximize insurance payouts is an example of moral hazard."
+   },
+   {
+    "term": "Perverse incentives",
+    "definition": "An incentive that has an unintended and undesirable result which is contrary to the interests of the incentive makers.",
+    "example": "The flood insurance program incentivizing people to let their homes fall into the sea instead of moving them."
+   },
+   {
+    "term": "National Flood Insurance Program (NFIP)",
+    "definition": "A federal program managed by FEMA that provides flood insurance to property owners in participating communities.",
+    "example": "Most residential flood insurance in the U.S. is backed by taxpayers through this program."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "insurance",
+   "climate change",
+   "public policy"
+  ],
+  "quality_note": "The report is based on investigative journalism, property records, and interviews with affected homeowners and former policymakers.",
+  "worth_reading": true
+ }
+}
