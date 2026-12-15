@@ -1,42 +1,27 @@
 {
  "date": "2026-12-15",
  "edition": "am",
- "updated": "4:05 am ET",
+ "updated": "5:37 am ET",
  "topics": [
   {
-   "title": "Oracle beats quarterly earnings expectations on cloud revenue surge",
-   "explanation": "Oracle reported strong quarterly financial results as cloud infrastructure revenue jumped 80% to $10 billion. The company affirmed that its artificial intelligence infrastructure build-out remains fully funded through 2030, easing concerns over rising capital costs.",
-   "why_it_matters": "A major enterprise tech player delivering strong cloud growth signals ongoing corporate demand for artificial intelligence capabilities.",
+   "title": "Oracle reports surging cloud revenue and reassures on AI demand",
+   "explanation": "Oracle reported fiscal second-quarter results showing cloud infrastructure revenue doubled to $10 billion, beating analyst expectations. The company stated its AI infrastructure expansion is fully funded through 2030 and noted it quickly resold compute capacity after Microsoft ended a contract.",
+   "why_it_matters": "Strong cloud revenue growth suggests enterprise demand for artificial intelligence hardware remains robust despite rising capital expenditure costs.",
    "tickers": [
     "ORCL"
    ],
-   "beat": "markets",
-   "headline_ids": [
-    "h6d520137",
-    "hb5b72b6b",
-    "he8af214b",
-    "haa83af11"
-   ]
-  },
-  {
-   "title": "Nvidia grants Amazon deferred payment terms on AI hardware shipments",
-   "explanation": "Nvidia is allowing Amazon up to 364 days to pay for shipments of its advanced graphics processing units. The deferred payment structure lowers upfront capital costs for cloud customers purchasing high-end artificial intelligence hardware.",
-   "why_it_matters": "Flexible payment terms among technology giants show how suppliers are working to keep customer demand strong amid heavy infrastructure spending.",
-   "tickers": [
-    "NVDA",
-    "AMZN"
-   ],
    "beat": "tech",
    "headline_ids": [
-    "h2731a4f1",
-    "hb9000241",
-    "hc36edd6a"
+    "he9e5139d",
+    "hb5b72b6b",
+    "he8af214b",
+    "h6d520137"
    ]
   },
   {
    "title": "BP agrees to $3.6 billion sale of North Sea oil assets",
-   "explanation": "BP has reached an agreement to sell its North Sea oil and gas operations to Serica Energy for approximately $3.6 billion. The transaction ends BP's active production presence in the North Sea after more than 60 years.",
-   "why_it_matters": "Major energy producers are restructuring their asset portfolios to refocus capital as global energy markets transition.",
+   "explanation": "BP announced a deal to sell its North Sea oil and gas production assets to Serica Energy for nearly $3.6 billion. The transaction marks BP's exit from the region after more than 60 years of operating in North Sea waters.",
+   "why_it_matters": "Major energy producers are shifting capital away from legacy oilfields to streamline operations and fund strategic priorities.",
    "tickers": [
     "BP"
    ],
@@ -48,34 +33,9 @@
    ]
   },
   {
-   "title": "White House holds hearing on charges against Federal Reserve Governor Lisa Cook",
-   "explanation": "The White House conducted a hearing regarding mortgage fraud allegations against Federal Reserve Governor Lisa Cook. A revelation during the proceedings indicated that the Justice Department is not actively pursuing a case against her.",
-   "why_it_matters": "Political pressure on Federal Reserve officials can create uncertainty around central bank governance and independence.",
-   "tickers": [],
-   "beat": "economy",
-   "headline_ids": [
-    "h96a18faf",
-    "hce9a9e66",
-    "h089f924c"
-   ]
-  },
-  {
-   "title": "Trump Media shareholders approve merger with nuclear fusion developer",
-   "explanation": "Shareholders of Trump Media & Technology Group approved a merger with nuclear fusion startup TAE Technologies. TAE is currently cash-strapped and has yet to produce a commercial nuclear fusion reactor.",
-   "why_it_matters": "Major corporate mergers across unrelated sectors significantly change a public company's operational profile and risk exposure.",
-   "tickers": [
-    "DJT"
-   ],
-   "beat": "markets",
-   "headline_ids": [
-    "h357b8073",
-    "hf3c5c291"
-   ]
-  },
-  {
-   "title": "China's economic growth slows as key November indicators miss expectations",
-   "explanation": "Economic data out of China showed continuing softness in November, driven by slowing industrial output growth and weaker retail sales. National investment figures remain on track for their largest annual decline as export-led momentum cools.",
-   "why_it_matters": "Persistent weakness in the world's second-largest economy can reduce international trade volume and damp demand for global commodities.",
+   "title": "China economic indicators show weakening growth in November",
+   "explanation": "Economic reports from China showed slowing industrial production growth and weaker-than-expected retail sales for November. Overall investment in the country remains on track for its largest annual decline, signaling strain in its export-driven economy.",
+   "why_it_matters": "Sluggish growth in the world's second-largest economy can reduce international trade activity and dampen global demand for commodities.",
    "tickers": [],
    "beat": "world",
    "headline_ids": [
@@ -83,17 +43,58 @@
     "h1ed709d9",
     "hc50c2663"
    ]
+  },
+  {
+   "title": "Trump Media shareholders approve merger with TAE Technologies",
+   "explanation": "Shareholders of Trump Media voted to approve a merger with nuclear fusion startup TAE Technologies. TAE has not yet commercialized a working fusion reactor, making the deal an unexpected venture for the Truth Social operator.",
+   "why_it_matters": "Combining public media companies with early-stage, capital-intensive technology firms introduces novel business risks for retail investors.",
+   "tickers": [
+    "DJT"
+   ],
+   "beat": "markets",
+   "headline_ids": [
+    "h92bbff82",
+    "h357b8073",
+    "hf3c5c291"
+   ]
+  },
+  {
+   "title": "White House conducts hearing on Federal Reserve Governor Lisa Cook",
+   "explanation": "White House officials held a closed-door hearing regarding mortgage fraud allegations against Federal Reserve Governor Lisa Cook. Cook did not attend the proceeding, which comes as part of ongoing executive branch efforts to remove her from the central bank.",
+   "why_it_matters": "Disputes between the White House and central bank governors draw attention to the political independence of monetary policy decisions.",
+   "tickers": [],
+   "beat": "policy",
+   "headline_ids": [
+    "h96a18faf",
+    "h089f924c",
+    "h44f9771d"
+   ]
+  },
+  {
+   "title": "Nvidia offers Amazon deferred payment terms on AI hardware",
+   "explanation": "Nvidia has granted Amazon up to 364 days to pay for deliveries of its top-tier artificial intelligence processors. The buy-now-pay-later arrangement allows Amazon to defer substantial upfront hardware costs while maintaining chip supply.",
+   "why_it_matters": "Flexible financing terms from leading chipmakers can help major cloud companies manage cash flow while building out AI infrastructure.",
+   "tickers": [
+    "NVDA",
+    "AMZN"
+   ],
+   "beat": "tech",
+   "headline_ids": [
+    "h2731a4f1",
+    "hb9000241",
+    "hc36edd6a"
+   ]
   }
  ],
  "headlines": {
-  "h2731a4f1": {
-   "id": "h2731a4f1",
-   "source": "Bloomberg Technology",
-   "beat": "tech",
-   "title": "Nvidia Said to Give Amazon Buy Now, Pay Later Chips Deal",
-   "blurb": "Nvidia is giving Amazon up to a year to pay for its AI hardware, according to a report by the Financial Times. The contract gives Amazon 364 days to pay for deliveries of Nvidia\u2019s most advanced graphics processing units, the FT said, citing unnamed people familiar with the\u2026",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-15/nvidia-said-to-give-amazon-buy-now-pay-later-chips-deal-video",
-   "published": "2026-12-15T07:44"
+  "h92bbff82": {
+   "id": "h92bbff82",
+   "source": "NPR Business",
+   "beat": "world",
+   "title": "'Very random': Trump's Truth Social venture is merging with a nuclear fusion company",
+   "blurb": "Trump Media, which runs Truth Social, is merging with a nuclear fusion company called TAE Technologies. It's a deal that not many \u2013 in Wall Street or in nuclear fusion \u2013 seem to understand.",
+   "url": "https://www.npr.org/2026/12/15/nx-s1-6078608/truth-social-trump-media-tmtg-merger-tae-technologies-nuclear-fusion",
+   "published": "2026-12-15T10:00"
   },
   "h96aa2625": {
    "id": "h96aa2625",
@@ -104,6 +105,15 @@
    "url": "https://www.ft.com/content/a3722faf-93b0-4776-8f44-1104a675df3d?syn-25a6b1a6=1",
    "published": "2026-12-15T07:36"
   },
+  "h1ed709d9": {
+   "id": "h1ed709d9",
+   "source": "CNBC Economy",
+   "beat": "economy",
+   "title": "China's economy shows continued weakness in November as key economic indicators disappoint",
+   "blurb": "China's investment slump continued in November, with key economic indicators faring worse than expected in the world's second largest economy.",
+   "url": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
+   "published": "2026-12-15T03:30"
+  },
   "h96a18faf": {
    "id": "h96a18faf",
    "source": "The Guardian Business",
@@ -113,32 +123,23 @@
    "url": "https://www.theguardian.com/business/2026/dec/14/white-house-hearing-lisa-cook-firing",
    "published": "2026-12-14T17:21"
   },
-  "hce9a9e66": {
-   "id": "hce9a9e66",
+  "h44f9771d": {
+   "id": "h44f9771d",
    "source": "CNBC Economy",
    "beat": "economy",
-   "title": "Last-minute revelation in Lisa Cook hearing: There\u2019s no DOJ case against her",
-   "blurb": "The Justice Department is slated to be at Lisa Cook\u2019s hearing Monday. But it isn\u2019t pursuing a case against her.",
-   "url": "https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html",
-   "published": "2026-12-14T14:21"
+   "title": "Fed's Warsh may not be able to avoid the Cook case much longer",
+   "blurb": "The Lisa Cook case tested Jerome Powell. It's about to be Kevin Warsh's turn.",
+   "url": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
+   "published": "2026-12-14T13:08"
   },
-  "h089f924c": {
-   "id": "h089f924c",
-   "source": "NPR Politics",
-   "beat": "policy",
-   "title": "White House holds unusual hearing on charges against Federal Reserve Governor Lisa Cook",
-   "blurb": "The White House held an extraordinary \"hearing\" to weigh mortgage fraud allegations against Fed Governor Lisa Cook. She didn't participate in the hearing, which critics have dubbed a \"kangaroo court.\"",
-   "url": "https://www.npr.org/2026/12/14/nx-s1-6078137/white-house-holds-unusual-hearing-on-charges-against-federal-reserve-governor-lisa-cook",
-   "published": "2026-12-14T23:47"
-  },
-  "haa83af11": {
-   "id": "haa83af11",
-   "source": "TechCrunch",
-   "beat": "tech",
-   "title": "Oracle thumbs its nose at AI bears, says it\u2019s \u2018fully funded\u2019 through 2030 for its AI build-out",
-   "blurb": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
-   "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
-   "published": "2026-12-15T00:46"
+  "he9e5139d": {
+   "id": "he9e5139d",
+   "source": "WSJ Markets",
+   "beat": "markets",
+   "title": "Stock Market Today: Oracle Earnings Give Stock Futures a Lift",
+   "blurb": "Results reassured on AI compute demand from Big Tech",
+   "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-15-2026?mod=rss_markets_main",
+   "published": "2026-12-15T09:54"
   },
   "h357b8073": {
    "id": "h357b8073",
@@ -149,15 +150,6 @@
    "url": "https://www.npr.org/2026/12/14/nx-s1-6071901/trumps-truth-social-venture-is-merging-with-a-nuclear-fusion-company",
    "published": "2026-12-14T23:18"
   },
-  "hb9000241": {
-   "id": "hb9000241",
-   "source": "Bloomberg Technology",
-   "beat": "tech",
-   "title": "Nvidia Lets Amazon Delay AI Chip Payments for Up to a Year, FT Reports",
-   "blurb": "Nvidia Corp. is giving Amazon.com Inc. up to a year to pay for its AI hardware, helping the e-commerce company lower upfront costs, according to a report by the Financial Times.",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-15/nvidia-gives-amazon-up-to-a-year-to-pay-for-ai-chips-ft-says",
-   "published": "2026-12-15T06:55"
-  },
   "h34746ed6": {
    "id": "h34746ed6",
    "source": "CNBC Energy",
@@ -167,6 +159,42 @@
    "url": "https://www.cnbc.com/2026/12/14/bp-oil-gas-deal-north-sea-production.html",
    "published": "2026-12-14T12:13"
   },
+  "hb5b72b6b": {
+   "id": "hb5b72b6b",
+   "source": "MarketWatch",
+   "beat": "markets",
+   "title": "Why Oracle\u2019s earnings beat could bring good news for the AI trade",
+   "blurb": "Oracle\u2019s second-quarter results showed investors that the company is executing quickly on building and bringing data centers online",
+   "url": "https://www.marketwatch.com/story/why-oracles-earnings-beat-could-bring-good-news-for-the-ai-trade-43988288?mod=mw_rss_topstories",
+   "published": "2026-12-15T09:34"
+  },
+  "h089f924c": {
+   "id": "h089f924c",
+   "source": "NPR Politics",
+   "beat": "policy",
+   "title": "White House holds unusual hearing on charges against Federal Reserve Governor Lisa Cook",
+   "blurb": "The White House held an extraordinary \"hearing\" to weigh mortgage fraud allegations against Fed Governor Lisa Cook. She didn't participate in the hearing, which critics have dubbed a \"kangaroo court.\"",
+   "url": "https://www.npr.org/2026/12/14/nx-s1-6078137/white-house-holds-unusual-hearing-on-charges-against-federal-reserve-governor-lisa-cook",
+   "published": "2026-12-14T23:47"
+  },
+  "h2731a4f1": {
+   "id": "h2731a4f1",
+   "source": "Bloomberg Technology",
+   "beat": "tech",
+   "title": "Nvidia Said to Give Amazon Buy Now, Pay Later Chips Deal",
+   "blurb": "Nvidia is giving Amazon up to a year to pay for its AI hardware, according to a report by the Financial Times. The contract gives Amazon 364 days to pay for deliveries of Nvidia\u2019s most advanced graphics processing units, the FT said, citing unnamed people familiar with the\u2026",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-15/nvidia-said-to-give-amazon-buy-now-pay-later-chips-deal-video",
+   "published": "2026-12-15T07:44"
+  },
+  "hb9000241": {
+   "id": "hb9000241",
+   "source": "Bloomberg Technology",
+   "beat": "tech",
+   "title": "Nvidia Lets Amazon Delay AI Chip Payments for Up to a Year, FT Reports",
+   "blurb": "Nvidia Corp. is giving Amazon.com Inc. up to a year to pay for its AI hardware, helping the e-commerce company lower upfront costs, according to a report by the Financial Times.",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-15/nvidia-gives-amazon-up-to-a-year-to-pay-for-ai-chips-ft-says",
+   "published": "2026-12-15T06:55"
+  },
   "h6d520137": {
    "id": "h6d520137",
    "source": "Bloomberg Technology",
@@ -175,33 +203,6 @@
    "blurb": "Oracle reported quarterly cloud sales that more than doubled on demand for artificial intelligence work. Revenue in the cloud infrastructure jumped to $10 billion in the fiscal second quarter, which ended Nov. 30. Bloomberg's Neil Campling reports. (Source: Bloomberg)",
    "url": "https://www.bloomberg.com/news/videos/2026-12-15/oracle-s-cloud-revenue-doubles-video",
    "published": "2026-12-15T06:46"
-  },
-  "hb5b72b6b": {
-   "id": "hb5b72b6b",
-   "source": "MarketWatch",
-   "beat": "markets",
-   "title": "Why Oracle\u2019s earnings beat could bring good news for the AI trade",
-   "blurb": "Oracle\u2019s second-quarter results showed investors that the company is executing quickly on building and bringing data centers online",
-   "url": "https://www.marketwatch.com/story/why-oracles-earnings-beat-could-bring-good-news-for-the-ai-trade-43988288?mod=mw_rss_topstories",
-   "published": "2026-12-15T00:07"
-  },
-  "h1ed709d9": {
-   "id": "h1ed709d9",
-   "source": "CNBC",
-   "beat": "markets",
-   "title": "China's economy shows continued weakness in November as key economic indicators disappoint",
-   "blurb": "China's investment slump continued in November, with key economic indicators faring worse than expected in the world's second largest economy.",
-   "url": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
-   "published": "2026-12-15T03:30"
-  },
-  "h9cb19292": {
-   "id": "h9cb19292",
-   "source": "OilPrice.com",
-   "beat": "energy",
-   "title": "Who Owns Serica, the \u00a32.8 Billon Buyer of BP\u2019s North Sea Business?",
-   "blurb": "After six decades of oil-rich history drilling in the North Sea, BP has announced plans to sell up and move out of the waters with which it was once synonymous. Serica Energy will pay almost \u00a33bn to take the place of one of the FTSE 100\u2019s biggest names in the 13 oil fields in\u2026",
-   "url": "https://oilprice.com/Energy/Energy-General/Who-Owns-Serica-the-28-Billon-Buyer-of-BPs-North-Sea-Business.html",
-   "published": "2026-12-14T21:00"
   },
   "hc36edd6a": {
    "id": "hc36edd6a",
@@ -221,14 +222,14 @@
    "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
    "published": "2026-12-14T23:51"
   },
-  "hc50c2663": {
-   "id": "hc50c2663",
-   "source": "Bloomberg Economics",
-   "beat": "economy",
-   "title": "China\u2019s Economy Disappoints Again in November",
-   "blurb": "China's economy disappointed across the board in November as industrial production growth unexpectedly decelerated for the second month in a row. Retail sales also grew less than expected. Bloomberg's Stephen Engle has more. (Source: Bloomberg)",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-15/china-s-economy-disappoints-again-in-november-video",
-   "published": "2026-12-15T05:15"
+  "h9cb19292": {
+   "id": "h9cb19292",
+   "source": "OilPrice.com",
+   "beat": "energy",
+   "title": "Who Owns Serica, the \u00a32.8 Billon Buyer of BP\u2019s North Sea Business?",
+   "blurb": "After six decades of oil-rich history drilling in the North Sea, BP has announced plans to sell up and move out of the waters with which it was once synonymous. Serica Energy will pay almost \u00a33bn to take the place of one of the FTSE 100\u2019s biggest names in the 13 oil fields in\u2026",
+   "url": "https://oilprice.com/Energy/Energy-General/Who-Owns-Serica-the-28-Billon-Buyer-of-BPs-North-Sea-Business.html",
+   "published": "2026-12-14T21:00"
   },
   "hf3c5c291": {
    "id": "hf3c5c291",
@@ -238,6 +239,15 @@
    "blurb": "Shareholders of President Trump's media company approved a merger with nuclear fusion developer TAE that has has yet to develop a commercially viable reactor.",
    "url": "https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html",
    "published": "2026-12-14T23:29"
+  },
+  "hc50c2663": {
+   "id": "hc50c2663",
+   "source": "Bloomberg Economics",
+   "beat": "economy",
+   "title": "China\u2019s Economy Disappoints Again in November",
+   "blurb": "China's economy disappointed across the board in November as industrial production growth unexpectedly decelerated for the second month in a row. Retail sales also grew less than expected. Bloomberg's Stephen Engle has more. (Source: Bloomberg)",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-15/china-s-economy-disappoints-again-in-november-video",
+   "published": "2026-12-15T05:15"
   },
   "hdfc3c1e1": {
    "id": "hdfc3c1e1",
@@ -251,114 +261,114 @@
  },
  "latest": [
   {
-   "id": "h5c99aae5",
-   "source": "CNBC",
-   "beat": "markets",
-   "title": "G20 meeting tests a U.S.-China relationship that looks likely to deteriorate further",
-   "blurb": "The countries have a trade \"truce\" that had been extended through Jan. 10, though that date is fast approaching.",
-   "url": "https://www.cnbc.com/2026/12/15/trump-xi-g20-miami-us-china-trade-truce.html",
-   "published": "2026-12-15T08:58"
-  },
-  {
-   "id": "ha3064015",
-   "source": "MarketWatch",
-   "beat": "markets",
-   "title": "A winning European hedge fund shares its top five stock picks \u2014 and the high-flying pharma it\u2019s betting against",
-   "blurb": "This fund manager will avoid sectors whose revenues are determined by externalities \u2014 and bet against the stocks his firm has researched on the long side.",
-   "url": "https://www.marketwatch.com/story/a-winning-european-hedge-fund-shares-its-top-five-stock-picks-and-the-high-flying-pharma-its-betting-against-0e7143cf?mod=mw_rss_topstories",
-   "published": "2026-12-15T08:51"
-  },
-  {
-   "id": "h6cfc852b",
-   "source": "BBC Business",
-   "beat": "world",
-   "title": "Pay growth fails to outstrip price rises for first time in more than three years",
-   "blurb": "Growth in regular earnings slowed to 3.4% in the three months to October and was unchanged once the impact of inflation is taken into account.",
-   "url": "https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-15T08:44"
-  },
-  {
-   "id": "h583de6ba",
-   "source": "Bloomberg Markets",
-   "beat": "markets",
-   "title": "SVB Energy's Vakhshouri on Oil Supply and Price Outlook",
-   "blurb": "SVB Energy International Founder and President Sara Vakhshouri discusses the outlook for global oil markets as additional supply raises concerns about a potential surplus. She examines demand, inventory rebuilding and how OPEC+ and policymakers could respond to lower prices.\u2026",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-15/svb-energy-s-vakhshouri-on-oil-supply-and-price-outlook-video",
-   "published": "2026-12-15T08:38"
-  },
-  {
-   "id": "hfc7e2269",
+   "id": "h2c1df330",
    "source": "WSJ Markets",
    "beat": "markets",
-   "title": "European Indexes Follow U.S., Asia Lower",
-   "blurb": "European indexes fell in early trading, following moves in the U.S. and Asia.",
-   "url": "https://www.wsj.com/finance/stocks/nikkei-falls-0-6-tracking-wall-streets-losses-6ce7afad?mod=rss_markets_main",
-   "published": "2026-12-15T08:38"
+   "title": "Risky Loans to Software Companies Are Getting Battered",
+   "blurb": "Write-downs on IT company debt hit a six-year high as AI tools proliferate.",
+   "url": "https://www.wsj.com/finance/investing/risky-loans-to-software-companies-are-getting-battered-7298fdf0?mod=rss_markets_main",
+   "published": "2026-12-15T10:30"
   },
   {
-   "id": "h212d6aa9",
-   "source": "NPR Politics",
-   "beat": "policy",
-   "title": "Judge dismisses classified leak case against ex-FBI director James Comey",
-   "blurb": "A federal judge on Monday dismissed a criminal case accusing former FBI Director James Comey of authorizing a leak of classified information to a journalist. The Trump administration has made three separate attempts to prosecute Comey.",
-   "url": "https://www.npr.org/2026/12/15/nx-s1-6079609/judge-dismisses-case-james-comey",
-   "published": "2026-12-15T08:38"
+   "id": "hbabe30c0",
+   "source": "WSJ Markets",
+   "beat": "markets",
+   "title": "Oracle Sits on an AI Knife-Edge",
+   "blurb": "The period between now and when Oracle starts generating cash from its AI-computing business looks more uncertain than it did several months ago.",
+   "url": "https://www.wsj.com/finance/oracle-sits-on-an-ai-knife-edge-26cf1fbc?mod=rss_markets_main",
+   "published": "2026-12-15T10:30"
   },
   {
-   "id": "h4ce5652d",
+   "id": "ha4a57f2a",
+   "source": "MarketWatch",
+   "beat": "markets",
+   "title": "Warren Buffett left 99% of his estate to charity, but that\u2019s not the most surprising part",
+   "blurb": "The final tally of his estate reads much like his investment decisions.",
+   "url": "https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories",
+   "published": "2026-12-15T10:30"
+  },
+  {
+   "id": "h4ab74a52",
    "source": "CNBC",
    "beat": "markets",
-   "title": "Trump touts $500 billion India trade deal as 'one of the biggest ever.' Here are 3 big takeaways",
-   "blurb": "Despite the enthusiastic announcements from both sides, details around the deal are scant.",
-   "url": "https://www.cnbc.com/2026/12/15/india-us-trade-g20-trump-modi.html",
-   "published": "2026-12-15T08:33"
+   "title": "Read the email threatening to end the Lakers' TV deal",
+   "blurb": "Charter Communications informed the Lakers on Monday that it plans to stop paying the team its annual TV rights fees as soon as Dec. 31.",
+   "url": "https://www.cnbc.com/2026/12/14/read-the-email-threatening-to-end-the-lakers-tv-deal.html",
+   "published": "2026-12-15T10:29"
   },
   {
-   "id": "hc4f27100",
-   "source": "OilPrice.com",
-   "beat": "energy",
-   "title": "China\u2019s Coal Output Hits Six-Month High as Winter Demand Surges",
-   "blurb": "China\u2019s coal production hit its highest in six months in November, and natural gas production added 2.6% year-over-year as generation from coal and gas-fired power plants rose to meet winter demand. Chinese coal miners produced 396 million tons last month, a 3% increase from the\u2026",
-   "url": "https://oilprice.com/Latest-Energy-News/World-News/Chinas-Coal-Output-Hits-Six-Month-High-as-Winter-Demand-Surges.html",
-   "published": "2026-12-15T08:30"
+   "id": "hed1a9fe4",
+   "source": "Bloomberg Politics",
+   "beat": "policy",
+   "title": "Israel Tells EU It Will \u2018Eradicate\u2019 West Bank Settler Violence",
+   "blurb": "Israel\u2019s foreign minister told his European Union counterpart that the new government would \u201ceradicate\u201d settler violence in the West Bank and repair ties with the bloc that were badly damaged under former Prime Minister Benjamin Netanyahu.",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-15/israel-tells-eu-it-will-eradicate-west-bank-settler-violence",
+   "published": "2026-12-15T10:19"
   },
   {
-   "id": "h4ce4aa1f",
+   "id": "h1985fbab",
+   "source": "MarketWatch",
+   "beat": "markets",
+   "title": "JPMorgan and Jefferies slash 2027 S&P 500 targets as Kevin Warsh\u2019s Fed clouds the outlook",
+   "blurb": "The year hasn\u2019t even ended and the first of the big Wall Street investment banks\u2019 S&P 500 target prices for 2027 are starting to buckle already.",
+   "url": "https://www.marketwatch.com/story/jpmorgan-and-jefferies-slash-2027-s-p-500-targets-as-kevin-warshs-fed-clouds-the-outlook-1c541160?mod=mw_rss_topstories",
+   "published": "2026-12-15T10:16"
+  },
+  {
+   "id": "h7b665395",
+   "source": "NPR Politics",
+   "beat": "policy",
+   "title": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine",
+   "blurb": "Putin's rare video address at the Group of 20 summit and the outcry from European leaders highlighted the Russian leader's defiance of international pressure to halt the fighting in Ukraine.",
+   "url": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine",
+   "published": "2026-12-15T10:16"
+  },
+  {
+   "id": "h998add5b",
+   "source": "CNBC",
+   "beat": "markets",
+   "title": "Western leaders confront Putin over Ukraine war at Trump\u2019s G20 summit",
+   "blurb": "Ukrainian President Volodymyr Zelenskyy thanked European leaders for challenging Putin and urged the Trump administration to increase pressure on Moscow.",
+   "url": "https://www.cnbc.com/2026/12/15/g20-summit-putin-trump-russia-ukraine-war.html",
+   "published": "2026-12-15T10:15"
+  },
+  {
+   "id": "h6d8f48c8",
+   "source": "MarketWatch",
+   "beat": "markets",
+   "title": "\u2018We\u2019ll never run out of money\u2019: My husband and I are retired with $3 million. Why do I feel guilty about our success?",
+   "blurb": "\u201cMy career was in finance, so I am savvier than many about money.\u201d",
+   "url": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
+   "published": "2026-12-15T10:15"
+  },
+  {
+   "id": "h057ff78f",
+   "source": "Bloomberg Politics",
+   "beat": "policy",
+   "title": "Euronext CEO Sees Volatile Run-Up to French Presidential Vote",
+   "blurb": "St\u00e9phane Boujnah, chief executive officer of Euronext NV, expects volatility to persist ahead of France\u2019s presidential election, as the emergence of a pro-business candidate in polls has made some investors more positive about the country\u2019s assets.",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-15/euronext-ceo-sees-volatile-run-up-to-french-presidential-vote",
+   "published": "2026-12-15T10:08"
+  },
+  {
+   "id": "h02e457d5",
    "source": "Bloomberg Economics",
    "beat": "economy",
-   "title": "Thailand Shelves VAT Hike With Narrower Budget Deficit in Sight",
-   "blurb": "Thailand plans to narrow its budget deficit next fiscal year without raising the value-added tax, helped by stronger-than-expected revenue collections that have eased pressure on public finances.",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-15/thailand-shelves-vat-hike-with-narrower-budget-deficit-in-sight",
-   "published": "2026-12-15T08:29"
+   "title": "German Investor Outlook Hits Lowest Since June as Reforms Stall",
+   "blurb": "German investor confidence dropped more than anticipated in December, underscoring the economy\u2019s uneven recovery from a years-long slump.",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-15/german-investor-outlook-hits-lowest-since-june-as-reforms-stall",
+   "published": "2026-12-15T10:07"
   },
   {
    "id": "h3e51323a",
    "source": "BBC Business",
    "beat": "world",
-   "title": "Car finance compensation scheme abandoned after watchdog errors",
-   "blurb": "Drivers will now have to go to individual lenders to get compensation instead of a central scheme.",
+   "title": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
+   "blurb": "An estimated 19 million complaints are affected with the average payout to drivers expected to be around \u00a3829 per mis-sold agreement.",
    "url": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-15T08:29"
-  },
-  {
-   "id": "h4c57d325",
-   "source": "Bloomberg Markets",
-   "beat": "markets",
-   "title": "India\u2019s Top Court Seeks Air India Crash Report in Sealed Cover",
-   "blurb": "India\u2019s top court asked the government to submit its investigation report into the June 2025 Air India crash in a sealed cover. The next hearing is scheduled for January.",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-15/india-s-top-court-seeks-air-india-crash-report-in-sealed-cover",
-   "published": "2026-12-15T08:27"
-  },
-  {
-   "id": "hff09efd6",
-   "source": "Bloomberg Markets",
-   "beat": "markets",
-   "title": "Retail Favorites Have Further to Fall: Market Analysis",
-   "blurb": "Anna Edwards, Guy Johnson, Tom Mackenzie and Mark Cudmore break down today's key themes for analysts and investors on \"Bloomberg: The Opening Trade.\" (Source: Bloomberg)",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-15/retail-favorites-have-further-to-fall-3-minutes-mliv-video",
-   "published": "2026-12-15T08:27"
+   "published": "2026-12-15T10:07"
   }
  ],
  "feeds": 27,
- "scanned": 228
+ "scanned": 230
 }

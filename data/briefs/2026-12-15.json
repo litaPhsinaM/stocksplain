@@ -1,41 +1,41 @@
 {
  "date": "2026-12-15",
- "big_picture": "US third-quarter real GDP grew at 4.3% while the S&P 500 and Nasdaq fell 1.2% into correction territory. The White House held hearings regarding Federal Reserve Governor Lisa Cook over mortgage fraud allegations. Oracle reported an 80% surge in Q2 cloud revenue to over $14 billion.",
+ "big_picture": "Markets experienced volatility as the S&P 500 fell 1.2%, despite strong corporate performance such as Oracle reporting an 80% surge in cloud revenue to over $14 billion. A White House committee initiated a hearing regarding Federal Reserve Governor Lisa Cook over mortgage fraud allegations. Meanwhile, U.S. third-quarter GDP grew at 4.3%, even as Social Security faces a projected funding depletion within five years.",
  "themes": [
   {
-   "title": "Corporate Earnings, AI Investment, and Tech Pivots",
-   "explanation": "Oracle's Q2 total revenue grew 38% to over $22 billion, driven by an 80% jump in cloud revenue. Meanwhile, AI build-out accounted for nearly half of US business fixed investment growth, and Google is redesigning Gemini to perform active tasks.",
+   "title": "White House oversight hearing on Federal Reserve Governor Lisa Cook",
+   "explanation": "A White House committee is reviewing allegations of mortgage fraud involving Fed Governor Lisa Cook to determine if she should be removed for cause. This proceeding highlights growing friction between the executive branch and the structural independence of the Federal Reserve.",
    "item_ids": [
-    "squawk-pod-8ddcad6e2e",
-    "wsj-whats-news-01aea170c2"
+    "wsj-whats-news-01aea170c2",
+    "squawk-pod-8ddcad6e2e"
    ]
   },
   {
-   "title": "Federal Reserve Governance and Lisa Cook Review",
-   "explanation": "A White House committee is holding hearings to determine if Fed Governor Lisa Cook should be removed over mortgage fraud allegations. The review highlights tensions over central bank independence following recent Supreme Court findings on removal procedures.",
+   "title": "Corporate AI investments driving infrastructure spending and capital demand",
+   "explanation": "Oracle recorded an 80% rise in cloud revenue to $14 billion, while broader AI infrastructure spending drove nearly half of the 15-year high in U.S. business fixed investment. However, Goldman Sachs analysts noted that high credit spreads are beginning to increase capital costs for ongoing AI expansion.",
    "item_ids": [
-    "squawk-pod-8ddcad6e2e",
-    "wsj-whats-news-01aea170c2"
-   ]
-  },
-  {
-   "title": "Shifting Asset Allocations Amid Real Yields and Market Corrections",
-   "explanation": "The S&P 500 and Nasdaq dropped into correction territory as the 10-year Treasury yield reached 4.85% and real yields hit 3%. Analysts from Goldman Sachs recommend actively managing traditional 60/40 portfolios as peak corporate profit growth nears.",
-   "item_ids": [
+    "wsj-whats-news-01aea170c2",
     "goldman-exchanges-318420fb62",
-    "marketplace-28fb6fd037"
+    "squawk-pod-8ddcad6e2e"
    ]
   },
   {
-   "title": "Social Security Funding Shortfalls and Fintech Bank Charters",
-   "explanation": "Social Security trust funds face depletion in five years without adjustments to the $184,500 payroll tax cap, threatening automatic 22% benefit cuts. To lower capital costs, fintech firm Affirm is applying for a bank charter to access cheaper customer deposits.",
+   "title": "Fintech business model shifts and looming Social Security deficits",
+   "explanation": "Fintech provider Affirm is seeking a bank charter to access cheaper customer deposits rather than relying on higher-cost capital markets. Simultaneously, Social Security's trust fund is on track for depletion in five years, threatening an automatic 22% benefit reduction unless Congress alters tax policies like the $184,500 payroll cap.",
    "item_ids": [
     "marketplace-28fb6fd037"
    ]
   },
   {
-   "title": "Measuring Russia's Economy Through Spending Power Parity",
-   "explanation": "Russia's annual GDP growth slowed to 1% on a $3 trillion base, heavily anchored by energy and wheat exports. While standard exchange rates understate its size, local price adjustments show the economy ranking fourth or fifth globally.",
+   "title": "Nvidia facing multiple federal export control and regulatory probes",
+   "explanation": "Nvidia disclosed in a regulatory filing that it is under investigation by the SEC, Department of Justice, Commerce Department, and state authorities over potential export control violations. Despite generating $180 billion in net income, regulatory scrutiny poses potential financial and operational risks to its core revenues.",
+   "item_ids": [
+    "prof-g-markets-afa3f8ff5f"
+   ]
+  },
+  {
+   "title": "Evaluating Russia's economic capacity via Purchasing Power Parity",
+   "explanation": "Although Russia's nominal GDP is approximately $3 trillion with growth cooling to 1%, its economic capacity ranks among the top five worldwide when adjusted for local purchasing power. Relying on commodity exports like oil and gas allows the country to maintain internal production and cushion the impact of foreign sanctions.",
    "item_ids": [
     "indicator-46aae74bbb"
    ]
@@ -43,7 +43,7 @@
  ],
  "concept_of_the_day": {
   "concept": "Purchasing Power Parity (PPP)",
-  "explanation": "Purchasing Power Parity is an economic metric that compares different currencies by measuring the relative cost of a standard basket of goods in each country. Rather than converting national output strictly through market exchange rates, PPP adjusts for local price levels and domestic living costs. This mechanism provides a clearer picture of a nation's actual domestic purchasing power and total economic output. Today, Russia's nominal GDP stands at approximately $3 trillion, but PPP metrics place its economy as the fourth or fifth largest globally because local prices are much lower than in the US. Accounting for PPP explains how a country with a modest nominal dollar output can still support large military and domestic expenditures."
+  "explanation": "Purchasing Power Parity (PPP) is an economic metric used to compare the absolute purchasing power of different currencies by measuring the price of a standard basket of goods in each country. Rather than relying strictly on market exchange rates, PPP adjusts for internal price levels and local living costs. This mechanism reveals the real output and resource capacity of an economy relative to others. In today's economic analysis, Russia's nominal GDP of $3 trillion appears modest on standard FX terms, but PPP metrics re-rank its economy as the fourth or fifth largest globally. This explains how low domestic costs allow Russia to sustain heavy military and economic activity despite international sanctions and a slowing nominal growth rate of 1%."
  },
  "watch_for": []
 }
