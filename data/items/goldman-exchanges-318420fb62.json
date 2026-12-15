@@ -1,0 +1,101 @@
+{
+ "id": "goldman-exchanges-318420fb62",
+ "source_id": "goldman-exchanges",
+ "source_name": "Exchanges (Goldman Sachs)",
+ "kind": "podcast",
+ "title": "Finding Balance and Opportunity in a More Demanding Market",
+ "url": "https://mgln.ai/e/1720/traffic.megaphone.fm/GLD5188834367.mp3",
+ "media_url": "https://mgln.ai/e/1720/traffic.megaphone.fm/GLD5188834367.mp3",
+ "published": "2026-12-15",
+ "duration": 1810,
+ "digest_date": "2026-12-15",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "Economic growth and earnings outlook",
+   "Asset allocation in a maturing cycle",
+   "The role of fixed income",
+   "Credit opportunities and AI funding",
+   "Portfolio hedging and diversification"
+  ],
+  "headline": "Goldman Sachs outlook: navigating a maturing economic cycle",
+  "tldr": "As economic and earnings growth peak, the market environment is becoming more demanding. Experts suggest shifting toward more balanced portfolios, utilizing bonds as a buffer, and being highly selective in equity and credit allocations.",
+  "key_points": [
+   {
+    "point": "Christian Mueller-Glissmann notes that as earnings growth peaks, the risk-reward profile for equities becomes more negative, while the outlook for bonds improves.",
+    "why_it_matters": "Understanding the shift in relative risk between asset classes helps in adjusting portfolios when the economic cycle matures."
+   },
+   {
+    "point": "Alexander Wilson-Elizando argues that while growth is maturing, it remains stable, and there are still opportunities in equities if investors are selective.",
+    "why_it_matters": "It suggests that broad market exposure may no longer be sufficient to achieve target returns, requiring more precise investment choices."
+   },
+   {
+    "point": "Real yields in the US are currently around a specific percentage across most of the curve.",
+    "why_it_matters": "This provides a competitive 'hurdle rate' for investors, making fixed income a more attractive alternative to cash than in recent years."
+   },
+   {
+    "point": "The 60/40 portfolio needs more active management than in the pre-pandemic era to remain effective.",
+    "why_it_matters": "Simple, static asset allocations may underperform in the current macro environment, necessitating more dynamic adjustments."
+   },
+   {
+    "point": "High credit spreads and issuance volume act as a potential 'breaking mechanism' for AI funding costs.",
+    "why_it_matters": "The cost of capital for AI-related projects is rising, which could impact the growth trajectory of the broader AI story."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "3%",
+    "context": "The level of real yields in the US across most of the curve, serving as a hurdle rate for risk assets."
+   },
+   {
+    "figure": "60/40",
+    "context": "The traditional portfolio split of stocks and bonds that experts argue now requires more active management."
+   }
+  ],
+  "lesson": "When economic growth slows and earnings momentum peaks, the correlation between stocks and bonds shifts, increasing the utility of fixed income as a hedge against equity volatility.",
+  "opinions_and_predictions": [
+   "Christian Mueller-Glissmann (Goldman Sachs Research) expects economic and corporate profit growth to peak in the future.",
+   "Alexander Wilson-Elizando (Goldman Sachs Asset Management) predicts stable growth for next year and does not believe peak profit margins have been reached yet.",
+   "Christian Mueller-Glissmann expects central banks to shift toward a more dovish stance over the coming year.",
+   "Alexander Wilson-Elizando expects a shallow hiking cycle from central banks."
+  ],
+  "tickers": [],
+  "glossary": [
+   {
+    "term": "Real yield",
+    "definition": "The return on an investment after adjusting for inflation.",
+    "example": "With US real yields at 3%, investors have a clearer benchmark for expected returns."
+   },
+   {
+    "term": "Credit spreads",
+    "definition": "The difference in yield between a riskier bond and a safer government bond, reflecting the extra compensation for taking on default risk.",
+    "example": "Higher credit spreads can signal that the market is demanding more compensation for the risks of lending to corporations."
+   },
+   {
+    "term": "Dovish",
+    "definition": "A stance by central banks that favors lower interest rates to stimulate economic growth.",
+    "example": "A shift to a dovish policy would likely cause front-end bond yields to fall."
+   },
+   {
+    "term": "Duration",
+    "definition": "A measure of how sensitive a bond's price is to changes in interest rates.",
+    "example": "Investors are being more dynamic about where they take on duration globally."
+   },
+   {
+    "term": "Dispersion",
+    "definition": "The variation in performance between different assets or sectors within a market.",
+    "example": "The experts expect dispersion to remain a key theme, meaning some sectors will perform much better than others."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "asset allocation",
+   "interest rates",
+   "fixed income",
+   "macroeconomics"
+  ],
+  "quality_note": "The speakers are senior research and asset management executives at Goldman Sachs; their views are based on their firm's internal research and outlook models.",
+  "worth_reading": true
+ }
+}

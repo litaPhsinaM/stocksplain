@@ -30,6 +30,9 @@
  "active fund": {
   "topic": "stocks"
  },
+ "adjustable-rate mortgage": {
+  "topic": "banking"
+ },
  "adjusted earnings": {
   "topic": "companies"
  },
@@ -269,6 +272,9 @@
  "bureaucracy": {
   "topic": "other"
  },
+ "business fixed investment": {
+  "topic": "economy"
+ },
  "c-suite": {
   "topic": "companies"
  },
@@ -296,6 +302,9 @@
  },
  "capital allocation": {
   "topic": "companies"
+ },
+ "capital controls": {
+  "topic": "policy"
  },
  "capital expenditures (capex)": {
   "topic": "companies"
@@ -654,6 +663,9 @@
  "disinflationary": {
   "topic": "economy"
  },
+ "dispersion": {
+  "topic": "trading"
+ },
  "diversification": {
   "topic": "stocks"
  },
@@ -685,6 +697,9 @@
   "topic": "personal"
  },
  "dot plot": {
+  "topic": "economy"
+ },
+ "dovish": {
   "topic": "economy"
  },
  "dow jones industrial average": {
@@ -917,6 +932,9 @@
  "financial derivatives": {
   "topic": "trading",
   "same_as": "derivatives"
+ },
+ "fintech": {
+  "topic": "tech"
  },
  "first-mover advantage": {
   "topic": "companies"
@@ -1365,6 +1383,10 @@
  "load board": {
   "topic": "energy"
  },
+ "lockup": {
+  "topic": "stocks",
+  "same_as": "share lock-up"
+ },
  "logistics": {
   "topic": "energy"
  },
@@ -1488,6 +1510,9 @@
  },
  "moral hazard": {
   "topic": "banking"
+ },
+ "moratorium": {
+  "topic": "policy"
  },
  "mortgage interest deduction": {
   "topic": "policy"
@@ -1847,6 +1872,9 @@
  "pump-and-dump": {
   "topic": "trading"
  },
+ "purchasing power parity (ppp)": {
+  "topic": "economy"
+ },
  "pure play": {
   "topic": "stocks"
  },
@@ -1892,6 +1920,9 @@
  "real gdp": {
   "topic": "economy"
  },
+ "real growth": {
+  "topic": "economy"
+ },
  "real pce (personal consumption expenditures)": {
   "topic": "economy"
  },
@@ -1904,6 +1935,9 @@
  "real terms": {
   "topic": "economy"
  },
+ "real yield": {
+  "topic": "bonds"
+ },
  "rebalancing": {
   "topic": "personal"
  },
@@ -1915,6 +1949,9 @@
  },
  "reconstitution": {
   "topic": "stocks"
+ },
+ "recursive self-improvement": {
+  "topic": "tech"
  },
  "redlining": {
   "topic": "banking"
@@ -2162,6 +2199,9 @@
  },
  "sovereign ai": {
   "topic": "tech"
+ },
+ "sovereign debt default": {
+  "topic": "economy"
  },
  "sovereignty": {
   "topic": "policy"

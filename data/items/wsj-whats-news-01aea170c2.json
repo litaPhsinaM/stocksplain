@@ -1,0 +1,99 @@
+{
+ "id": "wsj-whats-news-01aea170c2",
+ "source_id": "wsj-whats-news",
+ "source_name": "WSJ What's News",
+ "kind": "podcast",
+ "title": "Iran Widens Its War Against the West",
+ "url": "https://www.wsj.com/podcasts/whats-news",
+ "media_url": "https://dowjones.simplecastaudio.com/3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b/episodes/b59e029b-8949-44a7-a9c0-27fb36c1ba5d/audio/128/default.mp3?aid=rss_feed&awCollectionId=3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b&awEpisodeId=b59e029b-8949-44a7-a9c0-27fb36c1ba5d&feed=BA5QWI2p",
+ "published": "2026-12-14",
+ "duration": 612,
+ "digest_date": "2026-12-15",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "Iran's global conflict expansion",
+   "G20 summit in Florida",
+   "Federal Reserve board member hearing",
+   "Supreme Court Ten Commandments ruling",
+   "Iran's failed UK base attack",
+   "Market decline and Anthropic IPO",
+   "Oracle fiscal second quarter results",
+   "Google Gemini chatbot redesign"
+  ],
+  "headline": "Iran's global threat concerns; Oracle cloud revenue surges",
+  "tldr": "US officials are concerned that Iran is expanding its conflict beyond the Middle East through sophisticated plots and cyber threats. Meanwhile, markets fell as tech and bank stocks declined, though Oracle reported strong cloud growth.",
+  "key_points": [
+   {
+    "point": "US officials are concerned about Iran's willingness to conduct attacks, such as a complex plot against a UK air base, outside the Middle East.",
+    "why_it_matters": "The threat of global disruption forces the US to relocate strategic military assets, impacting defense positioning."
+   },
+   {
+    "point": "Oracle reported fiscal second-quarter cloud revenue rose 80% to over $14 billion, with total revenue growing 38% to over $22 billion.",
+    "why_it_matters": "Strong cloud performance indicates continued corporate demand for infrastructure, helping the company fund its long-term investment plans."
+   },
+   {
+    "point": "Google is redesigning its Gemini chatbot to perform tasks like making purchases, shifting from an 'answer engine' to an 'action engine'.",
+    "why_it_matters": "As search habits change, tech companies are pivoting to AI agents that complete tasks to capture new revenue streams."
+   },
+   {
+    "point": "A White House committee is reviewing whether to remove Federal Reserve board member Lisa Cook over allegations of mortgage fraud.",
+    "why_it_matters": "This hearing follows a Supreme Court finding regarding proper notification procedures for removing government officials."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "80%",
+    "context": "The growth in Oracle's cloud business revenue for the fiscal second quarter."
+   },
+   {
+    "figure": "$22 billion",
+    "context": "Oracle's total revenue for the fiscal second quarter, which beat analyst expectations."
+   },
+   {
+    "figure": "-1.2%",
+    "context": "The daily decline for both the S&P 500 and the Nasdaq."
+   }
+  ],
+  "lesson": "When a company's business model is threatened by new technology, it must pivot its product strategy to maintain relevance; for example, search engines transitioning to AI agents to avoid losing user engagement.",
+  "opinions_and_predictions": [
+   "Shelby Holiday (WSJ) believes the plotting against US bases has been successful because it forced the US to move assets farther away.",
+   "Aaron Woo (WSJ) suggests tech companies are betting that users want AI to perform tasks rather than just provide answers."
+  ],
+  "tickers": [
+   "Oracle (ORCL)",
+   "Anthropic"
+  ],
+  "glossary": [
+   {
+    "term": "IPO",
+    "definition": "Initial Public Offering; the first time a company sells shares of its stock to the public on a stock exchange.",
+    "example": "Anthropic shares were subject to lockup restrictions following its IPO."
+   },
+   {
+    "term": "Lockup",
+    "definition": "A period after an IPO during which early investors and employees are prohibited from selling their shares.",
+    "example": "Restrictions on selling Anthropic stock are lifting, which may increase the number of shares on the market."
+   },
+   {
+    "term": "Hawkish",
+    "definition": "A stance in monetary policy that favors higher interest rates to control inflation.",
+    "example": "Investor sentiment is impacted by the Fed's hawkish shift on the economy."
+   },
+   {
+    "term": "Moratorium",
+    "definition": "A temporary prohibition or suspension of an activity.",
+    "example": "A research moratorium on banks involved in the Anthropic IPO recently ended."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "geopolitics",
+   "tech",
+   "markets"
+  ],
+  "quality_note": "The report combines verified news headlines with expert analysis from WSJ correspondents regarding national security and technology trends.",
+  "worth_reading": true
+ }
+}

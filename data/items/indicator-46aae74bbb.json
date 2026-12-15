@@ -1,0 +1,89 @@
+{
+ "id": "indicator-46aae74bbb",
+ "source_id": "indicator",
+ "source_name": "The Indicator from Planet Money",
+ "kind": "podcast",
+ "title": "Just how strong is Russia\u2019s economy?",
+ "url": "https://www.npr.org/2026/12/15/nx-s1-6078553/just-how-strong-is-russias-economy",
+ "media_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/d7354e0f-d1ae-4071-96f2-fd5915036b56/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=d7354e0f-d1ae-4071-96f2-fd5915036b56&feed=IFy3imsg&t=podcast&e=nx-s1-6078553&p=510325&d=503&size=8063355",
+ "published": "2026-12-15",
+ "duration": 503,
+ "digest_date": "2026-12-15",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "European sanctions against Russia",
+   "Measuring Russia's economic size",
+   "Russia's global resource influence",
+   "Purchasing power parity explained",
+   "Russian economic resilience and strain"
+  ],
+  "headline": "Why Russia's economy punches above its weight; the limits of its resilience",
+  "tldr": "Russia maintains global influence despite a modest GDP by leveraging its massive natural resource exports and military power. While adjusting for purchasing power makes the economy appear larger, the country is facing long-term strain from war-related spending and international sanctions.",
+  "key_points": [
+   {
+    "point": "Russia's GDP is roughly $3 trillion, but it exerts global influence through its status as a top exporter of oil, coal, natural gas, and wheat.",
+    "why_it_matters": "Global dependence on Russian commodities allows the country to maintain economic activity and ignore international sanctions."
+   },
+   {
+    "point": "Using Purchasing Power Parity (PPP), Russia's economy ranks as the fourth or fifth largest globally because local costs are significantly lower than in the US.",
+    "why_it_matters": "Standard GDP measurements at market exchange rates often underestimate the actual economic capacity and influence of countries with lower costs of living."
+   },
+   {
+    "point": "The Russian central bank has managed the war economy by raising taxes and imposing capital controls to prevent rampant inflation.",
+    "why_it_matters": "Effective fiscal and monetary management has allowed the regime to sustain a long-term war effort despite external pressure."
+   },
+   {
+    "point": "The civilian economy is contracting as resources shift toward defense, leading to declining living standards for many Russians.",
+    "why_it_matters": "A militarized economy creates winners close to the regime while the broader population faces economic stagnation."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "$3 trillion",
+    "context": "The approximate annual GDP of Russia measured in US dollars."
+   },
+   {
+    "figure": "1%",
+    "context": "The current rate of GDP growth in Russia, down from 4% three years ago."
+   }
+  ],
+  "lesson": "When a country's economy is measured using purchasing power parity rather than market exchange rates, it accounts for local cost differences, providing a more accurate view of a nation's internal economic scale and ability to sustain domestic production.",
+  "opinions_and_predictions": [
+   "Richard Connelly (Royal United Services Institute) predicts that while Russia is unlikely to face a sovereign debt default in the near term, the economy is showing signs of wear that will lower living standards.",
+   "Richard Connelly believes that because the winners of the current militarized economy are close to the political regime, internal dissatisfaction is unlikely to force a change in government policy."
+  ],
+  "tickers": [],
+  "glossary": [
+   {
+    "term": "GDP (Gross Domestic Product)",
+    "definition": "The total monetary value of all finished goods and services produced within a country's borders in a specific time period.",
+    "example": "Russia's GDP is about $3 trillion, making it smaller than the US or China."
+   },
+   {
+    "term": "Purchasing Power Parity (PPP)",
+    "definition": "An economic theory that compares different countries' currencies through a 'basket of goods' approach to account for differences in the cost of living.",
+    "example": "Using PPP, Russia's economy ranks higher because a ruble buys more services locally than its exchange rate suggests."
+   },
+   {
+    "term": "Capital controls",
+    "definition": "Government-imposed measures, such as taxes or volume restrictions, used to regulate the flow of foreign capital in and out of the domestic economy.",
+    "example": "Russia used capital controls to help stabilize its economy during the war."
+   },
+   {
+    "term": "Sovereign debt default",
+    "definition": "The failure or refusal of a government to pay back its debt obligations to creditors.",
+    "example": "Richard Connelly does not expect Russia to face a sovereign debt default in the near future."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "geopolitics",
+   "macroeconomics",
+   "sanctions"
+  ],
+  "quality_note": "The source features an expert from a defense think tank providing analysis on economic data and geopolitical strategy; claims are based on economic indicators and observed state behavior.",
+  "worth_reading": true
+ }
+}

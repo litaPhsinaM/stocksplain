@@ -1,0 +1,104 @@
+{
+ "id": "squawk-pod-8ddcad6e2e",
+ "source_id": "squawk-pod",
+ "source_name": "Squawk Pod (CNBC)",
+ "kind": "podcast",
+ "title": "Outages, Populism, & the G20",
+ "url": "https://www.cnbc.com",
+ "media_url": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/2abef7ca-625f-4c74-9157-968d7da67c81/episodes/f4585193-d390-4b36-8660-db6d2101f1bd/audio/128/default.mp3?aid=rss_feed&awCollectionId=2abef7ca-625f-4c74-9157-968d7da67c81&awEpisodeId=f4585193-d390-4b36-8660-db6d2101f1bd&feed=VHAcgaw_",
+ "published": "2026-12-14",
+ "duration": 2663,
+ "digest_date": "2026-12-15",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "Fed Governor Lisa Cook mortgage probe",
+   "Economic strength and AI investment",
+   "G20 summit and economic populism",
+   "AI regulation and labor impact"
+  ],
+  "headline": "Fed Governor Cook mortgage probe; US economy shows resilience",
+  "tldr": "The White House is holding a hearing regarding Fed Governor Lisa Cook following allegations of mortgage fraud, despite reports that no criminal investigation exists. Meanwhile, experts discuss the strength of the US economy, the role of AI in business investment, and the political implications of rising income inequality.",
+  "key_points": [
+   {
+    "point": "The White House is holding a hearing to determine if Fed Governor Lisa Cook should be removed for cause over mortgage fraud allegations.",
+    "why_it_matters": "This highlights the ongoing tension between the executive branch and the Federal Reserve's independence."
+   },
+   {
+    "point": "Roger Altman reported that US business fixed investment grew at the highest rate in 15 years, with AI build-out contributing about half of that growth.",
+    "why_it_matters": "Understanding the drivers of GDP growth helps clarify whether current economic strength is broad-based or reliant on a single sector."
+   },
+   {
+    "point": "Vice President J.D. Vance warned business leaders that they must share prosperity with workers to avoid a shift toward socialism.",
+    "why_it_matters": "This signals a shift in political discourse toward economic populism, emphasizing the need to address income inequality."
+   },
+   {
+    "point": "Walter Isaacson noted that the share of income going to workers is at its lowest level in nearly 100 years.",
+    "why_it_matters": "This trend suggests that technological advances are currently benefiting capital owners more than the labor force, creating social and political pressure."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "4.3%",
+    "context": "The real GDP growth rate for the third quarter."
+   },
+   {
+    "figure": "4.9%",
+    "context": "The rate of productivity growth in the latest quarter."
+   },
+   {
+    "figure": "3%",
+    "context": "The current rate of inflation."
+   },
+   {
+    "figure": "49.6%",
+    "context": "The share of income generated that went to workers, the lowest in 100 years."
+   }
+  ],
+  "lesson": "When technological innovation drives significant productivity gains, the resulting wealth often accrues primarily to capital owners; if the labor force does not see a proportional share of these gains, social and political pressure for redistribution or regulation typically increases.",
+  "opinions_and_predictions": [
+   "Roger Altman (Evercore) believes the Fed is unlikely to tank the economy because interest rates are falling and the economy remains strong.",
+   "Roger Altman (Evercore) predicts that the Democratic Party is moving toward the center despite the attention given to progressive members.",
+   "Walter Isaacson (Tulane University) argues that the US needs international agreements on AI safety to prevent catastrophic risks.",
+   "Walter Isaacson (Tulane University) agrees with J.D. Vance's diagnosis that economic inequality poses a threat to political stability."
+  ],
+  "tickers": [
+   "Meta (META)",
+   "Microsoft (MSFT)",
+   "Amazon (AMZN)",
+   "Tesla (TSLA)"
+  ],
+  "glossary": [
+   {
+    "term": "Hawkish",
+    "definition": "A preference for higher interest rates to keep inflation low.",
+    "example": "Kevin Warsh is described as an authentic hawk on inflation."
+   },
+   {
+    "term": "Business fixed investment",
+    "definition": "Spending by companies on capital goods like machinery, equipment, and software.",
+    "example": "This grew at the highest rate in 15 years, partly due to AI."
+   },
+   {
+    "term": "Real growth",
+    "definition": "Economic growth adjusted for the effects of inflation.",
+    "example": "The economy saw 4.3% real growth in the third quarter."
+   },
+   {
+    "term": "Recursive self-improvement",
+    "definition": "The ability of an AI system to improve its own code or capabilities without human intervention.",
+    "example": "This is considered a potential red line for AI safety."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "economy",
+   "ai",
+   "politics",
+   "federal reserve"
+  ],
+  "quality_note": "The source features a mix of journalists, financial analysts, and authors providing both factual updates and speculative political/economic analysis.",
+  "worth_reading": true
+ }
+}
