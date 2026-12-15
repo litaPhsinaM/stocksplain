@@ -1,0 +1,100 @@
+{
+ "id": "wsj-whats-news-c94a9d09ec",
+ "source_id": "wsj-whats-news",
+ "source_name": "WSJ What's News",
+ "kind": "podcast",
+ "title": "China Goes All-In on Advanced Drones",
+ "url": "https://www.wsj.com/podcasts/whats-news",
+ "media_url": "https://dowjones.simplecastaudio.com/3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b/episodes/36213efe-8676-4f0e-8ce8-f66b4aff605b/audio/128/default.mp3?aid=rss_feed&awCollectionId=3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b&awEpisodeId=36213efe-8676-4f0e-8ce8-f66b4aff605b&feed=BA5QWI2p",
+ "published": "2026-12-15",
+ "duration": 749,
+ "digest_date": "2026-12-15",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "G20 summit and trade tensions",
+   "India-US trade deal",
+   "Colombia severs ties with Cuba and Nicaragua",
+   "AI model updates and competition",
+   "Lawsuit against CFTC on sports betting",
+   "General Atomics restarts drone production",
+   "China's advanced drone testing"
+  ],
+  "headline": "China expands drone testing; G20 leaders meet in Florida",
+  "tldr": "Global leaders are meeting at the G20 summit amid trade friction, while China is aggressively testing advanced military drones in the Taklamakan Desert. Meanwhile, defense contractors are ramping up production and AI labs continue to release competitive new models.",
+  "key_points": [
+   {
+    "point": "Satellite imagery shows China testing advanced, stealthy drones and collaborative combat aircraft at the Malan Airbase.",
+    "why_it_matters": "This suggests China is moving away from being a generation behind and is actively innovating in drone warfare to gain a military edge."
+   },
+   {
+    "point": "President Trump and Indian Prime Minister Modi agreed on a tariff rate and a plan for India to purchase US goods.",
+    "why_it_matters": "This represents a significant bilateral trade agreement while other major trade deals with China, Mexico, and Canada remain stalled."
+   },
+   {
+    "point": "General Atomics plans to spend $600 million to restart its MQ-9 Reaper drone production line.",
+    "why_it_matters": "The move highlights the high demand for military hardware to replenish supplies used in ongoing conflicts like the Iran war."
+   },
+   {
+    "point": "A coalition of 24 attorneys general is suing the CFTC over its rules allowing sports betting on prediction markets.",
+    "why_it_matters": "The lawsuit highlights a growing conflict between state regulatory authority and federal oversight of emerging financial prediction markets."
+   },
+   {
+    "point": "DeepSeek's new AI model utilizes both Nvidia and Huawei chips.",
+    "why_it_matters": "This reflects a broader trend of Chinese firms seeking technological self-sufficiency by integrating domestic processors into their AI development."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "$150 billion",
+    "context": "The total bilateral trade in goods between the US and India in 2025."
+   },
+   {
+    "figure": "$600 million",
+    "context": "The estimated cost for General Atomics to restart its drone production line."
+   }
+  ],
+  "lesson": "When a nation or company shifts from copying existing technology to investing in internal R&D, it reduces its reliance on foreign supply chains and accelerates its ability to compete at the frontier of its industry.",
+  "opinions_and_predictions": [
+   "Damian Paletta (WSJ) believes the G20 summit will likely feature more pageantry than substantive policy outcomes.",
+   "Damian Paletta (WSJ) suggests European leaders recognize that President Trump has less leverage following his midterm election losses.",
+   "Niharika Mandana (WSJ) notes that China's public display of drones at Malan Airbase indicates they have reached a level of testing they are comfortable showing to the world."
+  ],
+  "tickers": [
+   "Nvidia (NVDA)",
+   "Huawei"
+  ],
+  "glossary": [
+   {
+    "term": "Agentic capabilities",
+    "definition": "The ability of an AI system to take actions and complete tasks autonomously rather than just providing information.",
+    "example": "DeepSeek upgraded its model to include more sophisticated agentic capabilities."
+   },
+   {
+    "term": "Collaborative combat aircraft (CCA)",
+    "definition": "Uncrewed drones designed to fly alongside and support manned fighter jets in combat.",
+    "example": "China is testing CCAs to work in tandem with its manned jet fighters."
+   },
+   {
+    "term": "Manned-unmanned teaming (MUM-T)",
+    "definition": "The integration and coordination of human-piloted aircraft with autonomous or remote-controlled drones.",
+    "example": "Analysts are looking for signs of MUM-T in the way China arrays its aircraft on runways."
+   },
+   {
+    "term": "Prediction markets",
+    "definition": "Trading platforms where participants bet on the outcome of future events, such as elections or sports games.",
+    "example": "The CFTC is facing a lawsuit over its rules regarding sports betting on prediction markets."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "geopolitics",
+   "defense",
+   "artificial intelligence",
+   "trade"
+  ],
+  "quality_note": "The report combines on-the-ground political analysis with satellite-backed military reporting; claims about drone capabilities are based on observable imagery and expert deduction.",
+  "worth_reading": true
+ }
+}

@@ -1,92 +1,148 @@
 {
  "date": "2026-12-15",
- "edition": "am",
- "updated": "5:37 am ET",
+ "edition": "pm",
+ "updated": "12:38 pm ET",
  "topics": [
   {
-   "title": "Oracle reports surging cloud revenue and reassures on AI demand",
-   "explanation": "Oracle reported fiscal second-quarter results showing cloud infrastructure revenue doubled to $10 billion, beating analyst expectations. The company stated its AI infrastructure expansion is fully funded through 2030 and noted it quickly resold compute capacity after Microsoft ended a contract.",
-   "why_it_matters": "Strong cloud revenue growth suggests enterprise demand for artificial intelligence hardware remains robust despite rising capital expenditure costs.",
-   "tickers": [
-    "ORCL"
-   ],
-   "beat": "tech",
+   "title": "President Trump and Xi Jinping discuss AI guardrails at G20 summit",
+   "explanation": "President Donald Trump announced that he will discuss potential guardrails on artificial intelligence with Chinese President Xi Jinping during a meeting at the G20 summit in Florida. White House officials downplayed expectations for major breakthroughs coming out of the dinner. The discussion signals a push by the world's two leading AI powers to address safety and potential industry regulation.",
+   "why_it_matters": "Government regulation of artificial intelligence could impact how major technology companies develop and commercialize AI models globally.",
+   "tickers": [],
+   "beat": "policy",
    "headline_ids": [
-    "he9e5139d",
-    "hb5b72b6b",
-    "he8af214b",
-    "h6d520137"
+    "h88eb20b7",
+    "h5e7c8e61",
+    "hf385e77b",
+    "hac6c18eb"
    ]
   },
   {
-   "title": "BP agrees to $3.6 billion sale of North Sea oil assets",
-   "explanation": "BP announced a deal to sell its North Sea oil and gas production assets to Serica Energy for nearly $3.6 billion. The transaction marks BP's exit from the region after more than 60 years of operating in North Sea waters.",
-   "why_it_matters": "Major energy producers are shifting capital away from legacy oilfields to streamline operations and fund strategic priorities.",
+   "title": "Tesla receives EU approval for its assisted driving software",
+   "explanation": "European Union member countries voted to approve Tesla's advanced driver-assistance software across the 27-nation bloc. Following the regulatory green light, Tesla shares rose on the news. The approval clears a key European hurdle as Tesla aims to expand its driver-assist software internationally.",
+   "why_it_matters": "Regulatory approval in major international markets allows vehicle manufacturers to unlock new software revenue streams and expand autonomous driving technology.",
+   "tickers": [
+    "TSLA"
+   ],
+   "beat": "tech",
+   "headline_ids": [
+    "hb88dab40",
+    "hdd927a81",
+    "h0c1d0392",
+    "h84666f57"
+   ]
+  },
+  {
+   "title": "Oracle shares gain after reporting strong cloud sales in quarterly earnings",
+   "explanation": "Oracle reported fiscal second-quarter earnings and revenue that beat Wall Street expectations, driven by an 80% jump in cloud revenue. The strong results gave a boost to tech stocks and the Nasdaq index. Analysts noted that Oracle is moving quickly to build and bring new data centers online to meet demand.",
+   "why_it_matters": "Robust cloud revenue growth signals ongoing spending on artificial intelligence infrastructure, which can drive market confidence in tech sector growth.",
+   "tickers": [
+    "ORCL"
+   ],
+   "beat": "markets",
+   "headline_ids": [
+    "hb3ed14f6",
+    "h8815d663",
+    "he8af214b",
+    "hb5b72b6b"
+   ]
+  },
+  {
+   "title": "BP overhauls strategy and exits North Sea production in $3.6 billion deal",
+   "explanation": "Energy giant BP agreed to a $3.6 billion deal to exit North Sea production after more than 60 years as part of a broader strategic overhaul under CEO Meg O'Neill. The company expects global oil and gas demand to rise into the 2030s and plans to refocus investments to boost returns. Additionally, BP disclosed that its trading unit generated an average of $5 billion in annual after-tax earnings over the past five years.",
+   "why_it_matters": "Strategic shifts by major oil companies highlight how energy firms are balancing traditional fossil fuel production with debt reduction and investor returns.",
    "tickers": [
     "BP"
    ],
    "beat": "energy",
    "headline_ids": [
+    "h3e268951",
+    "hfe15a31e",
     "h34746ed6",
-    "h9cb19292",
-    "hdfc3c1e1"
+    "ha58ff445"
    ]
   },
   {
-   "title": "China economic indicators show weakening growth in November",
-   "explanation": "Economic reports from China showed slowing industrial production growth and weaker-than-expected retail sales for November. Overall investment in the country remains on track for its largest annual decline, signaling strain in its export-driven economy.",
-   "why_it_matters": "Sluggish growth in the world's second-largest economy can reduce international trade activity and dampen global demand for commodities.",
+   "title": "US wholesale prices ease in November while core PPI remains firm",
+   "explanation": "The U.S. Producer Price Index fell 0.1% in November, though core wholesale prices excluding food and energy rose 0.4%. Lingering energy shocks and the AI buildout contributed to underlying price pressure. Treasury yields held steady as markets digested the mixed wholesale inflation figures.",
+   "why_it_matters": "Producer price trends indicate cost pressures facing businesses, which can eventually trickle down to consumer prices and influence central bank interest rate decisions.",
    "tickers": [],
-   "beat": "world",
+   "beat": "economy",
    "headline_ids": [
-    "h96aa2625",
-    "h1ed709d9",
-    "hc50c2663"
+    "h52bc2d80",
+    "h1f975fdd",
+    "hdc5962e2"
    ]
   },
   {
    "title": "Trump Media shareholders approve merger with TAE Technologies",
-   "explanation": "Shareholders of Trump Media voted to approve a merger with nuclear fusion startup TAE Technologies. TAE has not yet commercialized a working fusion reactor, making the deal an unexpected venture for the Truth Social operator.",
-   "why_it_matters": "Combining public media companies with early-stage, capital-intensive technology firms introduces novel business risks for retail investors.",
+   "explanation": "Shareholders of Trump Media, the parent company of Truth Social, voted to approve a merger with nuclear fusion developer TAE Technologies. TAE has yet to develop a commercially viable fusion reactor, leaving analysts on Wall Street uncertain about the strategic fit. The deal combines the social media platform with a technology firm seeking alternative energy breakthroughs.",
+   "why_it_matters": "Mergers between social media platforms and early-stage energy research firms carry unique valuation and operational risks for shareholders.",
    "tickers": [
     "DJT"
    ],
-   "beat": "markets",
+   "beat": "world",
    "headline_ids": [
     "h92bbff82",
-    "h357b8073",
-    "hf3c5c291"
-   ]
-  },
-  {
-   "title": "White House conducts hearing on Federal Reserve Governor Lisa Cook",
-   "explanation": "White House officials held a closed-door hearing regarding mortgage fraud allegations against Federal Reserve Governor Lisa Cook. Cook did not attend the proceeding, which comes as part of ongoing executive branch efforts to remove her from the central bank.",
-   "why_it_matters": "Disputes between the White House and central bank governors draw attention to the political independence of monetary policy decisions.",
-   "tickers": [],
-   "beat": "policy",
-   "headline_ids": [
-    "h96a18faf",
-    "h089f924c",
-    "h44f9771d"
-   ]
-  },
-  {
-   "title": "Nvidia offers Amazon deferred payment terms on AI hardware",
-   "explanation": "Nvidia has granted Amazon up to 364 days to pay for deliveries of its top-tier artificial intelligence processors. The buy-now-pay-later arrangement allows Amazon to defer substantial upfront hardware costs while maintaining chip supply.",
-   "why_it_matters": "Flexible financing terms from leading chipmakers can help major cloud companies manage cash flow while building out AI infrastructure.",
-   "tickers": [
-    "NVDA",
-    "AMZN"
-   ],
-   "beat": "tech",
-   "headline_ids": [
-    "h2731a4f1",
-    "hb9000241",
-    "hc36edd6a"
+    "hf3c5c291",
+    "h357b8073"
    ]
   }
  ],
  "headlines": {
+  "h5e7c8e61": {
+   "id": "h5e7c8e61",
+   "source": "Bloomberg Markets",
+   "beat": "markets",
+   "title": "Trump Downplays Expectations for Xi Dinner at G20",
+   "blurb": "President Trump said he and President Xi will discuss potential AI guardrails as he hosts the Chinese leader for a dinner Tuesday evening. White House officials have downplayed expectations for negotiations or breakthroughs coming out of it. (Source: Bloomberg)",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-15/trump-downplays-expectations-for-xi-dinner-at-g20-video",
+   "published": "2026-12-15T17:32"
+  },
+  "h88eb20b7": {
+   "id": "h88eb20b7",
+   "source": "Bloomberg Politics",
+   "beat": "policy",
+   "title": "Trump to Discuss AI Guardrails With China's Xi at G20 Summit",
+   "blurb": "President Donald Trump said he and Chinese President Xi Jinping will discuss potential \u201cguardrails\u201d on artificial intelligence during their meeting later at the G20 summit in Florida. \u201cWe\u2019ll be talking to China, we\u2019ll be talking to others about the guardrails or potential\u2026",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-15/trump-to-discuss-ai-guardrails-with-china-s-xi-video",
+   "published": "2026-12-15T17:27"
+  },
+  "hb88dab40": {
+   "id": "hb88dab40",
+   "source": "TechCrunch",
+   "beat": "tech",
+   "title": "Tesla gets green light to sell its assisted driving software across the EU",
+   "blurb": "The 27-member European Union voted to approve Tesla's advanced driving system, helping Elon Musk possibly achieve one of the goals he needs for his $1 trillion pay package.",
+   "url": "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/",
+   "published": "2026-12-15T17:25"
+  },
+  "h3e268951": {
+   "id": "h3e268951",
+   "source": "The Guardian Business",
+   "beat": "world",
+   "title": "BP predicts fossil fuel demand will rise into 2030s as it refocuses on production",
+   "blurb": "Strategy from new CEO Meg O\u2019Neill seeks \u2018almost double\u2019 returns of existing investment to drive debt reduction plan BP has predicted global oil and gas demand will continue to rise through the early 2030s as it prepares to refocus on making bigger returns from fossil fuels even\u2026",
+   "url": "https://www.theguardian.com/business/2026/dec/15/bp-refocus-fossil-fuel-production-predicts-demand-will-rise",
+   "published": "2026-12-15T17:08"
+  },
+  "hfe15a31e": {
+   "id": "hfe15a31e",
+   "source": "Financial Times",
+   "beat": "world",
+   "title": "BP to shrink oil output in chief Meg O\u2019Neill\u2019s strategy overhaul",
+   "blurb": "CEO lays out plans for restoring investor confidence in UK oil major",
+   "url": "https://www.ft.com/content/37fa2e9c-9074-439f-bc87-785448890f1d?syn-25a6b1a6=1",
+   "published": "2026-12-15T16:54"
+  },
+  "hdd927a81": {
+   "id": "hdd927a81",
+   "source": "CNBC Tech",
+   "beat": "tech",
+   "title": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
+   "blurb": "Tesla said European Union countries had voted in favor of its assisted driving.",
+   "url": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html",
+   "published": "2026-12-15T16:37"
+  },
   "h92bbff82": {
    "id": "h92bbff82",
    "source": "NPR Business",
@@ -96,50 +152,41 @@
    "url": "https://www.npr.org/2026/12/15/nx-s1-6078608/truth-social-trump-media-tmtg-merger-tae-technologies-nuclear-fusion",
    "published": "2026-12-15T10:00"
   },
-  "h96aa2625": {
-   "id": "h96aa2625",
+  "h52bc2d80": {
+   "id": "h52bc2d80",
+   "source": "CNBC Economy",
+   "beat": "economy",
+   "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
+   "blurb": "Wholesale inflation eased slightly in November, providing some potential relief for consumers, though underlying pressures remained.",
+   "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
+   "published": "2026-12-15T15:45"
+  },
+  "hf3c5c291": {
+   "id": "hf3c5c291",
+   "source": "CNBC Energy",
+   "beat": "energy",
+   "title": "Trump Media shareholders approve merger with cash-strapped nuclear fusion company",
+   "blurb": "Shareholders of President Trump's media company approved a merger with nuclear fusion developer TAE that has has yet to develop a commercially viable reactor.",
+   "url": "https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html",
+   "published": "2026-12-14T23:29"
+  },
+  "hf385e77b": {
+   "id": "hf385e77b",
+   "source": "Bloomberg Politics",
+   "beat": "policy",
+   "title": "Trump, Xi to Discuss AI Guardrails as G20 Leaders Warn of Risks",
+   "blurb": "President Donald Trump said he and Chinese President Xi Jinping will discuss potential \u201cguardrails\u201d on artificial intelligence, signaling a renewed push by the world\u2019s two leading AI powers to address the technology\u2019s safety.",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-15/trump-xi-to-discuss-ai-guardrails-as-g20-leaders-warn-of-risks",
+   "published": "2026-12-15T17:06"
+  },
+  "hac6c18eb": {
+   "id": "hac6c18eb",
    "source": "Financial Times",
    "beat": "world",
-   "title": "China\u2019s investment on course for biggest annual drop",
-   "blurb": "Slowing industrial growth and weak demand point to signs of strain in export-led model",
-   "url": "https://www.ft.com/content/a3722faf-93b0-4776-8f44-1104a675df3d?syn-25a6b1a6=1",
-   "published": "2026-12-15T07:36"
-  },
-  "h1ed709d9": {
-   "id": "h1ed709d9",
-   "source": "CNBC Economy",
-   "beat": "economy",
-   "title": "China's economy shows continued weakness in November as key economic indicators disappoint",
-   "blurb": "China's investment slump continued in November, with key economic indicators faring worse than expected in the world's second largest economy.",
-   "url": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
-   "published": "2026-12-15T03:30"
-  },
-  "h96a18faf": {
-   "id": "h96a18faf",
-   "source": "The Guardian Business",
-   "beat": "world",
-   "title": "White House holds hearing on Lisa Cook in latest effort to oust Fed governor",
-   "blurb": "White House continues investigation of Fed governor despite supreme court ruling Trump\u2019s firing of her illegal Donald Trump\u2019s battle to oust the US Federal Reserve governor Lisa Cook from her seat continued on Monday, with White House officials conducting a closed-door hearing\u2026",
-   "url": "https://www.theguardian.com/business/2026/dec/14/white-house-hearing-lisa-cook-firing",
-   "published": "2026-12-14T17:21"
-  },
-  "h44f9771d": {
-   "id": "h44f9771d",
-   "source": "CNBC Economy",
-   "beat": "economy",
-   "title": "Fed's Warsh may not be able to avoid the Cook case much longer",
-   "blurb": "The Lisa Cook case tested Jerome Powell. It's about to be Kevin Warsh's turn.",
-   "url": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
-   "published": "2026-12-14T13:08"
-  },
-  "he9e5139d": {
-   "id": "he9e5139d",
-   "source": "WSJ Markets",
-   "beat": "markets",
-   "title": "Stock Market Today: Oracle Earnings Give Stock Futures a Lift",
-   "blurb": "Results reassured on AI compute demand from Big Tech",
-   "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-15-2026?mod=rss_markets_main",
-   "published": "2026-12-15T09:54"
+   "title": "G20: Trump says he will discuss AI \u2018guardrails\u2019 with China\u2019s Xi",
+   "blurb": "US president signals readiness to impose \u2018some regulation\u2019 on artificial intelligence industry in remarks at G20 summit",
+   "url": "https://www.ft.com/content/20c8b381-cea0-4ad4-b26b-02fd89c126af?syn-25a6b1a6=1",
+   "published": "2026-12-15T13:19"
   },
   "h357b8073": {
    "id": "h357b8073",
@@ -150,6 +197,33 @@
    "url": "https://www.npr.org/2026/12/14/nx-s1-6071901/trumps-truth-social-venture-is-merging-with-a-nuclear-fusion-company",
    "published": "2026-12-14T23:18"
   },
+  "hb3ed14f6": {
+   "id": "hb3ed14f6",
+   "source": "CNBC Markets",
+   "beat": "markets",
+   "title": "Oracle earnings beat the Street. What analysts are saying",
+   "blurb": "Oracle topped Wall Street\u2019s fiscal second-quarter earnings and revenue estimates as cloud sales surged, but analysts differed on whether the stock\u2019s sell-off offers a buying opportunity.",
+   "url": "https://www.cnbc.com/2026/12/15/oracle-earnings-beat-estimates-analyst-price-targets.html",
+   "published": "2026-12-15T12:45"
+  },
+  "h1f975fdd": {
+   "id": "h1f975fdd",
+   "source": "Bloomberg Economics",
+   "beat": "economy",
+   "title": "US Core Producer Prices Rise on Lingering Energy Shock, AI Boom",
+   "blurb": "A key gauge of underlying US producer prices advanced at a firm pace in November, suggesting the energy shock continues to work its way through the economy despite a recent decline in fuel costs.",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-15/key-gauge-of-us-producer-prices-advances-at-firm-pace",
+   "published": "2026-12-15T13:32"
+  },
+  "h0c1d0392": {
+   "id": "h0c1d0392",
+   "source": "BBC Business",
+   "beat": "world",
+   "title": "Tesla's self-driving system approved for whole of EU",
+   "blurb": "Tesla says the approval is a \"positive step towards UK release\" of the technology, but campaigners have raised safety concerns.",
+   "url": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-15T14:06"
+  },
   "h34746ed6": {
    "id": "h34746ed6",
    "source": "CNBC Energy",
@@ -159,6 +233,42 @@
    "url": "https://www.cnbc.com/2026/12/14/bp-oil-gas-deal-north-sea-production.html",
    "published": "2026-12-14T12:13"
   },
+  "h8815d663": {
+   "id": "h8815d663",
+   "source": "WSJ Markets",
+   "beat": "markets",
+   "title": "Oracle Earnings Give Nasdaq a Lift",
+   "blurb": "Stocks were making gains as tech names got a boost after Oracle reported an 80% jump in cloud revenue.",
+   "url": "https://www.wsj.com/finance/stocks/u-s-futures-rise-ahead-of-inflation-data-fc906bb6?mod=rss_markets_main",
+   "published": "2026-12-15T15:05"
+  },
+  "he8af214b": {
+   "id": "he8af214b",
+   "source": "CNBC Tech",
+   "beat": "tech",
+   "title": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
+   "blurb": "Oracle headed into its quarterly earnings report with a challenging backdrop as capital costs are rising.",
+   "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
+   "published": "2026-12-14T23:51"
+  },
+  "h84666f57": {
+   "id": "h84666f57",
+   "source": "The Verge",
+   "beat": "tech",
+   "title": "Tesla gets the green light for FSD rollout in Europe",
+   "blurb": "Tesla's Assisted Driving system has secured European Union backing, clearing a regulatory hurdle that brings the vehicle maker closer to rolling it out across the bloc. After EU countries voted to broadly approve the assistive driving tech, Tesla announced on X that the software\u2026",
+   "url": "https://www.theverge.com/transportation/1056326/tesla-assisted-driving-fsd-eu-approval-rollout",
+   "published": "2026-12-15T14:57"
+  },
+  "hdc5962e2": {
+   "id": "hdc5962e2",
+   "source": "WSJ Markets",
+   "beat": "markets",
+   "title": "U.S. Treasury Yields Hold Steady After Mixed Wholesale Price Data",
+   "blurb": "The two-year Treasury yield remained flat while the 10-year yield was higher after mixed U.S. economic data. European government bond yields mostly fell.",
+   "url": "https://www.wsj.com/finance/investing/u-s-treasury-yields-trade-mixed-investors-wary-of-recession-signals-e878b3e4?mod=rss_markets_main",
+   "published": "2026-12-15T14:52"
+  },
   "hb5b72b6b": {
    "id": "hb5b72b6b",
    "source": "MarketWatch",
@@ -166,209 +276,128 @@
    "title": "Why Oracle\u2019s earnings beat could bring good news for the AI trade",
    "blurb": "Oracle\u2019s second-quarter results showed investors that the company is executing quickly on building and bringing data centers online",
    "url": "https://www.marketwatch.com/story/why-oracles-earnings-beat-could-bring-good-news-for-the-ai-trade-43988288?mod=mw_rss_topstories",
-   "published": "2026-12-15T09:34"
+   "published": "2026-12-15T15:23"
   },
-  "h089f924c": {
-   "id": "h089f924c",
-   "source": "NPR Politics",
-   "beat": "policy",
-   "title": "White House holds unusual hearing on charges against Federal Reserve Governor Lisa Cook",
-   "blurb": "The White House held an extraordinary \"hearing\" to weigh mortgage fraud allegations against Fed Governor Lisa Cook. She didn't participate in the hearing, which critics have dubbed a \"kangaroo court.\"",
-   "url": "https://www.npr.org/2026/12/14/nx-s1-6078137/white-house-holds-unusual-hearing-on-charges-against-federal-reserve-governor-lisa-cook",
-   "published": "2026-12-14T23:47"
-  },
-  "h2731a4f1": {
-   "id": "h2731a4f1",
-   "source": "Bloomberg Technology",
-   "beat": "tech",
-   "title": "Nvidia Said to Give Amazon Buy Now, Pay Later Chips Deal",
-   "blurb": "Nvidia is giving Amazon up to a year to pay for its AI hardware, according to a report by the Financial Times. The contract gives Amazon 364 days to pay for deliveries of Nvidia\u2019s most advanced graphics processing units, the FT said, citing unnamed people familiar with the\u2026",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-15/nvidia-said-to-give-amazon-buy-now-pay-later-chips-deal-video",
-   "published": "2026-12-15T07:44"
-  },
-  "hb9000241": {
-   "id": "hb9000241",
-   "source": "Bloomberg Technology",
-   "beat": "tech",
-   "title": "Nvidia Lets Amazon Delay AI Chip Payments for Up to a Year, FT Reports",
-   "blurb": "Nvidia Corp. is giving Amazon.com Inc. up to a year to pay for its AI hardware, helping the e-commerce company lower upfront costs, according to a report by the Financial Times.",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-15/nvidia-gives-amazon-up-to-a-year-to-pay-for-ai-chips-ft-says",
-   "published": "2026-12-15T06:55"
-  },
-  "h6d520137": {
-   "id": "h6d520137",
-   "source": "Bloomberg Technology",
-   "beat": "tech",
-   "title": "Oracle\u2019s Cloud Revenue Doubles",
-   "blurb": "Oracle reported quarterly cloud sales that more than doubled on demand for artificial intelligence work. Revenue in the cloud infrastructure jumped to $10 billion in the fiscal second quarter, which ended Nov. 30. Bloomberg's Neil Campling reports. (Source: Bloomberg)",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-15/oracle-s-cloud-revenue-doubles-video",
-   "published": "2026-12-15T06:46"
-  },
-  "hc36edd6a": {
-   "id": "hc36edd6a",
-   "source": "Financial Times",
-   "beat": "world",
-   "title": "Nvidia gives Amazon \u2018buy now, pay later\u2019 deal on chips",
-   "blurb": "Meta was also given generous payment terms as the semiconductor giant looks to keep its largest customers happy",
-   "url": "https://www.ft.com/content/a825f06a-ebb9-42d8-9cae-433dc71b181d?syn-25a6b1a6=1",
-   "published": "2026-12-15T05:00"
-  },
-  "he8af214b": {
-   "id": "he8af214b",
-   "source": "CNBC",
+  "ha58ff445": {
+   "id": "ha58ff445",
+   "source": "Bloomberg Markets",
    "beat": "markets",
-   "title": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
-   "blurb": "Oracle headed into its quarterly earnings report with a challenging backdrop as capital costs are rising.",
-   "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
-   "published": "2026-12-14T23:51"
-  },
-  "h9cb19292": {
-   "id": "h9cb19292",
-   "source": "OilPrice.com",
-   "beat": "energy",
-   "title": "Who Owns Serica, the \u00a32.8 Billon Buyer of BP\u2019s North Sea Business?",
-   "blurb": "After six decades of oil-rich history drilling in the North Sea, BP has announced plans to sell up and move out of the waters with which it was once synonymous. Serica Energy will pay almost \u00a33bn to take the place of one of the FTSE 100\u2019s biggest names in the 13 oil fields in\u2026",
-   "url": "https://oilprice.com/Energy/Energy-General/Who-Owns-Serica-the-28-Billon-Buyer-of-BPs-North-Sea-Business.html",
-   "published": "2026-12-14T21:00"
-  },
-  "hf3c5c291": {
-   "id": "hf3c5c291",
-   "source": "CNBC",
-   "beat": "markets",
-   "title": "Trump Media shareholders approve merger with cash-strapped nuclear fusion company",
-   "blurb": "Shareholders of President Trump's media company approved a merger with nuclear fusion developer TAE that has has yet to develop a commercially viable reactor.",
-   "url": "https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html",
-   "published": "2026-12-14T23:29"
-  },
-  "hc50c2663": {
-   "id": "hc50c2663",
-   "source": "Bloomberg Economics",
-   "beat": "economy",
-   "title": "China\u2019s Economy Disappoints Again in November",
-   "blurb": "China's economy disappointed across the board in November as industrial production growth unexpectedly decelerated for the second month in a row. Retail sales also grew less than expected. Bloomberg's Stephen Engle has more. (Source: Bloomberg)",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-15/china-s-economy-disappoints-again-in-november-video",
-   "published": "2026-12-15T05:15"
-  },
-  "hdfc3c1e1": {
-   "id": "hdfc3c1e1",
-   "source": "BBC Business",
-   "beat": "world",
-   "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
-   "blurb": "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.",
-   "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-14T12:31"
+   "title": "BP Lifts Lid on Trading Unit\u2019s $5 Billion-a-Year Profit Haul",
+   "blurb": "BP Plc lifted the veil on one of the most closely guarded aspects of its business, revealing that its trading arm generated an average of $5 billion in yearly after-tax earnings over the past five years.",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-15/bp-trading-profits-average-5-billion-over-past-five-years",
+   "published": "2026-12-15T13:26"
   }
  },
  "latest": [
   {
-   "id": "h2c1df330",
-   "source": "WSJ Markets",
-   "beat": "markets",
-   "title": "Risky Loans to Software Companies Are Getting Battered",
-   "blurb": "Write-downs on IT company debt hit a six-year high as AI tools proliferate.",
-   "url": "https://www.wsj.com/finance/investing/risky-loans-to-software-companies-are-getting-battered-7298fdf0?mod=rss_markets_main",
-   "published": "2026-12-15T10:30"
+   "id": "ha7de630b",
+   "source": "The Verge",
+   "beat": "tech",
+   "title": "Nintendo\u2019s Switch 2 Pro Controller is receiving a rare discount right now",
+   "blurb": "Thanks to Woot\u2019s ongoing Super Awesome Holiday Gaming Sale, you can now save on a number of excellent items, including Nintendo\u2019s Switch 2 Pro Controller. That brings the price down to $82.99 with a 90-day warranty, which is $7 off its usual tag and one of the lowest prices\u2026",
+   "url": "https://www.theverge.com/gadgets/1050034/nintendo-switch-2-pro-controller-deal-woot-holiday-sale-2026",
+   "published": "2026-12-15T17:36"
   },
   {
-   "id": "hbabe30c0",
-   "source": "WSJ Markets",
+   "id": "h5e7c8e61",
+   "source": "Bloomberg Markets",
    "beat": "markets",
-   "title": "Oracle Sits on an AI Knife-Edge",
-   "blurb": "The period between now and when Oracle starts generating cash from its AI-computing business looks more uncertain than it did several months ago.",
-   "url": "https://www.wsj.com/finance/oracle-sits-on-an-ai-knife-edge-26cf1fbc?mod=rss_markets_main",
-   "published": "2026-12-15T10:30"
+   "title": "Trump Downplays Expectations for Xi Dinner at G20",
+   "blurb": "President Trump said he and President Xi will discuss potential AI guardrails as he hosts the Chinese leader for a dinner Tuesday evening. White House officials have downplayed expectations for negotiations or breakthroughs coming out of it. (Source: Bloomberg)",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-15/trump-downplays-expectations-for-xi-dinner-at-g20-video",
+   "published": "2026-12-15T17:32"
   },
   {
-   "id": "ha4a57f2a",
-   "source": "MarketWatch",
-   "beat": "markets",
-   "title": "Warren Buffett left 99% of his estate to charity, but that\u2019s not the most surprising part",
-   "blurb": "The final tally of his estate reads much like his investment decisions.",
-   "url": "https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories",
-   "published": "2026-12-15T10:30"
-  },
-  {
-   "id": "h4ab74a52",
+   "id": "hd5b9f3d7",
    "source": "CNBC",
    "beat": "markets",
-   "title": "Read the email threatening to end the Lakers' TV deal",
-   "blurb": "Charter Communications informed the Lakers on Monday that it plans to stop paying the team its annual TV rights fees as soon as Dec. 31.",
-   "url": "https://www.cnbc.com/2026/12/14/read-the-email-threatening-to-end-the-lakers-tv-deal.html",
-   "published": "2026-12-15T10:29"
+   "title": "Dow falls 600 points as another comeback attempt fails with Nvidia hitting new low for year: Live updates",
+   "blurb": "Stocks are coming off a losing session, with the Dow Industrials falling almost 500 points on Monday.",
+   "url": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html",
+   "published": "2026-12-15T17:31"
   },
   {
-   "id": "hed1a9fe4",
-   "source": "Bloomberg Politics",
-   "beat": "policy",
-   "title": "Israel Tells EU It Will \u2018Eradicate\u2019 West Bank Settler Violence",
-   "blurb": "Israel\u2019s foreign minister told his European Union counterpart that the new government would \u201ceradicate\u201d settler violence in the West Bank and repair ties with the bloc that were badly damaged under former Prime Minister Benjamin Netanyahu.",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-15/israel-tells-eu-it-will-eradicate-west-bank-settler-violence",
-   "published": "2026-12-15T10:19"
+   "id": "h590ddcbe",
+   "source": "Bloomberg Markets",
+   "beat": "markets",
+   "title": "Elon Musk Wants to Be Your Phone Carrier After Conquering Space",
+   "blurb": "Elon Musk has laid claim to the skies above us and the roads we drive on. His X platform lets millions of people share hot takes, and his Starlink broadband service provides the connectivity to do so. Now he\u2019s coming for something much more personal: our cellphones. Bloomberg's\u2026",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-15/starlink-set-sights-on-wireless-market-video",
+   "published": "2026-12-15T17:30"
   },
   {
-   "id": "h1985fbab",
+   "id": "h9a8b624d",
    "source": "MarketWatch",
    "beat": "markets",
-   "title": "JPMorgan and Jefferies slash 2027 S&P 500 targets as Kevin Warsh\u2019s Fed clouds the outlook",
-   "blurb": "The year hasn\u2019t even ended and the first of the big Wall Street investment banks\u2019 S&P 500 target prices for 2027 are starting to buckle already.",
-   "url": "https://www.marketwatch.com/story/jpmorgan-and-jefferies-slash-2027-s-p-500-targets-as-kevin-warshs-fed-clouds-the-outlook-1c541160?mod=mw_rss_topstories",
-   "published": "2026-12-15T10:16"
+   "title": "\u2018I work full time\u2019: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+   "blurb": "\u201cI have $164,000 in equity in my home and own a piece of land valued at $60,000.\u201d",
+   "url": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+   "published": "2026-12-15T17:30"
   },
   {
-   "id": "h7b665395",
-   "source": "NPR Politics",
+   "id": "h88eb20b7",
+   "source": "Bloomberg Politics",
    "beat": "policy",
-   "title": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine",
-   "blurb": "Putin's rare video address at the Group of 20 summit and the outcry from European leaders highlighted the Russian leader's defiance of international pressure to halt the fighting in Ukraine.",
-   "url": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine",
-   "published": "2026-12-15T10:16"
+   "title": "Trump to Discuss AI Guardrails With China's Xi at G20 Summit",
+   "blurb": "President Donald Trump said he and Chinese President Xi Jinping will discuss potential \u201cguardrails\u201d on artificial intelligence during their meeting later at the G20 summit in Florida. \u201cWe\u2019ll be talking to China, we\u2019ll be talking to others about the guardrails or potential\u2026",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-15/trump-to-discuss-ai-guardrails-with-china-s-xi-video",
+   "published": "2026-12-15T17:27"
   },
   {
-   "id": "h998add5b",
+   "id": "h2ddca825",
    "source": "CNBC",
    "beat": "markets",
-   "title": "Western leaders confront Putin over Ukraine war at Trump\u2019s G20 summit",
-   "blurb": "Ukrainian President Volodymyr Zelenskyy thanked European leaders for challenging Putin and urged the Trump administration to increase pressure on Moscow.",
-   "url": "https://www.cnbc.com/2026/12/15/g20-summit-putin-trump-russia-ukraine-war.html",
-   "published": "2026-12-15T10:15"
+   "title": "Principal 401(k) customers can transact again after nearly two weeks of disruptions",
+   "blurb": "Principal Financial Group on Tuesday said its core systems have been restored after a roughly 12-day outage. Here's what to know.",
+   "url": "https://www.cnbc.com/2026/12/15/principal-says-core-systems-restored-after-outage.html",
+   "published": "2026-12-15T17:26"
   },
   {
-   "id": "h6d8f48c8",
-   "source": "MarketWatch",
+   "id": "ha83e4ed6",
+   "source": "WSJ Markets",
    "beat": "markets",
-   "title": "\u2018We\u2019ll never run out of money\u2019: My husband and I are retired with $3 million. Why do I feel guilty about our success?",
-   "blurb": "\u201cMy career was in finance, so I am savvier than many about money.\u201d",
-   "url": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
-   "published": "2026-12-15T10:15"
+   "title": "Financial Services Roundup: Market Talk",
+   "blurb": "Find insight on Banco Santander, Bank Indonesia, the Thai banking sector and more in the latest Market Talks covering Financial Services.",
+   "url": "https://www.wsj.com/business/financial-services-roundup-market-talk-f92da4a1?mod=rss_markets_main",
+   "published": "2026-12-15T17:26"
   },
   {
-   "id": "h057ff78f",
-   "source": "Bloomberg Politics",
-   "beat": "policy",
-   "title": "Euronext CEO Sees Volatile Run-Up to French Presidential Vote",
-   "blurb": "St\u00e9phane Boujnah, chief executive officer of Euronext NV, expects volatility to persist ahead of France\u2019s presidential election, as the emergence of a pro-business candidate in polls has made some investors more positive about the country\u2019s assets.",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-15/euronext-ceo-sees-volatile-run-up-to-french-presidential-vote",
-   "published": "2026-12-15T10:08"
+   "id": "h8737d82c",
+   "source": "WSJ Markets",
+   "beat": "markets",
+   "title": "Health Care Roundup: Market Talk",
+   "blurb": "Find insight on AstraZeneca, Novartis, Sunway Healthcare and more in the latest Market Talks covering Health Care.",
+   "url": "https://www.wsj.com/business/health-care-roundup-market-talk-08975ae2?mod=rss_markets_main",
+   "published": "2026-12-15T17:25"
   },
   {
-   "id": "h02e457d5",
-   "source": "Bloomberg Economics",
-   "beat": "economy",
-   "title": "German Investor Outlook Hits Lowest Since June as Reforms Stall",
-   "blurb": "German investor confidence dropped more than anticipated in December, underscoring the economy\u2019s uneven recovery from a years-long slump.",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-15/german-investor-outlook-hits-lowest-since-june-as-reforms-stall",
-   "published": "2026-12-15T10:07"
+   "id": "hb88dab40",
+   "source": "TechCrunch",
+   "beat": "tech",
+   "title": "Tesla gets green light to sell its assisted driving software across the EU",
+   "blurb": "The 27-member European Union voted to approve Tesla's advanced driving system, helping Elon Musk possibly achieve one of the goals he needs for his $1 trillion pay package.",
+   "url": "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/",
+   "published": "2026-12-15T17:25"
   },
   {
-   "id": "h3e51323a",
-   "source": "BBC Business",
-   "beat": "world",
-   "title": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
-   "blurb": "An estimated 19 million complaints are affected with the average payout to drivers expected to be around \u00a3829 per mis-sold agreement.",
-   "url": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-15T10:07"
+   "id": "h19cb2a8f",
+   "source": "WSJ Markets",
+   "beat": "markets",
+   "title": "Tech, Media & Telecom Roundup: Market Talk",
+   "blurb": "Find insight on Oracle, Corus Entertainment, Anthropic and more in the latest Market Talks covering Technology, Media and Telecom.",
+   "url": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-8ecd2c1a?mod=rss_markets_main",
+   "published": "2026-12-15T17:23"
+  },
+  {
+   "id": "h6d5f0c5b",
+   "source": "WSJ Markets",
+   "beat": "markets",
+   "title": "Auto & Transport Roundup: Market Talk",
+   "blurb": "Find insight on Stellantis, HMM, MDA Space and more in the latest Market Talks covering Auto and Transport.",
+   "url": "https://www.wsj.com/business/auto-transport-roundup-market-talk-16061797?mod=rss_markets_main",
+   "published": "2026-12-15T17:23"
   }
  ],
  "feeds": 27,
- "scanned": 230
+ "scanned": 252
 }

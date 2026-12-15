@@ -1,0 +1,108 @@
+{
+ "id": "squawk-pod-9f961d6d50",
+ "source_id": "squawk-pod",
+ "source_name": "Squawk Pod (CNBC)",
+ "kind": "podcast",
+ "title": "Guardrails for Tech: Kid Limits, Cyber Security, & Export Controls",
+ "url": "https://www.cnbc.com",
+ "media_url": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/2abef7ca-625f-4c74-9157-968d7da67c81/episodes/ed934497-6b80-4e81-a8c9-b6adb497b9ba/audio/128/default.mp3?aid=rss_feed&awCollectionId=2abef7ca-625f-4c74-9157-968d7da67c81&awEpisodeId=ed934497-6b80-4e81-a8c9-b6adb497b9ba&feed=VHAcgaw_",
+ "published": "2026-12-15",
+ "duration": 2057,
+ "digest_date": "2026-12-15",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "AI safety and cyber security concerns",
+   "Impact of tech on children's minds",
+   "Oracle fiscal second quarter earnings",
+   "Tech leaders meet President Trump at G20",
+   "Nvidia China export strategy and chip deals",
+   "PepsiCo CEO succession and spouse involvement"
+  ],
+  "headline": "Oracle beats earnings estimates; Nvidia adjusts China chip strategy",
+  "tldr": "Oracle reported strong cloud growth despite a dip in future performance obligations, while Nvidia faces scrutiny over its China export strategy and extended payment terms for major clients. Meanwhile, global leaders and tech executives gathered at the G20 to discuss AI regulation and trade.",
+  "key_points": [
+   {
+    "point": "Oracle beat fiscal second quarter earnings and revenue estimates, with cloud sales rising 80%.",
+    "why_it_matters": "Oracle is considered a bellwether for the broader AI trade and cloud infrastructure demand."
+   },
+   {
+    "point": "Nvidia is restricting AI chip shipments to Chinese customers, even for models currently permitted under US export rules.",
+    "why_it_matters": "This preemptive move suggests companies are bracing for potentially stricter future government regulations on technology exports."
+   },
+   {
+    "point": "Nvidia reportedly signed 'buy now, pay later' agreements with Amazon and Meta, allowing them up to a year to pay for GPUs.",
+    "why_it_matters": "Extended payment terms can create accounting complexities and may signal shifting dynamics in how hyperscalers finance massive AI infrastructure investments."
+   },
+   {
+    "point": "President Trump hosted tech leaders at a G20 dinner to discuss AI development and trade, including deals with India and Vietnam.",
+    "why_it_matters": "Direct engagement between government leaders and tech CEOs highlights the increasing intersection of national security, trade policy, and AI regulation."
+   },
+   {
+    "point": "Reports indicate PepsiCo's board is discussing CEO succession, with concerns raised about the influence of the current CEO's wife in senior meetings.",
+    "why_it_matters": "Corporate governance and succession planning are critical to maintaining investor confidence and operational stability."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "80%",
+    "context": "Oracle's cloud sales growth in the fiscal second quarter."
+   },
+   {
+    "figure": "-4%",
+    "context": "The decline in Oracle's remaining performance obligations compared to the first quarter."
+   },
+   {
+    "figure": "$500B",
+    "context": "The value of the interim trade deal announced between the US and India."
+   }
+  ],
+  "lesson": "When a company's financial metrics, such as remaining performance obligations, diverge from revenue growth, it often signals a shift in future demand or the impact of external regulatory pressures.",
+  "opinions_and_predictions": [
+   "Chris Krebs (former CISA director) believes there are no current interventions the US or UK can take to effectively change the current trajectory of AI risks.",
+   "The President of Finland predicted an AI catastrophe of some form within the next six months.",
+   "President Trump stated that Ukraine's president shares some of the blame for the ongoing war."
+  ],
+  "tickers": [
+   "Oracle (ORCL)",
+   "Nvidia (NVDA)",
+   "Alphabet (GOOGL)",
+   "Apple (AAPL)",
+   "Amazon (AMZN)",
+   "Meta (META)",
+   "Boeing (BA)",
+   "PepsiCo (PEP)"
+  ],
+  "glossary": [
+   {
+    "term": "Bellwether",
+    "definition": "A company or stock that serves as a leading indicator of the health or direction of a specific industry.",
+    "example": "Oracle is seen as a bellwether for the AI trade."
+   },
+   {
+    "term": "Hyperscalers",
+    "definition": "Large cloud computing providers that offer massive-scale data storage and computing services.",
+    "example": "Companies like Amazon and Meta are referred to as hyperscalers."
+   },
+   {
+    "term": "Remaining performance obligations",
+    "definition": "A measure of the total value of signed contracts that have not yet been fulfilled or recognized as revenue.",
+    "example": "Oracle's remaining performance obligations fell by 4%."
+   },
+   {
+    "term": "Export controls",
+    "definition": "Government regulations that restrict the sale or transfer of certain technologies or goods to foreign countries.",
+    "example": "Nvidia's China strategy is influenced by US export rules."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "ai stocks",
+   "trade policy",
+   "corporate governance"
+  ],
+  "quality_note": "The source features CNBC anchors and reporters summarizing industry news, with some segments relying on reports from other outlets like Reuters, Bloomberg, and the Financial Times.",
+  "worth_reading": true
+ }
+}

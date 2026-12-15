@@ -1,0 +1,101 @@
+{
+ "id": "bloomberg-surveillance-51ddc0fea1",
+ "source_id": "bloomberg-surveillance",
+ "source_name": "Bloomberg Surveillance",
+ "kind": "podcast",
+ "title": "Equities and G20",
+ "url": "https://omny.fm/shows/bloomberg-surveillance/equities-and-g20",
+ "media_url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8e704079-ca57-4eac-9741-ae27003e2b7f/090197cc-e40b-44e4-8140-b52100e26fd3/audio.mp3?utm_source=Podcast&in_playlist=9739700c-72c3-4176-ae55-ae27003e2b96",
+ "published": "2026-12-15",
+ "duration": 1897,
+ "digest_date": "2026-12-15",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "Earnings growth and AI market outlook",
+   "Economic scenarios and AI impact",
+   "Russia political and economic state",
+   "Global education and student trends"
+  ],
+  "headline": "Earnings growth outlook; AI's economic and market impact",
+  "tldr": "Market experts discuss the outlook for earnings growth and the role of AI as a driver of economic and market activity. While concerns about AI obsolescence and market volatility persist, analysts emphasize the importance of diversified exposure and the resilience of the American consumer.",
+  "key_points": [
+   {
+    "point": "Julian Emanuel (Evercore ISI) projects double-digit earnings growth for 2027, noting that historically, such growth correlates with positive market performance.",
+    "why_it_matters": "Earnings are a primary driver of stock prices, and consistent growth provides a fundamental floor for market valuations."
+   },
+   {
+    "point": "Francis Donald (RBC Capital Markets) notes that an AI slowdown would likely not trigger a recession because AI buildouts are capital-intensive rather than labor-intensive.",
+    "why_it_matters": "Understanding the distinction between capital-intensive and labor-intensive sectors helps in assessing how specific technological shifts impact the broader job market and GDP."
+   },
+   {
+    "point": "Sergei Guriev (London Business School) estimates Russian war casualties at 700,000, representing 1% of the labor force.",
+    "why_it_matters": "Significant labor force depletion has long-term implications for a nation's economic productivity and demographic stability."
+   },
+   {
+    "point": "Business schools are seeing a decline in international student applications in the U.S., which Sergei Guriev describes as a global race to the bottom in educational openness.",
+    "why_it_matters": "The flow of international talent into universities is a key indicator of a nation's ability to attract and retain global human capital."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "11%",
+    "context": "The projected earnings growth for next year as cited by Julian Emanuel."
+   },
+   {
+    "figure": "82%",
+    "context": "The share of growth projected in 2027 expected to come from technology."
+   },
+   {
+    "figure": "700,000",
+    "context": "The estimated number of Russian dead in the war in Ukraine."
+   },
+   {
+    "figure": "1%",
+    "context": "The portion of the Russian labor force represented by the estimated war casualties."
+   }
+  ],
+  "lesson": "When a sector becomes capital-intensive, its growth or contraction has a different impact on the broader economy than labor-intensive sectors, as the former affects corporate spending (CAPEX) while the latter directly influences employment and consumer income.",
+  "opinions_and_predictions": [
+   "Julian Emanuel (Evercore ISI) believes technology trading at a discount to the S&P 500 represents a significant investment opportunity.",
+   "Francis Donald (RBC Capital Markets) warns that a sustained equity market pullback is a greater risk to the consumer than an AI slowdown.",
+   "Sergei Guriev (London Business School) considers it unlikely that current economic pressures will lead to President Putin departing office.",
+   "Sergei Guriev (London Business School) predicts a collective leadership entity will likely emerge to run Russia following the eventual departure of the current supreme leader."
+  ],
+  "tickers": [
+   "Nvidia (NVDA)"
+  ],
+  "glossary": [
+   {
+    "term": "Multiple contraction",
+    "definition": "A situation where investors are willing to pay less for each dollar of a company's earnings, often causing the stock price to fall even if earnings remain stable.",
+    "example": "Julian Emanuel discusses whether market multiple contraction has already accounted for lower future growth rates."
+   },
+   {
+    "term": "Hyperscalers",
+    "definition": "Large companies that provide cloud computing and data center services at a massive scale, such as those building the core infrastructure for AI.",
+    "example": "Julian Emanuel identifies hyperscalers as the core of the AI revolution with repeatable earnings paths."
+   },
+   {
+    "term": "CAPEX",
+    "definition": "Capital expenditure; money a company spends to acquire, upgrade, and maintain physical assets like buildings, technology, or equipment.",
+    "example": "Francis Donald notes that a 20% pullback in AI CAPEX would not necessarily cause a recession."
+   },
+   {
+    "term": "Spin dictatorship",
+    "definition": "A regime that maintains power primarily through the manipulation of information, propaganda, and censorship rather than overt physical violence.",
+    "example": "Sergei Guriev describes the Russian political system prior to 2022 as a spin dictatorship."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "earnings",
+   "ai",
+   "macroeconomics",
+   "geopolitics"
+  ],
+  "quality_note": "The source features professional analysts and academics providing market and economic commentary; while some projections are speculative, they are grounded in economic frameworks and historical data.",
+  "worth_reading": true
+ }
+}
