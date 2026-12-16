@@ -1,0 +1,109 @@
+{
+ "id": "prof-g-markets-b43d74291e",
+ "source_id": "prof-g-markets",
+ "source_name": "Prof G Markets",
+ "kind": "podcast",
+ "title": "Paul Kedrosky: No One Believes Nvidia\u2019s Numbers Anymore",
+ "url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP1163871589.mp3",
+ "media_url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP1163871589.mp3",
+ "published": "2026-12-16",
+ "duration": 2019,
+ "digest_date": "2026-12-16",
+ "backend": "gemini",
+ "model": "gemini-3.5-flash",
+ "summary": {
+  "segments": [
+   "Market vitals and Oracle earnings",
+   "Nvidia payment terms and accounting concerns",
+   "SoftBank debt and credit default swaps",
+   "US housing market downturn and mortgage rates"
+  ],
+  "headline": "Nvidia offers deferred payment terms to big tech; US home sales drop 6%",
+  "tldr": "Nvidia extended buy-now-pay-later financing terms to major customers like Amazon and Meta while booking the revenue upfront, raising accounting concerns as its stock fell 2%. Meanwhile, SoftBank's credit default swap spreads surged to 600 basis points amid heavy debt leverage, and US home sales tumbled 6% in November with 30-year mortgage rates hovering at 7.23%.",
+  "key_points": [
+   {
+    "point": "Nvidia granted payment windows of 364 days to Amazon and 90 days to Meta for AI chip orders while recognizing the revenue immediately.",
+    "why_it_matters": "Recognizing revenue months before collecting cash inflates sales figures short term and increases vendor financing risks if customer payments are delayed."
+   },
+   {
+    "point": "SoftBank credit default swap spreads spiked to 600 basis points, matching levels from the 2008 financial crisis.",
+    "why_it_matters": "A sharp rise in default insurance costs indicates fixed-income investors are growing deeply concerned about SoftBank's ability to cover its debt load."
+   },
+   {
+    "point": "US existing home sales dropped 6% in November to their lowest point since 2010, with 73% more sellers than buyers.",
+    "why_it_matters": "Elevated mortgage rates leave buyers unable to afford homes while existing owners refuse to sell and lose their low pandemic-era borrowing rates."
+   },
+   {
+    "point": "Oracle stock jumped 10% on earnings even as the company generated -$24B in quarterly free cash flow.",
+    "why_it_matters": "Short-term stock rallies can mask significant underlying cash burn caused by aggressive infrastructure expansion."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "-6%",
+    "context": "The month-over-month decline in US existing home sales in November, hitting the lowest point since 2010."
+   },
+   {
+    "figure": "7.23%",
+    "context": "The average US 30-year fixed mortgage rate, expected to stay above 7% through next year."
+   },
+   {
+    "figure": "600 bps",
+    "context": "SoftBank's credit default swap spread, reflecting credit risk levels last seen during the 2008 financial crisis."
+   },
+   {
+    "figure": "-$24B",
+    "context": "Oracle's quarterly free cash flow, illustrating cash burn despite a post-earnings stock gain."
+   },
+   {
+    "figure": "364 days",
+    "context": "The length of the deferred payment term Nvidia granted Amazon to pay for AI chip purchases."
+   }
+  ],
+  "lesson": "When a company offers vendor financing to let clients delay payment, reported revenue can grow faster than actual cash inflows, creating financial risk if customers default or delay.",
+  "opinions_and_predictions": [
+   "Paul Kedrosky (SK Ventures) thinks Nvidia's extended customer payment terms resemble quarterly pressure tactics that often lead to de-booked sales later.",
+   "Paul Kedrosky (SK Ventures) believes Jensen Huang could be replaced as CEO if Nvidia's performance issues continue.",
+   "Paul Kedrosky (SK Ventures) expects US Commerce Department know-your-customer (KYC) regulations to extend GPU delivery timelines from 4-6 weeks to 6-7 months.",
+   "Daryl Fairweather (Redfin) predicts 30-year fixed mortgage rates will remain above 7% throughout next year."
+  ],
+  "tickers": [
+   "Nvidia (NVDA)",
+   "Oracle (ORCL)",
+   "SoftBank Group (9984.T)",
+   "Arm Holdings (ARM)",
+   "Redfin (RDFN)"
+  ],
+  "glossary": [
+   {
+    "term": "Vendor Financing",
+    "definition": "An arrangement where a seller extends credit to a customer to purchase its goods, delaying cash collection.",
+    "example": "Nvidia allowed Amazon 364 days to pay for AI hardware while booking the sale immediately."
+   },
+   {
+    "term": "Credit Default Swap (CDS)",
+    "definition": "A derivative contract that acts as an insurance policy against a borrower defaulting on debt.",
+    "example": "SoftBank's credit default swap spreads reached 600 basis points as default risks rose."
+   },
+   {
+    "term": "Lock-in Effect",
+    "definition": "A condition where homeowners avoid selling their property because moving would require giving up a low mortgage rate for a much higher one.",
+    "example": "Owners with 3% interest rates stayed put when average market rates climbed to 7.23%."
+   },
+   {
+    "term": "Days Sales Outstanding (DSO)",
+    "definition": "The average number of days a business takes to collect cash after a sale is completed.",
+    "example": "Nvidia's average collection window lengthened from 51 days to 64 days."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "tech stocks",
+   "housing market",
+   "interest rates",
+   "corporate finance"
+  ],
+  "quality_note": "News and commentary episode hosted by Ed Elson featuring interviews with venture capitalist Paul Kedrosky (SK Ventures) and economist Daryl Fairweather (Redfin).",
+  "worth_reading": true
+ }
+}
