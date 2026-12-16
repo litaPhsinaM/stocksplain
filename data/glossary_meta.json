@@ -15,6 +15,9 @@
  "13f": {
   "topic": "policy"
  },
+ "210 spread": {
+  "topic": "bonds"
+ },
  "401(k)": {
   "topic": "personal"
  },
@@ -35,6 +38,9 @@
  },
  "adjusted earnings": {
   "topic": "companies"
+ },
+ "affiliate link": {
+  "topic": "tech"
  },
  "agentic": {
   "topic": "tech"
@@ -277,6 +283,9 @@
  },
  "business fixed investment": {
   "topic": "economy"
+ },
+ "buyout": {
+  "topic": "companies"
  },
  "c-suite": {
   "topic": "companies"
@@ -911,6 +920,9 @@
  "fdic insurance": {
   "topic": "banking"
  },
+ "fed independence": {
+  "topic": "economy"
+ },
  "fed put": {
   "topic": "other"
  },
@@ -997,6 +1009,9 @@
   "same_as": "forward p/e ratio"
  },
  "forward price-to-earnings ratio": {
+  "topic": "companies"
+ },
+ "franchisee": {
   "topic": "companies"
  },
  "free cash flow": {
@@ -1321,6 +1336,9 @@
  "irr": {
   "topic": "companies"
  },
+ "jawboning": {
+  "topic": "economy"
+ },
  "jevons paradox": {
   "topic": "economy"
  },
@@ -1385,6 +1403,9 @@
  },
  "liberal arts": {
   "topic": "other"
+ },
+ "licensing fee": {
+  "topic": "companies"
  },
  "limit order": {
   "topic": "trading"
@@ -2040,6 +2061,9 @@
  "return on capital": {
   "topic": "companies"
  },
+ "return on invested capital (roic)": {
+  "topic": "companies"
+ },
  "revenue": {
   "topic": "companies"
  },
@@ -2197,6 +2221,9 @@
  },
  "shell company": {
   "topic": "companies"
+ },
+ "shop slop": {
+  "topic": "other"
  },
  "short seller": {
   "topic": "trading"
@@ -2403,11 +2430,18 @@
  "tokenized stocks": {
   "topic": "crypto"
  },
+ "tokens": {
+  "topic": "crypto",
+  "same_as": "token"
+ },
  "total return": {
   "topic": "stocks"
  },
  "total return swap": {
   "topic": "trading"
+ },
+ "tracking cookie": {
+  "topic": "tech"
  },
  "trade surplus": {
   "topic": "economy"
@@ -2573,6 +2607,9 @@
   "topic": "bonds"
  },
  "yield curve flattening": {
+  "topic": "bonds"
+ },
+ "yield curve inversion": {
   "topic": "bonds"
  },
  "zirp": {

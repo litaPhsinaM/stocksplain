@@ -1,392 +1,334 @@
 {
  "date": "2026-12-16",
- "edition": "am",
- "updated": "5:45 am ET",
+ "edition": "pm",
+ "updated": "12:46 pm ET",
  "topics": [
   {
-   "title": "Nvidia shares fall 50% from peak amid CEO probes and smuggling scrutiny",
-   "explanation": "Nvidia stock has dropped 50% from its October record highs following deepening scrutiny into Chief Executive Officer Jensen Huang. Investigations by authorities including the New York Attorney General involve Huang's personal conduct and questions surrounding chip smuggling into China.",
-   "why_it_matters": "Nvidia is a key player in the artificial intelligence market, meaning sharp declines in its market value can weigh down broader tech indexes.",
+   "title": "Nvidia stock plunges amid CEO scandal and cargo theft investigations",
+   "explanation": "Nvidia shares fell sharply as Chief Executive Officer Jensen Huang faced scrutiny over personal affairs, while law enforcement recovered over $200 million of stolen Nvidia chips in California. The executive controversy led the company to temporarily reassign responsibilities held by a vice president involved in the scandal.",
+   "why_it_matters": "Executive instability and supply chain security breaches can create heightened stock volatility for key technology leaders.",
    "tickers": [
     "NVDA"
    ],
-   "beat": "markets",
-   "headline_ids": [
-    "h707faa86",
-    "hdc7e4870",
-    "h53799076",
-    "h11cb9947"
-   ]
-  },
-  {
-   "title": "US and China agree to cooperate on semiconductor trade at G20 summit",
-   "explanation": "Chinese state media reported that US President Donald Trump and Chinese President Xi Jinping agreed to cooperate on semiconductor exports during their meeting at the G20 summit. Trump indicated that the US is willing to increase chip exports to China, though specific details remain unannounced.",
-   "why_it_matters": "Changes in semiconductor trade policy between the two economic superpowers directly affect global supply chains for technology manufacturers.",
-   "tickers": [],
-   "beat": "policy",
-   "headline_ids": [
-    "hf5037030",
-    "hd8efcd4f",
-    "ha4355421"
-   ]
-  },
-  {
-   "title": "Oracle stock rallies after second-quarter earnings beat forecasts",
-   "explanation": "Oracle reported fiscal second-quarter earnings and revenue that topped Wall Street estimates, driven by strong growth in its cloud business. The stock rose as analysts highlighted its earnings momentum, despite ongoing concerns over its debt levels and negative free cash flow.",
-   "why_it_matters": "Quarterly earnings results help investors evaluate whether corporate spending on cloud computing infrastructure is translating into revenue growth.",
-   "tickers": [
-    "ORCL"
-   ],
-   "beat": "markets",
-   "headline_ids": [
-    "h29b4d343",
-    "hb3ed14f6",
-    "h3cea6322"
-   ]
-  },
-  {
-   "title": "Tesla secures European Union approval for its assisted driving technology",
-   "explanation": "European Union member states voted to approve Tesla's assisted driving system across the member countries. Tesla described the regulatory decision as a major step toward expanding the release of its automated driving features in European markets.",
-   "why_it_matters": "Securing regulatory approvals in major foreign markets allows automakers to commercialize proprietary software features internationally.",
-   "tickers": [
-    "TSLA"
-   ],
    "beat": "tech",
    "headline_ids": [
-    "hdd927a81",
-    "h0c1d0392"
+    "hae3ce599",
+    "he80e7a97",
+    "hda844281",
+    "hd3376d71"
    ]
   },
   {
-   "title": "Imperial Brands rejects initial takeover offer from Altria and Japan Tobacco",
-   "explanation": "Shares of Imperial Brands rose to multiyear highs following reports that its board turned down an initial buyout proposal from competitors Altria Group and Japan Tobacco. Reports indicate that the potential suitors may be working on a revised offer for the tobacco maker.",
-   "why_it_matters": "Acquisition attempts and buyout speculation can rapidly drive up market valuations for target companies.",
+   "title": "Micron secures $8.5 billion memory supply deal with Apple",
+   "explanation": "Apple signed an $8.5 billion agreement with Micron Technology to purchase specialty memory chips for its cellular modems. Micron will manufacture the components at its facility in Virginia to supply Apple as rising memory costs weigh on hardware profitability.",
+   "why_it_matters": "Major long-term supplier contracts provide revenue visibility for chipmakers while helping device makers manage input costs.",
    "tickers": [
-    "MO"
+    "AAPL",
+    "MU"
    ],
    "beat": "markets",
    "headline_ids": [
-    "h0549afe9",
-    "h2d573b34"
+    "h9a703a8b",
+    "h4778e424"
    ]
   },
   {
-   "title": "US crude oil inventories post unexpected decline",
-   "explanation": "The American Petroleum Institute reported an unexpected drop of about 1.43 million barrels in US crude stockpiles for the week ending December 11. The draw contrasted with market expectations of a 500,000-barrel build, helping oil prices recover from earlier losses.",
-   "why_it_matters": "Unforeseen supply draws indicate tighter oil market conditions, which can lead to higher short-term fuel costs.",
-   "tickers": [],
-   "beat": "energy",
-   "headline_ids": [
-    "hf30d9f1d",
-    "h838976c2"
-   ]
-  },
-  {
-   "title": "Eurozone business activity contracts as French and German survey data disappoints",
-   "explanation": "Purchasing managers' index surveys showed business activity across the euro area unexpectedly slowed in December. Economic expansion slowed in Germany while private sector output in France contracted at its fastest pace since May due to political uncertainty.",
-   "why_it_matters": "Purchasing managers' index data provides a snapshot of economic health, influencing expectations for central bank interest rate moves.",
+   "title": "US retail sales hold steady in November as lower gas prices offset gains",
+   "explanation": "United States retail sales were virtually unchanged in November compared to the prior month as falling gasoline receipts balanced out gains in other categories. Despite flat overall figures, consumer spending showed resilience across ten of thirteen retail categories during the holiday shopping period.",
+   "why_it_matters": "Consumer spending drives the majority of US economic activity, making retail sales a key indicator of economic momentum.",
    "tickers": [],
    "beat": "economy",
    "headline_ids": [
-    "h60fac11e",
-    "h1f7919ab",
-    "h9bacc50b",
-    "h0dc102d2"
+    "h01ff5563",
+    "he766fe5e"
+   ]
+  },
+  {
+   "title": "BP shares drop as CEO shifts strategy back to oil and gas production",
+   "explanation": "BP chief executive Meg O'Neill announced a strategic overhaul that pushes back the company's expected decline in global oil and gas demand to 2035. The energy major plans to double down on fossil fuel production and cost reductions while working to halve its debt load.",
+   "why_it_matters": "A major energy producer pivoting back to traditional fossil fuels illustrates how changing demand forecasts shape corporate investment plans.",
+   "tickers": [
+    "BP"
+   ],
+   "beat": "energy",
+   "headline_ids": [
+    "h3e268951",
+    "h346d369d"
+   ]
+  },
+  {
+   "title": "Google reaches FTC agreement allowing schools to opt out of search AI",
+   "explanation": "Alphabet unit Google settled with the Federal Trade Commission, agreeing to let schools and parents disable artificial intelligence features in its search engine. The agreement resolves previous regulatory disputes where Google maintained AI tools were too deeply integrated into Search to turn off.",
+   "why_it_matters": "Regulatory settlements can force major tech firms to alter product features and offer users control over integrated AI tools.",
+   "tickers": [
+    "GOOGL"
+   ],
+   "beat": "policy",
+   "headline_ids": [
+    "hdb43181a",
+    "h31f18b21"
+   ]
+  },
+  {
+   "title": "Iran steps up shipping attacks near Strait of Hormuz amid regional conflict",
+   "explanation": "Iranian forces escalated attacks on commercial shipping around the Strait of Hormuz, targeting merchant vessels and ship-to-ship transfers. Despite the heightened security threats in the Middle East, overall crude oil flows from the region have remained stable.",
+   "why_it_matters": "Geopolitical conflicts targeting key maritime trade corridors can threaten global energy transport and cause volatility in commodity markets.",
+   "tickers": [],
+   "beat": "world",
+   "headline_ids": [
+    "h9e06f39c",
+    "hae7a2e51",
+    "h8d3f2a75"
    ]
   }
  ],
  "headlines": {
-  "h0dc102d2": {
-   "id": "h0dc102d2",
-   "source": "Bloomberg Economics",
-   "beat": "economy",
-   "title": "UK Firms Expand at Weakest Pace in Six Months, PMI Shows",
-   "blurb": "Britain\u2019s private sector growth has lost momentum in December, according to a survey that lays bare the impact of high energy and borrowing costs.",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-16/uk-businesses-expand-at-weakest-pace-in-six-months-pmi-shows",
-   "published": "2026-12-16T09:30"
-  },
-  "h707faa86": {
-   "id": "h707faa86",
-   "source": "Financial Times",
-   "beat": "world",
-   "title": "Nvidia stock halves from October\u2019s record high",
-   "blurb": "Chip designer loses about $2.9tn of market value amid rising concern about AI hardware trade and US-China competition",
-   "url": "https://www.ft.com/content/99631668-7f06-4f27-bd8b-0abb12a5d867?syn-25a6b1a6=1",
-   "published": "2026-12-16T09:16"
-  },
-  "h60fac11e": {
-   "id": "h60fac11e",
-   "source": "Bloomberg Economics",
-   "beat": "economy",
-   "title": "Eurozone Business Activity Slows as Top Economies Disappoint",
-   "blurb": "Business activity in the euro area unexpectedly eased as Germany\u2019s recovery lost a little steam and France\u2019s slump worsened.",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-16/eurozone-business-activity-slows-as-top-economies-disappoint",
-   "published": "2026-12-16T09:00"
-  },
-  "hf5037030": {
-   "id": "hf5037030",
-   "source": "Financial Times",
-   "beat": "world",
-   "title": "China says Trump and Xi agreed to \u2018co-operate\u2019 on chips",
-   "blurb": "US president offered to export more semiconductors despite scrutiny over Nvidia scandal, Chinese state media says",
-   "url": "https://www.ft.com/content/4dde5305-3c91-4275-b672-f2de32cfc536?syn-25a6b1a6=1",
-   "published": "2026-12-16T07:12"
-  },
-  "hd8efcd4f": {
-   "id": "hd8efcd4f",
-   "source": "CNBC",
-   "beat": "markets",
-   "title": "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
-   "blurb": "Trump and Xi agreed to cooperate on chips, without specifying which products or whether U.S. export rules would change, according to Xinhua.",
-   "url": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html",
-   "published": "2026-12-16T07:58"
-  },
-  "h0549afe9": {
-   "id": "h0549afe9",
-   "source": "WSJ Markets",
-   "beat": "markets",
-   "title": "Imperial Brands Shares Hit Multiyear Highs on Altria Bid Rejection Report",
-   "blurb": "Shares were trading at near ten-year highs following a report that the Davidoff cigarette maker\u2019s board had rejected an initial takeover offer proposal from Altria Group and Japan Tobacco.",
-   "url": "https://www.wsj.com/business/retail/imperial-brands-shares-hit-multi-year-highs-on-altria-bid-rejection-report-6c0d6eec?mod=rss_markets_main",
-   "published": "2026-12-16T09:55"
-  },
-  "hf30d9f1d": {
-   "id": "hf30d9f1d",
-   "source": "OilPrice.com",
-   "beat": "energy",
-   "title": "Oil Prices Recover After Surprise U.S. Crude Inventory Draw",
-   "blurb": "Crude oil prices today recouped some of their earlier losses following the American Petroleum Institute\u2019s weekly inventory report that showed a draw of some 1.43 million barrels versus an expected build of 500,000 barrels for last week. As a result, at the time of writing, Brent\u2026",
-   "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Recover-After-Surprise-US-Crude-Inventory-Draw.html",
-   "published": "2026-12-16T05:45"
-  },
-  "hdd927a81": {
-   "id": "hdd927a81",
-   "source": "CNBC Tech",
+  "hdb43181a": {
+   "id": "hdb43181a",
+   "source": "TechCrunch",
    "beat": "tech",
-   "title": "Tesla gets EU approval for assisted driving system",
-   "blurb": "Tesla said European Union countries had voted in favor of its assisted driving.",
-   "url": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html",
-   "published": "2026-12-15T21:10"
+   "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+   "blurb": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
+   "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+   "published": "2026-12-16T17:39"
   },
-  "h9bacc50b": {
-   "id": "h9bacc50b",
-   "source": "Bloomberg Economics",
-   "beat": "economy",
-   "title": "German Business Activity Grows Less Than Expected in December",
-   "blurb": "German business activity grew less than anticipated this month, though the economy\u2019s revival looks to be intact as optimism prevails among both industrial and services firms.",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-16/german-business-activity-grows-less-than-expected-in-december",
-   "published": "2026-12-16T08:30"
-  },
-  "h29b4d343": {
-   "id": "h29b4d343",
-   "source": "CNBC Tech",
-   "beat": "tech",
-   "title": "Oracle pops 10% as analysts applaud earnings momentum",
-   "blurb": "Oracle is heavily indebted, and free cash flow remains negative, but Evercore analysts said Monday's results were \"a solid start to balancing the narrative.\"",
-   "url": "https://www.cnbc.com/2026/12/15/oracle-stock-earnings.html",
-   "published": "2026-12-15T21:01"
-  },
-  "h1f7919ab": {
-   "id": "h1f7919ab",
-   "source": "Bloomberg Politics",
-   "beat": "policy",
-   "title": "France, Germany Business Activity Data Disappoint",
-   "blurb": "French business activity shrank at the fastest pace since May due to uncertainty over the outcome of spring\u2019s presidential election. Meanwhile, German business activity grew less than anticipated this month, though the economy\u2019s revival looks to be intact. Bloomberg's Jana\u2026",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-16/france-germany-business-activity-data-disappoint-video",
-   "published": "2026-12-16T09:37"
-  },
-  "h53799076": {
-   "id": "h53799076",
-   "source": "WSJ Markets",
-   "beat": "markets",
-   "title": "New York Attorney General Probes Nvidia Over Huang\u2019s Affairs, Megaspeed Dealings",
-   "blurb": "The state inquiry focuses on what Nvidia\u2019s board and leaders knew about the CEO\u2019s relationship with a former Megaspeed executive and dealings with her company.",
-   "url": "https://www.wsj.com/tech/new-york-attorney-general-probes-nvidia-over-huangs-affairs-megaspeed-dealings-ca6b499e?mod=rss_markets_main",
-   "published": "2026-12-16T03:53"
-  },
-  "h11cb9947": {
-   "id": "h11cb9947",
-   "source": "MarketWatch",
-   "beat": "markets",
-   "title": "Nvidia\u2019s stock has officially shed 50% in less than 50 trading days: \u2018We think it will be hard for a while\u2019",
-   "blurb": "Analysts recommend patience as Nvidia\u2019s stock gets swept up in a tug-of-war between risks and business fundamentals.",
-   "url": "https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437?mod=mw_rss_topstories",
-   "published": "2026-12-16T01:35"
-  },
-  "h838976c2": {
-   "id": "h838976c2",
-   "source": "OilPrice.com",
-   "beat": "energy",
-   "title": "US Crude Oil Inventories Drop Despite Expected Build",
-   "blurb": "The American Petroleum Institute (API) estimated that crude oil inventories in the United States fell by 1.432 million barrels in the week ending December 11. In the week prior, US crude oil inventories rose 2.231 million barrels. Analysts had expected a 500,000-barrel build.\u2026",
-   "url": "https://oilprice.com/Latest-Energy-News/World-News/US-Crude-Oil-Inventories-Drop-Despite-Expected-Build.html",
-   "published": "2026-12-15T21:58"
-  },
-  "hdc7e4870": {
-   "id": "hdc7e4870",
-   "source": "Bloomberg Politics",
-   "beat": "policy",
-   "title": "Nvidia Shares Plunge 50% From High Over Jensen Huang Scandals",
-   "blurb": "Bloomberg Daybreak Europe is your essential morning viewing to stay ahead. Live from Brussels, we set the agenda for your day, catching you up with overnight markets news from the US and Asia. And we'll tell you what matters for investors in Europe, giving you insight before\u2026",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-16/daybreak-europe-12-16-2026-video",
-   "published": "2026-12-16T07:54"
-  },
-  "hb3ed14f6": {
-   "id": "hb3ed14f6",
-   "source": "CNBC Markets",
-   "beat": "markets",
-   "title": "Oracle earnings beat the Street. What analysts are saying",
-   "blurb": "Oracle topped Wall Street\u2019s fiscal second-quarter earnings and revenue estimates as cloud sales surged, but analysts differed on whether the stock\u2019s sell-off offers a buying opportunity.",
-   "url": "https://www.cnbc.com/2026/12/15/oracle-earnings-beat-estimates-analyst-price-targets.html",
-   "published": "2026-12-15T12:45"
-  },
-  "h3cea6322": {
-   "id": "h3cea6322",
-   "source": "CNBC",
-   "beat": "markets",
-   "title": "Doubts around Oracle reflect uncertainty across the entire AI trade",
-   "blurb": "Patchwork funding and data center construction hurdles are dogging the indebted hyperscaler.",
-   "url": "https://www.cnbc.com/2026/12/15/doubts-around-oracle-reflect-uncertainty-across-the-entire-ai-trade.html",
-   "published": "2026-12-15T21:05"
-  },
-  "h0c1d0392": {
-   "id": "h0c1d0392",
-   "source": "BBC Business",
-   "beat": "world",
-   "title": "Tesla's self-driving system approved for whole of EU",
-   "blurb": "Tesla says the approval is a \"positive step towards UK release\" of the technology, but campaigners have raised safety concerns.",
-   "url": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-15T14:06"
-  },
-  "ha4355421": {
-   "id": "ha4355421",
-   "source": "Bloomberg Politics",
-   "beat": "policy",
-   "title": "China Says Trump Vowed to \u2018Cooperate\u2019 on Chips at G20",
-   "blurb": "US President Donald Trump and Chinese leader Xi Jinping agreed to cooperate on chips, Chinese state media reported after the two men concluded their fourth meeting of the year and as Congress pushes to pass new export controls. Bloomberg's Rosalind Mathieson has the details.\u2026",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-16/china-says-trump-vowed-to-cooperate-on-chips-at-g20-video",
-   "published": "2026-12-16T06:36"
-  },
-  "h2d573b34": {
-   "id": "h2d573b34",
+  "hae7a2e51": {
+   "id": "hae7a2e51",
    "source": "Bloomberg Markets",
    "beat": "markets",
-   "title": "Imperial Gains as Tobacco Firm Holds Out for a Better Offer",
-   "blurb": "Imperial Brands Plc shares rose Wednesday on a report that rivals Altria Group Inc. and Japan Tobacco Inc. are working on a sweetened offer for the UK tobacco company after an initial approach was rejected.",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-16/japan-tobacco-shares-fall-after-imperial-rejects-initial-bid",
-   "published": "2026-12-16T00:50"
+   "title": "Iran Broadens Tanker Attacks But Oil Flows Are Holding Strong",
+   "blurb": "Iran launched a broad attack on merchant shipping in the Middle East, though oil flows from the region remain robust despite increased targeting of vital ship-to-ship transfers.",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-16/iran-broadens-tanker-attacks-but-oil-flows-are-holding-strong",
+   "published": "2026-12-16T17:26"
+  },
+  "he80e7a97": {
+   "id": "he80e7a97",
+   "source": "Financial Times",
+   "beat": "world",
+   "title": "Nvidia executive takes on duties of employee Huang had affair with",
+   "blurb": "Chip group temporarily shifts responsibilities of Kimberly Powell, with whom the CEO had an affair and who is now on leave",
+   "url": "https://www.ft.com/content/04bf845b-448b-40c5-b052-00b04f9f0436?syn-25a6b1a6=1",
+   "published": "2026-12-16T17:23"
+  },
+  "h9e06f39c": {
+   "id": "h9e06f39c",
+   "source": "Financial Times",
+   "beat": "world",
+   "title": "Iran steps up attacks on tankers around Strait of Hormuz to squeeze oil trade",
+   "blurb": "Ships suffer one of the heaviest weeks of attacks since US and Israel launched the latest war",
+   "url": "https://www.ft.com/content/4cd7dc53-ae26-4334-bc1f-3c11f7c075c6?syn-25a6b1a6=1",
+   "published": "2026-12-16T16:36"
+  },
+  "h31f18b21": {
+   "id": "h31f18b21",
+   "source": "Bloomberg Technology",
+   "beat": "tech",
+   "title": "Google to Let Schools Opt Out of AI in Search Under FTC Deal",
+   "blurb": "Alphabet Inc.\u2019s Google said Wednesday it will allow parents and schools to opt out of using artificial intelligence tools as part of a settlement with the Federal Trade Commission, the primary US privacy regulator.",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-16/google-to-let-schools-opt-out-of-ai-in-search-under-ftc-deal",
+   "published": "2026-12-16T16:49"
+  },
+  "hae3ce599": {
+   "id": "hae3ce599",
+   "source": "Bloomberg Technology",
+   "beat": "tech",
+   "title": "Nvidia Plunges 50% From High as Huang Scrutiny Lingers Over Firm",
+   "blurb": "The drama surrounding Nvidia Corp. sent the stock tumbling 50% from its all-time high on Tuesday, as its historically volatile run continues amid intense public scrutiny of Chief Executive Officer Jensen Huang. The rout has erased about $2.9 trillion in market valuation.\u2026",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-16/nvidia-plunges-50-from-high-on-huang-scrutiny-video",
+   "published": "2026-12-16T16:15"
+  },
+  "h3e268951": {
+   "id": "h3e268951",
+   "source": "The Guardian Business",
+   "beat": "world",
+   "title": "BP predicts fossil fuel demand will not start to fall until 2035 as it refocuses on production",
+   "blurb": "Strategy from new CEO Meg O\u2019Neill seeks \u2018almost double\u2019 returns of existing investment to drive debt reduction plan BP has pushed back its forecast for the global decline in oil and gas demand to 2035 as it set out plans to make bigger returns from fossil fuels even at low\u2026",
+   "url": "https://www.theguardian.com/business/2026/dec/15/bp-refocus-fossil-fuel-production-predicts-demand-will-rise",
+   "published": "2026-12-15T19:02"
+  },
+  "h9a703a8b": {
+   "id": "h9a703a8b",
+   "source": "MarketWatch",
+   "beat": "markets",
+   "title": "Micron\u2019s stock pops as the company reveals an $8.5 billion chip deal with Apple",
+   "blurb": "The iPhone maker has said that rising memory-chip costs have weighed on profitability.",
+   "url": "https://www.marketwatch.com/story/microns-stock-zooms-higher-as-the-company-reveals-an-8-5-billion-chip-deal-with-apple-1fe7bc7a?mod=mw_rss_topstories",
+   "published": "2026-12-16T16:54"
+  },
+  "h01ff5563": {
+   "id": "h01ff5563",
+   "source": "Bloomberg Economics",
+   "beat": "economy",
+   "title": "US Nov. Retail Sales Flat But Spending Is Resilient",
+   "blurb": "US retail sales were little changed in November but spending was up in 10 of 13 categories. The report underscores the ongoing resilience in consumer spending despite persistent inflation that has strained household budgets. Bloomberg's Enda Curran reports. (Source: Bloomberg)",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-16/us-nov-retail-sales-flat-but-spending-is-resilient-video",
+   "published": "2026-12-16T14:27"
+  },
+  "hd3376d71": {
+   "id": "hd3376d71",
+   "source": "CNBC",
+   "beat": "markets",
+   "title": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
+   "blurb": "Nvidia is already facing questions from Congress about the distribution and sales of its AI chips in the wake of the Jensen Huang scandal.",
+   "url": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html",
+   "published": "2026-12-16T16:57"
+  },
+  "h346d369d": {
+   "id": "h346d369d",
+   "source": "OilPrice.com",
+   "beat": "energy",
+   "title": "BP Shares Sink as New CEO Unveils Major Strategic Overhaul",
+   "blurb": "BP\u2019s shares slumped on Tuesday after the energy major laid out plans to double down on its cost-cutting agenda and halve its borrowing in a new strategic overhaul. At a capital markets day in New York, chief executive Meg O\u2019Neill vowed to step up the hydrocarbon giant\u2019s drive to\u2026",
+   "url": "https://oilprice.com/Energy/Energy-General/BP-Shares-Sink-as-New-CEO-Unveils-Major-Strategic-Overhaul.html",
+   "published": "2026-12-16T15:00"
+  },
+  "h4778e424": {
+   "id": "h4778e424",
+   "source": "CNBC",
+   "beat": "markets",
+   "title": "Apple announces $8.5 billion deal with Micron for memory",
+   "blurb": "Micron will manufacture specialty memory for Apple's cellular modems at its facility in Virginia.",
+   "url": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html",
+   "published": "2026-12-16T16:42"
+  },
+  "he766fe5e": {
+   "id": "he766fe5e",
+   "source": "Bloomberg Economics",
+   "beat": "economy",
+   "title": "US Retail Sales Flat as Cheaper Gasoline Offsets Broad Gains",
+   "blurb": "US retail sales were little changed in November, as a drop in gasoline receipts masked resilient spending in other categories during the holiday shopping season.",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-16/us-retail-sales-flat-as-gas-price-drop-masks-broad-resilience",
+   "published": "2026-12-16T13:32"
+  },
+  "h8d3f2a75": {
+   "id": "h8d3f2a75",
+   "source": "OilPrice.com",
+   "beat": "energy",
+   "title": "Rebounding Gulf Exports Keep Oil Prices Near 4-Month Low",
+   "blurb": "Recovering oil flows from the Persian Gulf are easing concerns about supply disruptions despite continued attacks against tankers, keeping oil prices near the four-month low hit earlier this week. As of European morning trade on Wednesday, the front-month Brent Crude futures\u2026",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/Rebounding-Gulf-Exports-Keep-Oil-Prices-Near-4-Month-Low.html",
+   "published": "2026-12-16T13:30"
+  },
+  "hda844281": {
+   "id": "hda844281",
+   "source": "Bloomberg Politics",
+   "beat": "policy",
+   "title": "Nvidia Shares Fall as CEO Admits to More Affairs",
+   "blurb": "Nvidia's stock slide continues as CEO Jensen Huang admits to having sex with more foreign nationals - according to the New York Times. This as President Donald Trump still says the board was right to bring Huang back as CEO. Bloomberg's Annmarie Hordern reports. (Source:\u2026",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-16/nvidia-shares-fall-as-ceo-admits-to-more-affairs-video",
+   "published": "2026-12-16T15:06"
   }
  },
  "latest": [
   {
-   "id": "h388b613a",
+   "id": "h4c8dd26a",
    "source": "WSJ Markets",
    "beat": "markets",
-   "title": "Landlords Are Offering Deals to New Tenants. Their Neighbors May Soon Wise Up.",
-   "blurb": "Low rental mobility has been a support to owners in an otherwise tough market.",
-   "url": "https://www.wsj.com/real-estate/landlords-are-offering-deals-to-new-tenants-their-neighbors-may-soon-wise-up-d58592b4?mod=rss_markets_main",
-   "published": "2026-12-16T10:30"
+   "title": "Financial Services Roundup: Market Talk",
+   "blurb": "Find insight on bitcoin, Lloyds Banking Group and more in the latest Market Talks covering Financial Services.",
+   "url": "https://www.wsj.com/business/financial-services-roundup-market-talk-bca10add?mod=rss_markets_main",
+   "published": "2026-12-16T17:40"
   },
   {
-   "id": "h1f3a8ef6",
-   "source": "MarketWatch",
-   "beat": "markets",
-   "title": "\u2018We want to avoid any costly mistakes\u2019: My son will receive $300,000 from a lawsuit. How can he minimize his taxes?",
-   "blurb": "\u201cHe currently rents and has $30,000 in debt, which isn\u2019t unusual for someone his age.\u201d",
-   "url": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
-   "published": "2026-12-16T10:30"
+   "id": "hdb43181a",
+   "source": "TechCrunch",
+   "beat": "tech",
+   "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+   "blurb": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
+   "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+   "published": "2026-12-16T17:39"
   },
   {
-   "id": "h2f8fc225",
-   "source": "Bloomberg Markets",
-   "beat": "markets",
-   "title": "UBS\u2019s Baweja Sees Attractive AI Stock Entry Point Within Weeks",
-   "blurb": "Investors will get a \u201cpretty attractive opportunity\u201d to re-enter the AI trade, particularly in semiconductors, once algorithmic momentum selling ends in a matter of weeks, according to Bhanu Baweja, chief strategist at UBS Group AG.",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-16/ubs-s-baweja-sees-attractive-ai-stock-entry-point-within-weeks",
-   "published": "2026-12-16T10:29"
-  },
-  {
-   "id": "hc738c071",
-   "source": "MarketWatch",
-   "beat": "markets",
-   "title": "Why there is still time for a Santa Claus rally despite an 11% S&P 500 pullback, according to this veteran strategist",
-   "blurb": "Traders\u2019 worries regarding the artificial-intelligence trade and a hawkish Federal Reserve are overstated, according to Yardeni Research.",
-   "url": "https://www.marketwatch.com/story/why-there-is-still-time-for-a-santa-claus-rally-despite-an-11-s-p-500-pullback-according-to-this-veteran-strategist-a70e86b8?mod=mw_rss_topstories",
-   "published": "2026-12-16T10:28"
-  },
-  {
-   "id": "h22f95e80",
+   "id": "h913c2d2a",
    "source": "CNBC",
    "beat": "markets",
-   "title": "Trump\u2019s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change",
-   "blurb": "The G20\u2019s Doral Declaration prioritizes growth and energy security, uses Trump\u2019s term for AI and omits climate change and the war in Ukraine.",
-   "url": "https://www.cnbc.com/2026/12/16/g20-communique-trump-ai-ukraine-war-climate.html",
-   "published": "2026-12-16T10:21"
+   "title": "The AI honeymoon is over. How to invest in tech for 2027",
+   "blurb": "Winners and losers are set to emerge as the AI capex tide subsides",
+   "url": "https://www.cnbc.com/2026/12/16/ai-investing-2027-stocks-chips-software-power.html",
+   "published": "2026-12-16T17:38"
   },
   {
-   "id": "hac6504de",
+   "id": "h1411a885",
+   "source": "CNBC",
+   "beat": "markets",
+   "title": "Banks\u2019 record losing streak plunges sector into bear market. Two major worries plague the industry",
+   "blurb": "Two bank ETFs fell for 12 straight sessions through Tuesday\u2019s close as investors weighed a flattening Treasury yield curve and cybersecurity risks.",
+   "url": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
+   "published": "2026-12-16T17:37"
+  },
+  {
+   "id": "h895b2d37",
+   "source": "WSJ Markets",
+   "beat": "markets",
+   "title": "Energy & Utilities Roundup: Market Talk",
+   "blurb": "Find insight on BP, oil futures and more in the latest Market Talks covering Energy and Utilities.",
+   "url": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-b1bc0a17?mod=rss_markets_main",
+   "published": "2026-12-16T17:37"
+  },
+  {
+   "id": "hbc805d6d",
    "source": "Bloomberg Markets",
    "beat": "markets",
-   "title": "Motherson Steps Up Overseas Expansion With Two More Acquisitions",
-   "blurb": "India\u2019s Samvardhana Motherson International Ltd. is branching further afield with two more cross-border acquisitions to cap a busy year.",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-16/motherson-steps-up-overseas-expansion-with-two-more-acquisitions",
-   "published": "2026-12-16T10:20"
+   "title": "Gold Bars Sent to London From Argentina Stir Trouble for Milei",
+   "blurb": "A billion dollars worth of gold bars sent from Buenos Aires to London have become an unlikely political headache for President Javier Milei just as he prepares for a contentious reelection bid next year.",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-16/gold-bars-sent-to-london-from-argentina-stir-trouble-for-milei",
+   "published": "2026-12-16T17:36"
   },
   {
-   "id": "h336fc80a",
+   "id": "hc1ec1907",
+   "source": "MarketWatch",
+   "beat": "markets",
+   "title": "Software stocks could stage a comeback next year \u2014 and these 6 were just named top picks",
+   "blurb": "Oracle, Snowflake and Twilio are among the software companies that don\u2019t get enough credit from investors, according to Mizuho analysts.",
+   "url": "https://www.marketwatch.com/story/software-stocks-could-stage-a-comeback-next-year-and-these-6-were-just-named-top-picks-6aa632b5?mod=mw_rss_topstories",
+   "published": "2026-12-16T17:35"
+  },
+  {
+   "id": "h4c3dde81",
    "source": "OilPrice.com",
    "beat": "energy",
-   "title": "1. Goldman Sachs Predicts Global Energy Investment Boom After Hormuz Crisis",
-   "blurb": "Global energy investment in oil and gas supply and infrastructure is set to jump as both exporters and importers seek to mitigate supply risks following the Strait of Hormuz disruption, according to Goldman Sachs. As producers and buyers seek diversification of export outlets\u2026",
-   "url": "https://oilprice.com/Latest-Energy-News/World-News/1-Goldman-Sachs-Predicts-Global-Energy-Investment-Boom-After-Hormuz-Crisis.html",
-   "published": "2026-12-16T10:20"
+   "title": "Dallas Fed: America's Oil Patch Is No Longer Chasing Higher Prices",
+   "blurb": "Higher oil prices are no longer enough to convince America's oil producers to accelerate expansion, with the latest Dallas Fed Energy Survey pointing to a more selective approach to investment heading into 2027. Nearly three-quarters of oil and gas executives surveyed by the\u2026",
+   "url": "https://oilprice.com/Energy/Crude-Oil/Americas-Oil-Patch-Is-No-Longer-Chasing-Higher-Prices.html",
+   "published": "2026-12-16T17:35"
   },
   {
-   "id": "h3a26f0a8",
-   "source": "Bloomberg Markets",
-   "beat": "markets",
-   "title": "India\u2019s PMI, Trade Deals Give RBI Room to Tackle High Inflation",
-   "blurb": "India\u2019s robust manufacturing activity and a flurry of trade agreements with some of the world\u2019s largest economies this week have eased concerns about its growth outlook at a time when the central bank is poised to raise interest rates further, economists say.",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-16/india-s-pmi-trade-deals-give-rbi-room-to-tackle-high-inflation",
-   "published": "2026-12-16T10:12"
-  },
-  {
-   "id": "hae606a3d",
-   "source": "CNBC",
-   "beat": "markets",
-   "title": "The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead",
-   "blurb": "Wall Street is limping toward the end of 2026 as inflation, interest rate and AI worries weigh on stocks.",
-   "url": "https://www.cnbc.com/2026/12/16/stock-markets-outperform-wall-street-dow-nasdaq.html",
-   "published": "2026-12-16T10:12"
-  },
-  {
-   "id": "hb8b86a3e",
-   "source": "MarketWatch",
-   "beat": "markets",
-   "title": "The 2027 market surprises that could catch investors off guard: $50 oil, surging silver and a Japanese bond boom",
-   "blurb": "With the unpredictability of geopolitics and markets\u2019 reaction to them in mind, Indosuez Wealth Management outlined a list of potential surprises that might wrongfoot investors in 2027.",
-   "url": "https://www.marketwatch.com/story/the-2027-market-surprises-that-could-catch-investors-off-guard-50-oil-surging-silver-and-a-japanese-bond-boom-685d7084?mod=mw_rss_topstories",
-   "published": "2026-12-16T10:11"
-  },
-  {
-   "id": "hfd799c15",
+   "id": "h406b10bc",
    "source": "WSJ Markets",
    "beat": "markets",
-   "title": "U.S. Treasury Yields Steady, Eurozone Yields Fall After Soft PMI Data",
-   "blurb": "Treasury yields were little changed despite persistent inflation risks, while eurozone bond yields fell after weaker-than-expected purchasing managers\u2019 data.",
-   "url": "https://www.wsj.com/finance/commodities-futures/u-s-treasury-yields-little-changed-as-inflation-risks-tech-concerns-prevail-378b41de?mod=rss_markets_main",
-   "published": "2026-12-16T10:07"
+   "title": "Basic Materials Roundup: Market Talk",
+   "blurb": "Find insight on First Majestic Silver, Paladin Energy and more in the latest Market Talks covering Basic Materials.",
+   "url": "https://www.wsj.com/business/basic-materials-roundup-market-talk-082aa68a?mod=rss_markets_main",
+   "published": "2026-12-16T17:33"
   },
   {
-   "id": "hdffa0447",
-   "source": "BBC Business",
+   "id": "hd2355538",
+   "source": "Financial Times",
    "beat": "world",
-   "title": "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
-   "blurb": "The parent company of the High Street retailers said an unauthorised third party accessed its systems.",
-   "url": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-16T10:05"
+   "title": "Imperial Brands receives new \u00a328.5bn takeover offer",
+   "blurb": "Altria and Japan Tobacco submit third bid for London-listed group",
+   "url": "https://www.ft.com/content/2e267d3d-3db7-41cc-80b6-24e12e50a836?syn-25a6b1a6=1",
+   "published": "2026-12-16T17:32"
+  },
+  {
+   "id": "h61928550",
+   "source": "CNBC",
+   "beat": "markets",
+   "title": "Jeffries releases AI 'bill of rights,' laying out Democrats' plan to regulate the technology",
+   "blurb": "Democrats have vowed when they take majorities in the House and Senate in January to prioritize regulating AI.",
+   "url": "https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html",
+   "published": "2026-12-16T17:30"
+  },
+  {
+   "id": "h8e54b659",
+   "source": "OilPrice.com",
+   "beat": "energy",
+   "title": "Iron Ore Hits a Four-Year Low With a Bigger Surplus Coming in 2027",
+   "blurb": "China is importing more iron ore than it can turn into steel, and the difference is piling up at its ports. Imports ran 3.1% higher through October while steel output fell 2.8%, and Reuters columnist Clyde Russell put stocks at Chinese ports at 157.36 million metric tons in the\u2026",
+   "url": "https://oilprice.com/Metals/Commodities/Iron-Ore-Hits-a-Four-Year-Low-With-a-Bigger-Surplus-Coming-in-2027.html",
+   "published": "2026-12-16T17:30"
   }
  ],
  "feeds": 27,
- "scanned": 226
+ "scanned": 253
 }

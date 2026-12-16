@@ -1,0 +1,97 @@
+{
+ "id": "wsj-whats-news-dfd37fd60a",
+ "source_id": "wsj-whats-news",
+ "source_name": "WSJ What's News",
+ "kind": "podcast",
+ "title": "New York Takes On Nvidia",
+ "url": "https://www.wsj.com/podcasts/whats-news",
+ "media_url": "https://dowjones.simplecastaudio.com/3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b/episodes/6d1d80de-335b-488e-a221-c804ea27eb2e/audio/128/default.mp3?aid=rss_feed&awCollectionId=3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b&awEpisodeId=6d1d80de-335b-488e-a221-c804ea27eb2e&feed=BA5QWI2p",
+ "published": "2026-12-16",
+ "duration": 866,
+ "digest_date": "2026-12-16",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "Nvidia faces state-led investigations",
+   "G20 summit tensions and energy policy",
+   "House passes college sports regulation",
+   "ACA enrollment deadline extended",
+   "Tesla wins EU self-driving approval",
+   "McDonald's franchisees resist costly upgrades"
+  ],
+  "headline": "Nvidia faces state probes; Tesla wins EU self-driving approval",
+  "tldr": "Nvidia is under investigation by New York and California regarding CEO Jensen Huang's conduct and chip export compliance. Meanwhile, Tesla secured EU approval for its self-driving software, a key step in its strategy to pivot toward high-margin subscription technology.",
+  "key_points": [
+   {
+    "point": "New York and California are investigating Nvidia over CEO Jensen Huang's personal conduct and potential export control violations.",
+    "why_it_matters": "Regulatory scrutiny and leadership controversies can create significant uncertainty for shareholders and impact a company's stock performance."
+   },
+   {
+    "point": "Tesla received EU approval for its full self-driving (FSD) software, aiming to transition from a traditional automaker to a technology company.",
+    "why_it_matters": "Success in high-margin subscription software is critical for justifying Tesla's premium market valuation compared to traditional car manufacturers."
+   },
+   {
+    "point": "McDonald's is pressuring franchisees to fund major restaurant upgrades, but owners are resisting due to high capital costs and strained relations.",
+    "why_it_matters": "The tension highlights the challenge of balancing corporate modernization strategies with the financial realities of independent franchise operators."
+   },
+   {
+    "point": "The House passed a bill limiting college sports coaching buyouts, following $150 million in spending on fired football coaches this year.",
+    "why_it_matters": "Legislative intervention in private university financial decisions reflects growing public and political concern over institutional fiscal responsibility."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "$150 million",
+    "context": "The total amount spent by schools this year on buyouts for fired football coaches."
+   },
+   {
+    "figure": "95%",
+    "context": "The percentage of US McDonald's restaurants that are run by franchisees."
+   }
+  ],
+  "lesson": "When a company attempts to shift its business model from hardware sales to high-margin subscription software, the success of that transition becomes the primary driver of its long-term valuation.",
+  "opinions_and_predictions": [
+   "Benois Moren (Tech reporter) suggests that the Nvidia investigation is being used by some in the administration to challenge Commerce Secretary Howard Lutnick.",
+   "Stephen Wilmot (Autos reporter) believes the arrival of FSD is the 'big test' for whether Tesla can justify its market valuation.",
+   "President Trump expressed a gut feeling that Vladimir Putin wants to make a deal regarding the war in Ukraine."
+  ],
+  "tickers": [
+   "Nvidia (NVDA)",
+   "Tesla (TSLA)",
+   "McDonald's (MCD)",
+   "Trump Media (DJT)"
+  ],
+  "glossary": [
+   {
+    "term": "Subpoena",
+    "definition": "A legal order requiring a person or entity to provide documents or testimony.",
+    "example": "New York's attorney general subpoenaed Nvidia to investigate leadership conduct."
+   },
+   {
+    "term": "Franchisee",
+    "definition": "An independent business owner who pays a fee to a parent company to operate a branded store.",
+    "example": "McDonald's franchisees are resisting the company's demands for expensive restaurant upgrades."
+   },
+   {
+    "term": "Buyout",
+    "definition": "A payment made to terminate a contract early, often used when firing employees like coaches.",
+    "example": "The House passed a bill to limit how much colleges can spend on coaching buyouts."
+   },
+   {
+    "term": "Export controls",
+    "definition": "Government regulations that restrict the sale or transfer of certain goods, like AI chips, to specific countries.",
+    "example": "Nvidia is being probed for whether it complied with laws regarding chip sales to China."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "tech regulation",
+   "corporate strategy",
+   "geopolitics",
+   "fast food"
+  ],
+  "quality_note": "The report relies on a mix of factual reporting on legal and legislative actions and analyst commentary on corporate strategy.",
+  "worth_reading": true
+ }
+}

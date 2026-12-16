@@ -1,0 +1,101 @@
+{
+ "id": "animal-spirits-abf61d4118",
+ "source_id": "animal-spirits",
+ "source_name": "Animal Spirits",
+ "kind": "podcast",
+ "title": "The Fed Just Might Crash the Stock Market (EP. 495)",
+ "url": "https://pdst.fm/e/mgln.ai/e/309/traffic.megaphone.fm/TCP4937490334.mp3",
+ "media_url": "https://pdst.fm/e/mgln.ai/e/309/traffic.megaphone.fm/TCP4937490334.mp3",
+ "published": "2026-12-16",
+ "duration": 4993,
+ "digest_date": "2026-12-16",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "Fed interest rate policy outlook",
+   "Yield curve inversion expectations",
+   "Market narratives of 2026",
+   "Tradeoffs between inflation and recession",
+   "Fed independence and leadership",
+   "Impact of rates on hyperscalers"
+  ],
+  "headline": "Fed rate policy and the inflation-recession tradeoff",
+  "tldr": "The hosts discuss the Federal Reserve's ongoing challenge of balancing interest rates against economic growth and inflation. They debate whether the current economic environment necessitates higher inflation as a trade-off for growth and examine the Fed's independence in the face of political pressure.",
+  "key_points": [
+   {
+    "point": "The Federal Reserve faces a choice between managing inflation and avoiding recession, with the current decade showing a preference for accepting inflation to support growth.",
+    "why_it_matters": "Understanding this trade-off helps explain why interest rates may remain higher than in previous periods despite economic pressures."
+   },
+   {
+    "point": "The Fed has maintained independence, with leadership resisting political pressure to lower rates despite concerns from some observers.",
+    "why_it_matters": "Central bank independence is a cornerstone of market stability; when it is questioned, it creates uncertainty for long-term economic planning."
+   },
+   {
+    "point": "Hyperscalers have not yet significantly reduced capital spending despite rising interest rates and borrowing costs.",
+    "why_it_matters": "This suggests that the Fed's rate hikes may take longer to impact the largest, most cash-rich companies in the economy."
+   },
+   {
+    "point": "Commodity prices are down 15% to 20% from their highs, and recent inflation data came in below expectations.",
+    "why_it_matters": "These indicators suggest that inflationary pressures may be easing, potentially changing the Fed's future policy trajectory."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "9%",
+    "context": "The level of inflation in 2022, which was significantly higher than current levels."
+   },
+   {
+    "figure": "15% to 20%",
+    "context": "The decline in commodity prices from their recent highs."
+   },
+   {
+    "figure": "10%",
+    "context": "The annual rate of stock market growth mentioned as part of the current economic environment."
+   }
+  ],
+  "lesson": "When an economy faces structural constraints like aging demographics and high capital expenditure, central banks often face a trade-off where maintaining growth requires accepting higher inflation, as low interest rates and low inflation cannot coexist with those structural pressures.",
+  "opinions_and_predictions": [
+   "The hosts predict the yield curve will invert next year if the Fed continues to raise rates.",
+   "A guest (Connor) argues that current demographics, tariffs, and military conflicts make it impossible to maintain both low inflation and low interest rates simultaneously.",
+   "The hosts believe the Fed has successfully demonstrated independence from political influence."
+  ],
+  "tickers": [
+   "Nvidia (NVDA)",
+   "Meta (META)",
+   "Alphabet (GOOGL)",
+   "CoreWeave"
+  ],
+  "glossary": [
+   {
+    "term": "Yield curve inversion",
+    "definition": "A situation where short-term debt pays higher interest than long-term debt, often seen as a signal of an impending recession.",
+    "example": "The hosts note that the two-year and ten-year Treasury yields are close, signaling a potential inversion."
+   },
+   {
+    "term": "Hyperscalers",
+    "definition": "Large companies that provide cloud computing services and infrastructure at a massive scale.",
+    "example": "The hosts discuss how companies like Meta and Google continue to spend heavily despite rising rates."
+   },
+   {
+    "term": "Capex (Capital Expenditure)",
+    "definition": "Funds used by a company to acquire, upgrade, and maintain physical assets like property or technology.",
+    "example": "The hosts mention a 'Capex boom' as a factor contributing to current economic conditions."
+   },
+   {
+    "term": "Fed independence",
+    "definition": "The principle that the central bank should make monetary policy decisions based on economic data without political interference.",
+    "example": "The hosts praise the Fed chair for maintaining this independence despite political pressure."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "interest rates",
+   "inflation",
+   "macroeconomics",
+   "fed policy"
+  ],
+  "quality_note": "The hosts provide personal commentary and analysis on economic trends, drawing on news reports and market narratives, though some conclusions are speculative.",
+  "worth_reading": true
+ }
+}
