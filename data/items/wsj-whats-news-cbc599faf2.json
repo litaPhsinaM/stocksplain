@@ -1,0 +1,108 @@
+{
+ "id": "wsj-whats-news-cbc599faf2",
+ "source_id": "wsj-whats-news",
+ "source_name": "WSJ What's News",
+ "kind": "podcast",
+ "title": "Trump and Xi Got More Face Time at G-20. Their Countries Aren\u2019t Any Closer.",
+ "url": "https://www.wsj.com/podcasts/whats-news",
+ "media_url": "https://dowjones.simplecastaudio.com/3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b/episodes/c4981e4d-8090-4d43-b032-67be6ba2a5b8/audio/128/default.mp3?aid=rss_feed&awCollectionId=3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b&awEpisodeId=c4981e4d-8090-4d43-b032-67be6ba2a5b8&feed=BA5QWI2p",
+ "published": "2026-12-15",
+ "duration": 727,
+ "digest_date": "2026-12-16",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "G20 summit and US-China relations",
+   "Mar-a-Lago cocktail party photos",
+   "Senator Warren probes Doordash-Instacart merger",
+   "Immigration officer charged with murder",
+   "Oracle earnings and AI market outlook",
+   "FDA approves cancer blood test",
+   "Apple Health app introduces health age"
+  ],
+  "headline": "US-China tensions persist despite G20 diplomacy; Oracle shares slide 10% on AI uncertainty",
+  "tldr": "Despite frequent meetings between President Trump and Xi Jinping, US-China relations remain strained by trade and legislative friction. Meanwhile, Oracle's strong earnings failed to calm market fears regarding the sustainability of the AI sector.",
+  "key_points": [
+   {
+    "point": "US-China relations remain precarious despite frequent leader-to-leader diplomacy, with bipartisan legislation and trade tensions continuing to escalate.",
+    "why_it_matters": "Personal rapport between heads of state has not yet translated into substantive policy changes or reduced geopolitical risk."
+   },
+   {
+    "point": "Oracle reported over $22 billion in revenue, but its stock fell 10% as investors weighed its heavy reliance on OpenAI and high-interest financing risks.",
+    "why_it_matters": "The market is increasingly skeptical of AI-focused business models that depend on massive, long-term capital commitments from clients like OpenAI."
+   },
+   {
+    "point": "The FDA approved the 'Gallery' blood test for cancer screening, though the manufacturer's stock fell 11% amid uncertainty over insurance coverage.",
+    "why_it_matters": "Regulatory approval is a major milestone, but commercial success depends on whether health insurers decide to pay for the test."
+   },
+   {
+    "point": "Senator Elizabeth Warren is investigating the proposed $17 billion merger between Doordash and Instacart over antitrust concerns.",
+    "why_it_matters": "Increased regulatory scrutiny on tech mergers can lead to deal delays, higher costs, or outright blocking of consolidation efforts."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "$22B",
+    "context": "Oracle's quarterly revenue, which exceeded analyst expectations."
+   },
+   {
+    "figure": "$638B",
+    "context": "Oracle's remaining performance obligations, representing future contract value."
+   },
+   {
+    "figure": "$17B",
+    "context": "The bid amount Doordash offered to acquire Instacart."
+   },
+   {
+    "figure": "-1.6%",
+    "context": "The daily decline of the Dow Jones Industrial Average."
+   }
+  ],
+  "lesson": "When a company's growth relies on a single major client or a capital-intensive business model, the stock price becomes highly sensitive to the financial health and future funding needs of that specific client.",
+  "opinions_and_predictions": [
+   "Ling Ling Wei (WSJ) believes the US-China relationship is in a more precarious position now than at the beginning of the year.",
+   "Asa Fitch (WSJ) suggests Oracle is on a knife-edge between significant AI opportunities and potential triggers for financial problems.",
+   "Asa Fitch (WSJ) notes that OpenAI needs to IPO next year to raise capital to continue its growth and meet lease obligations to Oracle."
+  ],
+  "tickers": [
+   "Oracle (ORCL)",
+   "Nvidia (NVDA)",
+   "Tesla (TSLA)",
+   "Doordash (DASH)",
+   "Instacart (CART)",
+   "Apple (AAPL)"
+  ],
+  "glossary": [
+   {
+    "term": "Antitrust",
+    "definition": "Laws designed to prevent companies from forming monopolies or engaging in unfair practices that hurt competition.",
+    "example": "Senator Warren is investigating the Doordash-Instacart merger for potential antitrust violations."
+   },
+   {
+    "term": "Remaining performance obligations",
+    "definition": "The total value of signed contracts that a company has yet to fulfill or recognize as revenue.",
+    "example": "Oracle has $638 billion in remaining performance obligations from customers renting its computing power."
+   },
+   {
+    "term": "VO2 max",
+    "definition": "A measurement of the maximum amount of oxygen a person can utilize during intense exercise, often used as a marker for cardiovascular fitness.",
+    "example": "Julie Jargon noted her health age was lower due to a good VO2 max level."
+   },
+   {
+    "term": "IPO",
+    "definition": "Initial Public Offering; the process of a private company selling shares to the public for the first time.",
+    "example": "OpenAI needs to conduct an IPO next year to raise more money."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "geopolitics",
+   "ai stocks",
+   "antitrust",
+   "biotech"
+  ],
+  "quality_note": "The report combines factual reporting on political and corporate events with expert analysis from WSJ journalists regarding market risks.",
+  "worth_reading": true
+ }
+}

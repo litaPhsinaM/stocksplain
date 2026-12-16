@@ -1,0 +1,80 @@
+{
+ "id": "freakonomics-1d601c82bb",
+ "source_id": "freakonomics",
+ "source_name": "Freakonomics Radio",
+ "kind": "podcast",
+ "title": "Is Screen Time as Poisonous as We Think? (Update)",
+ "url": "https://freakonomics.com",
+ "media_url": "https://mgln.ai/e/2/pdst.fm/e/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/2be48404-a43c-4fa8-a32c-760a3216272e/episodes/d1079f65-c26e-4f78-a178-a369b5e9787b/audio/128/default.mp3?aid=rss_feed&awCollectionId=2be48404-a43c-4fa8-a32c-760a3216272e&awEpisodeId=d1079f65-c26e-4f78-a178-a369b5e9787b&feed=Y8lFbOT4",
+ "published": "2026-12-16",
+ "duration": 2450,
+ "digest_date": "2026-12-16",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "The debate over screen time",
+   "The happiness curve and its decline",
+   "Smartphone adoption and mental health trends"
+  ],
+  "headline": "The link between smartphone adoption and declining youth mental health",
+  "tldr": "Researchers are investigating a global decline in youth mental health that began around 2014. While previously established models suggested a U-shaped happiness curve over a lifetime, new data indicates a significant, pre-COVID shift toward earlier and more severe unhappiness, particularly among young women, which some experts attribute to the rise of smartphones.",
+  "key_points": [
+   {
+    "point": "Economist David Blanchflower found that his previously established 'happiness curve'\u2014which showed a U-shape in well-being over a lifetime\u2014no longer fits current data.",
+    "why_it_matters": "It demonstrates how new data can challenge long-standing scientific consensus, requiring researchers to re-evaluate established social science models."
+   },
+   {
+    "point": "Data from the CDC shows an increase in reported 'bad mental health days,' with the trend being most pronounced among young women in the US and the UK.",
+    "why_it_matters": "Identifying specific demographic shifts helps researchers pinpoint the scope and nature of a potential public health crisis."
+   },
+   {
+    "point": "Psychologist Jean Twenge and social psychologist Jonathan Haidt argue that the rise of the smartphone and social media, starting around 2014, is the primary driver of this global mental health collapse.",
+    "why_it_matters": "It highlights a potential causal link between technological adoption and behavioral changes, which is critical for understanding modern societal challenges."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "1.4 million",
+    "context": "The number of iPhones Apple sold in 2007, the year of its introduction."
+   },
+   {
+    "figure": "250 million",
+    "context": "The approximate number of iPhones Apple sells annually in recent times."
+   },
+   {
+    "figure": "1 billion",
+    "context": "The number of non-Apple smartphones sold globally each year."
+   }
+  ],
+  "lesson": "When a long-standing data pattern is challenged by new evidence, researchers must update their models rather than clinging to old findings, as social trends can shift due to external technological or environmental changes.",
+  "opinions_and_predictions": [
+   "David Blanchflower believes the decline in youth well-being represents a huge global crisis.",
+   "Jean Twenge identifies the smartphone as the primary cause for the decline in youth mental health.",
+   "Jonathan Haidt argues that the rise of smartphones and the internet is the only explanation that accounts for the synchronized global collapse in mental health."
+  ],
+  "tickers": [
+   "Apple (AAPL)"
+  ],
+  "glossary": [
+   {
+    "term": "Happiness curve",
+    "definition": "A model suggesting that human happiness follows a U-shape over a lifetime, being high in youth, dipping in middle age, and rising again in later years.",
+    "example": "Blanchflower used this curve to describe well-being for decades before recent data suggested it was changing."
+   },
+   {
+    "term": "Happiness economics",
+    "definition": "A field of study that uses quantitative methods to measure and analyze the intangible concept of human happiness.",
+    "example": "David Blanchflower is described as a pioneer in this field."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "mental health",
+   "technology",
+   "economics"
+  ],
+  "quality_note": "The source features interviews with academic researchers in economics and psychology, relying on data from the CDC and historical sales figures to support their arguments.",
+  "worth_reading": true
+ }
+}
