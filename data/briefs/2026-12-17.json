@@ -1,0 +1,40 @@
+{
+ "date": "2026-12-17",
+ "big_picture": "The AI sector faces mounting pressure as Nvidia's market value drops by $2.9 trillion and regulatory scrutiny intensifies across multiple states. Meanwhile, broader economic concerns persist regarding high interest rates, tariff-related business costs, and the inflationary risks of potential government stimulus.",
+ "themes": [
+  {
+   "title": "AI infrastructure and market volatility",
+   "explanation": "Nvidia has lost $2.9 trillion in value since its October high, with shares halving amid executive scandals and regulatory investigations. Simultaneously, the GPU market remains fragmented and high-touch, with startups now paying 40-50% upfront for compute, while cybersecurity concerns drive significant infrastructure spending.",
+   "item_ids": [
+    "odd-lots-668711c690",
+    "prof-g-markets-caa1d0fdbe",
+    "goldman-exchanges-1bfa984995"
+   ]
+  },
+  {
+   "title": "Regulatory and legal crackdowns on tech",
+   "explanation": "Google settled FTC claims for $1 billion regarding AI in schools, and four states have sued OpenAI and Anthropic over safety concerns. Additionally, Montana voters passed a law to restrict corporate election spending, and businesses are seeking refunds for $166 billion in tariffs previously ruled illegal by the Supreme Court.",
+   "item_ids": [
+    "prof-g-markets-caa1d0fdbe",
+    "wsj-whats-news-8dcedf8152",
+    "indicator-98d9348f68"
+   ]
+  },
+  {
+   "title": "Economic indicators and consumer trends",
+   "explanation": "US healthcare spending rose 7.6% to $5.7 trillion, while electronics sales grew 1.1% in November. Economists warn that new stimulus checks could worsen inflation by exacerbating supply-side constraints, and homebuilder sentiment has hit its lowest level since 2012.",
+   "item_ids": [
+    "marketplace-5b28dd4172",
+    "wsj-whats-news-8dcedf8152"
+   ]
+  }
+ ],
+ "concept_of_the_day": {
+  "concept": "Term premium",
+  "explanation": "The term premium is the additional compensation investors demand for holding long-term debt instead of rolling over shorter-term debt. It reflects the risk that inflation or interest rates might rise over the life of a bond. In today's market, the 10-year term premium is estimated at 60 basis points, which experts suggest is mispriced and fails to adequately compensate investors for the risks associated with rising national deficits."
+ },
+ "watch_for": [
+  "Senate hearings regarding Commerce Secretary Howard Lutnick and Nvidia's relationship with MegaSpeed",
+  "Ongoing legal challenges to Montana's new corporate election spending law"
+ ]
+}

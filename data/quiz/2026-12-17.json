@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-17",
+ "questions": [
+  {
+   "question": "What is a 'neo cloud' in the context of the current AI infrastructure market?",
+   "options": [
+    "A massive data center owned by a global hyperscaler",
+    "A specialized provider focusing on GPU access for AI workloads",
+    "A virtual software layer that hides hardware location",
+    "A new type of government-regulated internet service"
+   ],
+   "answer": 1,
+   "explanation": "Neo clouds are smaller, specialized providers that compete with hyperscalers by offering dedicated GPU access for AI. They are a key part of the fragmented market for AI compute described in the Odd Lots story.",
+   "item_id": "odd-lots-668711c690"
+  },
+  {
+   "question": "Why does the '40-50%' figure mentioned in the GPU market matter for startups?",
+   "options": [
+    "It represents the average discount startups get on bulk orders",
+    "It is the portion of compute power lost to security bottlenecks",
+    "It is the upfront prepayment now required for multi-year GPU deals",
+    "It is the tax rate applied to imported AI hardware"
+   ],
+   "answer": 2,
+   "explanation": "Startups are increasingly forced to pay 40-50% of contract values upfront due to tightening credit markets. This highlights how capital efficiency is becoming a major constraint for companies needing AI compute.",
+   "item_id": "odd-lots-668711c690"
+  },
+  {
+   "question": "Why do economists warn that new stimulus checks could be inflationary right now?",
+   "options": [
+    "Because the economy currently faces supply-side constraints",
+    "Because consumers are already spending too much on electronics",
+    "Because the government lacks the funds to pay for them",
+    "Because interest rates are currently too low to support growth"
+   ],
+   "answer": 0,
+   "explanation": "When an economy is at capacity, increasing demand through cash transfers causes prices to rise rather than increasing the supply of goods. This explains why stimulus can backfire when the problem is a lack of production capacity.",
+   "item_id": "marketplace-5b28dd4172"
+  }
+ ]
+}

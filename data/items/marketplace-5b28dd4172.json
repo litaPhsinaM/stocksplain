@@ -1,0 +1,111 @@
+{
+ "id": "marketplace-5b28dd4172",
+ "source_id": "marketplace",
+ "source_name": "Marketplace",
+ "kind": "podcast",
+ "title": "Are you cyber-pocalypse prepping?",
+ "url": "https://www.marketplace.org/episode/2026/12/16/are-you-cyberpocalypse-prepping",
+ "media_url": "https://pscrb.fm/rss/p/mgln.ai/e/5/dts.podtrac.com/redirect.mp3/tracking.swap.fm/track/VnCzW2iO9G8z4eDWfXCd/play.publicradio.org/podcast/o/marketplace/pm/2026/12/16/pm_20261216_PM_Podcast_64.mp3?awCollectionId=mkp-MKP-PM&awEpisodeId=01MA0D6BQSSQB38ZWVMSBGJ7PJ",
+ "published": "2026-12-16",
+ "duration": 1518,
+ "digest_date": "2026-12-17",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "Electronics sales surge",
+   "Tariffs impact Texas businesses",
+   "Public prepping for cyber incidents",
+   "Stimulus checks and inflation risks",
+   "Market performance and homebuilder sentiment",
+   "Oyster shell recycling programs",
+   "Career change to chimpanzee sanctuary",
+   "Bitcoin and Nvidia performance"
+  ],
+  "headline": "Electronics sales surge; economists warn against new stimulus checks",
+  "tldr": "November electronics sales rose as consumers upgraded devices and gaming gear. Meanwhile, economists caution that new stimulus checks could worsen inflation, and some individuals are stockpiling supplies due to fears of cyber disruptions.",
+  "key_points": [
+   {
+    "point": "Electronics and appliance store sales rose 1.1% in November from October and nearly 9% from a year ago.",
+    "why_it_matters": "Consumer demand for technology remains high, driven by gaming releases and the desire for upgraded screens."
+   },
+   {
+    "point": "Texas importers paid $47 billion in tariffs over 20 months, with businesses reporting higher costs and reduced growth.",
+    "why_it_matters": "Tariffs act as a tax on businesses and consumers, often leading to higher prices and lower economic activity."
+   },
+   {
+    "point": "Some consumers are stockpiling emergency supplies like generators and canned food due to concerns about cyber-related infrastructure outages.",
+    "why_it_matters": "Public anxiety regarding AI and cyber security is driving shifts in consumer behavior and retail inventory."
+   },
+   {
+    "point": "Economists warn that issuing new stimulus checks could fuel inflation because the current economy faces supply constraints rather than a lack of consumer demand.",
+    "why_it_matters": "Stimulus programs can be inflationary when the economy is already at capacity."
+   },
+   {
+    "point": "Homebuilder sentiment has reached its lowest point since 2012 due to high borrowing and construction costs.",
+    "why_it_matters": "Weakness in the housing sector reflects broader economic pressures on both builders and potential buyers."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "1.1%",
+    "context": "The increase in electronics and appliance store sales in November compared to October."
+   },
+   {
+    "figure": "$47 billion",
+    "context": "The amount Texas importers paid in extra tariffs over approximately 20 months."
+   },
+   {
+    "figure": "47,916",
+    "context": "The closing value of the Dow Jones Industrial Average."
+   },
+   {
+    "figure": "-49.75%",
+    "context": "The year-to-date performance of Bitcoin as reported."
+   }
+  ],
+  "lesson": "When an economy faces supply-side constraints, increasing consumer demand through government cash transfers typically causes prices to rise (inflation) rather than increasing the availability of goods.",
+  "opinions_and_predictions": [
+   "Neil Saunders (GlobalData) believes consumers are upgrading TVs because they typically replace them every five years.",
+   "Ray Perryman (Perryman Group) estimates Texas lost nearly $60 billion in gross product due to tariffs over 20 months.",
+   "David Bieri (University of Virginia) advises lawmakers against new stimulus, stating that demand-side stimulus cannot fix supply-side issues.",
+   "Josh Bivens (Economic Policy Institute) predicts that new stimulus spending would push up prices because the economy cannot produce enough to meet the resulting demand."
+  ],
+  "tickers": [
+   "DR Horton (DHI)",
+   "Lennar (LEN)",
+   "Nvidia (NVDA)"
+  ],
+  "glossary": [
+   {
+    "term": "Tariff",
+    "definition": "A tax imposed by a government on goods imported from other countries.",
+    "example": "Texas importers paid $47 billion in tariffs on goods made abroad."
+   },
+   {
+    "term": "Consumer Price Index (CPI)",
+    "definition": "A measure that examines the weighted average of prices of a basket of consumer goods and services.",
+    "example": "The CPI rose nearly 16% between 2020 and 2022."
+   },
+   {
+    "term": "Supply-side",
+    "definition": "Factors related to the production of goods and services, such as labor, materials, and manufacturing capacity.",
+    "example": "Economists suggest focusing on housing supply rather than stimulus to address affordability."
+   },
+   {
+    "term": "Stimulus",
+    "definition": "Government measures, such as cash payments, intended to encourage economic activity.",
+    "example": "Pandemic-era stimulus checks were intended to support households and maintain demand."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "economy",
+   "inflation",
+   "consumer behavior",
+   "trade policy"
+  ],
+  "quality_note": "The source provides data-backed reporting from journalists and economists, alongside anecdotal evidence from business owners and individuals.",
+  "worth_reading": true
+ }
+}

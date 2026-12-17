@@ -1,0 +1,113 @@
+{
+ "id": "wsj-whats-news-8dcedf8152",
+ "source_id": "wsj-whats-news",
+ "source_name": "WSJ What's News",
+ "kind": "podcast",
+ "title": "Google Agrees to Let Schools Crack Down on AI for Kids",
+ "url": "https://www.wsj.com/podcasts/whats-news",
+ "media_url": "https://dowjones.simplecastaudio.com/3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b/episodes/e106bb75-048e-408c-ad26-4fb27d9e329b/audio/128/default.mp3?aid=rss_feed&awCollectionId=3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b&awEpisodeId=e106bb75-048e-408c-ad26-4fb27d9e329b&feed=BA5QWI2p",
+ "published": "2026-12-16",
+ "duration": 823,
+ "digest_date": "2026-12-17",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "Google settles FTC classroom AI case",
+   "States sue AI firms over safety",
+   "US dollar strength and AI boom",
+   "Mark Walter under criminal investigation",
+   "Supreme Court takes Trump and gun cases",
+   "Radiologist shortage delays medical scans",
+   "US healthcare spending reaches $5.7 trillion",
+   "US city name pronunciation quirks"
+  ],
+  "headline": "Google settles FTC classroom AI case; US healthcare spending hits $5.7 trillion",
+  "tldr": "Google will allow schools to disable AI tools following a federal settlement regarding student data consent. Meanwhile, a shortage of radiologists is causing significant delays in medical scan results, and US healthcare spending has risen to $5.7 trillion.",
+  "key_points": [
+   {
+    "point": "Google agreed to a settlement with the FTC allowing schools to turn off AI features in classroom software.",
+    "why_it_matters": "This addresses concerns about student dependency on AI and ensures schools can choose to use traditional search tools."
+   },
+   {
+    "point": "Four states sued OpenAI and Anthropic, alleging their AI models threaten public safety and critical infrastructure.",
+    "why_it_matters": "This highlights growing legal and regulatory friction between state governments and leading AI developers."
+   },
+   {
+    "point": "The US dollar has risen 5% this year, bolstered by high interest rates and global investment in US tech companies.",
+    "why_it_matters": "The dollar's value is increasingly tied to the performance of the AI-driven stock market."
+   },
+   {
+    "point": "A shortage of radiologists has tripled scan result turnaround times since 2022.",
+    "why_it_matters": "Limited residency slots and concerns about AI replacing the profession contribute to delays in critical patient diagnostics."
+   },
+   {
+    "point": "US healthcare spending reached $5.7 trillion last year, an increase of 7.6%.",
+    "why_it_matters": "Healthcare is consuming a larger share of GDP and becoming a dominant force in the US job market."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "5%",
+    "context": "The rise in the WSJ Dollar Index this year."
+   },
+   {
+    "figure": "$5.7T",
+    "context": "Total US healthcare spending last year."
+   },
+   {
+    "figure": "7.6%",
+    "context": "The growth rate of US healthcare spending last year."
+   },
+   {
+    "figure": "$600,000",
+    "context": "The average annual salary for radiologists in the US."
+   }
+  ],
+  "lesson": "When a specialized profession faces a supply-demand imbalance due to limited training capacity (like residency slots), wages rise and service delivery delays occur, regardless of technological advancements.",
+  "opinions_and_predictions": [
+   "Hannah Aaron Lang (WSJ) suggests the AI boom has linked the dollar's strength to the stock market in an unusual way.",
+   "Peter Loftus (WSJ) notes that if residency funding and AI workload integration do not improve, the radiologist shortage will likely persist."
+  ],
+  "tickers": [
+   "Alphabet (GOOGL)",
+   "OpenAI",
+   "Anthropic",
+   "Nvidia (NVDA)",
+   "Apple (AAPL)",
+   "Micron Technology (MU)",
+   "Palo Alto Networks (PANW)"
+  ],
+  "glossary": [
+   {
+    "term": "Residency",
+    "definition": "The period of advanced medical training a doctor undergoes after graduating from medical school.",
+    "example": "The shortage of radiologists is partly due to a limited number of residency slots available."
+   },
+   {
+    "term": "Turnaround time",
+    "definition": "The amount of time it takes to complete a process from start to finish.",
+    "example": "The turnaround time for medical scan results has tripled since 2022."
+   },
+   {
+    "term": "Dollar-denominated assets",
+    "definition": "Investments or financial instruments that are valued and paid out in US dollars.",
+    "example": "High interest rates make dollar-denominated assets more attractive to global investors."
+   },
+   {
+    "term": "GDP",
+    "definition": "Gross Domestic Product, the total value of all goods and services produced within a country.",
+    "example": "Healthcare is becoming a larger percentage of US GDP every year."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "ai",
+   "healthcare",
+   "economy",
+   "regulation"
+  ],
+  "quality_note": "The report relies on interviews with WSJ journalists and official settlement data, providing a balanced view of current events.",
+  "worth_reading": true
+ }
+}
