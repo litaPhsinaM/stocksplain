@@ -1,0 +1,112 @@
+{
+ "id": "bloomberg-surveillance-9d4525484f",
+ "source_id": "bloomberg-surveillance",
+ "source_name": "Bloomberg Surveillance",
+ "kind": "podcast",
+ "title": "Bloomberg Surveillance TV: December 17th, 2026",
+ "url": "https://omny.fm/shows/bloomberg-surveillance/bloomberg-surveillance-tv-december-17th-2026",
+ "media_url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8e704079-ca57-4eac-9741-ae27003e2b7f/7b05e4f2-1745-4476-8a1b-b523011d541a/audio.mp3?utm_source=Podcast&in_playlist=9739700c-72c3-4176-ae55-ae27003e2b96",
+ "published": "2026-12-17",
+ "duration": 1184,
+ "digest_date": "2026-12-17",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "S&P 500 technical challenges",
+   "Market outlook and Fed hikes",
+   "Nvidia and AI trade sustainability",
+   "Semiconductor sector repricing",
+   "Nvidia regulatory and model scrutiny"
+  ],
+  "headline": "BlackRock's Russ Costric on market technicals; Baird's Ted Mortonson on Nvidia's regulatory woes",
+  "tldr": "Markets face technical headwinds despite strong corporate earnings, with investors awaiting clarity on Fed policy and Nvidia's regulatory status. Analysts are divided on whether current semiconductor valuations have fully discounted the risks of increased competition and potential accounting scrutiny.",
+  "key_points": [
+   {
+    "point": "Russ Costric (BlackRock) notes a rare divergence where earnings are strong but S&P 500 performance remains flat, largely due to technical factors like hedge fund leverage.",
+    "why_it_matters": "Understanding the difference between fundamental earnings growth and technical market positioning helps explain why stock prices may not always follow profit trends."
+   },
+   {
+    "point": "Ted Mortonson (Baird) argues Nvidia faces significant controversy regarding its 10Q filings, gross margin guidance, and potential channel stuffing allegations.",
+    "why_it_matters": "Corporate governance and transparency issues can lead to a 'penalty box' status for stocks, causing institutional investors to exit regardless of underlying demand."
+   },
+   {
+    "point": "Major cloud providers like Amazon and Google are increasingly developing their own custom AI chips, creating competitive pressure on Nvidia's market share.",
+    "why_it_matters": "The shift toward in-house hardware by major clients threatens the 'Nvidia tax' model, potentially forcing a reset of the company's long-term growth expectations."
+   },
+   {
+    "point": "Semiconductor valuations have compressed significantly, with many memory chip makers now trading at low single-digit price-to-earnings multiples.",
+    "why_it_matters": "When valuations drop sharply, much of the negative news may already be priced in, potentially creating opportunities if demand remains resilient."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "23x",
+    "context": "The S&P 500 price-to-earnings ratio earlier in 2026."
+   },
+   {
+    "figure": "17x",
+    "context": "The current S&P 500 price-to-earnings ratio."
+   },
+   {
+    "figure": "$17 billion",
+    "context": "The value of the deal inked by Anthropic, cited as evidence that capital markets remain active."
+   },
+   {
+    "figure": "71.5%",
+    "context": "The gross margin guidance provided by Nvidia's CFO in the previous quarter."
+   }
+  ],
+  "lesson": "When a company's stock price is driven by high expectations of future growth, any sign of regulatory scrutiny, accounting uncertainty, or loss of competitive advantage can trigger a rapid revaluation, even if the underlying business remains profitable.",
+  "opinions_and_predictions": [
+   "Russ Costric (BlackRock) believes the market can absorb two or three more Fed hikes given the strong economy.",
+   "Russ Costric (BlackRock) predicts the market can move higher over the next 12 months due to reasonable valuations.",
+   "Ted Mortonson (Baird) expects the semiconductor sector needs a 'capitulation' day of fear and panic before it can truly bottom out.",
+   "Ted Mortonson (Baird) anticipates that the hearing with Commerce Secretary Howard Lutnick will focus heavily on the relationship between Nvidia's CEO and the Secretary."
+  ],
+  "tickers": [
+   "Nvidia (NVDA)",
+   "Amazon (AMZN)",
+   "Google (GOOGL)",
+   "Broadcom (AVGO)",
+   "Micron (MU)",
+   "Jabil (JBL)"
+  ],
+  "glossary": [
+   {
+    "term": "Technicals",
+    "definition": "Patterns in price and volume data that reflect market sentiment and positioning rather than the fundamental financial health of a company.",
+    "example": "Russ Costric noted that market technicals are challenged due to high leverage from hedge funds."
+   },
+   {
+    "term": "Channel stuffing",
+    "definition": "An aggressive business practice where a company sends more products to its distributors than they can sell, often to artificially inflate revenue figures.",
+    "example": "Ted Mortonson discussed allegations that Nvidia might be stuffing channels to maintain the appearance of market share."
+   },
+   {
+    "term": "Capitulation",
+    "definition": "A market event where investors give up on a position and sell their holdings en masse, often marking the bottom of a decline.",
+    "example": "Ted Mortonson stated that the semiconductor trade needs a day of capitulation to fully reset."
+   },
+   {
+    "term": "10Q",
+    "definition": "A mandatory quarterly report filed by public companies with the SEC that provides a comprehensive overview of their financial performance.",
+    "example": "Ted Mortonson noted that Nvidia's 10Q submission is under scrutiny."
+   },
+   {
+    "term": "Multiple compression",
+    "definition": "A situation where a stock's price-to-earnings ratio falls, meaning investors are willing to pay less for each dollar of earnings.",
+    "example": "Russ Costric observed 20-25% multiple compression in the market during 2026."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "semiconductors",
+   "market technicals",
+   "ai stocks",
+   "fed policy"
+  ],
+  "quality_note": "The source features professional market analysts providing expert commentary, though their views on specific company controversies remain speculative until official regulatory findings are released.",
+  "worth_reading": true
+ }
+}

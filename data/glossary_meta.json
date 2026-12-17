@@ -39,6 +39,9 @@
  "adjusted earnings": {
   "topic": "companies"
  },
+ "advice-only planner": {
+  "topic": "personal"
+ },
  "affiliate link": {
   "topic": "tech"
  },
@@ -147,14 +150,23 @@
  "asset allocation": {
   "topic": "stocks"
  },
+ "asset allocation etf": {
+  "topic": "stocks"
+ },
  "assets": {
   "topic": "companies"
+ },
+ "assets under management (aum)": {
+  "topic": "stocks"
  },
  "assisted living": {
   "topic": "other"
  },
  "ats (alternative trading system)": {
   "topic": "trading"
+ },
+ "attrition": {
+  "topic": "companies"
  },
  "autocallable": {
   "topic": "stocks"
@@ -359,10 +371,17 @@
  "catastrophe bond": {
   "topic": "bonds"
  },
+ "cds": {
+  "topic": "banking",
+  "same_as": "credit default swap (cds)"
+ },
  "chaebol": {
   "topic": "companies"
  },
  "chairman emeritus": {
+  "topic": "companies"
+ },
+ "channel stuffing": {
   "topic": "companies"
  },
  "cheapflation": {
@@ -542,6 +561,9 @@
  "coupon": {
   "topic": "bonds"
  },
+ "covenant defaults": {
+  "topic": "banking"
+ },
  "cpi": {
   "topic": "economy",
   "same_as": "consumer price index (cpi)"
@@ -646,6 +668,9 @@
  },
  "defensive briefing": {
   "topic": "other"
+ },
+ "deflation": {
+  "topic": "economy"
  },
  "deinstitutionalization": {
   "topic": "other"
@@ -1642,6 +1667,9 @@
  "natural hedge": {
   "topic": "trading"
  },
+ "nav": {
+  "topic": "stocks"
+ },
  "nda (non-disclosure agreement)": {
   "topic": "policy"
  },
@@ -2442,6 +2470,9 @@
  "technical debt": {
   "topic": "tech"
  },
+ "technicals": {
+  "topic": "trading"
+ },
  "technocope": {
   "topic": "tech"
  },
@@ -2601,6 +2632,9 @@
  },
  "vertical integration": {
   "topic": "companies"
+ },
+ "veto": {
+  "topic": "policy"
  },
  "vibe coding": {
   "topic": "tech"

@@ -1,0 +1,104 @@
+{
+ "id": "wsj-whats-news-842aa16e4b",
+ "source_id": "wsj-whats-news",
+ "source_name": "WSJ What's News",
+ "kind": "podcast",
+ "title": "Trump Vetoes Latest Epstein Files Bill",
+ "url": "https://www.wsj.com/podcasts/whats-news",
+ "media_url": "https://dowjones.simplecastaudio.com/3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b/episodes/a456c0b6-386d-4e98-a2e6-b087a5a44fe0/audio/128/default.mp3?aid=rss_feed&awCollectionId=3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b&awEpisodeId=a456c0b6-386d-4e98-a2e6-b087a5a44fe0&feed=BA5QWI2p",
+ "published": "2026-12-17",
+ "duration": 924,
+ "digest_date": "2026-12-17",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "Trump vetoes Epstein files bill",
+   "House probe into Pilgrim's Pride",
+   "Lutnick grilled over Nvidia chip diversion",
+   "European central bank rate decisions",
+   "Bank of Japan rate outlook",
+   "AI fueling silent hiring freezes",
+   "Volkswagen labor dispute over work hours"
+  ],
+  "headline": "Trump vetoes Epstein records bill; Lutnick faces chip smuggling probe",
+  "tldr": "President Trump vetoed a bipartisan bill aimed at releasing unredacted Jeffrey Epstein files, prompting a rare legislative standoff. Meanwhile, lawmakers are investigating Commerce Secretary Howard Lutnick over the illegal diversion of advanced Nvidia chips to China, while global labor markets adjust to AI-driven hiring freezes and competitive pressures from Chinese manufacturing.",
+  "key_points": [
+   {
+    "point": "President Trump vetoed a bill that would have allowed survivors and lawmakers to access unredacted Jeffrey Epstein records.",
+    "why_it_matters": "The veto creates a rare conflict between the President and a unified Republican-controlled Congress that had passed the bill with near-unanimous support."
+   },
+   {
+    "point": "Commerce Secretary Howard Lutnick faces congressional scrutiny regarding reports that he ignored warnings about advanced Nvidia AI chips being smuggled into China.",
+    "why_it_matters": "The investigation focuses on whether personal financial interests or administrative negligence allowed sensitive technology to reach the Chinese military."
+   },
+   {
+    "point": "Research from the Aid Institute and others indicates that AI is causing a 'silent hiring freeze' rather than mass layoffs.",
+    "why_it_matters": "Companies are increasingly using AI to boost productivity, allowing them to maintain existing headcount while avoiding new hiring, which reduces entry-level job opportunities."
+   },
+   {
+    "point": "Volkswagen is demanding longer working hours from German employees to compete with lower-cost Chinese car manufacturers.",
+    "why_it_matters": "This conflict highlights the pressure on traditional European labor models, such as the 35-hour work week, as global manufacturing competition intensifies."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "419 to 4",
+    "context": "The vote count by which the House of Representatives passed the Epstein files bill."
+   },
+   {
+    "figure": "150,000",
+    "context": "The decline in entry-level jobs in the two and a half years following the release of ChatGPT."
+   },
+   {
+    "figure": "2%",
+    "context": "The European Central Bank's inflation target, which current Eurozone inflation is nearly double."
+   }
+  ],
+  "lesson": "When a company or nation faces intense global competition, it often seeks to reduce labor costs or increase productivity; if productivity gains are achieved through technology, firms may choose to freeze hiring rather than reduce existing headcount.",
+  "opinions_and_predictions": [
+   "Gavin Bade (Reporter) suggests that Howard Lutnick and his deputies ignored repeated warnings about chip smuggling into China.",
+   "Chelsea Delaney (Reporter) notes that while the ECB is expected to hike rates, this could be the last increase of the current cycle due to slowing growth.",
+   "Stephen Wilmot (Auto reporter) predicts that Germany may no longer be able to afford its traditional 35-hour work week as its global automotive leadership erodes."
+  ],
+  "tickers": [
+   "Nvidia (NVDA)",
+   "Pilgrim's Pride (PPC)",
+   "Jbsay (JBS)",
+   "Volkswagen",
+   "Service Now (NOW)",
+   "Anthropic"
+  ],
+  "glossary": [
+   {
+    "term": "Veto",
+    "definition": "A constitutional right of a president to reject a decision or proposal made by a law-making body.",
+    "example": "President Trump used his veto to block the bill regarding Epstein files."
+   },
+   {
+    "term": "Hawkish",
+    "definition": "A policy stance favoring higher interest rates to keep inflation in check.",
+    "example": "The Federal Reserve was described as more hawkish than expected."
+   },
+   {
+    "term": "Attrition",
+    "definition": "The process of reducing staff by not replacing employees who leave or retire.",
+    "example": "Employers are looking to trim roles through attrition rather than direct layoffs."
+   },
+   {
+    "term": "Deflation",
+    "definition": "A general decline in prices for goods and services, often associated with a contraction in the supply of money or credit.",
+    "example": "Japan experienced decades of deflation before recent inflation trends."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "geopolitics",
+   "labor market",
+   "monetary policy",
+   "semiconductors"
+  ],
+  "quality_note": "The report relies on a mix of legislative updates, investigative reporting on trade policy, and economic analysis, though some claims regarding motives behind chip diversion remain under investigation.",
+  "worth_reading": true
+ }
+}

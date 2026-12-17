@@ -1,40 +1,46 @@
 {
  "date": "2026-12-17",
- "big_picture": "The AI sector faces mounting pressure as Nvidia's market value drops by $2.9 trillion and regulatory scrutiny intensifies across multiple states. Meanwhile, broader economic concerns persist regarding high interest rates, tariff-related business costs, and the inflationary risks of potential government stimulus.",
+ "big_picture": "Today's summaries highlight Nvidia losing $2.9 trillion in market cap amid executive scandals and chip-smuggling investigations involving Commerce Secretary Howard Lutnick. Meanwhile, U.S. healthcare spending rose 7.6% to $5.7 trillion, and the Supreme Court struck down $166 billion in illegal corporate tariffs. Additionally, electronics sales rose 1.1% in November while homebuilder sentiment hit its lowest point since 2012.",
  "themes": [
   {
-   "title": "AI infrastructure and market volatility",
-   "explanation": "Nvidia has lost $2.9 trillion in value since its October high, with shares halving amid executive scandals and regulatory investigations. Simultaneously, the GPU market remains fragmented and high-touch, with startups now paying 40-50% upfront for compute, while cybersecurity concerns drive significant infrastructure spending.",
+   "title": "Nvidia stock drop, chip-smuggling probes, and AI infrastructure costs",
+   "explanation": "Nvidia has lost $2.9 trillion in market value as its shares halved from their October high amid scrutiny over 10Q filings, 71.5% gross margin guidance, and channel stuffing allegations. Commerce Secretary Howard Lutnick faces congressional inquiries regarding the illegal diversion of advanced Nvidia AI chips to China. Meanwhile, startups face 40-50% upfront prepayment requirements for multi-year GPU contracts across 300 neo clouds while tech giants build custom competing chips.",
    "item_ids": [
-    "odd-lots-668711c690",
+    "bloomberg-surveillance-9d4525484f",
+    "wsj-whats-news-842aa16e4b",
     "prof-g-markets-caa1d0fdbe",
-    "goldman-exchanges-1bfa984995"
+    "odd-lots-668711c690"
    ]
   },
   {
-   "title": "Regulatory and legal crackdowns on tech",
-   "explanation": "Google settled FTC claims for $1 billion regarding AI in schools, and four states have sued OpenAI and Anthropic over safety concerns. Additionally, Montana voters passed a law to restrict corporate election spending, and businesses are seeking refunds for $166 billion in tariffs previously ruled illegal by the Supreme Court.",
+   "title": "Supreme Court invalidates $166 billion in tariffs and Montana targets election spending",
+   "explanation": "The Supreme Court struck down import tariffs that had collected $166 billion from businesses, creating a complex refund process for importers such as Texas firms that paid $47 billion over 20 months. Concurrently, 65% of Montana voters passed a state measure restricting corporate election spending. Economists also warned that issuing new consumer stimulus checks would worsen inflation due to existing supply constraints.",
    "item_ids": [
-    "prof-g-markets-caa1d0fdbe",
-    "wsj-whats-news-8dcedf8152",
+    "marketplace-5b28dd4172",
     "indicator-98d9348f68"
    ]
   },
   {
-   "title": "Economic indicators and consumer trends",
-   "explanation": "US healthcare spending rose 7.6% to $5.7 trillion, while electronics sales grew 1.1% in November. Economists warn that new stimulus checks could worsen inflation by exacerbating supply-side constraints, and homebuilder sentiment has hit its lowest level since 2012.",
+   "title": "U.S. healthcare spending reaches $5.7 trillion amid radiologist shortages",
+   "explanation": "U.S. healthcare spending climbed 7.6% last year to reach $5.7 trillion, representing a growing share of national GDP. At the same time, a shortage of radiologists earning average salaries of $600,000 has tripled scan turnaround times since 2022. Limited residency positions and ongoing integration issues with AI diagnostic tools continue to delay patient care.",
    "item_ids": [
-    "marketplace-5b28dd4172",
     "wsj-whats-news-8dcedf8152"
+   ]
+  },
+  {
+   "title": "Evaluating Assets-Under-Management fee structures versus advice-only planning",
+   "explanation": "Investors choosing financial advisors must navigate the choice between paying an Assets Under Management (AUM) fee percentage or a flat advice-only planning fee. While investors can access balanced index funds for as little as 0.2%, some pay up to 2% in annual AUM fees without receiving ongoing financial plans. However, ongoing AUM relationships can benefit impulsive investors who need behavioral coaching to avoid panic-selling during market downturns.",
+   "item_ids": [
+    "rational-reminder-bfe6d46473"
    ]
   }
  ],
  "concept_of_the_day": {
-  "concept": "Term premium",
-  "explanation": "The term premium is the additional compensation investors demand for holding long-term debt instead of rolling over shorter-term debt. It reflects the risk that inflation or interest rates might rise over the life of a bond. In today's market, the 10-year term premium is estimated at 60 basis points, which experts suggest is mispriced and fails to adequately compensate investors for the risks associated with rising national deficits."
+  "concept": "Assets-Under-Management (AUM) Fee Model",
+  "explanation": "An Assets-Under-Management (AUM) fee model is an advisory pricing structure where a financial firm charges a client a fixed percentage of their total invested assets each year. Unlike flat-fee or advice-only planning models, the total dollar cost of an AUM fee rises or falls automatically with the account balance. Today's summary from Rational Reminder notes that while low-cost index funds allow individuals to maintain portfolios for costs around 0.2%, some investors pay up to 2% in AUM fees. The mechanism of an AUM fee reduces long-term net investment returns because compound growth is calculated after deducting the annual percentage fee. However, the model can provide value for indecisive or impulsive investors by funding continuous behavioral coaching that prevents panic-selling during volatile market cycles."
  },
  "watch_for": [
-  "Senate hearings regarding Commerce Secretary Howard Lutnick and Nvidia's relationship with MegaSpeed",
-  "Ongoing legal challenges to Montana's new corporate election spending law"
+  "December 31: JP Morgan report card evaluation date for private credit default rates.",
+  "January 1, 2028: Polymarket prediction deadline on whether Jensen Huang remains CEO of Nvidia."
  ]
 }
