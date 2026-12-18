@@ -1,0 +1,102 @@
+{
+ "id": "bloomberg-surveillance-e65336c338",
+ "source_id": "bloomberg-surveillance",
+ "source_name": "Bloomberg Surveillance",
+ "kind": "podcast",
+ "title": "Instant Reaction: Micron's Sales Outlook Fails to Impress Wall Street",
+ "url": "https://omny.fm/shows/the-tape/instant-reaction-microns-sales-outlook-fails-to-impress-wall-street",
+ "media_url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/7f534b8c-9e91-429a-b102-ae3c00090c6d/bde536ad-338c-4f1a-bd23-b52301728a02/audio.mp3?utm_source=Podcast&in_playlist=9739700c-72c3-4176-ae55-ae27003e2b96",
+ "published": "2026-12-17",
+ "duration": 925,
+ "digest_date": "2026-12-18",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "Micron's Q2 earnings and outlook",
+   "Semiconductor supply and demand dynamics",
+   "Impact of export restrictions on chipmakers"
+  ],
+  "headline": "Micron Q2 earnings beat expectations, but outlook remains cautious",
+  "tldr": "Micron reported strong Q2 earnings and announced a $36 billion share buyback program. However, the company's outlook and concerns over global export restrictions and slowing demand in certain sectors led to a muted market reaction.",
+  "key_points": [
+   {
+    "point": "Micron reported Q2 adjusted revenue between $66.5 billion and $69.5 billion, with adjusted gross margins of 87%.",
+    "why_it_matters": "Gross margin is a key indicator of a company's manufacturing efficiency and pricing power, showing how much profit remains after the direct costs of production."
+   },
+   {
+    "point": "The company is boosting its share buyback program by $36 billion.",
+    "why_it_matters": "Share buybacks are a way for companies to return capital to shareholders, often signaling confidence in the company's financial health."
+   },
+   {
+    "point": "Mandeep Singh (Bloomberg Intelligence) noted that export restrictions on chips are impacting data center build-outs.",
+    "why_it_matters": "Geopolitical tensions and trade regulations can significantly disrupt the supply chain and growth prospects for global technology companies."
+   },
+   {
+    "point": "Jake Silverman (Bloomberg Intelligence) highlighted that while AI demand remains strong, the company faces potential supply constraints and cyclicality in its business.",
+    "why_it_matters": "Understanding the cyclical nature of the semiconductor industry helps in evaluating the long-term sustainability of a company's growth."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "$66.5B-$69.5B",
+    "context": "Micron's Q2 adjusted revenue, which was compared to an estimate of $67.26 billion."
+   },
+   {
+    "figure": "87%",
+    "context": "Micron's Q2 adjusted gross margin, compared to an estimate of 85.9%."
+   },
+   {
+    "figure": "$36B",
+    "context": "The amount by which Micron is increasing its share buyback program."
+   }
+  ],
+  "lesson": "When a company's growth is heavily dependent on specific high-demand sectors like AI, its stock performance becomes sensitive to supply chain constraints and geopolitical trade restrictions that can limit its ability to meet that demand.",
+  "opinions_and_predictions": [
+   "Jake Silverman (Bloomberg Intelligence) believes the company is facing potential price declines later in 2027 or the year after.",
+   "Mandeep Singh (Bloomberg Intelligence) thinks export restrictions are creating a significant risk for data center build-outs across Asia.",
+   "Jake Silverman (Bloomberg Intelligence) predicts that supply constraints will be the primary driver of future performance rather than demand, as demand remains strong."
+  ],
+  "tickers": [
+   "Micron (MU)",
+   "Nvidia (NVDA)",
+   "Lenovo (LNVGY)",
+   "Microsoft (MSFT)",
+   "Dell (DELL)",
+   "Apple (AAPL)",
+   "Amazon (AMZN)",
+   "Intel (INTC)"
+  ],
+  "glossary": [
+   {
+    "term": "Gross Margin",
+    "definition": "The percentage of revenue that remains after subtracting the direct costs of producing the goods sold.",
+    "example": "Micron reported an adjusted gross margin of 87%."
+   },
+   {
+    "term": "Share Buyback",
+    "definition": "When a company uses its own cash to purchase its shares from the open market, reducing the number of outstanding shares.",
+    "example": "Micron is boosting its share buyback program by $36 billion."
+   },
+   {
+    "term": "Cyclicality",
+    "definition": "The tendency of an industry or company to experience regular fluctuations in performance based on economic cycles.",
+    "example": "The semiconductor industry has historically shown cyclicality in its business."
+   },
+   {
+    "term": "CapEx (Capital Expenditure)",
+    "definition": "Funds used by a company to acquire, upgrade, and maintain physical assets such as property, buildings, or equipment.",
+    "example": "The analysts discussed the current data center CapEx cycle."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "semiconductors",
+   "earnings",
+   "ai stocks",
+   "trade policy"
+  ],
+  "quality_note": "The source features two Bloomberg Intelligence analysts providing data-backed analysis on Micron's earnings report and industry-wide trends, though some future outlooks are speculative.",
+  "worth_reading": true
+ }
+}

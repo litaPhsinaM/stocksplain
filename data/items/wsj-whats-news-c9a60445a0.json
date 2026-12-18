@@ -1,0 +1,107 @@
+{
+ "id": "wsj-whats-news-c9a60445a0",
+ "source_id": "wsj-whats-news",
+ "source_name": "WSJ What's News",
+ "kind": "podcast",
+ "title": "Lutnick Blames Everyone Else for AI Chip Smuggling Lapses",
+ "url": "https://www.wsj.com/podcasts/whats-news",
+ "media_url": "https://dowjones.simplecastaudio.com/3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b/episodes/cc7f3fd1-df68-467a-98e3-1d8a5a9e3e0c/audio/128/default.mp3?aid=rss_feed&awCollectionId=3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b&awEpisodeId=cc7f3fd1-df68-467a-98e3-1d8a5a9e3e0c&feed=BA5QWI2p",
+ "published": "2026-12-17",
+ "duration": 648,
+ "digest_date": "2026-12-18",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "Howard Lutnick Senate hearing",
+   "Congress overrides Epstein Files veto",
+   "Stock market rally",
+   "EU fines TikTok",
+   "US population growth stalls",
+   "UK House of Lords reform"
+  ],
+  "headline": "Lutnick deflects blame in Senate hearing; Congress overrides Epstein Files veto",
+  "tldr": "Commerce Secretary Howard Lutnick faced a contentious Senate hearing regarding chip smuggling, while Congress successfully overrode a presidential veto to pass the Epstein Files Transparency Act. Meanwhile, US markets rallied, and the EU issued a record fine against TikTok.",
+  "key_points": [
+   {
+    "point": "Commerce Secretary Howard Lutnick blamed other administration officials for the smuggling of advanced Nvidia chips into China during a Senate hearing.",
+    "why_it_matters": "This highlights internal administration friction and potential accountability gaps regarding national security and trade policy."
+   },
+   {
+    "point": "Congress overrode President Trump's veto of the Epstein Files Transparency Act.",
+    "why_it_matters": "This legislative action allows survivors and prosecutors to access previously withheld or redacted records related to Jeffrey Epstein."
+   },
+   {
+    "point": "The Nasdaq rose, while the S&P 500 and Dow also saw significant gains.",
+    "why_it_matters": "Market sentiment remains strong, with major US indexes returning to positive territory for the year."
+   },
+   {
+    "point": "The EU fined TikTok, citing harmful addictive design and failure to address user risks.",
+    "why_it_matters": "This represents a significant regulatory challenge for major social media platforms operating in Europe."
+   },
+   {
+    "point": "US population growth slowed due to immigration curbs.",
+    "why_it_matters": "Stagnant population growth forces the economy to rely solely on productivity gains to drive growth rather than increased consumer demand."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "415-5",
+    "context": "The House vote count to override the presidential veto of the Epstein Files bill."
+   },
+   {
+    "figure": "$2 billion",
+    "context": "The record fine issued by the European Union against TikTok."
+   },
+   {
+    "figure": "342 million",
+    "context": "The estimated US population as of the end of June."
+   },
+   {
+    "figure": ".15%",
+    "context": "The rate of US population growth from the year before."
+   },
+   {
+    "figure": "5.7%",
+    "context": "The two-day gain for the Nasdaq index."
+   }
+  ],
+  "lesson": "When a government or business model relies on consistent population or user growth to drive demand, a sudden shift to stagnation forces a transition toward productivity-based growth, which is often more difficult to achieve.",
+  "opinions_and_predictions": [
+   "Amrith Ram Kumar (WSJ) predicts the Senate hearing may evolve into a mushrooming investigation with significant document turnover.",
+   "Howard Lutnick expects Alice Huang and Kang Way to be indicted very soon.",
+   "Paul Overberg (WSJ) believes the US is entering a period of reckoning due to stalling population growth."
+  ],
+  "tickers": [
+   "Nvidia (NVDA)",
+   "Intel (INTC)",
+   "TikTok"
+  ],
+  "glossary": [
+   {
+    "term": "Entity list",
+    "definition": "A trade blacklist maintained by the US government that restricts the export of sensitive technology to specific foreign companies or organizations.",
+    "example": "Lutnick was questioned on why the Commerce Department did not add more companies to the entity list."
+   },
+   {
+    "term": "Veto override",
+    "definition": "The process by which a legislative body votes to pass a bill into law despite a president's refusal to sign it.",
+    "example": "Congress successfully overrode the president's veto of the Epstein Files bill."
+   },
+   {
+    "term": "Productivity",
+    "definition": "The efficiency with which an economy produces goods and services, often measured as output per hour of work.",
+    "example": "If population growth hits zero, the economy must rely on productivity to grow."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "geopolitics",
+   "market rally",
+   "regulation",
+   "demographics"
+  ],
+  "quality_note": "The report provides factual summaries of legislative and market events, though it includes speculative commentary from reporters and political figures.",
+  "worth_reading": true
+ }
+}

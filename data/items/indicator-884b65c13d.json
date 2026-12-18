@@ -1,0 +1,92 @@
+{
+ "id": "indicator-884b65c13d",
+ "source_id": "indicator",
+ "source_name": "The Indicator from Planet Money",
+ "kind": "podcast",
+ "title": "Holiday spending, Dunesday, and Trump Media goes nuclear",
+ "url": "https://www.npr.org/2026/12/18/nx-s1-6083959/holiday-spending-dunesday-and-trump-media-goes-nuclear",
+ "media_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/fc3c6ab1-b9ad-4954-8cda-64b8abb043c3/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=fc3c6ab1-b9ad-4954-8cda-64b8abb043c3&feed=IFy3imsg&t=podcast&e=nx-s1-6083959&p=510325&d=523&size=8370555",
+ "published": "2026-12-18",
+ "duration": 523,
+ "digest_date": "2026-12-18",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "Trump Media merges with fusion company",
+   "Holiday spending trends declining",
+   "Box office projections for major films"
+  ],
+  "headline": "Trump Media's fusion merger; holiday spending shifts; movie box office outlook",
+  "tldr": "This episode explores the unusual merger between Trump Media and a fusion energy firm, the long-term decline in inflation-adjusted holiday spending, and the economic factors impacting global box office projections for major film franchises.",
+  "key_points": [
+   {
+    "point": "Trump Media is merging with TAE Technologies, a nuclear fusion startup, after investing $300 million in the company.",
+    "why_it_matters": "The deal is unusual because it combines two financially struggling businesses in unrelated sectors, raising questions about the strategic rationale and potential for seeking government grants."
+   },
+   {
+    "point": "American adults plan to spend an average of $1,011 on holiday gifts this year, a figure that is 40% lower than in 1999 when adjusted for inflation.",
+    "why_it_matters": "Long-term data suggests a steady decline in holiday gift spending, potentially driven by an aging population, smaller households, and a cultural shift toward spending on services and experiences over physical goods."
+   },
+   {
+    "point": "Global box office projections for upcoming major films like Avengers: Doomsday and Dune 3 are expected to reach $1.1 billion, but are unlikely to break records.",
+    "why_it_matters": "The performance is hampered by cooling demand for American superhero movies in China and a 9% stronger US dollar compared to 2019, which reduces the value of international ticket sales."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "$300 million",
+    "context": "The amount Trump Media has invested in TAE Technologies."
+   },
+   {
+    "figure": "$1,011",
+    "context": "The average amount American adults plan to spend on holiday gifts this year."
+   },
+   {
+    "figure": "40%",
+    "context": "The percentage by which current planned holiday spending is lower than in 1999, adjusted for inflation."
+   },
+   {
+    "figure": "$1.1 billion",
+    "context": "The projected global opening weekend box office for Avengers: Doomsday and Dune 3."
+   },
+   {
+    "figure": "9%",
+    "context": "The amount by which the US dollar is stronger against other currencies compared to 2019."
+   }
+  ],
+  "lesson": "When a company's stock price or financial health is tied to speculative ventures or unrelated mergers, it creates uncertainty for shareholders, especially when the strategic logic is not clear.",
+  "opinions_and_predictions": [
+   "Maryland Democratic Congressman Jamie Raskin suggested the merger might be an attempt to steer taxpayer funds to a Trump-owned business.",
+   "Justin Fox (Bloomberg Opinion) suggests the decline in holiday spending may be due to an aging population, smaller household sizes, and a cultural preference for experiences over goods."
+  ],
+  "tickers": [
+   "Trump Media (DJT)"
+  ],
+  "glossary": [
+   {
+    "term": "Nuclear fusion",
+    "definition": "A process where atoms are fused together to generate energy, currently considered an unproven technology for commercial use.",
+    "example": "TAE Technologies is working on a prototype fusion reactor."
+   },
+   {
+    "term": "Inflation-adjusted",
+    "definition": "A way of looking at financial figures that accounts for the rising cost of goods over time, allowing for a fair comparison between different years.",
+    "example": "The $1,011 holiday spending figure is 40% lower than in 1999 when adjusted for inflation."
+   },
+   {
+    "term": "Macro",
+    "definition": "Relating to the economy as a whole, such as national or global trends, rather than the specific performance of a single company.",
+    "example": "The box office performance is not just a macro story but also involves micro dynamics."
+   }
+  ],
+  "level": "beginner",
+  "topics": [
+   "mergers",
+   "consumer spending",
+   "media industry"
+  ],
+  "quality_note": "The episode features journalists reporting on market news and economic trends, relying on survey data and public financial filings.",
+  "worth_reading": true
+ }
+}

@@ -1,0 +1,111 @@
+{
+ "id": "odd-lots-f19a20c17b",
+ "source_id": "odd-lots",
+ "source_name": "Odd Lots (Bloomberg)",
+ "kind": "podcast",
+ "title": "Goldman's Hatzius and Snider on What Stocks and the Economy Will Do in 2027",
+ "url": "https://omny.fm/shows/odd-lots/goldmans-hatzius-and-snider-on-what-stocks-and-the-economy-will-do-in-2027",
+ "media_url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/de3959e2-dacd-4f20-8a58-b524002a39d6/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83",
+ "published": "2026-12-18",
+ "duration": 3352,
+ "digest_date": "2026-12-18",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "2026 market volatility and AI uncertainty",
+   "2027 GDP and inflation outlook",
+   "AI capital expenditure and earnings growth",
+   "Productivity gains and AI adoption",
+   "Investment strategies for AI disruption",
+   "Fiscal deficits and term premiums",
+   "Equity supply and household demand",
+   "Fed communication and policy outlook"
+  ],
+  "headline": "Goldman Sachs' 2027 outlook: AI spending cools as growth moderates",
+  "tldr": "Goldman Sachs economists expect 2027 to feature moderate GDP growth and lower inflation, provided no major geopolitical shocks occur. The firm anticipates a deceleration in AI-driven capital expenditure, shifting the focus toward companies with physical assets that offer more predictable long-term value.",
+  "key_points": [
+   {
+    "point": "Jan Hatzius expects 2027 US GDP growth to be similar to or slightly slower than 2026, with inflation trending lower.",
+    "why_it_matters": "Understanding the baseline economic path helps in assessing the risk-reward profile for equities and fixed income."
+   },
+   {
+    "point": "Ben Snyder notes that AI capital expenditure drove roughly half of S&P 500 earnings growth in 2026, but this impulse is expected to decelerate.",
+    "why_it_matters": "The market is currently digesting the transition from accelerating AI-driven growth to a more moderate pace."
+   },
+   {
+    "point": "Only 25% of US companies have adopted AI in a major business function, suggesting a long runway for future productivity gains.",
+    "why_it_matters": "Widespread adoption is still in early stages, meaning the tangible economic payoff from AI has yet to fully materialize in aggregate data."
+   },
+   {
+    "point": "Goldman suggests rotating toward companies with high physical assets and low obsolescence to hedge against AI-driven software disruption.",
+    "why_it_matters": "This strategy prioritizes businesses with defensible moats that are less vulnerable to rapid technological shifts."
+   },
+   {
+    "point": "Corporate equity supply is rising, meaning US households must provide the necessary demand to sustain market appreciation in 2027.",
+    "why_it_matters": "The balance between new equity issuance and household buying power is a critical driver for future stock market performance."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "2.5%",
+    "context": "The estimated US GDP growth for 2026, which Jan Hatzius describes as remarkably unremarkable."
+   },
+   {
+    "figure": "4%",
+    "context": "The current US unemployment rate, which remains a key indicator of economic cycle health."
+   },
+   {
+    "figure": "100%",
+    "context": "The level of federal debt held by the public as a percentage of US GDP."
+   },
+   {
+    "figure": "25%",
+    "context": "The percentage of US companies that have adopted AI in a major business function."
+   }
+  ],
+  "lesson": "When a technological trend drives a massive surge in capital spending, the market eventually shifts focus from the hype of the spending itself to the tangible earnings and productivity gains that the new capital produces.",
+  "opinions_and_predictions": [
+   "Jan Hatzius (Goldman Sachs) expects inflation to be significantly lower in 2027, assuming no major new energy supply shocks.",
+   "Ben Snyder (Goldman Sachs) believes the market is currently struggling to price in the inflection point where AI-driven earnings growth begins to decelerate.",
+   "Jan Hatzius (Goldman Sachs) predicts that the term premium on government debt will trend higher due to the ongoing accumulation of federal debt.",
+   "Ben Snyder (Goldman Sachs) suggests that if the probability of a recession or shock is higher, the equity risk premium should rise, leading to lower valuation multiples."
+  ],
+  "tickers": [
+   "Nvidia (NVDA)",
+   "DuPont (DD)",
+   "Principal Financial Group (PFG)"
+  ],
+  "glossary": [
+   {
+    "term": "R-star",
+    "definition": "The theoretical neutral interest rate that neither stimulates nor restricts the economy.",
+    "example": "Jan Hatzius discusses how AI investment might temporarily lift the R-star."
+   },
+   {
+    "term": "Term premium",
+    "definition": "The extra compensation investors demand for holding long-term bonds instead of rolling over short-term debt.",
+    "example": "Rising federal debt levels are contributing to a higher term premium."
+   },
+   {
+    "term": "CAPEX",
+    "definition": "Capital expenditure; money companies spend to acquire or maintain physical assets like buildings, technology, or equipment.",
+    "example": "The AI CAPEX boom has been a primary driver of recent S&P 500 earnings growth."
+   },
+   {
+    "term": "Hyperscalers",
+    "definition": "Large cloud computing providers like Meta and Alphabet that invest heavily in massive data center infrastructure.",
+    "example": "Hyperscalers are the primary spenders in the current AI investment cycle."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "macroeconomics",
+   "ai stocks",
+   "interest rates",
+   "equity strategy"
+  ],
+  "quality_note": "The source features chief strategists from Goldman Sachs providing analysis based on economic data and market observations; forecasts are presented as baseline scenarios with acknowledged uncertainty.",
+  "worth_reading": true
+ }
+}

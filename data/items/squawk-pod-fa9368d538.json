@@ -1,0 +1,116 @@
+{
+ "id": "squawk-pod-fa9368d538",
+ "source_id": "squawk-pod",
+ "source_name": "Squawk Pod (CNBC)",
+ "kind": "podcast",
+ "title": "Cyberattack Advice & Chicago Fed President Austan Goolsbee",
+ "url": "https://www.cnbc.com",
+ "media_url": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/2abef7ca-625f-4c74-9157-968d7da67c81/episodes/418a73c0-7dc0-4658-8b29-ab30290efc2e/audio/128/default.mp3?aid=rss_feed&awCollectionId=2abef7ca-625f-4c74-9157-968d7da67c81&awEpisodeId=418a73c0-7dc0-4658-8b29-ab30290efc2e&feed=VHAcgaw_",
+ "published": "2026-12-17",
+ "duration": 2092,
+ "digest_date": "2026-12-18",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "Commerce Secretary Lutnick export control hearing",
+   "Trump AI export limits and G20",
+   "Nvidia stock and AI chip financing",
+   "President Trump vetoes Epstein records bill",
+   "Jobless claims and import price data",
+   "Chicago Fed President Goolsbee on inflation",
+   "AI cyberattack risks and defense strategies"
+  ],
+  "headline": "Chicago Fed's Goolsbee warns of AI-driven inflation; cyber experts urge proactive defense",
+  "tldr": "Chicago Fed President Austan Goolsbee expressed concern that AI-related demand is fueling persistent inflation, complicating the path for interest rates. Meanwhile, cybersecurity experts warn that AI-powered cyberattacks are outpacing human defenses, forcing companies to adopt autonomous security measures.",
+  "key_points": [
+   {
+    "point": "Chicago Fed President Austan Goolsbee noted that AI-driven demand is no longer contained to tech sectors and is contributing to core inflation.",
+    "why_it_matters": "If AI-related demand causes persistent overheating in the economy, the Federal Reserve may be forced to maintain a steeper interest rate path."
+   },
+   {
+    "point": "Import prices rose 9.7% year-over-year, with capital goods import prices surging 11.7%.",
+    "why_it_matters": "Rising costs for imported goods indicate that inflationary pressures are broadening beyond energy, challenging the Fed's goal of returning to 2% inflation."
+   },
+   {
+    "point": "Kevin Mandia (Armadin) warns that AI-powered cyberattacks are autonomous and significantly faster than traditional human-led hacking.",
+    "why_it_matters": "Companies face an 'AI shift change' where current defensive measures are inadequate, necessitating a new layer of autonomous AI-based security."
+   },
+   {
+    "point": "Wall Street firms are structuring deals to finance AI chip purchases by using Nvidia chips as collateral.",
+    "why_it_matters": "This financing model highlights the massive capital requirements for AI infrastructure and the risks associated with highly leveraged AI build-outs."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "9.7%",
+    "context": "The year-over-year increase in import prices, signaling broader inflationary pressure."
+   },
+   {
+    "figure": "11.7%",
+    "context": "The year-over-year surge in capital goods import prices."
+   },
+   {
+    "figure": "1.191 million",
+    "context": "The number of housing starts reported, which fell below the consensus of 1.25 million."
+   },
+   {
+    "figure": "181",
+    "context": "The number of jobless claims reported, coming in below the consensus of 195."
+   }
+  ],
+  "lesson": "When a new technology creates a surge in demand for specific inputs, it can cause localized price spikes that eventually bleed into the broader economy (cost-push inflation), requiring central banks to adjust policy to prevent these pressures from becoming persistent.",
+  "opinions_and_predictions": [
+   "Austan Goolsbee (Chicago Fed) believes that if inflation shows progress, rates could go lower, but if AI-driven overheating persists, the rate path must be steeper.",
+   "Kevin Mandia (Armadin) predicts that by the end of next year, virtually every company will have a new layer of AI-based defensive security.",
+   "Scott Bessent (Treasury Secretary) argues that the Fed has been too focused on rearview-mirror data rather than a forward-looking stance on monetary policy."
+  ],
+  "tickers": [
+   "Nvidia (NVDA)",
+   "Anthropic",
+   "Goldman Sachs (GS)",
+   "Apollo (APO)",
+   "Principal Financial (PFG)",
+   "Checkpoint Software (CHKP)",
+   "CrowdStrike (CRWD)",
+   "Palo Alto Networks (PANW)",
+   "Fortinet (FTNT)"
+  ],
+  "glossary": [
+   {
+    "term": "Basis points",
+    "definition": "A unit of measure for interest rates; 100 basis points equals 1%.",
+    "example": "The Fed raised rates by 25 basis points."
+   },
+   {
+    "term": "Core inflation",
+    "definition": "A measure of inflation that excludes volatile items like food and energy to show the underlying trend.",
+    "example": "Goolsbee focuses on core inflation because energy prices are too variable."
+   },
+   {
+    "term": "Red teaming",
+    "definition": "The practice of simulating an attack on a system to identify vulnerabilities.",
+    "example": "Mandia's firm performs red teaming to find security gaps before hackers do."
+   },
+   {
+    "term": "Collateral",
+    "definition": "An asset that a borrower offers to a lender to secure a loan.",
+    "example": "AI firms are using Nvidia chips as collateral to finance their purchases."
+   },
+   {
+    "term": "Compensating controls",
+    "definition": "Alternative security measures put in place when a primary security control is not feasible or effective.",
+    "example": "Companies use compensating controls to mitigate risks found during AI-based security testing."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "interest rates",
+   "ai stocks",
+   "cybersecurity",
+   "inflation"
+  ],
+  "quality_note": "The source features a mix of official economic data, commentary from a Fed official, and expert analysis on cybersecurity; claims are attributed to specific individuals, though the cybersecurity outlook is speculative.",
+  "worth_reading": true
+ }
+}

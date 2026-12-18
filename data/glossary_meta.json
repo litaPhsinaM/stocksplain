@@ -472,6 +472,9 @@
  "comparable store sales": {
   "topic": "companies"
  },
+ "compensating controls": {
+  "topic": "companies"
+ },
  "competitive advantage": {
   "topic": "companies"
  },
@@ -623,6 +626,9 @@
  "cyclical sectors": {
   "topic": "stocks"
  },
+ "cyclicality": {
+  "topic": "economy"
+ },
  "d-ram": {
   "topic": "tech"
  },
@@ -674,6 +680,9 @@
  },
  "deinstitutionalization": {
   "topic": "other"
+ },
+ "delinquency rate": {
+  "topic": "banking"
  },
  "delisted": {
   "topic": "stocks"
@@ -1308,6 +1317,9 @@
  "indie": {
   "topic": "other"
  },
+ "industrial policy": {
+  "topic": "policy"
+ },
  "inference": {
   "topic": "other"
  },
@@ -1315,6 +1327,9 @@
   "topic": "other"
  },
  "inflation": {
+  "topic": "economy"
+ },
+ "inflation-adjusted": {
   "topic": "economy"
  },
  "infrastructure": {
@@ -1326,6 +1341,9 @@
  },
  "injunction": {
   "topic": "other"
+ },
+ "input costs": {
+  "topic": "companies"
  },
  "insider selling": {
   "topic": "stocks"
@@ -1721,6 +1739,9 @@
  "nonfarm payrolls": {
   "topic": "economy"
  },
+ "nuclear fusion": {
+  "topic": "energy"
+ },
  "nudge": {
   "topic": "personal"
  },
@@ -2026,6 +2047,10 @@
  "quit rate": {
   "topic": "economy"
  },
+ "r-star": {
+  "topic": "economy",
+  "same_as": "r-star (neutral interest rate)"
+ },
  "r-star (neutral interest rate)": {
   "topic": "economy"
  },
@@ -2078,6 +2103,9 @@
   "topic": "stocks"
  },
  "recursive self-improvement": {
+  "topic": "tech"
+ },
+ "red teaming": {
   "topic": "tech"
  },
  "redlining": {
@@ -2317,6 +2345,9 @@
  },
  "sipc": {
   "topic": "banking"
+ },
+ "slack": {
+  "topic": "economy"
  },
  "smart christopher": {
   "topic": "other"
@@ -2634,6 +2665,9 @@
   "topic": "companies"
  },
  "veto": {
+  "topic": "policy"
+ },
+ "veto override": {
   "topic": "policy"
  },
  "vibe coding": {
