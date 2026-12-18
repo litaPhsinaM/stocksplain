@@ -1,0 +1,103 @@
+{
+ "id": "bloomberg-surveillance-0de5000ee4",
+ "source_id": "bloomberg-surveillance",
+ "source_name": "Bloomberg Surveillance",
+ "kind": "podcast",
+ "title": "US Stock Rally Fades as Micron Tempers AI Optimism",
+ "url": "https://omny.fm/shows/bloomberg-surveillance/us-stock-rally-fades-as-micron-tempers-ai-optimism",
+ "media_url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8e704079-ca57-4eac-9741-ae27003e2b7f/c7394d66-45fc-4c5f-be18-b52400f47ae1/audio.mp3?utm_source=Podcast&in_playlist=9739700c-72c3-4176-ae55-ae27003e2b96",
+ "published": "2026-12-18",
+ "duration": 2222,
+ "digest_date": "2026-12-18",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "Productivity and AI in 2027",
+   "Fed policy and inflation outlook",
+   "US immigration and GDP growth",
+   "Corporate AI spending shifts",
+   "Cybersecurity risks for enterprises",
+   "Gold and precious metals market trends",
+   "Rhodium supply and industrial use"
+  ],
+  "headline": "Fed policy outlook and the shift in corporate AI spending",
+  "tldr": "Experts discuss the economic impact of AI, persistent inflation, and the evolving role of precious metals. While AI remains mission-critical, companies are shifting spending from productivity-focused offense to security-focused defense.",
+  "key_points": [
+   {
+    "point": "Robert Kaplan (Goldman Sachs) suggests that AI productivity gains will appear in corporate profits before translating into broader GDP productivity.",
+    "why_it_matters": "It explains why the economic benefits of new technology often take time to reach the wider economy despite immediate impacts on company margins."
+   },
+   {
+    "point": "Rebecca Patterson (Council on Foreign Relations) notes that companies are shifting AI investment from efficiency-seeking 'offense' to security-focused 'defense' to mitigate cyber risks.",
+    "why_it_matters": "This shift explains why high AI spending may not immediately result in the productivity or return on investment that markets initially expected."
+   },
+   {
+    "point": "Robert Kaplan argues that current inflation is driven more by supply shocks, such as diesel and energy costs, rather than excess demand.",
+    "why_it_matters": "Understanding the root cause of inflation helps clarify why traditional interest rate hikes may be less effective at cooling prices quickly."
+   },
+   {
+    "point": "Suki Cooper (Standard Chartered) reports that gold has pivoted from a safe-haven asset to a liquidity provider, with China remaining a strong buyer.",
+    "why_it_matters": "Gold's changing role in portfolios highlights how global investors use different assets to manage liquidity during periods of market volatility."
+   },
+   {
+    "point": "Rhodium is a highly concentrated market, with over 80% of supply coming from South Africa and over 80% of consumption driven by the auto sector.",
+    "why_it_matters": "Concentrated supply chains for obscure industrial metals create significant price sensitivity to small changes in manufacturing demand."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "4%",
+    "context": "The rate at which companies expect to raise prices in 2027, up from 3% three months ago."
+   },
+   {
+    "figure": "141",
+    "context": "The number of insurance claims on cyber attacks in the US in one week, over 10 times the previous annual average."
+   },
+   {
+    "figure": "-34%",
+    "context": "The decline in the price of gold from its peak of $5,500 to $3,600 an ounce."
+   }
+  ],
+  "lesson": "When a new technology is adopted, the initial phase often involves defensive spending to secure infrastructure (the 'J-curve' or 'valley'), which delays the realization of productivity gains and return on investment.",
+  "opinions_and_predictions": [
+   "Robert Kaplan (Goldman Sachs) would have raised rates in December and favors a gradual approach due to sluggishness in interest-sensitive sectors.",
+   "Rebecca Patterson (Council on Foreign Relations) predicts the Fed will hike rates at least two more times, citing sticky inflation and a strong labor market.",
+   "Rebecca Patterson warns that a major AI-enabled cyber event could damage consumer confidence and trigger a downward growth trajectory."
+  ],
+  "tickers": [
+   "Nvidia (NVDA)"
+  ],
+  "glossary": [
+   {
+    "term": "Dot plot",
+    "definition": "A chart showing where individual Federal Reserve officials expect interest rates to be in the future.",
+    "example": "Robert Kaplan mentioned he would have submitted higher rates in the dot plot."
+   },
+   {
+    "term": "Supply shock",
+    "definition": "A sudden, unexpected event that changes the supply of a product or commodity, causing prices to spike.",
+    "example": "Kaplan identified diesel and energy price spikes as a supply shock driving inflation."
+   },
+   {
+    "term": "Liquidity",
+    "definition": "The ease with which an asset can be converted into cash without significantly affecting its price.",
+    "example": "Gold is considered a highly liquid market because it can absorb large sell orders."
+   },
+   {
+    "term": "Base effect",
+    "definition": "The impact that the price level of the previous year has on the current year's inflation calculation.",
+    "example": "Patterson noted that inflation data will be influenced by base effects starting around March."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "interest rates",
+   "ai stocks",
+   "inflation",
+   "commodities"
+  ],
+  "quality_note": "The source features experienced financial analysts and former Fed officials providing expert commentary, though some predictions regarding future Fed actions and market trajectories remain speculative.",
+  "worth_reading": true
+ }
+}

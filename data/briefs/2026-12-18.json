@@ -1,36 +1,45 @@
 {
  "date": "2026-12-18",
- "big_picture": "Today's news highlights the economic impact of AI-driven capital spending and the challenges of industrial policy. Markets are reacting to shifting inflation data, geopolitical trade tensions, and corporate earnings reports.",
+ "big_picture": "Micron expanded its share buyback program by $36 billion after Q2 gross margins reached 87%, while corporate bond issuance by seven major AI tech companies doubled to $321 billion in 2026. Cyberattacks disrupted unemployment systems in nearly 40 US states and targeted major banks including JPMorgan Chase and Citigroup. Meanwhile, China spent $5 trillion on industrial policy from 2019 to 2024 compared to $900 billion by the US.",
  "themes": [
   {
-   "title": "AI's impact on inflation and corporate spending",
-   "explanation": "Chicago Fed President Austan Goolsbee warned that AI-driven demand is contributing to core inflation, potentially forcing a steeper interest rate path. Goldman Sachs analysts noted that while AI capital expenditure drove half of S&P 500 earnings growth in 2026, this impulse is expected to decelerate as the market shifts focus toward tangible productivity gains.",
+   "title": "Tech giants expand AI infrastructure and bond issuance despite export control challenges",
+   "explanation": "Seven major AI tech companies doubled their corporate bond issuance to $321 billion in 2026 to fund infrastructure capital expenditures. Meanwhile, Micron reported Q2 revenue between $66.5 billion and $69.5 billion while expanding its buyback program by $36 billion. Senate testimony revealed that export controls have failed to stop hundreds of thousands of advanced US chips from entering China.",
    "item_ids": [
-    "squawk-pod-fa9368d538",
-    "odd-lots-f19a20c17b"
+    "wsj-whats-news-7386097768",
+    "bloomberg-surveillance-e65336c338",
+    "bloomberg-surveillance-40848fec03",
+    "wsj-whats-news-c9a60445a0"
    ]
   },
   {
-   "title": "Industrial policy and semiconductor supply chains",
-   "explanation": "The US is working to increase semiconductor self-sufficiency, though progress remains slow compared to China's $5 trillion industrial policy spend from 2019 to 2024. Micron reported strong earnings and a $36 billion buyback, but faces risks from export restrictions and potential supply constraints in data center build-outs.",
+   "title": "Cyberattacks hit state agencies and major financial institutions",
+   "explanation": "Nearly 40 US states experienced unemployment insurance outages due to cyberattacks, while major banks like JPMorgan Chase faced AI-driven threats. Weekly US cyber insurance claims jumped to 141, over ten times the previous annual average. As a result, corporate AI spending is shifting away from productivity initiatives toward defensive security measures.",
    "item_ids": [
-    "marketplace-64046b54b1",
-    "bloomberg-surveillance-e65336c338"
+    "wsj-whats-news-7386097768",
+    "bloomberg-surveillance-0de5000ee4",
+    "squawk-pod-fa9368d538"
    ]
   },
   {
-   "title": "Economic fragility and household financial pressure",
-   "explanation": "Data shows a disconnect between aggregate growth and household reality, with house prices at five times median income and inflation-adjusted holiday spending down 40% since 1999. Additionally, Commerce Secretary Howard Lutnick faced scrutiny over chip smuggling, and the EU fined TikTok $2 billion for addictive design.",
+   "title": "Household budgets strain under housing costs and reduced holiday spending",
+   "explanation": "US home prices reached five times median household income, while entry-level job postings declined relative to senior positions. Planned holiday gift spending per American adult averaged $1,011, down 40% from 1999 when adjusted for inflation. Additionally, geopolitical conflict in Iran added an estimated $2,500 in annual expenses per typical US family.",
    "item_ids": [
-    "wsj-whats-news-c9a60445a0",
     "prof-g-markets-ee5e0685cb",
     "indicator-884b65c13d"
+   ]
+  },
+  {
+   "title": "Industrial policy spending gap widens between China and the US",
+   "explanation": "China spent $5 trillion on industrial policy between 2019 and 2024, far outstripping the $900 billion invested by the US. Experts rate US semiconductor self-sufficiency at a 4 or 5 on a 10-point scale, citing complex supply chains and specialized labor requirements. In consumer goods, General Mills reported a 15% profit decline due to rising agricultural and freight costs.",
+   "item_ids": [
+    "marketplace-64046b54b1"
    ]
   }
  ],
  "concept_of_the_day": {
-  "concept": "Gross Margin",
-  "explanation": "Gross margin is the percentage of revenue that remains after subtracting the direct costs of producing goods or services, known as the Cost of Goods Sold (COGS). It serves as a vital indicator of a company's manufacturing efficiency and pricing power. In today's news, Micron reported an adjusted gross margin of 87%, which investors use to assess how effectively the company converts its sales into profit before accounting for operating expenses like research or marketing."
+  "concept": "Share buybacks",
+  "explanation": "A share buyback occurs when a public company repurchases its own stock from the open market using cash. This action reduces the total supply of shares outstanding, which increases the proportional ownership stake and earnings per share for remaining investors. Companies typically execute buybacks when management believes the stock is undervalued or when cash reserves exceed immediate capital expenditure needs. However, spending heavily on buybacks can reduce liquidity if financial conditions tighten. Today, chipmaker Micron announced a $36 billion expansion of its share buyback program after posting Q2 gross margins of 87%."
  },
  "watch_for": []
 }

@@ -33,6 +33,9 @@
  "active fund": {
   "topic": "stocks"
  },
+ "activist investor": {
+  "topic": "stocks"
+ },
  "adjustable-rate mortgage": {
   "topic": "banking"
  },
@@ -112,6 +115,9 @@
  },
  "amortize": {
   "topic": "banking"
+ },
+ "amylin agonist": {
+  "topic": "other"
  },
  "anniversary": {
   "topic": "other"
@@ -197,6 +203,9 @@
  },
  "balloon payment": {
   "topic": "banking"
+ },
+ "baroque": {
+  "topic": "other"
  },
  "base effect": {
   "topic": "economy"
@@ -364,6 +373,9 @@
  },
  "cash flow positive": {
   "topic": "companies"
+ },
+ "castleman disease": {
+  "topic": "other"
  },
  "catalytic converter": {
   "topic": "energy"
@@ -781,6 +793,9 @@
  "drawdown": {
   "topic": "trading"
  },
+ "drug repurposing": {
+  "topic": "other"
+ },
  "dtc": {
   "topic": "companies"
  },
@@ -1122,6 +1137,9 @@
  "gini coefficient": {
   "topic": "economy"
  },
+ "glioblastoma": {
+  "topic": "other"
+ },
  "glp-1": {
   "topic": "tech"
  },
@@ -1264,6 +1282,10 @@
  "hyper-scaler": {
   "topic": "tech"
  },
+ "hyper-scalers": {
+  "topic": "tech",
+  "same_as": "hyperscalers"
+ },
  "hyperscale data center": {
   "topic": "tech",
   "same_as": "hyperscaler"
@@ -1378,6 +1400,9 @@
  "invasive species": {
   "topic": "other"
  },
+ "inverted yield curve": {
+  "topic": "bonds"
+ },
  "investing": {
   "topic": "stocks"
  },
@@ -1463,6 +1488,9 @@
   "topic": "companies"
  },
  "liberal arts": {
+  "topic": "other"
+ },
+ "libretto": {
   "topic": "other"
  },
  "licensing fee": {
@@ -1787,6 +1815,9 @@
  "options contract": {
   "topic": "trading"
  },
+ "oratorio": {
+  "topic": "other"
+ },
  "outage": {
   "topic": "tech"
  },
@@ -2095,6 +2126,9 @@
  },
  "recipiency rate": {
   "topic": "economy"
+ },
+ "recitative": {
+  "topic": "other"
  },
  "reconciliation bill": {
   "topic": "policy"

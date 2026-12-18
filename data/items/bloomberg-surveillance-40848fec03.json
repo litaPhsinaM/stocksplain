@@ -1,0 +1,97 @@
+{
+ "id": "bloomberg-surveillance-40848fec03",
+ "source_id": "bloomberg-surveillance",
+ "source_name": "Bloomberg Surveillance",
+ "kind": "podcast",
+ "title": "Bloomberg Surveillance TV: December 18th, 2026",
+ "url": "https://omny.fm/shows/bloomberg-surveillance/bloomberg-surveillance-tv-december-18th-2026",
+ "media_url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8e704079-ca57-4eac-9741-ae27003e2b7f/de8833da-0e61-47bf-a5eb-b524011322ca/audio.mp3?utm_source=Podcast&in_playlist=9739700c-72c3-4176-ae55-ae27003e2b96",
+ "published": "2026-12-18",
+ "duration": 1387,
+ "digest_date": "2026-12-18",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "Market outlook and earnings growth",
+   "Semiconductor and memory stock volatility",
+   "US government chip export controls",
+   "US-China chip competition"
+  ],
+  "headline": "Stephen Parker on earnings growth; Senator McCormick on US-China chip policy",
+  "tldr": "The market is currently pricing in significant earnings declines for next year, which may be overly pessimistic. Meanwhile, US lawmakers are pushing for stricter enforcement of chip export controls to prevent advanced technology from reaching China.",
+  "key_points": [
+   {
+    "point": "Stephen Parker (JP Morgan Private Bank) argues that the market's current pessimistic narrative is overdone, as earnings growth is expected to remain in the mid-teens.",
+    "why_it_matters": "Understanding the difference between market sentiment and actual earnings growth helps in evaluating whether stocks are currently undervalued."
+   },
+   {
+    "point": "Semiconductor and memory stocks are highly cyclical, and their recent volatility reflects concerns about peak margins and earnings growth.",
+    "why_it_matters": "Cyclical industries require careful timing, as their performance is heavily tied to broader economic cycles."
+   },
+   {
+    "point": "Senator Dave McCormick (R-PA) states that US export controls on advanced chips are failing to prevent China from accessing technology, citing the presence of hundreds of thousands of US-made chips in China.",
+    "why_it_matters": "Geopolitical tensions and the effectiveness of trade restrictions directly impact the supply chains and profitability of global technology companies."
+   },
+   {
+    "point": "Senator McCormick advocates for a 'covenant' that protects taxpayers and ensures that US-funded projects, such as data centers, do not inadvertently benefit adversaries.",
+    "why_it_matters": "Policy shifts regarding domestic infrastructure and technology investment can create new compliance and operational requirements for companies."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "50%",
+    "context": "The estimated increase in AI capital expenditure infrastructure spending according to the tech team."
+   },
+   {
+    "figure": "12+ months",
+    "context": "The recommended investment horizon for those looking at current market opportunities."
+   }
+  ],
+  "lesson": "When a sector is highly cyclical, stock prices often react to anticipated shifts in the economic cycle rather than current performance, meaning that periods of pessimism can create buying opportunities if the long-term earnings growth remains intact.",
+  "opinions_and_predictions": [
+   "Stephen Parker (JP Morgan Private Bank) believes the market is over-discounting earnings, and that mid-teen earnings growth is still achievable.",
+   "Stephen Parker (JP Morgan Private Bank) predicts that the AI capital expenditure boom will continue to slow down, but remain a significant driver of growth.",
+   "Senator Dave McCormick (R-PA) argues that the US is failing to meet its goal of keeping advanced chips out of Chinese hands due to inadequate enforcement of export controls.",
+   "Senator Dave McCormick (R-PA) predicts that the US must innovate domestically and restrict Chinese access to US-rented compute capacity to win the AI race."
+  ],
+  "tickers": [
+   "Nvidia (NVDA)",
+   "Micron (MU)",
+   "JP Morgan (JPM)",
+   "Goldman Sachs (GS)",
+   "Morgan Stanley (MS)"
+  ],
+  "glossary": [
+   {
+    "term": "Cyclical",
+    "definition": "Industries that are highly sensitive to the business cycle, performing well during economic expansions and poorly during contractions.",
+    "example": "Semiconductor stocks are described as cyclical because their demand fluctuates with the economy."
+   },
+   {
+    "term": "CapEx (Capital Expenditure)",
+    "definition": "Funds used by a company to acquire, upgrade, and maintain physical assets such as buildings or technology.",
+    "example": "The tech team expects AI infrastructure CapEx to increase by 50%."
+   },
+   {
+    "term": "Inverted yield curve",
+    "definition": "A situation where short-term debt instruments have higher yields than long-term debt instruments of the same credit risk, often seen as a precursor to economic recession.",
+    "example": "Senator McCormick notes that an inverted yield curve is not fun for the banking sector."
+   },
+   {
+    "term": "Hyper-scalers",
+    "definition": "Large cloud computing companies that provide massive-scale cloud services, such as Amazon, Google, and Microsoft.",
+    "example": "The market's preference in the AI space is currently focused on hyper-scalers."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "earnings growth",
+   "semiconductors",
+   "geopolitics",
+   "ai infrastructure"
+  ],
+  "quality_note": "The source features a mix of market analysis from a private bank executive and policy-focused commentary from a US Senator, providing both financial and geopolitical perspectives.",
+  "worth_reading": true
+ }
+}

@@ -1,0 +1,116 @@
+{
+ "id": "wsj-whats-news-7386097768",
+ "source_id": "wsj-whats-news",
+ "source_name": "WSJ What's News",
+ "kind": "podcast",
+ "title": "Cyberattacks Are Knocking Out State Unemployment Systems",
+ "url": "https://www.wsj.com/podcasts/whats-news",
+ "media_url": "https://dowjones.simplecastaudio.com/3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b/episodes/23b1a759-a701-40c6-b029-5f17028d7df4/audio/128/default.mp3?aid=rss_feed&awCollectionId=3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b&awEpisodeId=23b1a759-a701-40c6-b029-5f17028d7df4&feed=BA5QWI2p",
+ "published": "2026-12-18",
+ "duration": 876,
+ "digest_date": "2026-12-18",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "Cyberattacks hit US unemployment systems",
+   "Major banks face AI-fueled cyberattacks",
+   "Elizabeth Holmes seeks to vacate conviction",
+   "Novo Nordisk weight loss drug approved",
+   "Nike sales decline in North America",
+   "Elliott Management pressures PepsiCo",
+   "Micron revenue rises but shares drop",
+   "Corporate bond market volatility",
+   "Holiday arts and culture recommendations"
+  ],
+  "headline": "US unemployment systems and banks hit by cyberattacks; Novo Nordisk weight loss drug approved",
+  "tldr": "Nearly 40 US states and several major banks are grappling with sophisticated cyberattacks, some linked to state actors. Meanwhile, Novo Nordisk received regulatory approval for a new weight loss drug, and corporate bond markets face pressure from heavy issuance by tech giants.",
+  "key_points": [
+   {
+    "point": "Nearly 40 US states have suffered cyberattacks targeting unemployment insurance systems, causing widespread outages.",
+    "why_it_matters": "These attacks disrupt critical public infrastructure, forcing states to manage service interruptions while citizens face potential data security risks."
+   },
+   {
+    "point": "Major banks including JP Morgan Chase and Citigroup are facing AI-fueled cyberattacks, internally assessed as being directed by state actors like China.",
+    "why_it_matters": "The financial sector is a primary target for intelligence gathering and potential disruption, highlighting systemic risks to the US financial infrastructure."
+   },
+   {
+    "point": "Novo Nordisk received approval for a new weight loss drug combining semaglutide with cagrilintide, an amylin agonist.",
+    "why_it_matters": "The company is attempting to regain market share from Eli Lilly, though initial trial results for this new drug have underperformed expectations."
+   },
+   {
+    "point": "Corporate bond issuance by seven major AI-focused tech companies doubled to $321 billion in 2026, overwhelming demand.",
+    "why_it_matters": "Excess supply in the bond market forces companies to offer lower prices, which drives down the value of existing bonds and creates volatility."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "40",
+    "context": "The number of US states hit by cyberattacks targeting unemployment insurance systems."
+   },
+   {
+    "figure": "60%",
+    "context": "The estimated share of the obesity drug market currently held by Eli Lilly."
+   },
+   {
+    "figure": "$321 billion",
+    "context": "The total amount of new bonds issued by seven major AI tech companies in 2026."
+   },
+   {
+    "figure": "-29%",
+    "context": "The year-over-year decline in Nike's sales in China during its second quarter."
+   }
+  ],
+  "lesson": "When a company or sector relies heavily on debt to fund rapid expansion, an oversupply of corporate bonds relative to buyer demand forces prices down, leading to losses for bondholders.",
+  "opinions_and_predictions": [
+   "Alex Jannon (WSJ) notes that Wall Street is skeptical of Novo Nordisk's new drug, having lowered peak sales estimates due to disappointing trial performance.",
+   "Matt Wurtz (WSJ) predicts continued price volatility in corporate bonds next year unless companies shift to equity financing or AI revenue increases significantly."
+  ],
+  "tickers": [
+   "Novo Nordisk (NVO)",
+   "Eli Lilly (LLY)",
+   "Nike (NKE)",
+   "PepsiCo (PEP)",
+   "Coca-Cola (KO)",
+   "Micron (MU)",
+   "JP Morgan Chase (JPM)",
+   "Bank of America (BAC)",
+   "Citigroup (C)",
+   "Wells Fargo (WFC)",
+   "Amazon (AMZN)",
+   "Meta (META)",
+   "Oracle (ORCL)"
+  ],
+  "glossary": [
+   {
+    "term": "Amylin agonist",
+    "definition": "A type of drug that mimics a hormone released by the pancreas to help regulate blood sugar and promote a feeling of fullness.",
+    "example": "Novo Nordisk's new drug uses an amylin agonist to help patients feel full."
+   },
+   {
+    "term": "Dilutive",
+    "definition": "When a company issues new shares, reducing the ownership percentage and earnings per share for existing shareholders.",
+    "example": "If tech companies sell more stock to fund AI, it could be dilutive to current investors."
+   },
+   {
+    "term": "Hyperscalers",
+    "definition": "Large technology companies that provide cloud computing and data center services at a massive scale.",
+    "example": "Companies like Amazon and Meta are considered hyperscalers that invest heavily in AI."
+   },
+   {
+    "term": "Activist investor",
+    "definition": "An individual or group that buys a significant stake in a company to pressure management to change its strategy or operations.",
+    "example": "Elliott Investment Management is acting as an activist investor by pushing for changes at PepsiCo."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "cybersecurity",
+   "biotech",
+   "corporate bonds",
+   "retail"
+  ],
+  "quality_note": "The report combines verified news on cyberattacks and corporate filings with analyst commentary on market trends and drug trial performance.",
+  "worth_reading": true
+ }
+}

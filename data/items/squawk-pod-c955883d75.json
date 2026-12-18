@@ -1,0 +1,84 @@
+{
+ "id": "squawk-pod-c955883d75",
+ "source_id": "squawk-pod",
+ "source_name": "Squawk Pod (CNBC)",
+ "kind": "podcast",
+ "title": "The Doctor Who Cured Himself",
+ "url": "https://www.cnbc.com",
+ "media_url": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/2abef7ca-625f-4c74-9157-968d7da67c81/episodes/811d3053-84ea-4e0d-87e4-32f52a001be8/audio/128/default.mp3?aid=rss_feed&awCollectionId=2abef7ca-625f-4c74-9157-968d7da67c81&awEpisodeId=811d3053-84ea-4e0d-87e4-32f52a001be8&feed=VHAcgaw_",
+ "published": "2026-12-18",
+ "duration": 2615,
+ "digest_date": "2026-12-18",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "Dr",
+   "Fagenbaum's medical research and Every Cure"
+  ],
+  "headline": "Dr. David Fagenbaum's rare disease research and Every Cure",
+  "tldr": "After being diagnosed with a rare, life-threatening condition called Castleman disease, Dr. David Fagenbaum conducted his own medical research to find a treatment. He successfully identified an existing drug that saved his life and later co-founded Every Cure, a nonprofit dedicated to repurposing existing drugs for other diseases.",
+  "key_points": [
+   {
+    "point": "Dr. David Fagenbaum was diagnosed with Castleman disease, a rare disorder where an overactive immune system attacks the body's organs.",
+    "why_it_matters": "The condition was life-threatening, and Fagenbaum was told five times by doctors that he might not survive."
+   },
+   {
+    "point": "Fagenbaum conducted his own lab experiments on his blood to find a potential treatment, eventually identifying a drug that had been approved for a different disease.",
+    "why_it_matters": "This highlights the potential for drug repurposing, where existing medications are used to treat conditions other than those they were originally approved for."
+   },
+   {
+    "point": "Fagenbaum co-founded Every Cure, a nonprofit that uses artificial intelligence to scan global medical knowledge and identify existing drugs that could be repurposed for other diseases.",
+    "why_it_matters": "This approach aims to accelerate the discovery of treatments for rare diseases by leveraging drugs that are already approved and available."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "5",
+    "context": "The number of times doctors told Dr. Fagenbaum that he might not survive his illness."
+   },
+   {
+    "figure": "19",
+    "context": "The number of active drug repurposing programs Every Cure is currently running."
+   },
+   {
+    "figure": "18,000",
+    "context": "The number of diseases Every Cure's AI platform analyzes against existing drugs."
+   },
+   {
+    "figure": "4,000",
+    "context": "The number of approved drugs Every Cure's AI platform analyzes for potential repurposing."
+   }
+  ],
+  "lesson": "When existing medical knowledge is systematically analyzed using data-driven tools, researchers can identify new uses for approved drugs, significantly reducing the time and cost required to develop treatments for rare diseases.",
+  "opinions_and_predictions": [
+   "Dr. David Fagenbaum believes that every drug approved for one disease should be systematically evaluated for its potential to treat other diseases."
+  ],
+  "tickers": [],
+  "glossary": [
+   {
+    "term": "Castleman disease",
+    "definition": "A rare group of disorders characterized by an overactive immune system that attacks the body from the inside.",
+    "example": "Dr. Fagenbaum was diagnosed with Castleman disease while in medical school."
+   },
+   {
+    "term": "Drug repurposing",
+    "definition": "The process of identifying new therapeutic uses for existing, already-approved drugs.",
+    "example": "Fagenbaum identified a drug originally approved for a different condition that could treat his own disease."
+   },
+   {
+    "term": "Glioblastoma",
+    "definition": "A rare and aggressive form of brain tumor.",
+    "example": "Fagenbaum's mother was diagnosed with glioblastoma."
+   }
+  ],
+  "level": "beginner",
+  "topics": [
+   "biotech",
+   "healthcare",
+   "medical research"
+  ],
+  "quality_note": "The source is a personal account from a physician-researcher, Dr. David Fagenbaum, describing his medical history and the mission of his nonprofit organization. The claims are based on his personal experience and the stated goals of his research.",
+  "worth_reading": true
+ }
+}
