@@ -16,6 +16,10 @@ on:
         description: "Test only: check secrets, models, voice, feeds and the build; write and publish nothing"
         type: boolean
         default: false
+      midday:
+        description: "Run even after noon New York time (the 12:30 pm midday update is paused; hourly headlines cover it)"
+        type: boolean
+        default: false
   schedule:
     - cron: "41 11 * * 1-5"   # backup, after the timer's run (6:41/7:41 am New York); skips itself if today's digest exists
 
@@ -50,7 +54,11 @@ jobs:
         # A manual or timer run always goes ahead; the backup schedule only runs if no digest was published today.
         run: |
           [ -n "$GEMINI_API_KEY" ] || { echo "::error::Add the GEMINI_API_KEY repository secret"; exit 1; }
-          if [ "${{ github.event_name }}" = "schedule" ] && [ -f "data/quiz/$(TZ=America/New_York date +%F).json" ]; then
+          # Midday update PAUSED (Dec 2026): the database timer still calls at 12:30 pm, but the run skips itself after
+          # noon unless started by hand with "midday" ticked. Prices + hourly headlines keep the site fresh without AI.
+          if [ "$(TZ=America/New_York date +%-H)" -ge 12 ] && [ "${{ inputs.midday }}" != "true" ]; then
+            echo "Midday update is paused, skipping."
+          elif [ "${{ github.event_name }}" = "schedule" ] && [ -f "data/quiz/$(TZ=America/New_York date +%F).json" ]; then
             echo "Today's digest is already published, skipping."; else echo "run=yes" >> "$GITHUB_OUTPUT"; fi
       - uses: actions/setup-python@v5
         if: steps.due.outputs.run == 'yes'
@@ -91,13 +99,15 @@ jobs:
         if: steps.due.outputs.run == 'yes' && inputs.dry_run != true
         timeout-minutes: 45   # no new episode is started after 20 min, so the brief, quiz and audio still get written
         run: python run.py --limit "${{ inputs.limit || '2' }}" --max-minutes 20 --no-score
-      - name: Forecasts for the Scorecard
+      - name: Score due forecasts for the Scorecard
         if: steps.due.outputs.run == 'yes' && inputs.dry_run != true && !cancelled()
         # Optional extra: when Gemini is busy (503/504 retries) this can run long. Give it room, and never fail the
         # whole run over it: the site is already built, and unfinished episodes are picked up again tomorrow.
         timeout-minutes: 12
         continue-on-error: true
-        run: python run.py --claims
+        # Collecting new forecasts is PAUSED (Dec 2026: 71% couldn't be scored). Forecasts already logged are still
+        # scored as their deadlines pass (no AI). To collect again, drop --score-only.
+        run: python run.py --claims --score-only
       - name: Save data
         if: steps.due.outputs.run == 'yes' && inputs.dry_run != true && !cancelled()
         # Like prices.yml: the price job may have pushed meanwhile, so start from the latest main, lay this run's files

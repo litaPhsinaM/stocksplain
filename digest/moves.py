@@ -16,7 +16,10 @@ _SUFFIX = re.compile(
     r"\b(inc|corp|corporation|company|co|plc|ltd|limited|holdings?|group|a/s|ag|sa|nv|se|the|incorporated|"
     r"technologies|technology|platforms|enterprises|international)\b\.?|[,.()&]|\s+de\s+nemours", re.I)
 _GENERIC = {"general", "bank", "american", "first", "united", "global", "national", "new", "royal", "capital",
-            "financial", "check", "palo", "eli", "trump", "coca", "goldman", "morgan", "wells", "principal", "apollo"}
+            "financial", "check", "palo", "eli", "trump", "coca", "goldman", "morgan", "wells", "principal", "apollo",
+            "central", "charter", "fidelity", "best", "target", "booking", "match", "block", "state", "first", "american"}
+# Roundups name many stocks without explaining any of them ("Stocks making the biggest moves midday: ...").
+_ROUNDUP = re.compile(r"biggest moves|stocks? (to watch|making)|movers|live updates|market talk|roundup|premarket|what to watch", re.I)
 
 # Lesson to open next to a move, picked from words in its reason. First match wins; l09 is the fallback.
 LESSON_RULES = [
@@ -47,10 +50,20 @@ def names_for(symbol: str, name: str) -> list[str]:
 
 def _hits(text: str, names: list[str], symbol: str) -> bool:
     for n in names:
-        flags = 0 if n == symbol else re.I
-        if re.search(rf"(?<![\w$-]){re.escape(n)}(?![\w-])", text or "", flags):
-            return True
+        if n == symbol:  # a bare ticker is often a word too (LNG the fuel, not Cheniere): only "(LNG)" or "$LNG" count
+            pat, flags = rf"(?:\(|\$){re.escape(n)}(?![\w-])", 0
+        else:
+            pat, flags = rf"(?<![\w$-]){re.escape(n)}(?![\w-])", re.I
+        for m in re.finditer(pat, text or "", flags):
+            # "Binky Chadha of Deutsche Bank" is a person's employer, not news about the company
+            if not re.search(r"\b(of|at|from)\s+$", text[:m.start()], re.I):
+                return True
     return False
+
+
+def _lead(text: str, words: int) -> str:
+    """The first few words: the company has to be the subject of the news, not a name in passing."""
+    return " ".join((text or "").split()[:words])
 
 
 def _first_sentence(text: str) -> str:
@@ -70,22 +83,24 @@ def _reason(symbol: str, names: list[str], hots: list[dict], items: list[dict]) 
     """The best news we have for one company, newest day first: hot topic > headline > podcast point."""
     for hot in hots:
         for n, t in enumerate(hot.get("topics", []), 1):
-            if symbol in (t.get("tickers") or []) or _hits(t.get("title", ""), names, symbol):
+            tickers = t.get("tickers") or []
+            # tagged with this stock, or untagged and naming it up front (a story tagged MU that mentions Apple is about MU)
+            if symbol in tickers or (not tickers and _hits(_lead(t.get("title", ""), 6), names, symbol)):
                 links = [hot["headlines"][i] for i in t.get("headline_ids", []) if i in hot.get("headlines", {})]
                 return {"kind": "topic", "title": t["title"], "text": _first_sentence(t.get("explanation", "")),
                         "why": t.get("why_it_matters", ""), "anchor": f"hot-{n}" if hot is hots[0] else None,
                         "links": _one_per_source(links)[:3]}
     for hot in hots:
         heads = list(hot.get("headlines", {}).values()) + list(hot.get("latest") or [])
-        found = [h for h in heads if _hits(h.get("title", ""), names, symbol)]
+        found = [h for h in heads if not _ROUNDUP.search(h.get("title", "")) and _hits(_lead(h.get("title", ""), 6), names, symbol)]
         if found:
             h = found[0]
             return {"kind": "headline", "title": h["title"], "text": _first_sentence(h.get("blurb", "")),
                     "why": "", "anchor": None, "links": _one_per_source(found)[:3]}
     for it in items:
         for kp in (it.get("summary") or {}).get("key_points", []):
-            # the company must be the subject (named near the start), not one of a list in passing
-            if _hits(kp.get("point", "")[:40], names, symbol):
+            # the company must be the subject (its name opens the point), not an analyst's employer or a list in passing
+            if _hits(_lead(kp.get("point", ""), 4), names, symbol):
                 return {"kind": "podcast", "title": kp["point"], "text": "", "why": kp.get("why_it_matters", ""),
                         "anchor": it["id"], "source": it.get("source_name"), "links": []}
     return None
@@ -100,7 +115,8 @@ def _one_per_source(heads: list[dict]) -> list[dict]:
     return out
 
 
-def why_moved(market: dict | None, hots: list[dict], items: list[dict], limit: int = MAX_ITEMS) -> list[dict]:
+def why_moved(market: dict | None, hots: list[dict], items: list[dict], limit: int = MAX_ITEMS,
+              only: set[str] | None = None, min_move: float = MIN_MOVE) -> list[dict]:
     """Notable moves with a news reason, biggest first.
 
     market: one data/market snapshot. hots: hot-topic days, newest first (today, then the day before).
@@ -112,11 +128,11 @@ def why_moved(market: dict | None, hots: list[dict], items: list[dict], limit: i
     movers = market.get("movers") or {}
     for c in list(market.get("companies", [])) + movers.get("day_gainers", []) + movers.get("day_losers", []):
         s, pct = c.get("symbol"), c.get("change_pct")
-        if not s or s in seen or pct is None:
+        if not s or s in seen or pct is None or (only is not None and s not in only):
             continue
         seen.add(s)
         rel = pct - spx if spx is not None else None
-        if abs(pct) < MIN_MOVE and (rel is None or abs(rel) < MIN_MOVE):
+        if abs(pct) < min_move and (rel is None or abs(rel) < min_move):
             continue
         names = names_for(s, c.get("name", ""))
         why = _reason(s, names, [h for h in hots if h], items)

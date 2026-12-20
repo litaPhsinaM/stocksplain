@@ -47,15 +47,13 @@
       <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8"/><path d="M7 21l6-6 4 4 8-9"/></svg>
       <span>Stocksplain</span>
     </a>
+    {# Four sections; each page's `active` (which also picks its scripts) maps to one of them. #}
+    {% set group = {'archive': 'today', 'glossary': 'learn', 'scorecard': 'play', 'sources': 'about'}.get(active, active) %}
     <nav class="tabs" aria-label="Sections">
-      <a href="{{ prefix }}index.html" {% if active == 'today' %}aria-current="page"{% endif %}>Today</a>
-      <a href="{{ prefix }}archive.html" {% if active == 'archive' %}aria-current="page"{% endif %}>Archive</a>
-      <a href="{{ prefix }}learn.html" {% if active == 'learn' %}aria-current="page"{% endif %}>Learn</a>
-      <a href="{{ prefix }}play.html" {% if active == 'play' %}aria-current="page"{% endif %}>Play</a>
-      <a href="{{ prefix }}scorecard.html" {% if active == 'scorecard' %}aria-current="page"{% endif %}>Scorecard</a>
-      <a href="{{ prefix }}glossary.html" {% if active == 'glossary' %}aria-current="page"{% endif %}>Glossary</a>
-      <a href="{{ prefix }}sources.html" {% if active == 'sources' %}aria-current="page"{% endif %}>Sources</a>
-      <a href="{{ prefix }}about.html" {% if active == 'about' %}aria-current="page"{% endif %}>About</a>
+      <a href="{{ prefix }}index.html" {% if group == 'today' %}aria-current="page"{% endif %}>Today</a>
+      <a href="{{ prefix }}learn.html" {% if group == 'learn' %}aria-current="page"{% endif %}>Learn</a>
+      <a href="{{ prefix }}play.html" {% if group == 'play' %}aria-current="page"{% endif %}>Play</a>
+      <a href="{{ prefix }}about.html" {% if group == 'about' %}aria-current="page"{% endif %}>About</a>
       <a href="{{ prefix }}admin.html" data-admin-only hidden {% if active == 'admin' %}aria-current="page"{% endif %}>🛠 Admin</a>
     </nav>
     <div class="bar-tools">
@@ -73,25 +71,34 @@
   </div>
 </header>
 <nav class="tabbar" aria-label="Sections">
-  <a href="{{ prefix }}index.html" {% if active == 'today' %}aria-current="page"{% endif %}><span class="tb-ic" aria-hidden="true">📰</span><span>Today</span></a>
-  <a href="{{ prefix }}learn.html" {% if active == 'learn' %}aria-current="page"{% endif %}><span class="tb-ic" aria-hidden="true">🎓</span><span>Learn</span></a>
-  <a href="{{ prefix }}play.html" {% if active == 'play' %}aria-current="page"{% endif %}><span class="tb-ic" aria-hidden="true">🎮</span><span>Play</span></a>
-  <a href="{{ prefix }}scorecard.html" {% if active == 'scorecard' %}aria-current="page"{% endif %}><span class="tb-ic" aria-hidden="true">🎙</span><span>Scorecard</span></a>
-  <button type="button" data-more {% if active in ['archive', 'glossary', 'sources', 'about', 'admin'] %}aria-current="page"{% endif %}><span class="tb-ic" aria-hidden="true">☰</span><span>More</span></button>
+  <a href="{{ prefix }}index.html" {% if group == 'today' %}aria-current="page"{% endif %}><span class="tb-ic" aria-hidden="true">📰</span><span>Today</span></a>
+  <a href="{{ prefix }}learn.html" {% if group == 'learn' %}aria-current="page"{% endif %}><span class="tb-ic" aria-hidden="true">🎓</span><span>Learn</span></a>
+  <a href="{{ prefix }}play.html" {% if group == 'play' %}aria-current="page"{% endif %}><span class="tb-ic" aria-hidden="true">🎮</span><span>Play</span></a>
+  <button type="button" data-more {% if group in ['about', 'admin'] %}aria-current="page"{% endif %}><span class="tb-ic" aria-hidden="true">☰</span><span>More</span></button>
 </nav>
 <dialog class="sheet more-sheet" id="more" aria-label="More">
   <div class="ep">
     <div class="sheet-grab" aria-hidden="true"></div>
     <div class="more-links">
-      <a href="{{ prefix }}glossary.html"><span>📖</span><b>Glossary</b><small>Every term, explained simply</small></a>
-      <a href="{{ prefix }}archive.html"><span>🗂</span><b>Archive</b><small>Past days’ digests</small></a>
+      <a href="{{ prefix }}about.html"><span>ℹ️</span><b>About</b><small>What Stocksplain is and how it works</small></a>
       <a href="{{ prefix }}sources.html"><span>📻</span><b>Sources</b><small>The shows and newsrooms we follow</small></a>
-      <a href="{{ prefix }}about.html"><span>ℹ️</span><b>About</b><small>How Stocksplain works</small></a>
+      <a href="{{ prefix }}archive.html"><span>🗂</span><b>Past days</b><small>Every earlier digest</small></a>
+      <a href="{{ prefix }}glossary.html"><span>📖</span><b>Words</b><small>Every term, explained simply</small></a>
       <a href="{{ prefix }}admin.html" data-admin-only hidden><span>🛠</span><b>Admin</b><small>Insights and people</small></a>
     </div>
     <button class="btn ghost more-close" type="button" data-sheet-close>Close</button>
   </div>
 </dialog>
+{# Sub-tabs inside a section (Today | Past days, Lessons | Words, Play's panes, About | Sources) #}
+{% set subs = {
+  'today': [('Today', 'index.html', ['today']), ('Past days', 'archive.html', ['archive'])],
+  'learn': [('Lessons', 'learn.html', ['learn']), ('Words', 'glossary.html', ['glossary'])],
+  'play': [('Paper trading', 'play.html', ['play']), ('Scorecard', 'scorecard.html', ['scorecard'])],
+  'about': [('About', 'about.html', ['about']), ('Sources', 'sources.html', ['sources'])],
+}.get(group) %}
+{% if subs and not hide_subnav %}
+<nav class="subnav" aria-label="In this section">{% for label, href, on in subs %}<a href="{{ prefix }}{{ href }}"{% if '#' in href %} data-pane-link="{{ href.split('#')[1] }}" data-need-auth hidden{% endif %}{% if active in on %} aria-current="page"{% endif %}>{{ label }}</a>{% endfor %}</nav>
+{% endif %}
 <main class="page">
 {% block content %}{% endblock %}
 </main>

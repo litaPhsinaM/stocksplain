@@ -1917,3 +1917,69 @@ button.wm-co:hover .wm-name { text-decoration: underline; }
 .lx-link { font-weight: 700; color: var(--accent); }
 @media (max-width: 640px) { .lx-player { width: 100vw; max-width: 100vw; height: var(--vvh, 100dvh); border-radius: 0; margin: 0; } }
 @media (prefers-reduced-motion: reduce) { .lx-p-bar i { transition: none; } }
+
+/* ---------- Sub-tabs inside a section (base.html .subnav) ---------- */
+.subnav { max-width: 1240px; margin: 0 auto; padding: 14px 16px 0; display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; }
+.subnav::-webkit-scrollbar { display: none; }
+.subnav a { flex: none; padding: 7px 14px; border-radius: 99px; font-size: .88rem; font-weight: 650; color: var(--text-2); text-decoration: none;
+  border: 1px solid var(--line); background: var(--surface); }
+.subnav a:hover { color: var(--text); border-color: var(--line-strong); }
+.subnav a[aria-current="page"] { background: var(--text); color: var(--bg); border-color: var(--text); }
+.subnav + .page { padding-top: 18px; }
+/* Play: one pane at a time (Portfolio / Games / Friends), switched by the sub-tabs */
+.play-app[data-show="portfolio"] [data-pane]:not([data-pane~="portfolio"]),
+.play-app[data-show="games"] [data-pane]:not([data-pane~="games"]),
+.play-app[data-show="friends"] [data-pane]:not([data-pane~="friends"]) { display: none !important; }
+.play-app[data-show="games"] .rh { grid-template-columns: minmax(0, 1fr); grid-template-areas: "rest"; }
+.play-app[data-show="games"] .rh-side, .play-app[data-show="games"] .rh > .pf-hero { display: none; }
+.play-app[data-show="friends"] .rh > .pf-hero { display: none; }
+.play-app[data-show="friends"] .rh { grid-template-areas: "rest side"; }
+.play-app[data-show="portfolio"] .social-grid { grid-template-columns: minmax(0, 1fr); }
+@media (max-width: 1100px) { .play-app[data-show="friends"] .rh { grid-template-areas: "side" "rest"; } }
+
+/* ---------- Today: Market snapshot (one card, tabbed) + podcasts folded ---------- */
+.snap { padding: 16px; }
+.snap-head { display: flex; flex-direction: column; gap: 10px; margin-bottom: 6px; }
+.snap-head .side-title { margin: 0; }
+.snap-tabs { display: flex; flex-wrap: wrap; }
+.snap .card.side { border: 0; box-shadow: none; background: none; padding: 8px 0 0; margin: 0; }
+.snap .card.side > .side-title { display: none; }
+.pods { margin-top: 28px; }
+.pods-sum { list-style: none; cursor: pointer; display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: 4px 12px;
+  padding: 14px 16px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); }
+.pods-sum::-webkit-details-marker { display: none; }
+.pods-sum .section-title { margin: 0; }
+.pods-sum .section-title::after { content: " ›"; color: var(--text-3); }
+.pods[open] .pods-sum .section-title::after { content: " ⌄"; }
+.pods-n { font-size: .85rem; color: var(--text-3); font-weight: 600; }
+.pods-note { margin: 12px 2px; }
+
+/* ---------- Per-stock "why it moved" pages ---------- */
+.stk-head { max-width: 760px; margin: 6px 0 18px; }
+.stk-head .lede { margin-top: 6px; }
+.stk-chart { display: block; width: 100%; max-width: 760px; height: 90px; margin: 14px 0 4px; overflow: visible; }
+.stk-chart path { fill: none; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+.stk-chart.up path { stroke: var(--up); } .stk-chart.down path { stroke: var(--down); }
+.stk-hist, .why-moved .wm-list, article.sk-big { max-width: 760px; }
+.stk-hist { margin-top: 4px; }
+.stk-note { max-width: 760px; margin: 18px 2px; }
+.stk-index { max-width: 760px; }
+.stk-row { text-decoration: none; color: inherit; }
+.stk-row:hover { border-color: var(--accent); }
+.stk-side { flex: none; display: flex; flex-direction: column; align-items: flex-end; gap: 4px; }
+.wm-new { display: inline-block; margin-left: 6px; font-size: .66rem; font-weight: 800; letter-spacing: .06em; text-transform: uppercase;
+  color: var(--on-signal); background: var(--accent); border-radius: 6px; padding: 2px 6px; vertical-align: middle; }
+.wm-hist { color: var(--accent); font-weight: 650; text-decoration: none; }
+.wm-hist:hover { text-decoration: underline; }
+
+/* ---------- About: questions people ask ---------- */
+.faq .faq-q { max-width: 820px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); margin: 0 0 8px; }
+.faq .faq-q summary { cursor: pointer; padding: 13px 16px; font-weight: 650; list-style: none; }
+.faq .faq-q summary::-webkit-details-marker { display: none; }
+.faq .faq-q summary::after { content: "+"; float: right; color: var(--text-3); }
+.faq .faq-q[open] summary::after { content: "–"; }
+.faq .faq-q p { margin: 0; padding: 0 16px 14px; color: var(--text-2); line-height: 1.6; }
+
+/* ---------- Paused features (Dec 2026 focus): kept in the page so scripts still find them, never shown ---------- */
+.paused { display: none !important; }
+.social-grid.one-col, .play-grid.one-col { grid-template-columns: minmax(0, 1fr); }

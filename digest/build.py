@@ -273,6 +273,13 @@ def build(root: Path):
     env.globals["lesson_by_id"] = {l["id"]: l for l in lessons}  # "Why it moved" links each move to a lesson
     env.globals["supabase"] = cfg.get("supabase") or {"url": "", "key": ""}
     markets = {p.stem: json.loads(p.read_text()) for p in (data / "market").glob("*.json")}
+    heads = {p.stem: json.loads(p.read_text()) for p in (data / "headlines").glob("*.json")} if (data / "headlines").exists() else {}
+
+    def moves_for(date, mkt, its, limit=8):
+        """'Why stocks moved' for one day: that day's top stories, its hourly headlines, then the day before's stories."""
+        prev = max((d for d in hots if d < date), default=None)
+        fresh = {"topics": [], "headlines": {}, "latest": heads[date]["items"]} if date in heads else None
+        return why_moved(mkt, [hots.get(date), fresh, hots.get(prev) if prev else None], its, limit)
     src_index = {s["id"]: n for n, s in enumerate(srcs)}
 
     if out.exists():
@@ -324,13 +331,12 @@ def build(root: Path):
             if k and k & seen_keys:
                 repeats.add(it["id"])
             seen_keys |= k
-        prev_hot = max((d for d in hots if d < date), default=None)
-        moves = why_moved(mkt, [hots.get(date), hots.get(prev_hot) if prev_hot else None], its)
+        moves = moves_for(date, mkt, its)
         share_urls = {s["anchor"]: site_url + s["path"] for s in stories if s["date"] == date and s["anchor"]}
         slides = story_slides(hots.get(date), good)
         for sl in slides:  # each "Today in 60 seconds" card can be shared as a link to its own story page
             sl["share"] = share_urls.get(sl.get("anchor"), "")
-        return {"date": date, "moves": moves, "brief": briefs.get(date), "items": its, "story_slides": slides,
+        return {"date": date, "moves": moves, "moves_asof": (mkt or {}).get("as_of"), "heads_updated": heads.get(date, {}).get("updated"), "brief": briefs.get(date), "items": its, "story_slides": slides,
                 "repeat_ids": repeats,
                 "econ": econs.get(econ_day) if econ_day else None, "market": mkt, "hot": hots.get(date), "call_co": call_co,
                 "quiz": quizzes.get(date), "earnings": earnings,
@@ -351,6 +357,18 @@ def build(root: Path):
         (out / path).write_text(env.get_template(name).render(prefix=prefix, canonical=canonical, site_url=site_url, **ctx))
         if name not in ("admin.html", "empty.html", "unsubscribe.html"):
             pages.append((canonical, lastmod or today_iso))
+
+    # One page per stock: every explained move we have, newest first (built from each day's snapshot + news).
+    stock_hist = defaultdict(list)
+    for d in sorted(markets):
+        if markets[d].get("companies") or (markets[d].get("movers") or {}).get("day_gainers"):
+            for m in moves_for(d, markets[d], days.get(d, []), limit=60):
+                m["date"] = m.get("date") or d  # older snapshots didn't stamp each quote
+                if not any(x["date"] == m["date"] for x in stock_hist[m["symbol"]]):
+                    stock_hist[m["symbol"]].append(m)
+    latest_cos = {c["symbol"]: c for d in sorted(markets) for c in markets[d].get("companies", [])}
+    stock_slug = {sym: re.sub(r"[^A-Za-z0-9-]", "-", sym) for sym in stock_hist}
+    env.globals["stock_slug"] = stock_slug  # Today's cards link to these pages
 
     for i, date in enumerate(dates):
         nav = {"newer": dates[i - 1] if i else None, "older": dates[i + 1] if i + 1 < len(dates) else None}
@@ -427,6 +445,20 @@ def build(root: Path):
         render("story.html", s["path"], "../../", lastmod=d, s=s, others=others, quotes=quotes, og_image=og,
                pretty_date=dt.date.fromisoformat(d).strftime("%A, %B %-d, %Y"), day_path=day_path,
                is_latest=d == newest, has_quiz=bool(quizzes.get(d)), n_day=sum(o["date"] == d for o in stories))
+
+    newest_mkt = max(markets) if markets else None
+    stock_rows = []
+    for sym, hist in stock_hist.items():
+        hist = sorted(hist, key=lambda m: m["date"], reverse=True)
+        last = hist[0]
+        co = latest_cos.get(sym, {})
+        render("stock.html", f"stocks/{stock_slug[sym]}.html", "../", lastmod=last["date"], sym=sym, coname=last["name"], hist=hist,
+               last=last, is_today=last["date"] == newest_mkt, co=co,
+               pretty=lambda d: dt.date.fromisoformat(d).strftime("%a, %b %-d"))
+        stock_rows.append({"sym": sym, "slug": stock_slug[sym], "name": last["name"], "n": len(hist), "last": last})
+    stock_rows.sort(key=lambda r: (r["last"]["date"], abs(r["last"]["change_pct"])), reverse=True)
+    if stock_rows:
+        render("stocks.html", "stocks/index.html", "../", rows=stock_rows, newest=newest_mkt)
 
     # Search engines: sitemap of every public page, and robots.txt pointing to it (admin stays out).
     urls = "".join(f"<url><loc>{u}</loc><lastmod>{m}</lastmod></url>" for u, m in pages)

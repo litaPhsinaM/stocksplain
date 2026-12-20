@@ -39,7 +39,7 @@
 
 {% set good = items|selectattr("summary.worth_reading")|list %}
 <div class="actions" data-day="{{ date }}" data-total="{{ good|length }}">
-  <button class="act primary" type="button" data-stories>
+  <button class="act primary paused" type="button" data-stories>
     <span class="act-ic" aria-hidden="true">▶</span><span><b>Today in 60 seconds</b><small>Swipe through the day</small></span>
   </button>
   {% if audio %}
@@ -94,6 +94,37 @@
 <div class="layout">
 <div class="col-main">
 
+{# Why stocks moved: each notable move next to the news reported around it (digest/moves.py; no new AI text). #}
+{% if moves %}{% set co_syms = companies|map(attribute='symbol')|list %}
+<section class="why-moved" aria-labelledby="wm-h">
+  <div class="sec-head"><h2 class="section-title" id="wm-h">Why stocks moved</h2>
+    <span class="muted small">{% if moves_asof %}{% set hh = moves_asof[11:13]|int %}Updated {{ moves_asof[5:10]|replace('-', '/') }} {{ (hh - 12 if hh > 12 else hh) }}:{{ moves_asof[14:16] }} {{ 'pm' if hh >= 12 else 'am' }} ET{% else %}Prices as of {{ moves[0].date }}{% endif %} · <a href="{{ prefix }}stocks/">All stocks</a></span></div>
+  <p class="wm-note muted small">Each move next to the news reported around it. Prices move for many reasons, so read this as context, not proof of the cause.</p>
+  <ol class="wm-list">
+  {% for m in moves %}{% set up = m.change_pct >= 0 %}{% set r = m.reason %}{% set l = lesson_by_id.get(m.lesson) %}
+    <li class="card wm-item{% if loop.index > 4 %} wm-extra{% endif %}" data-wm-key="{{ m.symbol }}:{{ 'up' if up else 'down' }}">
+      <div class="wm-top">
+        {% if m.symbol in co_syms %}<button class="wm-co" type="button" data-open="{{ m.symbol }}">{% else %}<span class="wm-co">{% endif %}
+          <b class="wm-name">{{ m.name }}</b><span class="co-sym">{{ m.symbol }}</span>
+        {% if m.symbol in co_syms %}</button>{% else %}</span>{% endif %}
+        {% set path = m.spark|spark %}{% if path %}<svg class="wm-spark {{ 'up' if up else 'down' }}" viewBox="-1 -1 66 24" aria-hidden="true"><path d="{{ path }}"/></svg>{% endif %}
+        <span class="wm-px">{% if m.price %}<span class="co-price">${{ '%.2f'|format(m.price) }}</span>{% endif %}
+          <span class="chg {{ 'up' if up else 'down' }}"><span aria-hidden="true">{{ '▲' if up else '▼' }}</span> {{ '%+.1f'|format(m.change_pct) }}%</span></span>
+      </div>
+      <div class="wm-vs small">{% if m.vs_market is not none %}{% if m.vs_market|abs < 0.5 %}In line with the S&amp;P 500{% else %}{{ '%.1f'|format(m.vs_market|abs) }} points {{ 'better' if m.vs_market > 0 else 'worse' }} than the S&amp;P 500{% endif %}{% endif %}{% if stock_slug.get(m.symbol) %} · <a class="wm-hist" href="{{ prefix }}stocks/{{ stock_slug[m.symbol] }}.html">{{ m.symbol }} history →</a>{% endif %}</div>
+      <p class="wm-what"><span class="wm-k">What happened</span>{{ r.title }}{% if r.text and r.text != r.title %}. {{ r.text }}{% endif %}</p>
+      {% if r.why %}<p class="wm-why"><span class="wm-k">Why it matters</span>{{ r.why }}</p>{% endif %}
+      <div class="wm-foot">
+        <span class="wm-src small">{% if r.links %}{% for h in r.links %}<a href="{{ h.url }}" target="_blank" rel="noopener">{{ h.source }}</a>{% if not loop.last %} · {% endif %}{% endfor %}{% elif r.kind == 'podcast' %}<a href="#{{ r.anchor }}">{{ r.source }}</a>{% endif %}</span>
+        {% if l %}<a class="wm-lesson small" href="{{ prefix }}lessons/{{ l.slug }}.html">📘 {{ l.title }} →</a>{% endif %}
+      </div>
+    </li>
+  {% endfor %}
+  </ol>
+  {% if moves|length > 4 %}<button class="side-link wm-more" type="button" data-wm-more>Show {{ moves|length - 4 }} more moves</button>{% endif %}
+</section>
+{% endif %}
+
 {% if hot and hot.topics %}
 {% set lead = hot.topics[0] %}
 <section class="top" aria-labelledby="top-h">
@@ -139,40 +170,9 @@
 </section>
 {% endif %}
 
-{# Why stocks moved: each notable move next to the news reported around it (digest/moves.py; no new AI text). #}
-{% if moves %}{% set co_syms = companies|map(attribute='symbol')|list %}
-<section class="why-moved" aria-labelledby="wm-h">
-  <div class="sec-head"><h2 class="section-title" id="wm-h">Why stocks moved</h2>
-    <span class="muted small">Prices as of {{ moves[0].date }}</span></div>
-  <p class="wm-note muted small">Each move next to the news reported around it. Prices move for many reasons, so read this as context, not proof of the cause.</p>
-  <ol class="wm-list">
-  {% for m in moves %}{% set up = m.change_pct >= 0 %}{% set r = m.reason %}{% set l = lesson_by_id.get(m.lesson) %}
-    <li class="card wm-item{% if loop.index > 4 %} wm-extra{% endif %}">
-      <div class="wm-top">
-        {% if m.symbol in co_syms %}<button class="wm-co" type="button" data-open="{{ m.symbol }}">{% else %}<span class="wm-co">{% endif %}
-          <b class="wm-name">{{ m.name }}</b><span class="co-sym">{{ m.symbol }}</span>
-        {% if m.symbol in co_syms %}</button>{% else %}</span>{% endif %}
-        {% set path = m.spark|spark %}{% if path %}<svg class="wm-spark {{ 'up' if up else 'down' }}" viewBox="-1 -1 66 24" aria-hidden="true"><path d="{{ path }}"/></svg>{% endif %}
-        <span class="wm-px">{% if m.price %}<span class="co-price">${{ '%.2f'|format(m.price) }}</span>{% endif %}
-          <span class="chg {{ 'up' if up else 'down' }}"><span aria-hidden="true">{{ '▲' if up else '▼' }}</span> {{ '%+.1f'|format(m.change_pct) }}%</span></span>
-      </div>
-      {% if m.vs_market is not none %}<div class="wm-vs small">{% if m.vs_market|abs < 0.5 %}In line with the S&amp;P 500{% else %}{{ '%.1f'|format(m.vs_market|abs) }} points {{ 'better' if m.vs_market > 0 else 'worse' }} than the S&amp;P 500{% endif %}</div>{% endif %}
-      <p class="wm-what"><span class="wm-k">What happened</span>{{ r.title }}{% if r.text and r.text != r.title %}. {{ r.text }}{% endif %}</p>
-      {% if r.why %}<p class="wm-why"><span class="wm-k">Why it matters</span>{{ r.why }}</p>{% endif %}
-      <div class="wm-foot">
-        <span class="wm-src small">{% if r.links %}{% for h in r.links %}<a href="{{ h.url }}" target="_blank" rel="noopener">{{ h.source }}</a>{% if not loop.last %} · {% endif %}{% endfor %}{% elif r.kind == 'podcast' %}<a href="#{{ r.anchor }}">{{ r.source }}</a>{% endif %}</span>
-        {% if l %}<a class="wm-lesson small" href="{{ prefix }}lessons/{{ l.slug }}.html">📘 {{ l.title }} →</a>{% endif %}
-      </div>
-    </li>
-  {% endfor %}
-  </ol>
-  {% if moves|length > 4 %}<button class="side-link wm-more" type="button" data-wm-more>Show {{ moves|length - 4 }} more moves</button>{% endif %}
-</section>
-{% endif %}
-
 {# Today's call: the prediction game, one tap from the home page. Uses the most-discussed company, else the S&P 500 fund. #}
 {% if call_co %}{% set f = call_co|qf %}
-<section class="card call-card predict" data-need-auth hidden aria-labelledby="call-h" data-call-sym="{{ call_co.symbol }}">
+<section class="card call-card predict paused" data-need-auth hidden aria-labelledby="call-h" data-call-sym="{{ call_co.symbol }}">
   <div class="call-top">
     <div><div class="eyebrow">🔮 Today’s call</div>
       <h2 id="call-h">Will <b>{{ call_co.name|replace(', Inc.', '')|replace(' Inc.', '')|replace(' Corporation', '') }}</b> be higher at <span data-settle="pos">tomorrow’s</span> update?</h2>
@@ -264,11 +264,10 @@
 </dialog>
 {% endif %}
 
-<div class="stories-head">
-  <h2 class="section-title">Today’s stories</h2>
-  <span class="muted small">Tap a story to read it · ✓ when you’re done</span>
-</div>
 {% set n_stories = items|selectattr('summary.worth_reading')|rejectattr('id', 'in', repeat_ids)|list|length %}
+<details class="pods" id="pods">
+<summary class="pods-sum"><span class="section-title">From the podcasts</span><span class="pods-n">{{ n_stories }} episodes · tap to open</span></summary>
+<p class="muted small pods-note">Each finance show we follow, summarized. Tap a story to read it · ✓ when you’re done.</p>
 {% macro story_card(it) %}{% set s = it.summary %}
   <button class="sc" type="button" data-story="{{ it.id }}" aria-label="Read: {{ s.headline }}">
     <span class="sc-top">
@@ -296,6 +295,7 @@
   <div class="story-grid">{% for it in reps %}{{ story_card(it) }}{% endfor %}</div>
 </details>
 {% endif %}
+</details>
 
 {% for it in items if it.summary.worth_reading %}{% set s = it.summary %}
 <dialog class="sheet story" id="{{ it.id }}" aria-labelledby="{{ it.id }}-h">
@@ -385,7 +385,7 @@
   <div class="dm-ic" aria-hidden="true">☀️</div>
   <div class="dm-body">
     <h2 id="dm-h">Get this in your inbox every weekday</h2>
-    <p class="muted small">The top stories, markets and a concept of the day, before the market opens. Free, one email a day, unsubscribe in one tap.</p>
+    <p class="muted small">Why your ☆ starred stocks moved, plus the day’s biggest moves and top stories, before the market opens. Free, one email a day, unsubscribe in one tap.</p>
     <form class="dm-form" data-dm-form>
       <input type="email" required placeholder="you@example.com" autocomplete="email" aria-label="Your email" data-dm-email>
       <button class="btn" type="submit">Send it to me</button>
@@ -404,8 +404,11 @@
 </div>
 
 <aside class="col-side">
+  <div class="card snap" data-snap-box>
+  <div class="snap-head"><h2 class="side-title">Market snapshot</h2>
+    <div class="seg-tabs snap-tabs" role="tablist" aria-label="Market snapshot">{% if market and market.mood %}<button type="button" role="tab" data-snap-tab="mood">Mood</button>{% endif %}{% if econ and econ.indicators %}<button type="button" role="tab" data-snap-tab="econ">Economy</button>{% endif %}{% if companies %}<button type="button" role="tab" data-snap-tab="cos">Companies</button>{% endif %}{% if earnings %}<button type="button" role="tab" data-snap-tab="earn">Earnings</button>{% endif %}</div></div>
   {% if market and market.mood %}{% set m = market.mood %}
-  <section class="card side mood">
+  <section class="card side mood" data-snap="mood">
     <h2 class="side-title">Market mood <button class="info" type="button" data-tip="Our simple gauge from 0 (extreme fear) to 100 (extreme greed), averaging today's S&P 500 move, its past month, and the VIX, which measures how much turbulence investors expect. It describes the mood; it doesn't predict anything." aria-label="About market mood">i</button></h2>
     <div class="gauge" style="--score: {{ m.score }}">
       <svg viewBox="0 0 120 68" aria-hidden="true">
@@ -422,7 +425,7 @@
   {% endif %}
 
   {% if econ and econ.indicators %}
-  <section class="card side econ">
+  <section class="card side econ" data-snap="econ" hidden>
     <h2 class="side-title">Economy this week <button class="info" type="button" data-tip="The latest official US numbers that move markets: prices, jobs, interest rates and energy. Each one is published by a government agency on a set schedule. Tap a number to see its full history." aria-label="About the economy card">i</button></h2>
     <ul class="ec">{% for i in econ.indicators %}{% set mon = ['January','February','March','April','May','June','July','August','September','October','November','December'][i.date[5:7]|int - 1] %}
       <li><a href="{{ i.url }}" target="_blank" rel="noopener">
@@ -442,7 +445,7 @@
   {% endif %}
 
   {% if companies %}
-  <section class="card side">
+  <section class="card side" data-snap="cos" hidden>
     <h2 class="side-title">Companies in the news</h2>
     <ul class="cos">
     {% for c in companies %}{% set f = c|qf %}
@@ -461,7 +464,7 @@
   {% endif %}
 
   {% if earnings %}
-  <section class="card side">
+  <section class="card side" data-snap="earn" hidden>
     <h2 class="side-title">Earnings coming up <button class="info" type="button" data-tip="Every three months, public companies report their results: sales, profit and their outlook. Prices often jump or drop on the day, depending on whether results beat what analysts expected." aria-label="About earnings">i</button></h2>
     <ul class="earn">{% for c in earnings %}{% set d = c.next_earnings %}
       <li class="earn-li" data-sym="{{ c.symbol }}"><span class="earn-date"><b>{{ d[8:10]|int }}</b><small>{{ ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][d[5:7]|int - 1] }}</small></span>
@@ -470,6 +473,7 @@
   </section>
   {% endif %}
 
+  </div>
 </aside>
 </div>
 

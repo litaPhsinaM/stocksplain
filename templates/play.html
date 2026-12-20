@@ -21,7 +21,7 @@
 
 <div class="play-app" data-need-auth hidden>
   <div class="rh">
-  <section class="pf-hero" id="portfolio">
+  <section class="pf-hero" id="portfolio" data-pane="portfolio">
     <div class="pf-top"><div class="pf-label"><span id="pf-title">Your trading profit/loss</span> <span class="pf-play">play money</span> <button class="info" type="button" data-tip="Everyone starts with $10,000 of play money and earns more by learning and making right calls. Orders fill at the next price update: every 15 minutes while the US market is open (9:30–4:00 New York time), otherwise at the next open." aria-label="How paper trading works">i</button></div>
       <div class="seg-tabs pf-mode" role="tablist" aria-label="Chart shows"><button type="button" role="tab" data-chartmode="trading" aria-selected="true" title="Only what your trades made or lost. Money earned from quizzes, lessons and calls is left out, like a deposit.">Trading</button><button type="button" role="tab" data-chartmode="account" aria-selected="false" title="Everything in your account: the $10,000 start, money earned by learning, and your trading gains or losses.">Account</button></div></div>
     <div class="pf-total" id="pf-total">$10,000.00</div>
@@ -34,26 +34,26 @@
     <div class="pf-pending" id="pf-pending" hidden></div>
     <div class="pf-actions">
       <button class="btn trade-btn" type="button" data-open-trade>Trade</button>
-      <a class="btn ghost" href="index.html#call-h">🔮 Make a call</a>
-      <button class="btn ghost" type="button" id="invite-copy-2">🏁 Challenge a friend</button>
+      <a class="btn ghost paused" href="index.html#call-h">🔮 Make a call</a>
+      <button class="btn ghost paused" type="button" id="invite-copy-2">🏁 Challenge a friend</button>
     </div>
   </section>
 
     <aside class="rh-side">
-      <section class="card play-card">
+      <section class="card play-card" data-pane="portfolio">
         <div class="pc-head"><h2>Your stocks</h2><button class="mini" type="button" data-open-trade>+ Buy</button></div>
         <ul class="holdings" id="pf-pos"></ul>
-        <div class="coach" id="coach"></div>
+        <div class="coach paused" id="coach"></div>
       </section>
 
-      <section class="card play-card" id="watch-card" hidden>
+      <section class="card play-card" id="watch-card" data-pane="portfolio" hidden>
         <div class="pc-head"><h2>☆ Watchlist</h2><a class="mini" href="index.html">Edit on Today</a></div>
         <ul class="holdings" id="pf-watch"></ul>
       </section>
 
-      <div id="lb-slot"></div>
+      <div id="lb-slot" data-pane="friends"></div>
 
-      <section class="card play-card">
+      <section class="card play-card" data-pane="portfolio">
         <div class="pc-head"><h2>Recent orders</h2></div>
         <ul class="olist" id="pf-orders"></ul>
         <button class="side-link more-btn" type="button" data-showall="#pf-orders" hidden>Show all orders</button>
@@ -61,9 +61,9 @@
     </aside>
 
     <div class="rh-rest">
-      <h2 class="play-sec">Today’s games</h2>
-      <div class="play-grid">
-      <section class="card play-card range-card" id="range">
+      <h2 class="play-sec paused" data-pane="games">Today’s games</h2>
+      <div class="play-grid one-col" data-pane="games">
+      <section class="card play-card range-card paused" id="range">
         <div class="pc-head"><h2>🎯 Daily range</h2><button class="info" type="button" data-tip="A classic trading-interview game. Pick a range you're 90% sure the S&P 500 will close inside. Tight and right scores the most; a miss costs 20× the distance you missed by, so a huge 'safe' range scores nothing. Scored after the 4 pm ET close: up to 100 points, worth $2 each." aria-label="How the range game works">i</button></div>
         <p class="rg-q" id="rg-q">Loading today's question…</p>
         <div class="rg-viz" id="rg-viz" aria-hidden="true"><div class="rg-band" id="rg-band"></div><div class="rg-now" id="rg-now"></div></div>
@@ -83,26 +83,26 @@
       </section>
       </div>
 
-      <section class="card play-card" id="stats">
+      <section class="card play-card paused" id="stats" data-pane="games">
         <div class="pc-head"><h2>📐 Your stats</h2><button class="info" type="button" data-tip="Beat the market: every trade you make is mirrored, dollar for dollar at the same moment, into SPY (an S&P 500 fund). Alpha is how much better or worse you did. Sharpe: your average daily return divided by how bumpy it was, yearly. Above 1 is good. Max drawdown: your biggest drop from a high point. Rewards don't count as returns." aria-label="What these stats mean">i</button></div>
         <div class="qs-grid" id="qs-grid"></div>
       </section>
 
-      <h2 class="play-sec">Friends</h2>
-      <div class="social-grid">
-      <section class="card play-card feed-card">
+      <h2 class="play-sec paused" data-pane="friends">Friends</h2>
+      <div class="social-grid one-col">
+      <section class="card play-card feed-card paused" data-pane="friends">
         <div class="pc-head"><h2>📣 Friends’ activity</h2><span class="muted small" id="feed-note"></span></div>
         <ul class="ffeed" id="friend-feed"></ul>
         <button class="side-link more-btn" type="button" data-showall="#friend-feed" hidden>Show more</button>
       </section>
 
       <div class="social-side">
-      <section class="card play-card race-card">
+      <section class="card play-card race-card paused" data-pane="friends">
         <div class="pc-head"><h2>🏁 Friends race</h2><span class="muted small" id="race-note"></span></div>
         <div class="race" id="race"></div>
       </section>
 
-      <section class="card play-card">
+      <section class="card play-card paused" data-pane="friends">
         <div class="pc-head"><h2>👥 Find friends</h2><button class="mini" type="button" data-edit-username>You: <span data-me-username>…</span></button></div>
         <div class="invite">
           <label class="small muted" for="invite-link">Your invite link: friends who open it follow you</label>
@@ -115,7 +115,7 @@
         <div class="friends" id="friends-list"></div>
       </section>
 
-      <section class="card play-card earn-card">
+      <section class="card play-card earn-card" data-pane="portfolio">
         <div class="pc-head"><h2>💰 Earn play money</h2><span class="muted small" id="earn-total"></span></div>
         <ul class="earn-chips">
           <li>🧠 Quiz answer right <b>+$100</b></li>
@@ -131,12 +131,12 @@
       </div>
       </div>
 
-      <div id="tb-slot"></div>
+      <div id="tb-slot" data-pane="games"></div>
     </div>
   </div>
 </div>
 
-<section class="card play-card bot-card" id="trendbot" hidden>
+<section class="card play-card bot-card paused" id="trendbot" hidden>
   <div class="pc-head"><h2>🤖 TrendBot</h2><span class="muted small" id="tb-when"></span></div>
   <p class="bot-intro">A robot player trading with a famous <b>100-point chart checklist</b> from a popular open-source trading tool.
     Same $10,000, same real prices, no learning bonuses. <b>Can a trading formula beat you, or the S&amp;P 500?</b></p>
@@ -168,8 +168,6 @@
     <select id="lb-pick">
       <option value="portfolio">💼 Investment return</option>
       <option value="networth">💰 Net worth</option>
-      <option value="skill">⚖️ Skill vs the S&amp;P 500</option>
-      <option value="range">🎯 Daily range score</option>
       <option value="calls">🔮 Forecasting skill</option>
       <option value="streak">🔥 Learning streak</option>
       <option value="quiz">🧠 Quiz answers</option>

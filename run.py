@@ -26,6 +26,7 @@ ITEMS, BRIEFS, TRANSCRIPTS, MARKET = DATA / "items", DATA / "briefs", DATA / "tr
 HOT, QUIZ, AUDIO, ECON = DATA / "hot", DATA / "quiz", DATA / "audio", DATA / "econ"
 RUNLOG = DATA / "runlog"  # what each run did and what went wrong, for the owner's status email (digest/status_email.py)
 HOT_EARLIER = DATA / "hot_earlier"  # the morning's top stories, kept when the midday update replaces them
+HEADLINES = DATA / "headlines"  # newsroom headlines refreshed about hourly in market hours (no AI), for "Why stocks moved"
 STATE = DATA / "state.json"
 
 
@@ -184,6 +185,25 @@ def write_hot(today: str, cfg: dict):
     fix_spellings(today, [h["title"] + " " + h["blurb"] for h in scanned])
 
 
+def write_headlines(today: str, cfg: dict, every_min: int = 55) -> bool:
+    """Fetch the newsrooms' latest headlines (plain RSS, no AI) at most about once an hour. "Why stocks moved" matches
+    an afternoon jump to its news through these, between the morning and midday AI runs."""
+    import time
+    from digest import hours, news
+    path = HEADLINES / f"{today}.json"
+    if path.exists() and time.time() - json.loads(path.read_text()).get("fetched_at", 0) < every_min * 60:
+        return False
+    items = news.collect(cfg.get("news", []))
+    if not items:
+        return False
+    HEADLINES.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps({"date": today, "fetched_at": int(time.time()),
+                                "updated": dt.datetime.now(hours.NY).strftime("%-I:%M %p").lower() + " ET",
+                                "items": items}, indent=1))
+    print(f"Headlines: {len(items)} from {len(cfg.get('news', []))} newsrooms")
+    return True
+
+
 def fix_spellings(today: str, reference: list[str]):
     """Correct names the audio transcription misspelled, using how today's newsroom headlines spell them."""
     from digest import checks
@@ -326,6 +346,7 @@ def main():
     ap.add_argument("--source", help="only this source id")
     ap.add_argument("--limit", type=int, default=2, help="max new items per source")
     ap.add_argument("--no-score", action="store_true", help="leave scoring forecasts to a later --claims run")
+    ap.add_argument("--score-only", action="store_true", help="with --claims: only score due forecasts, don't read episodes for new ones")
     ap.add_argument("--max-minutes", type=float, help="stop starting new episodes after this long (the rest wait for "
                                                       "the next run), so a time-limited cloud job still finishes the day")
     args = ap.parse_args()
@@ -348,6 +369,10 @@ def main():
             today = dt.datetime.now(hours.NY).date().isoformat()
         if args.hot_only:
             write_hot(today, cfg)
+        try:
+            write_headlines(today, cfg)
+        except Exception as e:  # a slow or broken feed must never block the price update
+            print(f"! headlines: {e}")
         write_market(today, cfg)
         write_econ(today)
         build.build(ROOT)
@@ -365,7 +390,8 @@ def main():
         return
     if args.claims:
         from digest import claims
-        backfill_claims()
+        if not args.score_only:
+            backfill_claims()
         claims.resolve()
         build.build(ROOT)
         return

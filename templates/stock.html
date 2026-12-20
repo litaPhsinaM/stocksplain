@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+{% set active = 'today' %}
+{% set up = last.change_pct >= 0 %}
+{% set dirword = 'up' if up else 'down' %}
+{% block title %}Why is {{ coname }} ({{ sym }}) stock {{ dirword }}{{ ' today' if is_today }}? · Stocksplain{% endblock %}
+{% block description %}{{ coname }} ({{ sym }}) {{ '%+.1f'|format(last.change_pct) }}% on {{ pretty(last.date) }}: {{ last.reason.title|truncate(120, false, '…') }} Every {{ sym }} move we've explained, in plain English.{% endblock %}
+{% block jsonld %}<script type="application/ld+json">{{ {
+  "@context": "https://schema.org", "@type": "Article", "headline": ("Why is " ~ coname ~ " (" ~ sym ~ ") stock " ~ dirword ~ "?")[:110],
+  "description": last.reason.title, "dateModified": last.date, "url": canonical, "isAccessibleForFree": true, "inLanguage": "en",
+  "about": {"@type": "Corporation", "name": coname, "tickerSymbol": sym},
+  "publisher": {"@type": "Organization", "name": "Stocksplain", "url": site_url, "logo": {"@type": "ImageObject", "url": site_url ~ "icons/icon-512.png"}}
+}|tojson }}</script>{% endblock %}
+{% block content %}
+{% macro move_card(m, big=false) %}{% set u = m.change_pct >= 0 %}{% set r = m.reason %}{% set l = lesson_by_id.get(m.lesson) %}
+<article class="card wm-item{% if big %} sk-big{% endif %}">
+  <div class="wm-top">
+    <span class="wm-co"><b class="wm-name">{{ pretty(m.date) }}</b><span class="co-sym">{% if m.price %}closed near ${{ '%.2f'|format(m.price) }}{% endif %}</span></span>
+    <span class="wm-px"><span class="chg {{ 'up' if u else 'down' }}"><span aria-hidden="true">{{ '▲' if u else '▼' }}</span> {{ '%+.1f'|format(m.change_pct) }}%</span></span>
+  </div>
+  {% if m.vs_market is not none %}<div class="wm-vs small">{% if m.vs_market|abs < 0.5 %}In line with the S&amp;P 500{% else %}{{ '%.1f'|format(m.vs_market|abs) }} points {{ 'better' if m.vs_market > 0 else 'worse' }} than the S&amp;P 500{% endif %}</div>{% endif %}
+  <p class="wm-what"><span class="wm-k">What happened</span>{{ r.title }}{% if r.text and r.text != r.title %}. {{ r.text }}{% endif %}</p>
+  {% if big and r.why %}<p class="wm-why"><span class="wm-k">Why it matters</span>{{ r.why }}</p>{% endif %}
+  <div class="wm-foot">
+    <span class="wm-src small">{% for h in r.links %}<a href="{{ h.url }}" target="_blank" rel="noopener">{{ h.source }}</a>{% if not loop.last %} · {% endif %}{% endfor %}{% if not r.links and r.source %}{{ r.source }}{% endif %}</span>
+    {% if l %}<a class="wm-lesson small" href="{{ prefix }}lessons/{{ l.slug }}.html">📘 {{ l.title }} →</a>{% endif %}
+  </div>
+</article>
+{% endmacro %}
+<nav class="crumbs small muted" aria-label="Breadcrumb"><a href="{{ prefix }}index.html">Today</a> › <a href="{{ prefix }}stocks/">Why stocks moved</a> › {{ sym }}</nav>
+<header class="stk-head">
+  <div class="eyebrow">Why it moved · {{ sym }}</div>
+  <h1>Why is {{ coname }} stock {{ dirword }}{{ ' today' if is_today }}?</h1>
+  <p class="lede">{{ coname }} ({{ sym }}) {{ 'rose' if up else 'fell' }} <b class="{{ 'pos' if up else 'neg' }}">{{ '%+.1f'|format(last.change_pct) }}%</b> on {{ pretty(last.date) }}. Here’s the news reported around the move, in plain English.</p>
+  {% if co.history %}{% set path = co.history[-60:]|map(attribute=1)|list|spark(320, 60) %}{% if path %}
+  <svg class="stk-chart {{ 'up' if (co.history[-1][1] >= co.history[-60:][0][1]) else 'down' }}" viewBox="-2 -2 324 64" aria-label="{{ sym }} price, last 3 months"><path d="{{ path }}"/></svg>
+  <p class="muted small">Last 3 months of closing prices.</p>{% endif %}{% endif %}
+</header>
+{{ move_card(last, true) }}
+{% if hist|length > 1 %}
+<h2 class="section-title">Earlier {{ sym }} moves, explained</h2>
+<div class="wm-list stk-hist">{% for m in hist[1:] %}{{ move_card(m) }}{% endfor %}</div>
+{% endif %}
+<p class="wm-note muted small stk-note">Each move is shown next to the news reported around it. Prices move for many reasons, so this is context, not proof of the cause. For learning only, not investment advice: we never say what to buy or sell.</p>
+<p><a class="btn ghost" href="{{ prefix }}index.html#wm-h">All of today’s moves →</a> <a class="btn ghost" href="{{ prefix }}stocks/">Every stock we’ve explained</a></p>
+{% endblock %}

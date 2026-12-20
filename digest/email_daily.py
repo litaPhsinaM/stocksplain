@@ -36,6 +36,28 @@ def _moves(day: str, market: dict | None, limit: int = 3) -> list[dict]:
     return why_moved(market, [_load("hot", day), _load("hot", prev) if prev else None], items, limit)
 
 
+def _watch(day: str, market: dict | None, stars: list[str]) -> list[dict]:
+    """One row per starred stock: its move, and the news behind it when we found some (same matcher as the site)."""
+    if not market or not stars:
+        return []
+    prev = max((p.stem for p in (DATA / "hot").glob("*.json") if p.stem < day), default=None)
+    items = [i for i in (json.loads(p.read_text()) for p in (DATA / "items").glob("*.json")) if i.get("digest_date") == day]
+    heads = _load("headlines", day)
+    fresh = {"topics": [], "headlines": {}, "latest": heads["items"]} if heads else None
+    found = {m["symbol"]: m for m in why_moved(market, [_load("hot", day), fresh, _load("hot", prev) if prev else None],
+                                               items, limit=50, only=set(stars), min_move=0)}
+    quotes = {q["symbol"]: q for q in market.get("companies", []) + market.get("funds", []) + market.get("universe", [])}
+    rows = []
+    for sym in stars[:8]:
+        q = quotes.get(sym)
+        if not q or q.get("change_pct") is None:
+            continue
+        m = found.get(sym)
+        rows.append({"symbol": sym, "name": (m or {}).get("name") or q.get("name") or sym, "change_pct": q["change_pct"],
+                     "reason": m["reason"]["title"] if m else None})
+    return rows
+
+
 def _long_date(day: str) -> str:
     import datetime as dt
     d = dt.date.fromisoformat(day)
@@ -76,7 +98,7 @@ def subject_line(topics: list[dict], idx: list[dict], day: str) -> str:
     return lead + more + mk
 
 
-def compose(day: str) -> dict | None:
+def compose(day: str, stars: list[str] | None = None) -> dict | None:
     """Subject, preview line, plain text and HTML (with an {UNSUB} placeholder) for one day, or None if there's
     nothing to send. Everything comes from the day's published (already checked) files: no new AI writing here."""
     brief, hot, market, quiz = _load("briefs", day), _load("hot", day), _load("market", day), _load("quiz", day)
@@ -92,13 +114,22 @@ def compose(day: str) -> dict | None:
     pct = lambda x: f"{x:+.1f}%".replace("-", "−")
 
     moves = _moves(day, market)
+    watch = _watch(day, market, stars or [])
+    spx = next((i["change_pct"] for i in idx if i["symbol"] == "^GSPC"), None)
     subject = subject_line(topics, idx, day)
     preview = f"Quiz: {q['question']} Tap to answer." if q else _first_sentence(lede)
+    if watch:  # the inbox preview leads with their own stocks
+        preview = "Your stocks: " + " · ".join(f"{w['symbol']} {pct(w['change_pct'])}" for w in watch[:4])
 
     # ---- plain text ----
     text = [f"Stocksplain · {_long_date(day)} · 3-minute read", ""]
     if idx:
         text += ["Markets (previous close): " + " · ".join(f"{INDEXES[i['symbol']]} {pct(i['change_pct'])}" for i in idx), ""]
+    if watch:
+        text += ["YOUR STOCKS"]
+        for w in watch:
+            text += [f"{w['name']} ({w['symbol']}) {pct(w['change_pct'])}: " + (w["reason"] or "no company-specific news found; it moved with the market.")]
+        text += [""]
     if moves:
         text += ["WHY STOCKS MOVED"]
         for m in moves:
@@ -133,6 +164,13 @@ def compose(day: str) -> dict | None:
 <div style="font:700 15px {F};color:#1b1b19">{e(m['name'])} <span style="font-weight:400;color:#8a8983">{e(m['symbol'])}</span>
 <b style="float:right;color:{'#17714f' if m['change_pct'] >= 0 else '#b3261e'}">{'▲' if m['change_pct'] >= 0 else '▼'}&nbsp;{pct(m['change_pct'])}</b></div>
 <div style="font:14px/1.45 {F};color:#45443f;margin-top:4px">{e(m['reason']['title'])}</div></a></td></tr>""" for m in moves)
+    w_rows = "".join(
+        f"""<tr><td style="padding:9px 0;border-top:1px solid #ecebe6"><a href="{link('#wm-h')}" style="text-decoration:none;color:#1b1b19">
+<div style="font:700 15px {F};color:#1b1b19">☆ {e(w['name'])} <span style="font-weight:400;color:#8a8983">{e(w['symbol'])}</span>
+<b style="float:right;color:{'#17714f' if w['change_pct'] >= 0 else '#b3261e'}">{'▲' if w['change_pct'] >= 0 else '▼'}&nbsp;{pct(w['change_pct'])}</b></div>
+<div style="font:14px/1.45 {F};color:{'#45443f' if w['reason'] else '#8a8983'};margin-top:3px">{e(w['reason'] or 'No company-specific news found; it moved with the market.')}</div></a></td></tr>""" for w in watch)
+    watch_html = "" if not watch else f"""<tr><td style="padding:16px 0 6px;font:800 12px {F};color:#6b6a64;letter-spacing:.08em">YOUR STOCKS</td></tr>
+<tr><td><table role="presentation" width="100%" cellpadding="0" cellspacing="0">{w_rows}</table></td></tr>"""
     moves_html = "" if not moves else f"""<tr><td style="padding:16px 0 6px;font:800 12px {F};color:#6b6a64;letter-spacing:.08em">WHY STOCKS MOVED</td></tr>
 <tr><td><table role="presentation" width="100%" cellpadding="0" cellspacing="0">{mv_rows}</table>
 <div style="font:12px {F};color:#8a8983;margin-top:6px">Each move next to the news reported around it: context, not proof of the cause.</div></td></tr>"""
@@ -147,7 +185,7 @@ def compose(day: str) -> dict | None:
 <div style="font:15px/1.5 {F};color:#33332f">{e(_first_sentence(concept.get('explanation', '')))}</div>
 <a href="{link()}" style="display:inline-block;margin-top:8px;font:700 14px {F};color:#17714f;text-decoration:none">Learn it in 60 seconds →</a></td></tr>
 <tr><td height="18"></td></tr>"""
-    body = f"""<!doctype html><html><head><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light only"></head>
+    body = f"""<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light only"></head>
 <body style="margin:0;background:#f4f3ef">
 <div style="display:none;max-height:0;overflow:hidden;opacity:0">{e(preview)}{'&#847;&zwnj;&nbsp;' * 60}</div>
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#f4f3ef"><tr><td align="center" style="padding:18px 10px">
@@ -156,6 +194,7 @@ def compose(day: str) -> dict | None:
 <tr><td><a href="{link()}" style="font:800 21px Georgia,serif;color:#1b1b19;text-decoration:none">📈 Stocksplain</a>
 <div style="font:13px {F};color:#6b6a64;margin-top:4px">{e(_long_date(day))} · 3-minute read</div></td></tr>
 {f'<tr><td style="padding:14px 0 4px">{mk_html}<div style="font:12px {F};color:#8a8983;margin-top:5px">Previous close</div></td></tr>' if mk_html else ''}
+{watch_html}
 {moves_html}
 <tr><td style="padding:16px 0 6px;font:800 12px {F};color:#6b6a64;letter-spacing:.08em">TODAY'S STORIES</td></tr>
 <tr><td><table role="presentation" width="100%" cellpadding="0" cellspacing="0">{rows}</table></td></tr>
@@ -169,9 +208,11 @@ You get this because you turned on the daily email at stocksplain.app. <a href="
     return {"subject": subject, "preview": preview, "text": "\n".join(text), "html": body}
 
 
-def recipients(conn, day: str) -> list[tuple[str, str, str]]:
+def recipients(conn, day: str) -> list[tuple[str, str, str, list]]:
     return conn.execute("""
-        select p.user_id::text, u.email, p.token::text from public.email_prefs p join auth.users u on u.id = p.user_id
+        select p.user_id::text, u.email, p.token::text, coalesce(st.state->'stars', '[]'::jsonb)
+        from public.email_prefs p join auth.users u on u.id = p.user_id
+        left join public.user_state st on st.user_id = p.user_id
         where p.daily and u.email is not null and u.email_confirmed_at is not null
           and (p.last_sent is null or p.last_sent < %s::date)""", (day,)).fetchall()
 
@@ -196,16 +237,18 @@ def send(day: str, db_url: str, dry_run: bool = False) -> int:
         ctx = ssl.create_default_context()
         with smtplib.SMTP_SSL("smtp.gmail.com", 465, context=ctx, timeout=30) as s:
             s.login(user, pw)
-            for uid, email, token in people:
+            for uid, email, token, stars in people:
                 unsub = f"{SITE}unsubscribe.html?t={token}"
+                mine = compose(day, [s for s in (stars or []) if isinstance(s, str)]) if stars else msg  # adds "Your stocks"
+                mine = mine or msg
                 m = EmailMessage()
                 m["From"] = formataddr(("Stocksplain", user))
                 m["To"] = email
-                m["Subject"] = msg["subject"]
+                m["Subject"] = mine["subject"]
                 m["Message-ID"] = make_msgid(domain="stocksplain.app")
                 m["List-Unsubscribe"] = f"<{unsub}>, <mailto:{user}?subject=unsubscribe>"
-                m.set_content(msg["text"].replace("{UNSUB}", unsub))
-                m.add_alternative(msg["html"].replace("{UNSUB}", unsub), subtype="html")
+                m.set_content(mine["text"].replace("{UNSUB}", unsub))
+                m.add_alternative(mine["html"].replace("{UNSUB}", unsub), subtype="html")
                 try:
                     s.send_message(m)
                 except smtplib.SMTPException as ex:

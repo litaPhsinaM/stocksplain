@@ -41,6 +41,7 @@ Supabase pg_cron (the clock)
  ├─ 5:30 am ET weekdays → .github/workflows/daily.yml: podcast RSS → Gemini transcript + summary → checks →
  │                         brief, hot topics, quiz, Kokoro audio, forecasts → commit data/ → publish
  ├─ every 15 min, market hours → prices.yml: Yahoo → Supabase prices (fills paper trades, settles calls) → publish
+ │                         (+ about hourly: newsroom RSS → data/headlines/<date>.json, no AI, for "Why stocks moved")
  └─ after the close → public.after_close(): range-game scoring + portfolio snapshots (Sharpe, drawdown)
 GitHub Pages: static site built by digest/build.py from templates/ + data/
 ```
@@ -55,6 +56,28 @@ GitHub Pages: static site built by digest/build.py from templates/ + data/
 - `mobile/`: Capacitor shell that loads the live site (Android + iOS; iOS needs `SceneDelegate.swift` for iOS 27).
 - `scripts/daily.sh`: offline Mac fallback (Whisper + Ollama qwen3:14b).
 - `docs/ideas-from-daily-stock-analysis.md`: the prioritized feature backlog.
+
+## Product focus (Dec 2026): "why your stock moved, in plain English"
+
+- `digest/moves.py` `why_moved()`: pairs each move ≥1.5% (or ≥1.5 pts vs the S&P 500) with already-checked text, in
+  order: hot topic tagged with the ticker → newsroom headline (incl. hourly `data/headlines`) → podcast key point.
+  **No AI and no guessing**: no matching news = no card. Matching rules (all tested in `tests/test_moves.py`): the
+  company must lead the headline/point; roundups ("biggest moves…") are skipped; a bare ticker only counts as
+  `(LNG)`/`$LNG`; "analyst *of* Deutsche Bank" doesn't count; generic first words (Central, Best, Charter…) aren't
+  aliases. Always label it "context, not proof of the cause".
+- Used by: Today's "Why stocks moved" (top of the page, "Updated" time, client-side **New** badge via `wm_seen`),
+  per-stock pages `site/stocks/<SYM>.html` + `stocks/index.html` (built in `build.py` from every market day, in the
+  sitemap), Learn's "Today's market" chips, and the daily email (top 3 moves + a personal "Your stocks" block from
+  `user_state.state.stars`).
+- If Gemini is down: prices, moves and hourly headlines keep working (no AI). AI jobs fall back Gemini models →
+  Groq → Claude (`summarize.py`). The About page FAQ explains this to users; keep it in step with features.
+
+## Navigation (Dec 2026)
+
+Four sections: Today · Learn · Play · About (`group` in `base.html` maps each page's `active`, which also picks its
+scripts). Sub-tabs (`.subnav`): Today | Past days, Lessons | Words, Portfolio | Games | Friends | Scorecard,
+About | Sources. Play shows one pane at a time (`data-pane`, switched in features.js; `#range`/`#lb` open their pane).
+Learn = simple catalogue + step player (`learn.js`); lesson 1 free, 2–29 need a free sign-in (+$500 play money each).
 
 ## Gotchas learned the hard way
 

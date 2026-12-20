@@ -51,7 +51,8 @@ jobs:
           SUPABASE_DB_URL: ${{ secrets.SUPABASE_DB_URL }}
         run: python run.py --market-only
       - name: TrendBot (once a day, after 3:45 pm ET)
-        if: steps.open.outputs.run == 'yes'
+        # PAUSED (Dec 2026) while the Play page hides TrendBot; to restore, put back: if: steps.open.outputs.run == 'yes'
+        if: false
         continue-on-error: true   # the robot player must never block the price update
         timeout-minutes: 6
         env:
@@ -65,10 +66,13 @@ jobs:
           git config user.name "market-digest-bot"
           git config user.email "market-digest-bot@users.noreply.github.com"
           f="data/market/$(TZ=America/New_York date +%F).json"
+          h="data/headlines/$(TZ=America/New_York date +%F).json"   # refreshed about hourly by run.py (no AI)
           [ -f "$f" ] || { echo "No snapshot written, nothing to save."; exit 0; }
           cp "$f" "$RUNNER_TEMP/snap.json"
+          [ -f "$h" ] && cp "$h" "$RUNNER_TEMP/heads.json"
           for i in 1 2 3 4 5; do
             git fetch -q origin main && git reset -q --hard origin/main && cp "$RUNNER_TEMP/snap.json" "$f" && git add "$f"
+            if [ -f "$RUNNER_TEMP/heads.json" ]; then mkdir -p data/headlines && cp "$RUNNER_TEMP/heads.json" "$h" && git add "$h"; fi
             git diff --cached --quiet && break
             git commit -qm "Prices $(TZ=America/New_York date '+%F %H:%M') ET [skip ci]" && git push -q origin HEAD:main && break
             sleep $((i * 5))

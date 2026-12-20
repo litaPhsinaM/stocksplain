@@ -47,3 +47,39 @@ def test_lesson_rules_and_spark():
     assert lesson_for("Fed signals rate cut") == "l13"
     assert lesson_for("Company wins a big contract") == "l09"
     assert spark_path([1]) == "" and spark_path([1, 2, 3]).startswith("M0.0,")
+
+
+def test_roundups_and_passing_mentions_are_ignored():
+    m = _mkt([{"symbol": "META", "name": "Meta Platforms, Inc.", "change_pct": 3, "price": 1},
+              {"symbol": "LEN", "name": "Lennar Corporation", "change_pct": 4, "price": 1},
+              {"symbol": "CENT", "name": "Central Garden & Pet Company", "change_pct": 3, "price": 1}])
+    heads = [{"title": "Google launches Gemini agent to compete with Meta, OpenAI", "source": "A", "url": "u1"},
+             {"title": "Stocks making the biggest moves Thursday: Lennar, Nvidia & more", "source": "B", "url": "u2"},
+             {"title": "Pablo Hernández de Cos set to lead European Central Bank", "source": "C", "url": "u3"}]
+    assert why_moved(m, [{"topics": [], "headlines": {}, "latest": heads}], []) == []
+
+
+def test_tagged_story_belongs_to_its_tickers():
+    hot = {"topics": [{"title": "Micron secures supply deal with Apple", "explanation": "x.", "why_it_matters": "",
+                       "tickers": ["MU"], "headline_ids": []}], "headlines": {}}
+    m = _mkt([{"symbol": "AAPL", "name": "Apple Inc.", "change_pct": 3, "price": 1}])
+    assert why_moved(m, [hot], []) == []
+
+
+def test_bare_ticker_words_and_employers_do_not_match():
+    m = _mkt([{"symbol": "LNG", "name": "Cheniere Energy, Inc.", "change_pct": 3, "price": 1},
+              {"symbol": "DB", "name": "Deutsche Bank AG", "change_pct": -3, "price": 1}])
+    item = {"id": "e", "source_name": "P", "summary": {"key_points": [
+        {"point": "US LNG suppliers are benefiting from disruptions.", "why_it_matters": "x"},
+        {"point": "Binky Chadha of Deutsche Bank set a 9,000 target.", "why_it_matters": "x"}]}}
+    assert why_moved(m, [None], [item]) == []
+    hot = {"topics": [], "headlines": {}, "latest": [{"title": "Cheniere (LNG) jumps on export deal", "source": "A", "url": "u"}]}
+    assert why_moved(m, [hot], [])[0]["symbol"] == "LNG"
+
+
+def test_works_with_no_ai_output_at_all():
+    """Gemini down all day: no hot topics, no podcast summaries, only the hourly RSS headlines."""
+    m = _mkt([{"symbol": "MU", "name": "Micron Technology, Inc.", "change_pct": -6.2, "price": 1}])
+    fresh = {"topics": [], "headlines": {}, "latest": [{"title": "Micron slides after weak outlook", "source": "X", "url": "u"}]}
+    out = why_moved(m, [None, fresh, None], [])
+    assert out and out[0]["reason"]["kind"] == "headline"

@@ -683,6 +683,52 @@
     const all = list.classList.toggle("all");
     b.textContent = all ? "Show fewer" : `Show all ${list.children.length} companies`;
   });
+  // Play: one pane at a time (Portfolio / Games / Friends) from the sub-tabs; #range, #lb etc. open the pane they're in
+  const playApp = $(".play-app");
+  if (playApp && $("[data-pane-link]")) {  // panes are off while Games/Friends are paused (one simple Play page)
+    const PANES = ["portfolio", "games", "friends"];
+    const setPane = (p, fromClick) => {
+      playApp.dataset.show = p;
+      $$("[data-pane-link]").forEach((a) => (a.dataset.paneLink === p ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current")));
+      if (fromClick) { history.replaceState(null, "", "#" + p); scrollTo({ top: 0 }); MD.track("play_pane", { p }); }
+    };
+    const fromHash = () => {
+      const h = decodeURIComponent(location.hash.slice(1));
+      if (PANES.includes(h)) return h;
+      const el = h && document.getElementById(h);
+      const tag = el && (el.closest("[data-pane]") || (["lb"].includes(h) && { dataset: { pane: "friends" } }) || (h === "trendbot" && { dataset: { pane: "games" } }));
+      return tag ? tag.dataset.pane.split(" ")[0] : "portfolio";
+    };
+    setPane(fromHash());
+    addEventListener("hashchange", () => setPane(fromHash()));
+    document.addEventListener("click", (e) => {
+      const a = e.target.closest("[data-pane-link]");
+      if (!a) return;
+      e.preventDefault();
+      setPane(a.dataset.paneLink, true);
+    });
+  }
+  // Today: Market snapshot card, one panel at a time (Mood / Economy / Companies / Earnings)
+  const snap = $("[data-snap-box]");
+  if (snap) {
+    const pick = (k) => {
+      $$("[data-snap-tab]", snap).forEach((b) => b.setAttribute("aria-selected", b.dataset.snapTab === k));
+      $$("[data-snap]", snap).forEach((p) => (p.hidden = p.dataset.snap !== k));
+    };
+    snap.addEventListener("click", (e) => { const b = e.target.closest("[data-snap-tab]"); if (b) pick(b.dataset.snapTab); });
+    const first = $("[data-snap-tab]", snap);
+    first ? pick(first.dataset.snapTab) : (snap.hidden = true);
+  }
+  // Why stocks moved: badge the moves that weren't there on the last visit (first visit: nothing is "new")
+  const wmCards = $$("[data-wm-key]");
+  if (wmCards.length) {
+    const seen = store.get("wm_seen", null);
+    if (seen) wmCards.forEach((c) => {
+      if (!seen.includes(c.dataset.wmKey)) $(".wm-name", c)?.insertAdjacentHTML("beforeend", '<span class="wm-new">New</span>');
+    });
+    const keys = wmCards.map((c) => c.dataset.wmKey);
+    setTimeout(() => store.set("wm_seen", [...new Set([...keys, ...(seen || [])])].slice(0, 120)), 4000);
+  }
   // "Show N more moves" under Why stocks moved
   document.addEventListener("click", (e) => {
     const b = e.target.closest("[data-wm-more]");
