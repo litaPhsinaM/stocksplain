@@ -11,189 +11,56 @@
   "hasPart": lessons|map(attribute='title')|list
 } | tojson }}</script>{% endblock %}
 {% block content %}
-<section class="course-hero">
-  <div class="ch-main">
-    <div class="eyebrow">Free course · for complete beginners</div>
-    <h1>{{ course.title if course else "Start here: investing from zero" }}</h1>
-    <p class="lede">{{ course.intro if course else "A short course for complete beginners is on its way." }}</p>
-    {% if course %}
-    <ul class="ch-facts">
-      <li><b>{{ lessons|length }}</b> lessons</li><li><b>{{ course.units|length }}</b> units</li>
-      {% set mins = lessons|sum(attribute='minutes') %}<li><b>{{ mins // 60 }} h {{ mins % 60 }} min</b> in total, about {{ (mins / lessons|length)|round|int }} min each</li>
-      <li>A quiz in every lesson</li><li>Free, no ads</li>
-    </ul>
-    {% endif %}
-  </div>
-  {% if course %}
-  <div class="ch-card learn-progress" id="learn-progress" data-total="{{ lessons|length }}">
-    <div class="ch-prog">
-      <svg class="ring big" viewBox="0 0 36 36" aria-hidden="true"><circle class="ring-bg" cx="18" cy="18" r="15"/><circle class="ring-fg" id="lp-ring" cx="18" cy="18" r="15"/></svg>
-      <div><b><span id="lp-n">0</span> of {{ lessons|length }} lessons done</b><span class="muted small" id="lp-msg">About {{ lessons|sum(attribute='minutes') }} minutes in total, one a day is perfect</span></div>
-    </div>
-    <div class="ch-next"><span class="eyebrow" id="lp-next-k">Start here</span><b id="lp-next-title">{{ lessons[0].title }}</b>
-      <span class="muted small" id="lp-next-meta">Lesson 1 · {{ lessons[0].unit }} · {{ lessons[0].minutes }} min</span></div>
-    <button class="btn big-cta" type="button" id="lp-next">Start lesson 1 →</button>
-  </div>
-  {% endif %}
+{% if course %}
+<section class="lx-head">
+  <div class="eyebrow">Free course · for complete beginners</div>
+  <h1>Learn investing</h1>
+  <p class="lede">{{ lessons|length }} short lessons, about {{ (lessons|sum(attribute='minutes') / lessons|length)|round|int }} minutes each. Every lesson you finish earns <b class="pos">+$500</b> of play money for paper trading.</p>
 </section>
 
-{% if course and moves %}
-<section class="learn-news" aria-labelledby="ln-h">
-  <div class="sec-head"><h2 class="section-title" id="ln-h">Learn from today’s market</h2>
-    <a class="muted small" href="index.html#wm-h">All of today’s moves →</a></div>
-  <div class="ln-grid">
+<button class="card lx-continue" type="button" id="lx-continue" hidden>
+  <span class="lx-c-k" id="lx-c-k">Continue</span>
+  <span class="lx-c-t" id="lx-c-t"></span>
+  <span class="lx-c-bar"><i id="lx-c-bar"></i></span>
+  <span class="lx-c-go" aria-hidden="true">→</span>
+</button>
+
+{% if moves %}
+<div class="lx-today" aria-label="Learn from today's market">
+  <span class="lx-today-k">Today’s market</span>
   {% for m in moves %}{% set l = lesson_by_id.get(m.lesson) %}{% if l %}{% set up = m.change_pct >= 0 %}
-    <button class="card ln-card" type="button" data-lesson="{{ l.id }}">
-      <span class="ln-top"><b>{{ m.name }}</b><span class="chg {{ 'up' if up else 'down' }}"><span aria-hidden="true">{{ '▲' if up else '▼' }}</span> {{ '%+.1f'|format(m.change_pct) }}%</span></span>
-      <span class="ln-why">{{ m.reason.title }}</span>
-      <span class="ln-lesson">📘 Lesson {{ l.id[1:]|int }}: {{ l.title }} · {{ l.minutes }} min →</span>
-    </button>
+  <button class="lx-chip" type="button" data-lx-open="{{ l.id }}" title="{{ m.reason.title }}">{{ m.name }} <span class="{{ 'pos' if up else 'neg' }}">{{ '%+.1f'|format(m.change_pct) }}%</span> → Lesson {{ l.id[1:]|int }}</button>
   {% endif %}{% endfor %}
-  </div>
-</section>
+</div>
 {% endif %}
 
-{% if course %}
-<div class="course-layout">
-<div class="syllabus">
-{% for u in course.units %}{% set ui = loop.index %}
-<details class="unit-block" data-unit="{{ ui }}" open>
-  <summary>
-    <span class="ub-n" aria-hidden="true">{{ ui }}</span>
-    <span class="ub-head"><span class="ub-k">Unit {{ ui }} · {{ u.lessons|length }} lessons<span class="ub-min"> · {{ u.lessons|sum(attribute='minutes') }} min</span></span>
-      <b class="ub-title">{{ u.title }}</b><span class="ub-blurb">{{ u.blurb }}</span></span>
-    <span class="ub-prog"><span class="ub-count" data-unit-count>0/{{ u.lessons|length }}</span><span class="ub-bar"><i data-unit-bar></i></span></span>
-    <span class="ub-chev" aria-hidden="true"></span>
-  </summary>
-  <ol class="lesson-list">
+<div class="lx-cat" id="lx-cat">
+{% for u in course.units %}
+  <h2 class="lx-unit">{{ u.title }}</h2>
+  <ol class="lx-list">
   {% for l in u.lessons %}
-    <li><button class="lr" type="button" data-lesson="{{ l.id }}">
-      <span class="lr-st" aria-hidden="true"><span class="lr-num">{{ l.id[1:]|int }}</span></span>
-      <span class="lr-body"><span class="lr-title">{{ l.title }}</span><span class="lr-hook">{{ l.hook }}</span></span>
-      <span class="lr-side"><span class="lr-tag" data-tag></span><span class="lr-min">{{ l.minutes }} min</span></span>
-    </button></li>
+    <li class="card lx-row" data-lx-row="{{ l.id }}">
+      <span class="lx-n" aria-hidden="true">{{ l.id[1:]|int }}</span>
+      <span class="lx-t"><b>{{ l.title }}</b><span class="lx-meta">{{ l.minutes }} min<span class="lx-earn"> · +$500</span></span></span>
+      <button class="btn lx-go" type="button" data-lx-open="{{ l.id }}">Start</button>
+    </li>
   {% endfor %}
   </ol>
-</details>
 {% endfor %}
 </div>
 
-<aside class="course-side">
-  <section class="card side">
-    <h2 class="side-title">Your progress</h2>
-    <div class="cs-stats">
-      <div><b id="cs-done">0</b><span>lessons done</span></div>
-      <div><b id="cs-min">0</b><span>minutes learned</span></div>
-      <div><b id="cs-quiz">0</b><span>quiz answers right</span></div>
-      <div><b id="cs-units">0</b><span>units finished</span></div>
-    </div>
-    <p class="side-note">Progress saves on this device, and syncs across devices when you're signed in.</p>
-  </section>
+<p class="lx-foot muted small">Looking for a word? <a href="glossary.html">Open the glossary</a> · Lessons also have their own pages to read and share.</p>
 
-  {% if practice %}
-  <section class="card side" id="practice">
-    <h2 class="side-title">Practice by level <button class="info" type="button" data-tip="Original questions written to the topics of real finance programs and exams, from everyday money (FDIC/CFPB level) to analyst level (CFA Level I topics). Not affiliated with any of them." aria-label="About practice">i</button></h2>
-    <div class="lvl-list">
-    {% for key, emoji in [('foundation', '🟢'), ('intermediate', '🟡'), ('advanced', '🔴')] %}
-      <button class="lvl" type="button" data-level="{{ key }}">
-        <span class="lvl-top">{{ emoji }} <b>{{ key|capitalize }}</b><span class="lvl-best" data-best="{{ key }}"></span></span>
-        <span class="muted small">{{ practice.levels[key] }}</span>
-        <span class="small lvl-n">{{ practice.questions|selectattr('level', 'equalto', key)|list|length }} questions · 10 per round</span>
-      </button>
-    {% endfor %}
-    </div>
-  </section>
-  {% endif %}
-
-  <section class="card side cs-earn cs-guest" data-guest>
-    <h2 class="side-title">Practise with fake money</h2>
-    <p class="small">Sign in free to unlock paper trading: <b>$10,000 of play money</b> with real prices. Every lesson you finish adds
-      <b class="pos">+$500</b>, so learning grows your practice portfolio. No real money, ever.</p>
-    <button class="btn" type="button" data-signin-now>Sign in to unlock →</button>
-  </section>
-
-  <section class="card side cs-earn" data-need-auth hidden>
-    <h2 class="side-title">Learn and earn</h2>
-    <p class="small">Every lesson you finish adds <b class="pos">+$500</b> of play money to your portfolio, and every right answer in the daily quiz on Today
-      <b class="pos">+$100</b>. Lesson quiz answers count toward your quiz score. Use it to practise on <a href="play.html">Play</a>.</p>
-  </section>
-
-  <section class="card side">
-    <h2 class="side-title">Glossary</h2>
-    <p class="small">Every finance word from the lessons and the daily news, explained in plain English.</p>
-    <a class="side-link" href="glossary.html">Open the glossary →</a>
-  </section>
-</aside>
-</div>
-
-{% if practice %}
-<script type="application/json" id="practice-data">{{ practice.questions|tojson }}</script>
-<dialog class="sheet practice-run" id="practice-run" aria-label="Practice round">
-  <article class="ep">
-    <div class="sheet-grab" aria-hidden="true"></div>
-    <header class="ep-head"><span class="avatar s3" aria-hidden="true">✎</span>
-      <div class="ep-who"><div class="ep-src" id="pr-title">Practice</div><div class="ep-meta" id="pr-meta"></div></div>
-      <button class="close" type="button" data-sheet-close aria-label="Close">×</button></header>
-    <div class="pr-bar"><span id="pr-bar"></span></div>
-    <div id="pr-q"></div>
-    <footer class="sheet-foot"><button class="btn" type="button" id="pr-next" disabled>Next question →</button></footer>
-  </article>
-</dialog>
-{% endif %}
-
-{% for l in lessons %}
-<dialog class="sheet lesson" id="{{ l.id }}" aria-labelledby="{{ l.id }}-h" data-lesson-id="{{ l.id }}">
-<div class="read-bar" aria-hidden="true"><span></span></div>
-<article class="ep">
-  <div class="sheet-grab" aria-hidden="true"></div>
-  <header class="ep-head">
-    <span class="avatar s1" aria-hidden="true">{{ l.id[1:]|int }}</span>
-    <div class="ep-who"><div class="ep-src">{{ l.unit }}</div><div class="ep-meta">Lesson {{ l.id[1:]|int }} of {{ lessons|length }} · {{ l.minutes }} min</div></div>
-    <button class="close" type="button" data-sheet-close aria-label="Close">×</button>
-  </header>
-  <h3 class="ep-title" id="{{ l.id }}-h">{{ l.title }}</h3>
-  {% for sec in l.sections %}
-  <h4>{{ sec.heading }}</h4>
-  {% for para in sec.body %}<p class="lp">{{ para|bold }}</p>{% endfor %}
-  {% endfor %}
-  {% if l.example %}
-  <div class="example"><div class="eyebrow">Example: {{ l.example.title }}</div>{% for para in l.example.body %}<p>{{ para|bold }}</p>{% endfor %}</div>
-  {% endif %}
-  {% if l.key_terms %}
-  <h4>Key terms</h4>
-  <dl class="terms">{% for t in l.key_terms %}<div class="term"><dt>{{ t.term }}</dt><dd>{{ t.definition }}</dd></div>{% endfor %}</dl>
-  {% endif %}
-  <div class="lesson"><div class="eyebrow">Remember</div><p>{{ l.takeaway }}</p></div>
-  {% if l.try_it %}<div class="tryit"><span aria-hidden="true">👉</span><div><b>Try it</b><p>{{ l.try_it }}</p></div></div>{% endif %}
-
-  <div class="lquiz" data-lesson-quiz="{{ l.id }}">
-    <h4>Check yourself</h4>
-    {% for q in l.quiz %}
-    <div class="q" data-q="{{ loop.index0 }}" data-answer="{{ q.answer }}">
-      <p class="q-text"><span class="q-n">{{ loop.index }}</span><span>{{ q.question }}{% if q.difficulty %} <span class="diff d-{{ q.difficulty }}">{{ q.difficulty }}</span>{% endif %}</span></p>
-      <div class="q-opts">{% for o in q.options %}<button type="button" class="q-opt" data-opt="{{ loop.index0 }}"><span class="q-key">{{ 'ABCD'[loop.index0] }}</span>{{ o }}</button>{% endfor %}</div>
-      <p class="q-exp" hidden>{{ q.explanation }}</p>
-    </div>
-    {% endfor %}
+<script type="application/json" id="lx-data">{{ lessons|tojson }}</script>
+<dialog class="lx-player" id="lx-player" aria-label="Lesson">
+  <div class="lx-p-top">
+    <button class="close" type="button" data-lx-close aria-label="Close lesson">×</button>
+    <span class="lx-p-bar"><i id="lx-p-bar"></i></span>
+    <span class="lx-p-n" id="lx-p-n"></span>
   </div>
-
-  {% if l.resources %}
-  <h4>Go deeper <span class="h4-note">free, from the source</span></h4>
-  <ul class="res">
-    {% for r in l.resources %}<li><a href="{{ r.url }}" target="_blank" rel="noopener">
-      <span class="res-type t-{{ r.type }}">{{ {'article': '📄', 'video': '🎬', 'course': '🎓', 'exam': '📝', 'tool': '🧮'}.get(r.type, '🔗') }}</span>
-      <span class="res-main"><b>{{ r.title }}</b><span class="muted small">{{ r.publisher }} · {{ r.type }}</span></span>
-      {% if r.level %}<span class="diff d-{{ r.level }}">{{ r.level }}</span>{% endif %}</a></li>{% endfor %}
-  </ul>
-  {% endif %}
-
-  <footer class="sheet-foot">
-    <button class="readbtn big" type="button" data-complete="{{ l.id }}" aria-pressed="false"><span class="chk" aria-hidden="true">✓</span> <span class="lbl">Complete lesson</span></button>
-    <button class="btn ghost" type="button" data-next-lesson>Next →</button>
-  </footer>
-</article>
+  <div class="lx-p-body" id="lx-p-body"></div>
+  <div class="lx-p-foot"><button class="btn lx-p-next" type="button" id="lx-p-next">Continue</button></div>
 </dialog>
-{% endfor %}
 {% else %}
 <p class="muted">The lessons are being written and checked. Come back soon!</p>
 {% endif %}
