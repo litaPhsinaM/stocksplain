@@ -35,3 +35,14 @@ def test_refresh_token_is_saved_before_posting(monkeypatch, tmp_path):
             return R()
     social.vault_put(Conn(), "new-token")
     assert calls[-1].startswith("vault.update_secret")
+
+
+def test_hook_and_relevant_hashtags():
+    t = social.post_text(MOVES, "today")
+    assert t.startswith("Why did Micron drop 6% today?")
+    assert "#Earnings" in t and t.count("#") <= 2 and len(t) <= 280
+
+
+def test_fallback_hashtag_when_no_theme():
+    m = [{**MOVES[0], "name": "Acme", "symbol": "ACME", "reason": {"title": "Acme names a new chief", "text": ""}}]
+    assert social.hashtags(m) == ["#StockMarket"]

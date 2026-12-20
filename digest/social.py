@@ -119,18 +119,61 @@ def stock_card(m: dict, path: Path):
     im.save(path, "JPEG", quality=82, optimize=True, progressive=True)
 
 
+# Topic hashtags, matched to the news behind the day's moves (first match per rule; at most 2 per post).
+# X shows hashtag-stuffed posts to fewer people, and tagging unrelated trends breaks its rules, so: few, relevant only.
+HASHTAGS = [
+    (r"earnings|guidance|outlook|quarter|results|revenue|profit", "#Earnings"),
+    (r"\bfed\b|federal reserve|rate (cut|hike)|interest rate|powell|fomc", "#Fed"),
+    (r"inflation|\bcpi\b|prices rose", "#Inflation"),
+    (r"chip|semiconductor|nvidia|micron|tsmc|broadcom|memory", "#Semiconductors"),
+    (r"\bai\b|artificial intelligence|openai|anthropic|gemini|data cent", "#AI"),
+    (r"\boil\b|crude|opec|energy|gas prices", "#Oil"),
+    (r"bitcoin|crypto|coinbase|ethereum", "#Bitcoin"),
+    (r"drug|fda|trial|pharma|biotech|weight.loss", "#Biotech"),
+    (r"tariff|trade war|export control|sanction", "#Tariffs"),
+    (r"bank|lender|jpmorgan|citigroup|wells fargo", "#Banks"),
+    (r"merger|acquire|acquisition|takeover|deal to buy", "#MergersAndAcquisitions"),
+]
+
+
+def hashtags(moves: list[dict], limit: int = 2) -> list[str]:
+    import re
+    found = []
+    for m in moves:
+        text = f"{m['name']} {m['reason']['title']} {m['reason'].get('text', '')}".lower()
+        for pat, tag in HASHTAGS:
+            if tag not in found and re.search(pat, text):
+                found.append(tag)
+                break  # one theme per stock, so two stocks can bring two different topics
+    return (found or ["#StockMarket"])[:limit]
+
+
+def hook(m: dict, label: str) -> str:
+    """First line: a question about the biggest number, which is what makes people stop scrolling."""
+    verb = ("jump" if m["change_pct"] >= 5 else "rise") if m["change_pct"] >= 0 else ("drop" if m["change_pct"] <= -5 else "fall")
+    when = "today" if label == "today" else label  # e.g. "on Fri, Dec 18"
+    return f"Why did {m['name']} {verb} {abs(m['change_pct']):.0f}% {when}? 👇"
+
+
 def post_text(moves: list[dict], label: str, n: int = 3) -> str:
-    """≤280 characters, no URL (a link makes an X post cost ~13× more). Cashtags help people find it."""
+    """≤280 characters, no URL (a link makes an X post cost ~13× more). Hook question + cashtags + 1–2 topic hashtags."""
     rows = moves[:n]
+    tags = " ".join(hashtags(moves[:n]))
+    width = 70
     while True:
-        lines = [f"Why stocks moved {label}:", ""]
+        lines = [hook(rows[0], label), ""]
         for m in rows:
-            lines.append(f"{'📈' if m['change_pct'] >= 0 else '📉'} ${m['symbol']} {_pct(m['change_pct'])}: {_short(m['reason']['title'], 70)}")
-        lines += ["", "Plain-English explanations, no stock tips. Link in bio."]
+            lines.append(f"{'📈' if m['change_pct'] >= 0 else '📉'} ${m['symbol']} {_pct(m['change_pct'])}: {_short(m['reason']['title'], width)}")
+        lines += ["", f"Plain English, no stock tips. {tags}"]
         text = "\n".join(lines)
-        if len(text) <= 280 or len(rows) == 1:
-            return text[:280]
-        rows = rows[:-1]
+        if len(text) <= 280:
+            return text
+        if width > 48:      # first shorten the reasons a little, then drop the smallest move
+            width -= 11
+        elif len(rows) > 1:
+            rows, width = rows[:-1], 70
+        else:
+            return text[:279] + "…"
 
 
 def reddit_reply(m: dict, url: str, date_label: str) -> str:
