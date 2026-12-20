@@ -16,6 +16,8 @@ from email.message import EmailMessage
 from email.utils import formataddr, make_msgid
 from pathlib import Path
 
+from digest.moves import why_moved
+
 SITE = "https://stocksplain.app/"
 DATA = Path(__file__).resolve().parent.parent / "data"
 INDEXES = {"^GSPC": "S&P 500", "^IXIC": "Nasdaq", "^DJI": "Dow"}
@@ -24,6 +26,14 @@ INDEXES = {"^GSPC": "S&P 500", "^IXIC": "Nasdaq", "^DJI": "Dow"}
 def _load(kind: str, day: str):
     p = DATA / kind / f"{day}.json"
     return json.loads(p.read_text()) if p.exists() else None
+
+
+def _moves(day: str, market: dict | None, limit: int = 3) -> list[dict]:
+    """The day's biggest explained moves, using the same matcher as the site's "Why stocks moved"."""
+    prev = max((p.stem for p in (DATA / "hot").glob("*.json") if p.stem < day), default=None)
+    items = [json.loads(p.read_text()) for p in (DATA / "items").glob("*.json")]
+    items = [i for i in items if i.get("digest_date") == day]
+    return why_moved(market, [_load("hot", day), _load("hot", prev) if prev else None], items, limit)
 
 
 def _long_date(day: str) -> str:
@@ -81,6 +91,7 @@ def compose(day: str) -> dict | None:
     e = html.escape
     pct = lambda x: f"{x:+.1f}%".replace("-", "−")
 
+    moves = _moves(day, market)
     subject = subject_line(topics, idx, day)
     preview = f"Quiz: {q['question']} Tap to answer." if q else _first_sentence(lede)
 
@@ -88,6 +99,11 @@ def compose(day: str) -> dict | None:
     text = [f"Stocksplain · {_long_date(day)} · 3-minute read", ""]
     if idx:
         text += ["Markets (previous close): " + " · ".join(f"{INDEXES[i['symbol']]} {pct(i['change_pct'])}" for i in idx), ""]
+    if moves:
+        text += ["WHY STOCKS MOVED"]
+        for m in moves:
+            text += [f"{m['name']} ({m['symbol']}) {pct(m['change_pct'])}: {m['reason']['title']}"]
+        text += [f"   More moves and why they matter: {link('#wm-h')}", ""]
     text += ["TODAY'S STORIES"]
     for n, t in enumerate(topics, 1):
         text += [f"{BEATS.get(t.get('beat'), '•')} {t['title']}", f"   {_first_sentence(t['explanation'])}",
@@ -112,6 +128,14 @@ def compose(day: str) -> dict | None:
 <div style="font:700 17px/1.35 Georgia,serif;color:#1b1b19">{BEATS.get(t.get('beat'), '•')}&nbsp; {e(t['title'])}</div>
 <div style="font:15px/1.5 {F};color:#45443f;margin-top:5px">{e(_first_sentence(t['explanation']))}</div>
 <div style="font:700 14px {F};color:#17714f;margin-top:7px">Why it matters →</div></a></td></tr>""" for n, t in enumerate(topics, 1))
+    mv_rows = "".join(
+        f"""<tr><td style="padding:10px 0;border-top:1px solid #ecebe6"><a href="{link('#wm-h')}" style="text-decoration:none;color:#1b1b19">
+<div style="font:700 15px {F};color:#1b1b19">{e(m['name'])} <span style="font-weight:400;color:#8a8983">{e(m['symbol'])}</span>
+<b style="float:right;color:{'#17714f' if m['change_pct'] >= 0 else '#b3261e'}">{'▲' if m['change_pct'] >= 0 else '▼'}&nbsp;{pct(m['change_pct'])}</b></div>
+<div style="font:14px/1.45 {F};color:#45443f;margin-top:4px">{e(m['reason']['title'])}</div></a></td></tr>""" for m in moves)
+    moves_html = "" if not moves else f"""<tr><td style="padding:16px 0 6px;font:800 12px {F};color:#6b6a64;letter-spacing:.08em">WHY STOCKS MOVED</td></tr>
+<tr><td><table role="presentation" width="100%" cellpadding="0" cellspacing="0">{mv_rows}</table>
+<div style="font:12px {F};color:#8a8983;margin-top:6px">Each move next to the news reported around it: context, not proof of the cause.</div></td></tr>"""
     quiz_html = "" if not q else f"""<tr><td style="padding:18px;background:#1b1b19;border-radius:14px">
 <div style="font:800 12px/1 {F};color:#3fbf8f;letter-spacing:.08em">QUICK QUIZ · +$100 PLAY MONEY</div>
 <div style="font:700 18px/1.35 Georgia,serif;color:#ffffff;margin:10px 0 12px">{e(q['question'])}</div>
@@ -132,6 +156,7 @@ def compose(day: str) -> dict | None:
 <tr><td><a href="{link()}" style="font:800 21px Georgia,serif;color:#1b1b19;text-decoration:none">📈 Stocksplain</a>
 <div style="font:13px {F};color:#6b6a64;margin-top:4px">{e(_long_date(day))} · 3-minute read</div></td></tr>
 {f'<tr><td style="padding:14px 0 4px">{mk_html}<div style="font:12px {F};color:#8a8983;margin-top:5px">Previous close</div></td></tr>' if mk_html else ''}
+{moves_html}
 <tr><td style="padding:16px 0 6px;font:800 12px {F};color:#6b6a64;letter-spacing:.08em">TODAY'S STORIES</td></tr>
 <tr><td><table role="presentation" width="100%" cellpadding="0" cellspacing="0">{rows}</table></td></tr>
 <tr><td height="14"></td></tr>

@@ -10,6 +10,8 @@ from pathlib import Path
 import yaml
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
+from digest.moves import spark_path, why_moved
+
 
 def _minutes(secs):
     return round((secs or 0) / 60)
@@ -133,13 +135,13 @@ def _named(tickers, text: str) -> list[str]:
 def story_slides(hot: dict | None, items: list[dict], max_hot: int = 8, max_total: int = 14) -> list[dict]:
     used: set[str] = set()
     out = []
-    for t in (hot or {}).get("topics", [])[:max_hot]:
+    for n, t in enumerate((hot or {}).get("topics", [])[:max_hot], 1):
         k = _keys(t["title"] + " " + t["why_it_matters"], _named(t.get("tickers"), t["title"]))
         if k & used:
             continue
         used |= k
         out.append({"kind": "hot", "label": "What’s hot · " + str(len(out) + 1), "title": t["title"],
-                    "text": t["explanation"], "why": t["why_it_matters"]})
+                    "text": t["explanation"], "why": t["why_it_matters"], "anchor": f"hot-{n}"})
     for it in items:
         s = it["summary"]
         cands = [(s["headline"], s["tldr"], {"lesson": s["lesson"]}, _keys(s["headline"], _named(s.get("tickers"), s["headline"])))]
@@ -150,7 +152,7 @@ def story_slides(hot: dict | None, items: list[dict], max_hot: int = 8, max_tota
             if not (k & used):
                 used |= k
                 out.append({"kind": "story", "label": it["source_name"], "title": title, "text": text,
-                            "href": "#" + it["id"], **extra})
+                            "href": "#" + it["id"], "anchor": it["id"], **extra})
                 break
         if len(out) >= max_total:
             break
@@ -260,6 +262,15 @@ def build(root: Path):
     env.filters["initials"] = _initials
     env.filters["slug"] = _slug
     env.filters["bold"] = _bold
+    env.filters["spark"] = spark_path
+    course_path = data / "learn" / "course.json"
+    course = json.loads(course_path.read_text()) if course_path.exists() else None
+    lessons = [{**l, "unit": u["title"]} for u in course["units"] for l in u["lessons"]] if course else []
+    practice_path = data / "learn" / "practice.json"
+    practice = json.loads(practice_path.read_text()) if practice_path.exists() else None
+    for l in lessons:
+        l["slug"] = f"{l['id']}-" + re.sub(r"[^a-z0-9]+", "-", l["title"].lower()).strip("-")[:60]
+    env.globals["lesson_by_id"] = {l["id"]: l for l in lessons}  # "Why it moved" links each move to a lesson
     env.globals["supabase"] = cfg.get("supabase") or {"url": "", "key": ""}
     markets = {p.stem: json.loads(p.read_text()) for p in (data / "market").glob("*.json")}
     src_index = {s["id"]: n for n, s in enumerate(srcs)}
@@ -313,7 +324,13 @@ def build(root: Path):
             if k and k & seen_keys:
                 repeats.add(it["id"])
             seen_keys |= k
-        return {"date": date, "brief": briefs.get(date), "items": its, "story_slides": story_slides(hots.get(date), good),
+        prev_hot = max((d for d in hots if d < date), default=None)
+        moves = why_moved(mkt, [hots.get(date), hots.get(prev_hot) if prev_hot else None], its)
+        share_urls = {s["anchor"]: site_url + s["path"] for s in stories if s["date"] == date and s["anchor"]}
+        slides = story_slides(hots.get(date), good)
+        for sl in slides:  # each "Today in 60 seconds" card can be shared as a link to its own story page
+            sl["share"] = share_urls.get(sl.get("anchor"), "")
+        return {"date": date, "moves": moves, "brief": briefs.get(date), "items": its, "story_slides": slides,
                 "repeat_ids": repeats,
                 "econ": econs.get(econ_day) if econ_day else None, "market": mkt, "hot": hots.get(date), "call_co": call_co,
                 "quiz": quizzes.get(date), "earnings": earnings,
@@ -321,7 +338,7 @@ def build(root: Path):
                 "n_podcasts": len(srcs), "n_feeds": len(feeds),
                 "by_id": {i["id"]: i for i in its}, "src_index": src_index,
                 "pretty_date": dt.date.fromisoformat(date).strftime("%A, %B %-d, %Y"),
-                "share_urls": {s["anchor"]: site_url + s["path"] for s in stories if s["date"] == date and s["anchor"]},
+                "share_urls": share_urls,
                 "listen_min": sum(_minutes(i["duration"]) for i in its)}
 
     today_iso = dt.date.today().isoformat()
@@ -374,14 +391,8 @@ def build(root: Path):
     render("unsubscribe.html", "unsubscribe.html", "")
     render("admin.html", "admin.html", "")
     render("scorecard.html", "scorecard.html", "", **_scorecard(data))
-    course_path = data / "learn" / "course.json"
-    course = json.loads(course_path.read_text()) if course_path.exists() else None
-    lessons = [{**l, "unit": u["title"]} for u in course["units"] for l in u["lessons"]] if course else []
-    practice_path = data / "learn" / "practice.json"
-    practice = json.loads(practice_path.read_text()) if practice_path.exists() else None
-    for l in lessons:
-        l["slug"] = f"{l['id']}-" + re.sub(r"[^a-z0-9]+", "-", l["title"].lower()).strip("-")[:60]
-    render("learn.html", "learn.html", "", course=course, lessons=lessons, practice=practice)
+    today_moves = day_ctx(dates[0])["moves"] if dates else []  # "Learn from today's market" on the Learn page
+    render("learn.html", "learn.html", "", course=course, lessons=lessons, practice=practice, moves=today_moves[:3])
     for i, l in enumerate(lessons):  # one indexable page per lesson
         render("lesson.html", f"lessons/{l['slug']}.html", "../", l=l, total=len(lessons), all=lessons,
                next=lessons[i + 1] if i + 1 < len(lessons) else None)

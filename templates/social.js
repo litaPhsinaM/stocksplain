@@ -687,10 +687,11 @@
   }
 
   function loadPlay() {
-    if (!play) return;
     const signedIn = !!MD.user;
+    // Any page: games and play money show only when signed in; guests see the sign-in invite instead.
     $$("[data-need-auth]").forEach((el) => (el.hidden = !signedIn));
     $$("[data-guest]").forEach((el) => (el.hidden = signedIn));
+    if (!play) return;
     if (signedIn) {  // signed in: leaderboard sits in the right column, TrendBot at the end of the left one
       if ($("#lb-slot") && $("#lb")) $("#lb-slot").appendChild($("#lb"));
       if ($("#tb-slot") && $("#trendbot")) $("#tb-slot").appendChild($("#trendbot"));

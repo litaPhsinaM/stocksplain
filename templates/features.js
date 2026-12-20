@@ -166,7 +166,7 @@
     d.addEventListener("close", () => { if (location.hash === "#" + d.id) history.replaceState(null, "", location.pathname + location.search); });
   });
   document.addEventListener("click", (e) => {
-    const card = e.target.closest("[data-story]");
+    const card = !e.target.closest("[data-share]") && e.target.closest("[data-story]");  // Share on a card shares, doesn't open
     if (card) return void openStory(card.dataset.story);
     const nx = e.target.closest("[data-next-story]");
     if (nx) return void goNext(nx.closest("dialog").id);
@@ -435,11 +435,12 @@
     $("#st-bars").innerHTML = slides.map((_, i) => `<span class="${i < cur ? "full" : ""}"><i ${i === cur ? 'class="run"' : ""}></i></span>`).join("");
     const mood = s.mood ? `<div class="st-mood"><b>${s.mood.score}</b> Market mood: ${esc(s.mood.label)}</div>` : "";
     const extra = s.why ? `<p class="st-why"><span>Why it matters</span>${esc(s.why)}</p>` : s.lesson ? `<p class="st-why"><span>The lesson</span>${esc(s.lesson)}</p>` : "";
+    const share = s.share ? `<button class="st-share" type="button" data-share data-url="${esc(s.share)}" data-kind="${esc(s.label || "Stocksplain")}" data-title="${esc(s.title)}" data-text="${esc(s.text)}">Share ↗</button>` : "";
     const cta = s.href ? `<a class="st-cta" href="${esc(s.href)}" data-st-close>${s.kind === "quiz" ? "Take the quiz →" : "Read the full story →"}</a>` : "";
     $("#st-card").className = "st-card k-" + s.kind;
     $("#st-card").innerHTML = s.kind === "cover"
       ? `<div class="st-brand">Stocksplain</div><div class="st-label">Today in 60 seconds</div><h2>${esc(s.title)}</h2>${mood}<p>${esc(s.text)}</p><div class="st-tap">Tap the right side for the next card · left to go back · hold to pause</div>`
-      : `<div class="st-label">${esc(s.label)}</div><h2>${esc(s.title)}</h2><p>${esc(s.text)}</p>${extra}${cta}`;
+      : `<div class="st-label">${esc(s.label)}</div><h2>${esc(s.title)}</h2><p>${esc(s.text)}</p>${extra}<div class="st-acts">${cta}${share}</div>`;
     $("#st-card").classList.remove("in"); void $("#st-card").offsetWidth; $("#st-card").classList.add("in");
     schedule(DUR);
   }
@@ -478,7 +479,10 @@
     $("#st-x").addEventListener("click", () => closeStories());
     $("#st-next").addEventListener("click", () => go(1));
     $("#st-prev").addEventListener("click", () => go(-1));
-    stories.addEventListener("click", (e) => { if (e.target.closest("[data-st-close]")) closeStories(false, true); });
+    stories.addEventListener("click", (e) => {
+      if (e.target.closest("[data-st-close]")) closeStories(false, true);
+      if (e.target.closest("[data-share]")) pause(true);  // hold this card while the share sheet is open; the next tap resumes
+    });
     let downAt = 0, x0 = 0;
     stories.addEventListener("pointerdown", (e) => { downAt = Date.now(); x0 = e.clientX; pause(true); });
     stories.addEventListener("pointerup", (e) => {
@@ -678,6 +682,14 @@
     const list = b.parentElement.querySelector(".cos");
     const all = list.classList.toggle("all");
     b.textContent = all ? "Show fewer" : `Show all ${list.children.length} companies`;
+  });
+  // "Show N more moves" under Why stocks moved
+  document.addEventListener("click", (e) => {
+    const b = e.target.closest("[data-wm-more]");
+    if (!b) return;
+    const list = b.parentElement.querySelector(".wm-list");
+    const all = list.classList.toggle("all");
+    b.textContent = all ? "Show fewer" : `Show ${list.querySelectorAll(".wm-extra").length} more moves`;
   });
   // ---------- pop-ups that always fit the screen (web, Android and iPhone apps) ----------
   const vv = window.visualViewport, root = document.documentElement;

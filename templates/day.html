@@ -121,7 +121,8 @@
   <div class="stack" data-stack aria-roledescription="card stack" aria-label="Top stories, swipe up for the next">
     {% for t in hot.topics %}
     <div class="stack-card c{{ loop.index0 % 4 }}" data-story="hot-{{ loop.index }}" role="button" tabindex="0" aria-label="Story {{ loop.index }}: {{ t.title }}">
-      <span class="sk-top"><span class="sk-n">{{ loop.index }} / {{ hot.topics|length }}</span>{% for sym in t.tickers if sym in co_syms %}<span class="sk-tick">{{ sym }}</span>{% endfor %}</span>
+      <span class="sk-top"><span class="sk-n">{{ loop.index }} / {{ hot.topics|length }}</span>{% for sym in t.tickers if sym in co_syms %}<span class="sk-tick">{{ sym }}</span>{% endfor %}
+        <button class="sk-share" type="button" data-share data-url="{{ share_urls.get('hot-' ~ loop.index, '') }}" data-kind="Top story" data-title="{{ t.title }}" data-text="{{ t.explanation }}" aria-label="Share this story">Share ↗</button></span>
       <span class="sk-title">{{ t.title }}</span>
       <span class="sk-dek">{{ t.explanation }}</span>
       <span class="sk-why"><b>Why it matters</b> {{ t.why_it_matters }}</span>
@@ -138,9 +139,40 @@
 </section>
 {% endif %}
 
+{# Why stocks moved: each notable move next to the news reported around it (digest/moves.py; no new AI text). #}
+{% if moves %}{% set co_syms = companies|map(attribute='symbol')|list %}
+<section class="why-moved" aria-labelledby="wm-h">
+  <div class="sec-head"><h2 class="section-title" id="wm-h">Why stocks moved</h2>
+    <span class="muted small">Prices as of {{ moves[0].date }}</span></div>
+  <p class="wm-note muted small">Each move next to the news reported around it. Prices move for many reasons, so read this as context, not proof of the cause.</p>
+  <ol class="wm-list">
+  {% for m in moves %}{% set up = m.change_pct >= 0 %}{% set r = m.reason %}{% set l = lesson_by_id.get(m.lesson) %}
+    <li class="card wm-item{% if loop.index > 4 %} wm-extra{% endif %}">
+      <div class="wm-top">
+        {% if m.symbol in co_syms %}<button class="wm-co" type="button" data-open="{{ m.symbol }}">{% else %}<span class="wm-co">{% endif %}
+          <b class="wm-name">{{ m.name }}</b><span class="co-sym">{{ m.symbol }}</span>
+        {% if m.symbol in co_syms %}</button>{% else %}</span>{% endif %}
+        {% set path = m.spark|spark %}{% if path %}<svg class="wm-spark {{ 'up' if up else 'down' }}" viewBox="-1 -1 66 24" aria-hidden="true"><path d="{{ path }}"/></svg>{% endif %}
+        <span class="wm-px">{% if m.price %}<span class="co-price">${{ '%.2f'|format(m.price) }}</span>{% endif %}
+          <span class="chg {{ 'up' if up else 'down' }}"><span aria-hidden="true">{{ '▲' if up else '▼' }}</span> {{ '%+.1f'|format(m.change_pct) }}%</span></span>
+      </div>
+      {% if m.vs_market is not none %}<div class="wm-vs small">{% if m.vs_market|abs < 0.5 %}In line with the S&amp;P 500{% else %}{{ '%.1f'|format(m.vs_market|abs) }} points {{ 'better' if m.vs_market > 0 else 'worse' }} than the S&amp;P 500{% endif %}</div>{% endif %}
+      <p class="wm-what"><span class="wm-k">What happened</span>{{ r.title }}{% if r.text and r.text != r.title %}. {{ r.text }}{% endif %}</p>
+      {% if r.why %}<p class="wm-why"><span class="wm-k">Why it matters</span>{{ r.why }}</p>{% endif %}
+      <div class="wm-foot">
+        <span class="wm-src small">{% if r.links %}{% for h in r.links %}<a href="{{ h.url }}" target="_blank" rel="noopener">{{ h.source }}</a>{% if not loop.last %} · {% endif %}{% endfor %}{% elif r.kind == 'podcast' %}<a href="#{{ r.anchor }}">{{ r.source }}</a>{% endif %}</span>
+        {% if l %}<a class="wm-lesson small" href="{{ prefix }}lessons/{{ l.slug }}.html">📘 {{ l.title }} →</a>{% endif %}
+      </div>
+    </li>
+  {% endfor %}
+  </ol>
+  {% if moves|length > 4 %}<button class="side-link wm-more" type="button" data-wm-more>Show {{ moves|length - 4 }} more moves</button>{% endif %}
+</section>
+{% endif %}
+
 {# Today's call: the prediction game, one tap from the home page. Uses the most-discussed company, else the S&P 500 fund. #}
 {% if call_co %}{% set f = call_co|qf %}
-<section class="card call-card predict" aria-labelledby="call-h" data-call-sym="{{ call_co.symbol }}">
+<section class="card call-card predict" data-need-auth hidden aria-labelledby="call-h" data-call-sym="{{ call_co.symbol }}">
   <div class="call-top">
     <div><div class="eyebrow">🔮 Today’s call</div>
       <h2 id="call-h">Will <b>{{ call_co.name|replace(', Inc.', '')|replace(' Inc.', '')|replace(' Corporation', '') }}</b> be higher at <span data-settle="pos">tomorrow’s</span> update?</h2>
@@ -435,34 +467,6 @@
       <li class="earn-li" data-sym="{{ c.symbol }}"><span class="earn-date"><b>{{ d[8:10]|int }}</b><small>{{ ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][d[5:7]|int - 1] }}</small></span>
         <button class="earn-co" type="button" data-open="{{ c.symbol }}"><span class="co-name">{{ c.name|replace(', Inc.', '')|replace(' Inc.', '')|replace(' Corporation', '') }}</span><span class="co-sym">{{ c.symbol }} reports results</span></button></li>
     {% endfor %}</ul>
-  </section>
-  {% endif %}
-
-  {% if market and market.movers %}
-  <section class="card side movers">
-    <h2 class="side-title">Biggest movers today <button class="info" type="button" data-tip="US stocks worth more than $2 billion with the biggest % moves today, and the most-traded stocks by volume. Big moves usually follow news such as earnings." aria-label="About movers">i</button></h2>
-    <div class="mv-tabs" role="tablist">
-      {% for key, label in [('day_gainers', 'Gainers'), ('day_losers', 'Losers'), ('most_actives', 'Most active')] if market.movers[key] %}
-      <button type="button" role="tab" data-mv="{{ key }}" aria-selected="{{ 'true' if loop.first else 'false' }}">{{ label }}</button>
-      {% endfor %}
-    </div>
-    {% for key in ['day_gainers', 'day_losers', 'most_actives'] if market.movers[key] %}
-    <ul class="mv-list" data-mv-list="{{ key }}" {% if not loop.first %}hidden{% endif %}>
-      {% for m in market.movers[key] %}
-      <li><span class="mv-id"><span class="co-name">{{ m.name|replace(', Inc.', '')|replace(' Inc.', '')|replace(' Corporation', '') }}</span><span class="co-sym">{{ m.symbol }}</span></span>
-        <span class="co-px"><span class="co-price">{{ '$%.2f'|format(m.price) if m.price else '—' }}</span>{{ chg(m) }}</span></li>
-      {% endfor %}
-    </ul>
-    {% endfor %}
-  </section>
-  {% endif %}
-
-  {% set words = [] %}{% for it in items if it.summary.worth_reading %}{% for t in it.summary.glossary %}{% if words|length < 4 %}{% set _ = words.append(t) %}{% endif %}{% endfor %}{% endfor %}
-  {% if words %}
-  <section class="card side">
-    <h2 class="side-title">Words of the day</h2>
-    <dl class="mini-terms">{% for t in words %}<dt>{{ t.term }}</dt><dd>{{ t.definition }}</dd>{% endfor %}</dl>
-    <a class="side-link" href="{{ prefix }}glossary.html">Full glossary →</a>
   </section>
   {% endif %}
 

@@ -1805,3 +1805,57 @@ main h1, .course-hero h1, .src-hero h1, .dict-title h1, .about-hero h1, .learn-h
 .sp-pill { padding: 5px 12px; border-radius: 99px; border: 1px solid var(--line); background: var(--surface-2); color: var(--text); font-size: .86rem; font-weight: 600; text-decoration: none; }
 .sp-pill:hover { border-color: var(--accent); color: var(--accent); }
 .gt-word a { color: inherit; text-decoration: none; } .gt-word a:hover { color: var(--accent); text-decoration: underline; }
+
+/* ---------- Why stocks moved (Today) ---------- */
+.why-moved { margin-top: 8px; }
+.wm-note { margin: -4px 2px 12px; }
+.wm-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+.wm-list:not(.all) .wm-extra { display: none; }
+.wm-item { padding: 16px 18px; }
+.wm-top { display: flex; align-items: center; gap: 12px; }
+.wm-co { display: flex; flex-direction: column; align-items: flex-start; gap: 1px; min-width: 0; flex: 1; background: none; border: 0; padding: 0;
+  color: inherit; font: inherit; text-align: left; cursor: default; }
+button.wm-co { cursor: pointer; }
+button.wm-co:hover .wm-name { text-decoration: underline; }
+.wm-name { font-size: 1.02rem; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
+.wm-spark { width: 64px; height: 22px; flex: none; overflow: visible; }
+.wm-spark path { fill: none; stroke-width: 1.6; stroke-linejoin: round; stroke-linecap: round; }
+.wm-spark.up path { stroke: var(--up); }
+.wm-spark.down path { stroke: var(--down); }
+.wm-px { display: flex; flex-direction: column; align-items: flex-end; gap: 3px; flex: none; }
+.wm-px .chg { font-size: .9rem; }
+.wm-vs { color: var(--text-3); margin: 6px 0 0; }
+.wm-what, .wm-why { margin: 10px 0 0; line-height: 1.5; font-size: .95rem; }
+.wm-why { color: var(--text-2); }
+.wm-k { display: block; font-size: .7rem; font-weight: 800; letter-spacing: .07em; text-transform: uppercase; color: var(--text-3); margin-bottom: 2px; }
+.wm-foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 14px; margin-top: 12px;
+  padding-top: 10px; border-top: 1px solid var(--line); }
+.wm-src { color: var(--text-3); }
+.wm-src a { color: inherit; }
+.wm-lesson { color: var(--accent); font-weight: 650; text-decoration: none; }
+.wm-lesson:hover { text-decoration: underline; }
+.wm-more { margin-top: 10px; }
+@media (max-width: 520px) { .wm-spark { display: none; } .wm-item { padding: 14px; } }
+
+/* ---------- Learn from today's market (Learn) ---------- */
+.learn-news { margin: 8px 0 22px; }
+.ln-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; }
+.ln-card { display: flex; flex-direction: column; gap: 8px; padding: 14px 16px; text-align: left; font: inherit; color: inherit; cursor: pointer;
+  transition: transform .15s ease; }
+.ln-card:hover { transform: translateY(-2px); }
+.ln-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.ln-why { font-size: .92rem; line-height: 1.45; color: var(--text-2); flex: 1; }
+.ln-lesson { font-size: .85rem; font-weight: 650; color: var(--accent); }
+.cs-guest .btn { margin-top: 10px; }
+@media (prefers-reduced-motion: reduce) { .ln-card { transition: none; } .ln-card:hover { transform: none; } }
+
+/* ---------- Share on story cards (Top stories stack + Today in 60 seconds) ---------- */
+.sk-share { margin-left: auto; height: 28px; padding: 0 11px; border-radius: 99px; border: 1px solid rgba(255, 255, 255, .35);
+  background: rgba(255, 255, 255, .12); color: #fff; font: inherit; font-size: .76rem; font-weight: 750; cursor: pointer; }
+.sk-share:hover { background: rgba(255, 255, 255, .22); }
+.st-acts { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 8px; }
+.st-acts:empty { display: none; }
+.st-acts .st-cta { margin-top: 0; }
+.st-share { pointer-events: auto; position: relative; z-index: 3; padding: 10px 16px; border-radius: 99px; border: 1px solid rgba(255, 255, 255, .45);
+  background: rgba(255, 255, 255, .12); color: #fff; font: inherit; font-weight: 700; cursor: pointer; }
+.st-share:hover { background: rgba(255, 255, 255, .22); }
