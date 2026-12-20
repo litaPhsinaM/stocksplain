@@ -77,9 +77,12 @@ GitHub Pages: static site built by digest/build.py from templates/ + data/
 - `digest/social.py`: each build writes `site/social/latest.jpg` (1200×675 card, top 3 moves) + `latest.json` (≤280-char
   post, cashtags, **no URL**: X charges ~$0.20 for a post with a link vs ~$0.015 without), a preview image per stock
   page, and a paste-ready Reddit reply on each stock page. The admin page shows "Today's post" (copy / download / X).
-- Auto-posting: prices.yml runs `python -m digest.social` after the close; it posts once per trading day **only if**
-  the `X_API_KEY`, `X_API_SECRET`, `X_ACCESS_TOKEN`, `X_ACCESS_SECRET` secrets exist (owner sets them; X API is
-  pay-per-use), and commits `data/social/<date>.json` so it never posts twice. Never auto-post to Reddit.
+- Auto-posting: prices.yml runs `python -m digest.social` after the close; it posts once per trading day and commits
+  `data/social/<date>.json` so it never posts twice. **OAuth 2.0 only** (X dropped OAuth 1.0a user keys for apps made
+  after Dec 1, 2026): GitHub secrets `X_CLIENT_ID`/`X_CLIENT_SECRET`, plus a refresh token in the Supabase Vault
+  (`x_refresh_token`) that the owner creates once with `.venv/bin/python -m digest.x_auth` (callback
+  `http://127.0.0.1:8765/callback`). X rotates the refresh token on every use; the new one is saved before posting.
+  The X API is pay-per-use (owner buys credits). Never auto-post to Reddit.
 
 ## Navigation (Dec 2026)
 

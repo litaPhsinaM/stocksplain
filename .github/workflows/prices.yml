@@ -81,15 +81,14 @@ jobs:
       - name: Rebuild the site from everything now on main (e.g. a digest pushed during this run)
         if: steps.open.outputs.run == 'yes'
         run: python run.py --build-only
-      - name: Post today's "Why stocks moved" card to X (once, after the close; only if the X_* secrets exist)
+      - name: Post today's "Why stocks moved" card to X (once, after the close; only once X is authorized)
         if: steps.open.outputs.run == 'yes'
         continue-on-error: true   # a social post must never block the price update
         timeout-minutes: 3
         env:
-          X_API_KEY: ${{ secrets.X_API_KEY }}
-          X_API_SECRET: ${{ secrets.X_API_SECRET }}
-          X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
-          X_ACCESS_SECRET: ${{ secrets.X_ACCESS_SECRET }}
+          X_CLIENT_ID: ${{ secrets.X_CLIENT_ID }}           # OAuth 2.0 app keys; the refresh token lives in the Supabase Vault
+          X_CLIENT_SECRET: ${{ secrets.X_CLIENT_SECRET }}   # (set once by `python -m digest.x_auth` on the owner's Mac)
+          SUPABASE_DB_URL: ${{ secrets.SUPABASE_DB_URL }}
         run: |
           python -m digest.social
           m="data/social/$(TZ=America/New_York date +%F).json"   # "posted today" marker, so it never posts twice

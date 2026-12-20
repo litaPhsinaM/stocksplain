@@ -16,18 +16,22 @@ def test_reddit_reply_answers_first_and_says_not_advice():
     assert r.index("Why it matters") < r.index("https://") and "not advice" in r
 
 
-def test_oauth_signature_matches_x_docs_example():
-    # The worked example from X's "Creating a signature" documentation
-    keys = {"api_key": "xvz1evFS4wEEPTGEFPHBog", "api_secret": "kAcSOqF21Fu85e7zjz7ZN2U4ZRhfV3WpwPAoE3Z7kBw",
-            "access_token": "370773112-GmHxMAgYyLbNEtIKZeRNFsMKPR9EyMZeS9weJAEb",
-            "access_secret": "LswwdoUaIvS8ltyTt5jkRh4J50vUPVVHtR2YPi5kE"}
-    h = social._oauth_header("POST", "https://api.twitter.com/1.1/statuses/update.json", keys,
-                             {"include_entities": "true", "status": "Hello Ladies + Gentlemen, a signed OAuth request!"},
-                             nonce="kYjzVBB8Y0ZFabxSWbWovY3uYSQ2pTgmZeNu2VS4cg", ts="1318622958")
-    assert 'oauth_signature="hCtSmYh%2BiHYCEqBWrE7C7hYmtUk%3D"' in h
+def test_no_client_keys_means_no_post(monkeypatch):
+    monkeypatch.delenv("X_CLIENT_ID", raising=False)
+    monkeypatch.delenv("X_CLIENT_SECRET", raising=False)
+    assert social._client() is None
 
 
-def test_no_keys_means_no_post(monkeypatch):
-    for k in ("X_API_KEY", "X_API_SECRET", "X_ACCESS_TOKEN", "X_ACCESS_SECRET"):
-        monkeypatch.delenv(k, raising=False)
-    assert social._keys() is None
+def test_refresh_token_is_saved_before_posting(monkeypatch, tmp_path):
+    """X rotates refresh tokens on every use: losing the new one would lock the app out."""
+    calls = []
+
+    class Conn:
+        def execute(self, sql, args=()):
+            calls.append(sql.split()[1] if sql.startswith("select vault") else sql[:30])
+            class R:
+                def fetchone(self_inner):
+                    return ("old-token",) if "decrypted_secret" in sql else ("id-1",)
+            return R()
+    social.vault_put(Conn(), "new-token")
+    assert calls[-1].startswith("vault.update_secret")

@@ -3,22 +3,17 @@
 - build.py calls card()/stock_card()/post_text() so every build has site/social/latest.jpg + latest.json (the admin page
   shows them with Copy / Download for posting by hand, free) and each stock page gets its own preview image.
 - `python -m digest.social --post` (run by prices.yml after the close) posts the day's card to X **only if** the four
-  X_* secrets exist, once per trading day (marker in data/social/<date>.json). X charges per post (no free tier since
+  X_CLIENT_ID/X_CLIENT_SECRET secrets exist and the owner has approved the app once (python -m digest.x_auth),
+  once per trading day (marker in data/social/<date>.json). X charges per post (no free tier since
   Feb 2026): ~$0.015 for a post without a link, ~$0.20 with one, so the text carries no URL; the address is in the image.
 
 Education, never advice: the text states what moved and the news around it, with no calls to buy or sell.
 """
 from __future__ import annotations
 
-import base64
 import datetime as dt
-import hashlib
-import hmac
 import json
 import os
-import secrets
-import time
-import urllib.parse
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -155,37 +150,55 @@ def reddit_reply(m: dict, url: str, date_label: str) -> str:
     return "\n".join(lines)
 
 
-# ---------- X (Twitter) API: OAuth 1.0a user context, no extra dependencies ----------
-def _oauth_header(method: str, url: str, keys: dict, params: dict | None = None, nonce: str | None = None,
-                  ts: str | None = None) -> str:
-    oauth = {"oauth_consumer_key": keys["api_key"], "oauth_nonce": nonce or secrets.token_hex(16), "oauth_signature_method": "HMAC-SHA1",
-             "oauth_timestamp": ts or str(int(time.time())), "oauth_token": keys["access_token"], "oauth_version": "1.0"}
-    q = lambda s: urllib.parse.quote(str(s), safe="~")
-    allp = {**oauth, **(params or {})}
-    base = "&".join([method.upper(), q(url), q("&".join(f"{q(k)}={q(v)}" for k, v in sorted(allp.items())))])
-    key = f"{q(keys['api_secret'])}&{q(keys['access_secret'])}"
-    oauth["oauth_signature"] = base64.b64encode(hmac.new(key.encode(), base.encode(), hashlib.sha1).digest()).decode()
-    return "OAuth " + ", ".join(f'{q(k)}="{q(v)}"' for k, v in sorted(oauth.items()))
+# ---------- X (Twitter) API: OAuth 2.0 user context ----------
+# Apps created after Dec 1, 2026 can't use OAuth 1.0a user keys. The owner approves the app once (python -m digest.x_auth),
+# which stores a refresh token in the Supabase Vault ("x_refresh_token"). Each post trades it for a short-lived access
+# token; X rotates the refresh token every time, so the new one is saved back to the Vault before anything is posted.
+TOKEN_URL = "https://api.x.com/2/oauth2/token"
+SCOPES = "tweet.read tweet.write users.read media.write offline.access"
+VAULT_NAME = "x_refresh_token"
 
 
-def _keys() -> dict | None:
-    k = {n: (os.environ.get(f"X_{n.upper()}") or "").strip() for n in ("api_key", "api_secret", "access_token", "access_secret")}
-    return k if all(k.values()) else None
+def _client() -> tuple[str, str] | None:
+    cid, sec = (os.environ.get("X_CLIENT_ID") or "").strip(), (os.environ.get("X_CLIENT_SECRET") or "").strip()
+    return (cid, sec) if cid and sec else None
 
 
-def post_to_x(text: str, image: Path, keys: dict) -> str:
+def vault_get(conn) -> str | None:
+    row = conn.execute("select decrypted_secret from vault.decrypted_secrets where name = %s", (VAULT_NAME,)).fetchone()
+    return row[0] if row else None
+
+
+def vault_put(conn, token: str):
+    row = conn.execute("select id from vault.secrets where name = %s", (VAULT_NAME,)).fetchone()
+    if row:
+        conn.execute("select vault.update_secret(%s, %s)", (row[0], token))
+    else:
+        conn.execute("select vault.create_secret(%s, %s, %s)", (token, VAULT_NAME, "X (Twitter) OAuth 2.0 refresh token for daily posts"))
+
+
+def token_request(data: dict, client: tuple[str, str]) -> dict:
+    import httpx
+    r = httpx.post(TOKEN_URL, data=data, auth=client, timeout=30)
+    if r.status_code >= 400:
+        raise RuntimeError(f"X token endpoint {r.status_code}: {r.text[:200]}")
+    return r.json()
+
+
+def post_to_x(text: str, image: Path, access_token: str) -> str:
     """Upload the image, then post. Returns the new post's id. Raises on any API error."""
     import httpx
-    up = "https://api.x.com/2/media/upload"
-    r = httpx.post(up, headers={"Authorization": _oauth_header("POST", up, keys)}, timeout=60,
+    auth = {"Authorization": f"Bearer {access_token}"}
+    r = httpx.post("https://api.x.com/2/media/upload", headers=auth, timeout=60,
                    files={"media": (image.name, image.read_bytes(), "image/jpeg")}, data={"media_category": "tweet_image"})
-    r.raise_for_status()
+    if r.status_code >= 400:
+        raise RuntimeError(f"X media upload {r.status_code}: {r.text[:200]}")
     body = r.json()
     media_id = (body.get("data") or {}).get("id") or body.get("media_id_string")
-    tw = "https://api.x.com/2/tweets"
-    r = httpx.post(tw, headers={"Authorization": _oauth_header("POST", tw, keys), "Content-Type": "application/json"}, timeout=60,
+    r = httpx.post("https://api.x.com/2/tweets", headers=auth, timeout=60,
                    json={"text": text, **({"media": {"media_ids": [str(media_id)]}} if media_id else {})})
-    r.raise_for_status()
+    if r.status_code >= 400:
+        raise RuntimeError(f"X post {r.status_code}: {r.text[:200]}")
     return r.json()["data"]["id"]
 
 
@@ -206,12 +219,23 @@ def run_post(dry_run: bool = False) -> str:
     info = json.loads(latest.read_text())
     if info.get("date") != day or not info.get("text"):
         return "skip: today's card isn't ready"
-    keys = _keys()
-    if not keys:
-        return "skip: no X keys (post by hand from the admin page)"
+    client, db = _client(), os.environ.get("SUPABASE_DB_URL")
+    if not client or not db:
+        return "skip: no X_CLIENT_ID/X_CLIENT_SECRET (post by hand from the admin page)"
     if dry_run:
         return "dry run: would post\n" + info["text"]
-    post_id = post_to_x(info["text"], ROOT / "site" / "social" / "latest.jpg", keys)
+    import sys
+    import psycopg
+    sys.path.insert(0, str(ROOT))
+    import migrate
+    with psycopg.connect(migrate.db_url(), autocommit=True) as conn:
+        refresh = vault_get(conn)
+        if not refresh:
+            return "skip: X not authorized yet (run: python -m digest.x_auth)"
+        tok = token_request({"grant_type": "refresh_token", "refresh_token": refresh, "client_id": client[0]}, client)
+        if tok.get("refresh_token"):
+            vault_put(conn, tok["refresh_token"])  # X rotates it: save the new one before posting
+    post_id = post_to_x(info["text"], ROOT / "site" / "social" / "latest.jpg", tok["access_token"])
     MARKS.mkdir(parents=True, exist_ok=True)
     mark.write_text(json.dumps({"date": day, "x_post_id": post_id, "text": info["text"]}, indent=1))
     return f"posted to X: {post_id}"
