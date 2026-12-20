@@ -44,7 +44,7 @@ jobs:
           cache: pip
       - name: Install
         if: steps.open.outputs.run == 'yes'
-        run: pip install jinja2 pyyaml feedparser pydantic yfinance "psycopg[binary]" Pillow==12.1.1
+        run: pip install jinja2 pyyaml feedparser pydantic yfinance "psycopg[binary]" Pillow==12.1.1 httpx
       - name: Fetch prices, update database, build site
         if: steps.open.outputs.run == 'yes'
         env:
@@ -81,6 +81,27 @@ jobs:
       - name: Rebuild the site from everything now on main (e.g. a digest pushed during this run)
         if: steps.open.outputs.run == 'yes'
         run: python run.py --build-only
+      - name: Post today's "Why stocks moved" card to X (once, after the close; only if the X_* secrets exist)
+        if: steps.open.outputs.run == 'yes'
+        continue-on-error: true   # a social post must never block the price update
+        timeout-minutes: 3
+        env:
+          X_API_KEY: ${{ secrets.X_API_KEY }}
+          X_API_SECRET: ${{ secrets.X_API_SECRET }}
+          X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
+          X_ACCESS_SECRET: ${{ secrets.X_ACCESS_SECRET }}
+        run: |
+          python -m digest.social
+          m="data/social/$(TZ=America/New_York date +%F).json"   # "posted today" marker, so it never posts twice
+          if [ -f "$m" ]; then
+            cp "$m" "$RUNNER_TEMP/mark.json"
+            for i in 1 2 3; do
+              git fetch -q origin main && git reset -q --hard origin/main && mkdir -p data/social && cp "$RUNNER_TEMP/mark.json" "$m" && git add "$m"
+              git diff --cached --quiet && break
+              git commit -qm "X post $(TZ=America/New_York date +%F) [skip ci]" && git push -q origin HEAD:main && break
+              sleep $((i * 5))
+            done
+          fi
       - uses: actions/upload-pages-artifact@v3
         if: steps.open.outputs.run == 'yes'
         with:

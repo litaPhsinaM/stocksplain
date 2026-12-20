@@ -1983,3 +1983,15 @@ button.wm-co:hover .wm-name { text-decoration: underline; }
 /* ---------- Paused features (Dec 2026 focus): kept in the page so scripts still find them, never shown ---------- */
 .paused { display: none !important; }
 .social-grid.one-col, .play-grid.one-col { grid-template-columns: minmax(0, 1fr); }
+
+/* ---------- Social: admin "Today's post", stock-page share box ---------- */
+.adm-post { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 18px; padding: 18px; margin-bottom: 16px; align-items: start; }
+.adm-post[hidden] { display: none; }
+.adm-post h2 { margin: 0 0 4px; }
+.adm-post textarea, .stk-reply { width: 100%; font: inherit; font-size: .9rem; line-height: 1.5; padding: 10px 12px; border-radius: 10px;
+  border: 1px solid var(--line); background: var(--bg); color: var(--text); resize: vertical; margin: 10px 0; }
+.adm-post-acts { display: flex; flex-wrap: wrap; gap: 8px; }
+.adm-post-img { width: 100%; border-radius: 12px; border: 1px solid var(--line); }
+@media (max-width: 820px) { .adm-post { grid-template-columns: minmax(0, 1fr); } }
+.stk-share { max-width: 760px; margin: 18px 0 6px; padding: 14px 16px; }
+.stk-share summary { cursor: pointer; }

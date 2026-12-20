@@ -21,6 +21,21 @@
       <button type="button" role="tab" data-tab="people" aria-selected="false">👥 People</button>
       <button type="button" role="tab" data-tab="activity" aria-selected="false">⚡ Live activity</button>
     </div>
+    <section class="card adm-post" id="adm-post" hidden>
+      <div class="adm-post-txt">
+        <h2>Today’s post</h2>
+        <p class="muted small">Built from “Why stocks moved” with every price update. Post it by hand (free): copy the text, download the
+          image, then open X and attach it. If the X_* secrets are set, it also posts itself once after the close.</p>
+        <textarea id="post-text" readonly rows="8" aria-label="Post text"></textarea>
+        <div class="adm-post-acts">
+          <button class="btn" type="button" data-copy-from="#post-text">Copy text</button>
+          <a class="btn ghost" href="social/latest.jpg" download="stocksplain-why-stocks-moved.jpg">Download image</a>
+          <a class="btn ghost" id="post-open" href="https://x.com/compose/post" target="_blank" rel="noopener">Open X →</a>
+        </div>
+        <p class="muted small" id="post-count"></p>
+      </div>
+      <img class="adm-post-img" src="social/latest.jpg" alt="Today’s Why stocks moved card" loading="lazy">
+    </section>
     <div class="adm-live card">
       <div class="live-now"><span class="live-dot" aria-hidden="true"></span><b id="live-10m">0</b> active now <span class="muted small">(last 10 min) · <span id="live-1h">0</span> in the last hour · updates every 30s</span></div>
     </div>
@@ -46,4 +61,14 @@
     </div>
   </div>
 </div>
+<script>
+// Today's post: fill the text from social/latest.json (the build writes it with each price update)
+fetch("social/latest.json?" + Date.now()).then((r) => (r.ok ? r.json() : null)).then((p) => {
+  if (!p) return;
+  document.getElementById("adm-post").hidden = false;
+  document.getElementById("post-text").value = p.text;
+  document.getElementById("post-count").textContent = `${p.text.length}/280 characters · no link in the text (a link makes an API post cost ~13× more; your bio has it)`;
+  document.getElementById("post-open").href = "https://x.com/intent/post?text=" + encodeURIComponent(p.text);
+}).catch(() => {});
+</script>
 {% endblock %}

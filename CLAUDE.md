@@ -72,6 +72,15 @@ GitHub Pages: static site built by digest/build.py from templates/ + data/
 - If Gemini is down: prices, moves and hourly headlines keep working (no AI). AI jobs fall back Gemini models →
   Groq → Claude (`summarize.py`). The About page FAQ explains this to users; keep it in step with features.
 
+## Social (Dec 2026)
+
+- `digest/social.py`: each build writes `site/social/latest.jpg` (1200×675 card, top 3 moves) + `latest.json` (≤280-char
+  post, cashtags, **no URL**: X charges ~$0.20 for a post with a link vs ~$0.015 without), a preview image per stock
+  page, and a paste-ready Reddit reply on each stock page. The admin page shows "Today's post" (copy / download / X).
+- Auto-posting: prices.yml runs `python -m digest.social` after the close; it posts once per trading day **only if**
+  the `X_API_KEY`, `X_API_SECRET`, `X_ACCESS_TOKEN`, `X_ACCESS_SECRET` secrets exist (owner sets them; X API is
+  pay-per-use), and commits `data/social/<date>.json` so it never posts twice. Never auto-post to Reddit.
+
 ## Navigation (Dec 2026)
 
 Four sections: Today · Learn · Play · About (`group` in `base.html` maps each page's `active`, which also picks its

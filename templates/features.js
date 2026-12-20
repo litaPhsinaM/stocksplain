@@ -729,6 +729,17 @@
     const keys = wmCards.map((c) => c.dataset.wmKey);
     setTimeout(() => store.set("wm_seen", [...new Set([...keys, ...(seen || [])])].slice(0, 120)), 4000);
   }
+  // "Copy" buttons for ready-made text (admin's post, a stock page's Reddit reply)
+  document.addEventListener("click", async (e) => {
+    const b = e.target.closest("[data-copy-from]");
+    if (!b) return;
+    const box = $(b.dataset.copyFrom);
+    if (!box) return;
+    try { await navigator.clipboard.writeText(box.value || box.textContent); }
+    catch (err) { box.select && box.select(); document.execCommand && document.execCommand("copy"); }
+    toast("✓ Copied");
+    MD.track("copy_text", { from: b.dataset.copyFrom });
+  });
   // "Show N more moves" under Why stocks moved
   document.addEventListener("click", (e) => {
     const b = e.target.closest("[data-wm-more]");

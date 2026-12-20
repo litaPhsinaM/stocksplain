@@ -10,6 +10,9 @@ from pathlib import Path
 import yaml
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
+from zoneinfo import ZoneInfo
+
+from digest import social
 from digest.moves import spark_path, why_moved
 
 
@@ -452,13 +455,35 @@ def build(root: Path):
         hist = sorted(hist, key=lambda m: m["date"], reverse=True)
         last = hist[0]
         co = latest_cos.get(sym, {})
-        render("stock.html", f"stocks/{stock_slug[sym]}.html", "../", lastmod=last["date"], sym=sym, coname=last["name"], hist=hist,
-               last=last, is_today=last["date"] == newest_mkt, co=co,
+        page = f"stocks/{stock_slug[sym]}.html"
+        og = None
+        try:  # its own link-preview picture, so a shared stock page shows the move and the news
+            social.stock_card(last, out / page.replace(".html", ".jpg"))
+            og = site_url + page.replace(".html", ".jpg")
+        except Exception as e:
+            print(f"! stock preview failed for {sym}: {e}")
+        pretty_d = dt.date.fromisoformat(last["date"]).strftime("%b %-d")
+        render("stock.html", page, "../", lastmod=last["date"], sym=sym, coname=last["name"], hist=hist,
+               last=last, is_today=last["date"] == newest_mkt, co=co, og_image=og,
+               reddit=social.reddit_reply(last, site_url + page, pretty_d),
                pretty=lambda d: dt.date.fromisoformat(d).strftime("%a, %b %-d"))
         stock_rows.append({"sym": sym, "slug": stock_slug[sym], "name": last["name"], "n": len(hist), "last": last})
     stock_rows.sort(key=lambda r: (r["last"]["date"], abs(r["last"]["change_pct"])), reverse=True)
     if stock_rows:
         render("stocks.html", "stocks/index.html", "../", rows=stock_rows, newest=newest_mkt)
+    # Today's social card + post text: the admin page shows them for posting by hand; prices.yml can post to X.
+    if today_moves:
+        d0 = today_moves[0]["date"] or dates[0]
+        label = dt.date.fromisoformat(d0).strftime("%a, %b %-d")
+        try:
+            if social.card(today_moves, label, out / "social" / "latest.jpg"):
+                when = "today" if d0 == dt.datetime.now(ZoneInfo("America/New_York")).date().isoformat() else f"on {label}"
+                (out / "social" / "latest.json").write_text(json.dumps({
+                    "date": d0, "label": label, "text": social.post_text(today_moves, when),
+                    "moves": [{"symbol": m["symbol"], "change_pct": round(m["change_pct"], 2), "reason": m["reason"]["title"]}
+                              for m in today_moves[:3]]}, indent=1))
+        except Exception as e:
+            print(f"! social card failed: {e}")
 
     # Search engines: sitemap of every public page, and robots.txt pointing to it (admin stays out).
     urls = "".join(f"<url><loc>{u}</loc><lastmod>{m}</lastmod></url>" for u, m in pages)

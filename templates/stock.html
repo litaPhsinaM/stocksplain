@@ -4,6 +4,7 @@
 {% set dirword = 'up' if up else 'down' %}
 {% block title %}Why is {{ coname }} ({{ sym }}) stock {{ dirword }}{{ ' today' if is_today }}? · Stocksplain{% endblock %}
 {% block description %}{{ coname }} ({{ sym }}) {{ '%+.1f'|format(last.change_pct) }}% on {{ pretty(last.date) }}: {{ last.reason.title|truncate(120, false, '…') }} Every {{ sym }} move we've explained, in plain English.{% endblock %}
+{% block og_image %}{% if og_image %}{{ og_image }}{% else %}{{ site_url }}icons/og.jpg{% endif %}{% endblock %}
 {% block jsonld %}<script type="application/ld+json">{{ {
   "@context": "https://schema.org", "@type": "Article", "headline": ("Why is " ~ coname ~ " (" ~ sym ~ ") stock " ~ dirword ~ "?")[:110],
   "description": last.reason.title, "dateModified": last.date, "url": canonical, "isAccessibleForFree": true, "inLanguage": "en",
@@ -40,6 +41,12 @@
 <h2 class="section-title">Earlier {{ sym }} moves, explained</h2>
 <div class="wm-list stk-hist">{% for m in hist[1:] %}{{ move_card(m) }}{% endfor %}</div>
 {% endif %}
+<details class="card stk-share">
+  <summary><b>Share this on Reddit or X</b><span class="muted small"> · a ready-to-paste reply for “why is {{ sym }} {{ dirword }}?” threads</span></summary>
+  <textarea class="stk-reply" readonly rows="9" aria-label="Reply text">{{ reddit }}</textarea>
+  <button class="btn" type="button" data-copy-from=".stk-reply">Copy reply</button>
+  <p class="muted small">Answer the question first; the link is a footnote. Communities remove posts that are only links.</p>
+</details>
 <p class="wm-note muted small stk-note">Each move is shown next to the news reported around it. Prices move for many reasons, so this is context, not proof of the cause. For learning only, not investment advice: we never say what to buy or sell.</p>
 <p><a class="btn ghost" href="{{ prefix }}index.html#wm-h">All of today’s moves →</a> <a class="btn ghost" href="{{ prefix }}stocks/">Every stock we’ve explained</a></p>
 {% endblock %}
