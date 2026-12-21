@@ -1,0 +1,111 @@
+{
+ "id": "patrick-boyle-0d81e7f7c5",
+ "source_id": "patrick-boyle",
+ "source_name": "Patrick Boyle On Finance",
+ "kind": "podcast",
+ "title": "China Makes Everything and Buys Nothing",
+ "url": "https://podcasters.spotify.com/pod/show/patrickboyle/episodes/China-Makes-Everything-and-Buys-Nothing-e3ultgm",
+ "media_url": "https://traffic.megaphone.fm/APO1764437513.mp3",
+ "published": "2026-12-21",
+ "duration": 2796,
+ "digest_date": "2026-12-21",
+ "backend": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "summary": {
+  "segments": [
+   "China trade surplus hits records",
+   "Flying Geese model vs China reality",
+   "China overcapacity and domestic slump",
+   "Exchange rates and real prices",
+   "The 1920s France gold sink parallel"
+  ],
+  "headline": "China's record trade surplus and manufacturing overcapacity create a global economic impasse",
+  "tldr": "China is running a massive trade surplus, exporting record levels of manufactured goods while domestic consumption remains weak. Despite currency shifts and historical models predicting a rebalancing, Beijing continues to subsidize industrial production, threatening global trade friction akin to historical economic traps.",
+  "key_points": [
+   {
+    "point": "China's November exports rose 30.2% on a year earlier, pushing the year's total past $4 trillion and its trade surplus for the first 11 months to $1.16 trillion.",
+    "why_it_matters": "Demonstrates the sheer scale of China's export machine, which continues to grow despite predictions that the surplus had peaked."
+   },
+   {
+    "point": "China produces nearly 1/3 of the world's manufacturing value added while accounting for only about 17% of the world's economy.",
+    "why_it_matters": "This massive gap between production and domestic consumption creates excess goods that must be absorbed by the rest of the world."
+   },
+   {
+    "point": "China's real exchange rate fell 14% between April 2022 and March 2026, according to Sander Tordoir and Brad Setzer, due to domestic deflation and falling factory prices.",
+    "why_it_matters": "Even though the nominal yuan rose against the dollar, Chinese goods effectively became cheaper compared to foreign goods, frustrating the textbook mechanism that should reduce trade surpluses."
+   },
+   {
+    "point": "The share of industrial firms losing money in China hit a record 32% in April, kept alive by local governments and state banks rolling over their loans.",
+    "why_it_matters": "Keeping unprofitable factories running protects local jobs but fuels severe industrial overcapacity that depresses prices globally."
+   },
+   {
+    "point": "In November, the People's Bank of China added nearly 20 additional tons of gold to its reserves, marking the 25th straight month of purchases.",
+    "why_it_matters": "Accumulating vast reserves resembles historical actions like France's 1920s gold hoarding, which drained liquidity from other nations and worsened global deflation."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "$1.16T",
+    "context": "The trade surplus for the first 11 months, up 7.8% and on course to beat last year's record."
+   },
+   {
+    "figure": "32%",
+    "context": "The record share of industrial firms losing money in China in April."
+   },
+   {
+    "figure": "-14%",
+    "context": "The drop in China's real exchange rate between April 2022 and March 2026."
+   },
+   {
+    "figure": "2,455 tons",
+    "context": "China's reported gold reserves following 25 consecutive months of central bank purchases."
+   }
+  ],
+  "lesson": "When an economy subsidizes production and suppresses domestic consumption rather than letting market forces clear losses, its excess capacity overflows into global markets, sparking trade imbalances and deflationary pressures abroad.",
+  "opinions_and_predictions": [
+   "Robin Harding (FT columnist) concluded that the honest answer to what China plans to buy from the rest of the world is nothing.",
+   "Absolute Strategy Research concluded in July that China's trade surplus has peaked, a prediction contradicted by subsequent data records.",
+   "Sander Tordoir and Brad Setzer found that China's real exchange rate fell 14% between April 2022 and March 2026.",
+   "Brad Setzer points out that the IMF's own model puts the yuan around 21% cheaper than it should be.",
+   "Logan Wright (analyst) stated that the ultimate subsidy is from firms knowing the financial system will always roll over their loans.",
+   "Douglas Irwin (economic historian) concluded that France was somewhat more to blame than the United States for the worldwide deflation of the Great Depression era."
+  ],
+  "tickers": [],
+  "glossary": [
+   {
+    "term": "Trade surplus",
+    "definition": "When the value of the goods and services a country exports exceeds the value of what it imports.",
+    "example": "China's trade surplus for the first 11 months hit $1.16 trillion."
+   },
+   {
+    "term": "Real exchange rate",
+    "definition": "The relative price of goods between two countries, adjusted for the inflation rates in each country.",
+    "example": "China's real exchange rate fell 14% because its domestic prices fell while Western prices rose."
+   },
+   {
+    "term": "Deflation",
+    "definition": "A general decline in prices for goods and services, typically associated with a contraction in the supply of money and credit.",
+    "example": "China went through 3 years of deflation, with factory prices falling."
+   },
+   {
+    "term": "Industrial overcapacity",
+    "definition": "A situation where a country's factories can produce far more goods than local markets are willing or able to buy.",
+    "example": "China can build more than 60 million vehicles a year for a home market buying fewer than 20 million."
+   },
+   {
+    "term": "Capital account",
+    "definition": "A section of a country's balance of payments that records all international capital transfers and financial transactions.",
+    "example": "China's capital account is tightly controlled by the state."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "international trade",
+   "macroeconomics",
+   "china economy",
+   "manufacturing"
+  ],
+  "quality_note": "Patrick Boyle presents a detailed macroeconomic analysis backed by historical parallels, data from organizations like the IMF, and research from economists such as Brad Setzer and Douglas Irwin.",
+  "worth_reading": true
+ }
+}

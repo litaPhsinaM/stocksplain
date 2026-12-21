@@ -1,0 +1,97 @@
+{
+ "id": "indicator-3106e13617",
+ "source_id": "indicator",
+ "source_name": "The Indicator from Planet Money",
+ "kind": "podcast",
+ "title": "Mike Schur on the economics of TV comedy",
+ "url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/b8c6b898-da60-4407-a532-db183f1d1751/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=b8c6b898-da60-4407-a532-db183f1d1751&feed=IFy3imsg&t=podcast&e=nx-s1-6078544&p=510325&d=2600&size=41627106",
+ "media_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/b8c6b898-da60-4407-a532-db183f1d1751/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=b8c6b898-da60-4407-a532-db183f1d1751&feed=IFy3imsg&t=podcast&e=nx-s1-6078544&p=510325&d=2600&size=41627106",
+ "published": "2026-12-19",
+ "duration": 2600,
+ "digest_date": "2026-12-21",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "Sports card market bubbles",
+   "Fandom and ego in television",
+   "Economics of modern sitcom production",
+   "Streaming era storytelling shifts"
+  ],
+  "headline": "Mike Schur on the economics of streaming television and sports card bubbles",
+  "tldr": "Television writer Mike Schur discusses how streaming economics have shifted TV production from long-running sitcoms to shorter, high-concept series. He also explores the speculative nature of the modern sports card market and the challenges of maintaining creative stability in a fragmented media landscape.",
+  "key_points": [
+   {
+    "point": "The sports card market has exploded due to increased scarcity, serialization, and the COVID-19 pandemic.",
+    "why_it_matters": "Understanding how scarcity and speculation drive asset prices helps explain why certain collectibles reach multi-million dollar valuations."
+   },
+   {
+    "point": "TV sitcom production has dropped from 12% of new shows in the 1990s to under 2% in the 2020s.",
+    "why_it_matters": "Streaming platforms prioritize content that travels well internationally, such as dramas, over comedies that are culturally specific."
+   },
+   {
+    "point": "Streaming services now value shows based on 'minutes watched' rather than traditional Nielsen ratings.",
+    "why_it_matters": "This metric favors hour-long dramas over half-hour comedies, as longer runtimes generate more total viewing minutes."
+   },
+   {
+    "point": "Modern streaming shows often require high-concept premises and cliffhangers to maintain completion rates.",
+    "why_it_matters": "Unlike the 'hangout' sitcoms of the past, new shows lack the time to experiment and find their footing before being evaluated."
+   },
+   {
+    "point": "The shift from 22-episode seasons to shorter orders has reduced career stability for industry professionals.",
+    "why_it_matters": "Short-term contracts force workers to constantly jump between projects, making it harder to build a consistent career."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "230%",
+    "context": "The increase in a Shohei Ohtani card index over the past 12 months."
+   },
+   {
+    "figure": "$8 million",
+    "context": "The auction price of a Cooper Flagg rookie debut patch card."
+   },
+   {
+    "figure": "2%",
+    "context": "The share of new TV shows that are sitcoms in the 2020s."
+   }
+  ],
+  "lesson": "When a business model shifts from syndication-based revenue to streaming-based engagement, the product itself changes to optimize for the new metric (minutes watched), often sacrificing long-term character development for immediate, high-concept hooks.",
+  "opinions_and_predictions": [
+   "Mike Schur doubts the current sports card boom is sustainable, noting that prices cannot rise 100% per month forever.",
+   "Mike Schur predicts that while top-tier superstar cards will likely retain value, speculative cards for mid-tier players will collapse in value.",
+   "Mike Schur believes the 'hangout' sitcom format is currently an difficult sell because networks are unwilling to risk capital on shows that take time to find their audience."
+  ],
+  "tickers": [],
+  "glossary": [
+   {
+    "term": "Syndication",
+    "definition": "The process of selling the rights to broadcast television shows to multiple different networks or stations after they have aired.",
+    "example": "Old sitcoms like The Office are sold into syndication to air on various local channels."
+   },
+   {
+    "term": "Amortization",
+    "definition": "The process of spreading the cost of an intangible or tangible asset over the number of units produced.",
+    "example": "Building a set for a show is cheaper per episode if you produce 22 episodes instead of 8."
+   },
+   {
+    "term": "Completion rate",
+    "definition": "A metric used by streaming services to measure the percentage of viewers who finish a series within a specific timeframe.",
+    "example": "Streaming platforms prioritize shows that keep viewers watching until the final episode."
+   },
+   {
+    "term": "Grail",
+    "definition": "A term used by collectors to describe a rare or highly desirable item that is the ultimate goal of their collection.",
+    "example": "A one-of-one Shohei Ohtani card is considered a grail in the hobby."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "media economics",
+   "streaming",
+   "collectibles"
+  ],
+  "quality_note": "The source is an interview with a veteran television creator who provides industry-specific insights into production economics, though his views on market sustainability are speculative.",
+  "worth_reading": true
+ }
+}

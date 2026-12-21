@@ -1,0 +1,98 @@
+{
+ "id": "marketplace-afa57c658f",
+ "source_id": "marketplace",
+ "source_name": "Marketplace",
+ "kind": "podcast",
+ "title": "Insurers made record profits last year. Where is the risk hiding?",
+ "url": "https://www.marketplace.org/episode/2026/12/19/insurers-made-record-profits-last-year-where-is-the-risk-hiding",
+ "media_url": "https://pscrb.fm/rss/p/mgln.ai/e/5/dts.podtrac.com/redirect.mp3/tracking.swap.fm/track/VnCzW2iO9G8z4eDWfXCd/play.publicradio.org/podcast/o/marketplace/pm/2026/12/19/pm_20261219_HWS_S10E3_Homeowners_Insurance_64.mp3?awCollectionId=mkp-MKP-PM&awEpisodeId=01M8W9ZG1NW003770DS37M4CFQ",
+ "published": "2026-12-19",
+ "duration": 1568,
+ "digest_date": "2026-12-21",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "Homeowner insurance struggles in California",
+   "Record insurance industry profits",
+   "Why insurers are raising premiums",
+   "Community-based climate resilience strategies",
+   "Mortgage market as a resilience engine"
+  ],
+  "headline": "Insurers report record profits while homeowners face rising premiums",
+  "tldr": "Despite record profits for property and casualty insurers, many homeowners are struggling with skyrocketing premiums and reduced coverage due to climate risks. Experts suggest that insurers are shifting risk to consumers, while some communities are turning to collective resilience efforts to regain access to the private market.",
+  "key_points": [
+   {
+    "point": "Property and casualty insurers earned $68.7 billion in underwriting income last year, the highest in two decades.",
+    "why_it_matters": "This highlights a disconnect between industry profitability and the increasing costs faced by policyholders."
+   },
+   {
+    "point": "Insurers also generated $111 billion in investment income from assets like stocks and bonds.",
+    "why_it_matters": "Investment gains provide a significant cushion for insurers, even during years with high climate-related claims."
+   },
+   {
+    "point": "The average American household is paying about 80% more for homeowners insurance than at the start of the decade.",
+    "why_it_matters": "Rapidly rising costs are forcing many homeowners to seek state-mandated 'insurers of last resort' or go without coverage entirely."
+   },
+   {
+    "point": "Ben Keys (Wharton School) suggests using the mortgage market to fund climate-resilient home improvements.",
+    "why_it_matters": "Integrating resilience into home financing could lower long-term risks and protect property values more effectively than insurance alone."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "$68.7B",
+    "context": "Total underwriting income for property and casualty insurers last year."
+   },
+   {
+    "figure": "$111B",
+    "context": "Investment income earned by the insurance industry, more than double the amount from 10 years ago."
+   },
+   {
+    "figure": "80%",
+    "context": "Increase in average homeowners insurance premiums since the start of the decade."
+   },
+   {
+    "figure": "$8.8M",
+    "context": "Estimated extra daily interest and investment income earned by the industry through delayed claims payouts."
+   }
+  ],
+  "lesson": "When a service provider faces rising systemic risks, they often protect their margins by restricting supply (coverage) and raising prices (premiums), shifting the financial burden of those risks onto the end user.",
+  "opinions_and_predictions": [
+   "Lois Parsley (Public Citizen) believes the industry's response to climate change has been to restrict coverage, raise rates, and delay claims to protect margins.",
+   "Ben Keys (Wharton School) predicts that if state-mandated insurance programs are overwhelmed by a major disaster, costs will likely be passed on to taxpayers and ratepayers.",
+   "Ben Keys (Wharton School) argues that the mortgage market should serve as the primary engine for funding climate resilience efforts."
+  ],
+  "tickers": [],
+  "glossary": [
+   {
+    "term": "Underwriting income",
+    "definition": "The profit an insurance company makes from premiums after paying out claims and operating expenses.",
+    "example": "Insurers earned $68.7 billion in underwriting income last year."
+   },
+   {
+    "term": "Reinsurance",
+    "definition": "Insurance purchased by insurance companies to protect themselves against catastrophic losses.",
+    "example": "A federal reinsurance entity could help stabilize insurance costs by covering extreme weather events."
+   },
+   {
+    "term": "Shrinkflation",
+    "definition": "A practice where the price of a product stays the same or increases, but the quantity or quality provided decreases.",
+    "example": "Ben Keys describes the insurance industry's reduction in coverage while raising premiums as a form of shrinkflation."
+   },
+   {
+    "term": "Non-renewal",
+    "definition": "When an insurance company decides not to extend a policyholder's coverage at the end of their contract term.",
+    "example": "Non-renewal rates have doubled or tripled in many parts of the country since 2018."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "insurance",
+   "climate risk",
+   "housing market"
+  ],
+  "quality_note": "The source features a mix of investigative reporting, industry data, and academic analysis from a professor of real estate and finance.",
+  "worth_reading": true
+ }
+}

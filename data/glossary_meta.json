@@ -33,6 +33,9 @@
  "active fund": {
   "topic": "stocks"
  },
+ "active management": {
+  "topic": "stocks"
+ },
  "activist investor": {
   "topic": "stocks"
  },
@@ -47,6 +50,9 @@
  },
  "affiliate link": {
   "topic": "tech"
+ },
+ "agalot": {
+  "topic": "other"
  },
  "agentic": {
   "topic": "tech"
@@ -71,6 +77,9 @@
  },
  "aggregate number": {
   "topic": "other"
+ },
+ "agi": {
+  "topic": "tech"
  },
  "ai": {
   "topic": "tech"
@@ -336,6 +345,9 @@
  "capex (capital expenditure)": {
   "topic": "companies"
  },
+ "capital account": {
+  "topic": "economy"
+ },
  "capital allocation": {
   "topic": "companies"
  },
@@ -490,6 +502,9 @@
  "competitive advantage": {
   "topic": "companies"
  },
+ "completion rate": {
+  "topic": "other"
+ },
  "compliance officer": {
   "topic": "policy"
  },
@@ -623,6 +638,9 @@
  "cutout": {
   "topic": "other"
  },
+ "cyber hygiene": {
+  "topic": "tech"
+ },
  "cyber week": {
   "topic": "economy"
  },
@@ -680,6 +698,9 @@
  },
  "deepfake": {
   "topic": "tech"
+ },
+ "defamatory": {
+  "topic": "other"
  },
  "default": {
   "topic": "banking"
@@ -842,6 +863,9 @@
  },
  "earnings yield": {
   "topic": "other"
+ },
+ "economic history": {
+  "topic": "economy"
  },
  "economic insecurity shock": {
   "topic": "economy"
@@ -1018,6 +1042,9 @@
   "topic": "trading",
   "same_as": "derivatives"
  },
+ "financial literacy": {
+  "topic": "personal"
+ },
  "fintech": {
   "topic": "tech"
  },
@@ -1044,6 +1071,9 @@
  },
  "force majeure": {
   "topic": "policy"
+ },
+ "forcing function": {
+  "topic": "other"
  },
  "forensic accounting": {
   "topic": "companies"
@@ -1148,6 +1178,9 @@
  },
  "gpu": {
   "topic": "tech"
+ },
+ "grail": {
+  "topic": "other"
  },
  "grand jury subpoena": {
   "topic": "policy",
@@ -1339,6 +1372,9 @@
  "indie": {
   "topic": "other"
  },
+ "industrial overcapacity": {
+  "topic": "energy"
+ },
  "industrial policy": {
   "topic": "policy"
  },
@@ -1422,6 +1458,9 @@
  "irr": {
   "topic": "companies"
  },
+ "janet's law": {
+  "topic": "policy"
+ },
  "jawboning": {
   "topic": "economy"
  },
@@ -1447,6 +1486,9 @@
  },
  "key-person risk": {
   "topic": "companies"
+ },
+ "kinetic attack": {
+  "topic": "other"
  },
  "know your customer (kyc)": {
   "topic": "banking"
@@ -1564,6 +1606,9 @@
   "topic": "stocks",
   "same_as": "market capitalization"
  },
+ "market cap-weighted index": {
+  "topic": "stocks"
+ },
  "market capitalization": {
   "topic": "stocks"
  },
@@ -1617,6 +1662,9 @@
  },
  "mercantilism": {
   "topic": "economy"
+ },
+ "method actor": {
+  "topic": "other"
  },
  "microdeletion": {
   "topic": "other"
@@ -1763,6 +1811,9 @@
  },
  "nominal growth": {
   "topic": "economy"
+ },
+ "non-renewal": {
+  "topic": "banking"
  },
  "nonfarm payrolls": {
   "topic": "economy"
@@ -2091,6 +2142,9 @@
  "range trading": {
   "topic": "trading"
  },
+ "ransomware": {
+  "topic": "tech"
+ },
  "rare earths": {
   "topic": "energy"
  },
@@ -2098,6 +2152,9 @@
   "topic": "economy"
  },
  "reaction function": {
+  "topic": "economy"
+ },
+ "real exchange rate": {
   "topic": "economy"
  },
  "real gdp": {
@@ -2157,8 +2214,14 @@
  "regulatory capture": {
   "topic": "policy"
  },
+ "reinsurance": {
+  "topic": "banking"
+ },
  "related-party transaction": {
   "topic": "companies"
+ },
+ "relationship hygiene": {
+  "topic": "other"
  },
  "remaining performance obligations": {
   "topic": "companies"
@@ -2170,6 +2233,9 @@
   "topic": "economy"
  },
  "residency": {
+  "topic": "other"
+ },
+ "resilience redundancy planning": {
   "topic": "other"
  },
  "resource economist": {
@@ -2357,6 +2423,9 @@
  "short selling": {
   "topic": "trading"
  },
+ "short squeeze": {
+  "topic": "trading"
+ },
  "short-selling": {
   "topic": "trading",
   "same_as": "short selling"
@@ -2428,6 +2497,9 @@
  "spread": {
   "topic": "trading"
  },
+ "ss": {
+  "topic": "other"
+ },
  "ssris": {
   "topic": "other"
  },
@@ -2494,6 +2566,9 @@
  },
  "survivorship bias": {
   "topic": "trading"
+ },
+ "syndication": {
+  "topic": "banking"
  },
  "systematic trading": {
   "topic": "other"
@@ -2634,14 +2709,23 @@
   "topic": "energy",
   "same_as": "ultra-processed food"
  },
+ "uncanny valley": {
+  "topic": "tech"
+ },
  "uncorrelated risk": {
   "topic": "stocks"
+ },
+ "underwriting income": {
+  "topic": "banking"
  },
  "unit labor costs": {
   "topic": "economy"
  },
  "universal bank": {
   "topic": "banking"
+ },
+ "upselling": {
+  "topic": "companies"
  },
  "upwelling": {
   "topic": "other"
@@ -2741,6 +2825,9 @@
  "water rights": {
   "topic": "energy"
  },
+ "wehrmacht": {
+  "topic": "other"
+ },
  "whipsaw": {
   "topic": "trading"
  },
@@ -2761,6 +2848,9 @@
  },
  "yield curve inversion": {
   "topic": "bonds"
+ },
+ "zero-sum": {
+  "topic": "trading"
  },
  "zirp": {
   "topic": "economy"

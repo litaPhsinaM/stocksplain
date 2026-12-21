@@ -1,0 +1,94 @@
+{
+ "id": "indicator-ac0e6ffdbc",
+ "source_id": "indicator",
+ "source_name": "The Indicator from Planet Money",
+ "kind": "podcast",
+ "title": "Financial prepping in the era of tech outages",
+ "url": "https://www.npr.org/2026/12/21/nx-s1-6085623/financial-prepping-in-the-era-of-tech-outages",
+ "media_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/2bceacc4-3b02-46de-9fa0-c904eb190183/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=2bceacc4-3b02-46de-9fa0-c904eb190183&feed=IFy3imsg&t=podcast&e=nx-s1-6085623&p=510325&d=593&size=9504040",
+ "published": "2026-12-21",
+ "duration": 593,
+ "digest_date": "2026-12-21",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "Digital prepping for cyber outages",
+   "Resilience redundancy planning for finances",
+   "Cybersecurity risks for cities",
+   "AI and the rise of cyberattacks",
+   "Practical steps for digital resilience"
+  ],
+  "headline": "Digital resilience in an era of cyber threats",
+  "tldr": "Rising cyberattacks and system outages are prompting individuals and local governments to adopt resilience redundancy planning. Experts suggest that while AI increases the speed and frequency of attacks, basic cybersecurity hygiene and diversified access to critical resources can mitigate these risks.",
+  "key_points": [
+   {
+    "point": "Resilience redundancy planning involves creating parallel backups for critical assets like money and data to ensure access during outages.",
+    "why_it_matters": "It reduces the impact of a single point of failure, such as a bank or 401k provider going offline."
+   },
+   {
+    "point": "Cybersecurity consultant and Mayor Dave Hatter notes that many municipal systems were built for convenience rather than security, making them vulnerable to kinetic attacks.",
+    "why_it_matters": "Infrastructure like water treatment plants can be compromised, moving threats from digital data loss to real-world physical danger."
+   },
+   {
+    "point": "Cynthia Kaiser, former FBI cyber deputy assistant director, reports that ransomware attacks are up 40% from earlier this year.",
+    "why_it_matters": "The rapid increase in attacks, accelerated by AI, makes individuals more susceptible to fraud during periods of system chaos."
+   },
+   {
+    "point": "Basic cyber hygiene\u2014such as updating software, using two-factor authentication, and changing passwords\u2014remains a primary defense against most threats.",
+    "why_it_matters": "Many vulnerabilities exist simply because standard security practices have not been implemented."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "$10.4 million",
+    "context": "The annual budget for the city of Fort Wright, Kentucky, which limits the funds available for cybersecurity upgrades."
+   },
+   {
+    "figure": "40%",
+    "context": "The increase in ransomware attacks from earlier this year, according to Cynthia Kaiser."
+   },
+   {
+    "figure": "6,000",
+    "context": "The approximate number of residents in the city of Fort Wright, Kentucky."
+   }
+  ],
+  "lesson": "When critical systems are interdependent and fragile, building redundancy\u2014having multiple, independent ways to access essential resources\u2014prevents a single failure from becoming a total loss.",
+  "opinions_and_predictions": [
+   "Dave Hatter (Mayor/Consultant) believes that many people mistakenly think they are too small to be targeted by cyberattacks.",
+   "Cynthia Kaiser (Halcyon Ransomware Research Center) predicts that criminals will increasingly exploit chaotic environments by impersonating banks during system outages.",
+   "Cynthia Kaiser thinks we still have a few months to implement better network protections before AI-driven attacks become more sophisticated."
+  ],
+  "tickers": [],
+  "glossary": [
+   {
+    "term": "Resilience redundancy planning",
+    "definition": "The practice of maintaining multiple, independent backups or options to access critical items so that if one method fails, others remain available.",
+    "example": "Keeping money in both a digital wallet and a local credit union."
+   },
+   {
+    "term": "Kinetic attack",
+    "definition": "A cyberattack that results in physical-world damage or disruption rather than just the loss of digital data.",
+    "example": "Hacking a water treatment plant to disrupt the physical water supply."
+   },
+   {
+    "term": "Ransomware",
+    "definition": "A type of malicious software that blocks access to a computer system or data until a sum of money is paid.",
+    "example": "Criminals locking a company's data and demanding payment to restore access."
+   },
+   {
+    "term": "Cyber hygiene",
+    "definition": "The routine practices and steps that users take to maintain system health and improve online security.",
+    "example": "Regularly updating software and using two-factor authentication."
+   }
+  ],
+  "level": "beginner",
+  "topics": [
+   "cybersecurity",
+   "risk management",
+   "infrastructure"
+  ],
+  "quality_note": "The source features interviews with a cybersecurity consultant/mayor and a former FBI official, providing a mix of practical advice and expert analysis on current threat trends.",
+  "worth_reading": true
+ }
+}

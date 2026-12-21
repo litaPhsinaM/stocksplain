@@ -1,0 +1,100 @@
+{
+ "id": "wsj-whats-news-0bd8f5016e",
+ "source_id": "wsj-whats-news",
+ "source_name": "WSJ What's News",
+ "kind": "podcast",
+ "title": "A Third of Everything Is Now Made in China",
+ "url": "https://www.wsj.com/podcasts/whats-news",
+ "media_url": "https://dowjones.simplecastaudio.com/3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b/episodes/f3a403bb-028b-4b70-96f9-99af6936f103/audio/128/default.mp3?aid=rss_feed&awCollectionId=3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b&awEpisodeId=f3a403bb-028b-4b70-96f9-99af6936f103&feed=BA5QWI2p",
+ "published": "2026-12-20",
+ "duration": 943,
+ "digest_date": "2026-12-21",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "China's 30% global manufacturing share",
+   "Drivers of Chinese industrial dominance",
+   "US and global efforts to compete",
+   "Goldman Sachs shifts view on Chinese growth",
+   "Challenges in rebuilding domestic manufacturing",
+   "Risks of global trade fragmentation"
+  ],
+  "headline": "China's manufacturing dominance grows; global trade fragmentation risks",
+  "tldr": "China now accounts for 30% of global manufacturing, up from 5% at the turn of the millennium. While Western nations attempt to curb this influence through tariffs and industrial policy, China's integrated supply chains and state support make it difficult for other countries to regain lost manufacturing capacity.",
+  "key_points": [
+   {
+    "point": "China now controls 30% of global manufacturing, dominating both low-end goods like textiles and high-end sectors like shipbuilding and chemicals.",
+    "why_it_matters": "This broad-based dominance creates a strategic dependency for Western nations that is difficult to reverse."
+   },
+   {
+    "point": "Goldman Sachs analysts have shifted their view, suggesting Chinese growth now compresses rather than lifts global economic growth due to the crowding out of foreign industries.",
+    "why_it_matters": "This change in economic modeling explains why countries globally are increasingly on edge regarding Chinese trade practices."
+   },
+   {
+    "point": "Efforts to reshore manufacturing, such as US tariffs, have faced hurdles including higher domestic labor costs and the loss of specialized industrial skills over decades.",
+    "why_it_matters": "It demonstrates that trade barriers alone are often insufficient to overcome the structural advantages of established manufacturing ecosystems."
+   },
+   {
+    "point": "The IMF estimates that a severe fragmentation of the global trading system into isolated blocks could reduce global economic output by 7%.",
+    "why_it_matters": "This highlights the significant economic cost of escalating trade wars and protectionist policies."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "30%",
+    "context": "China's current share of global manufacturing output."
+   },
+   {
+    "figure": "$5 trillion",
+    "context": "Estimated Chinese industrial spending between 2019 and 2024, according to CSIS."
+   },
+   {
+    "figure": "$200 billion",
+    "context": "Annual expenditure by China on Belt and Road infrastructure projects."
+   },
+   {
+    "figure": "-7%",
+    "context": "Potential decline in global economic output if the world splits into competing trading blocks, per IMF modeling."
+   }
+  ],
+  "lesson": "When a country builds a highly integrated manufacturing ecosystem with state-subsidized infrastructure and cheap credit, it creates a structural cost advantage that is difficult for competitors to overcome through tariffs alone, as companies can often shift production to other low-cost regions or face prohibitive labor cost gaps.",
+  "opinions_and_predictions": [
+   "Brian Spiegel (WSJ) suggests that China's current path of manufacturing-led growth may be unsustainable due to a lack of global customers for its output.",
+   "Stu Wu (WSJ) notes that China's long-term planning, such as its 5-year plans, provides a strategic advantage over the shorter-term political cycles of Western nations.",
+   "Brian Spiegel (WSJ) warns that if countries team up to challenge China, the resulting trade fragmentation could lead to retaliatory measures like the restriction of rare earth minerals."
+  ],
+  "tickers": [],
+  "glossary": [
+   {
+    "term": "Tariffs",
+    "definition": "Taxes imposed by a government on imported goods.",
+    "example": "The US raised tariffs on Chinese furniture to encourage domestic production."
+   },
+   {
+    "term": "Rare earths",
+    "definition": "A group of seventeen chemical elements used in high-tech devices and defense manufacturing.",
+    "example": "China controls the supply of these materials, which it could use as leverage in trade disputes."
+   },
+   {
+    "term": "Reshoring",
+    "definition": "The process of bringing manufacturing or business operations back to the country where a company is headquartered.",
+    "example": "The attempt to build a furniture factory in North Carolina was an effort at reshoring."
+   },
+   {
+    "term": "Zero-sum",
+    "definition": "A situation where one participant's gain is exactly balanced by the losses of other participants.",
+    "example": "Goldman Sachs now views Chinese growth as zero-sum, meaning it comes at the expense of other nations' manufacturing sectors."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "global trade",
+   "manufacturing",
+   "geopolitics",
+   "economic policy"
+  ],
+  "quality_note": "The report features WSJ journalists citing data from the UN, CSIS, and the IMF, while providing context on the limitations of current trade policies.",
+  "worth_reading": true
+ }
+}
