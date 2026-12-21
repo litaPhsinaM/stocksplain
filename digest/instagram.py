@@ -5,8 +5,9 @@ Login (free; up to 50 posts a day; Business account).
 - prices.yml runs `python -m digest.instagram` after each price update. It posts once per trading day, after the
   close, and only once the live site serves exactly today's final card (Instagram downloads the image from our URL,
   so it must be published first and match). A marker data/social/ig-<date>.json stops double posts.
-- The token is an Instagram User token (lasts 60 days) kept in the Supabase Vault as `instagram_token`; each post
-  refreshes it, so it never expires while posting daily. Set it once with `.venv/bin/python -m digest.instagram --save-token`
+- The token lives in the Supabase Vault as `instagram_token`. Our app (Meta "Stocksplain poster", unified login) issues
+  a system-user token "EAA…" that never expires (graph.facebook.com + the account id IG_USER_ID); an Instagram-login
+  token "IGAA…" (60 days, refreshed on each post) also works. Set it once with `.venv/bin/python -m digest.instagram --save-token`
   (reads INSTAGRAM_TOKEN from .env, checks it, stores it, never prints it).
 
 Every skip is quiet and never blocks the price job. Education, never advice: the caption repeats the card's facts.
@@ -24,8 +25,16 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 MARKS = ROOT / "data" / "social"
 SITE = "https://stocksplain.app/"
-API = "https://graph.instagram.com"
 VAULT_NAME = "instagram_token"
+IG_USER_ID = os.environ.get("IG_USER_ID", "17841456961866086")  # @stocksplain.app (public id, not a secret)
+
+
+def _api(token: str) -> tuple[str, str]:
+    """(base URL, account path). Unified-login apps get a Facebook system-user token ("EAA…", never expires) used on
+    graph.facebook.com with the Instagram account id; an Instagram-login token ("IGAA…") uses graph.instagram.com/me."""
+    if token.startswith("EAA"):
+        return "https://graph.facebook.com/v27.0", IG_USER_ID
+    return "https://graph.instagram.com", "me"
 
 
 def _vault(conn, value: str | None = None) -> str | None:
@@ -42,7 +51,7 @@ def _vault(conn, value: str | None = None) -> str | None:
 
 def _call(method: str, path: str, token: str, **params) -> dict:
     import httpx
-    r = httpx.request(method, f"{API}/{path}", params={**params, "access_token": token}, timeout=60)
+    r = httpx.request(method, f"{_api(token)[0]}/{path}", params={**params, "access_token": token}, timeout=60)
     body = r.json() if r.headers.get("content-type", "").startswith("application/json") else {}
     if r.status_code >= 400 or "error" in body:
         err = body.get("error", {})
@@ -51,7 +60,10 @@ def _call(method: str, path: str, token: str, **params) -> dict:
 
 
 def refresh(token: str) -> str:
-    """A token at least a day old can be swapped for a fresh 60-day one; a younger one is kept as it is."""
+    """An Instagram-login token at least a day old can be swapped for a fresh 60-day one; a younger one is kept as it
+    is. System-user tokens (EAA…) never expire and aren't refreshed."""
+    if token.startswith("EAA"):
+        return token
     try:
         return _call("GET", "refresh_access_token", token, grant_type="ig_refresh_token").get("access_token") or token
     except RuntimeError:
@@ -60,7 +72,8 @@ def refresh(token: str) -> str:
 
 def publish(image_url: str, caption: str, token: str) -> str:
     """Create the media container, wait until Instagram has fetched the image, then publish. Returns the media id."""
-    cid = _call("POST", "me/media", token, image_url=image_url, caption=caption)["id"]
+    acct = _api(token)[1]
+    cid = _call("POST", f"{acct}/media", token, image_url=image_url, caption=caption)["id"]
     for _ in range(20):
         status = _call("GET", cid, token, fields="status_code").get("status_code")
         if status == "FINISHED":
@@ -68,7 +81,7 @@ def publish(image_url: str, caption: str, token: str) -> str:
         if status in ("ERROR", "EXPIRED"):
             raise RuntimeError(f"Instagram couldn't process the image ({status})")
         time.sleep(3)
-    return _call("POST", "me/media_publish", token, creation_id=cid)["id"]
+    return _call("POST", f"{acct}/media_publish", token, creation_id=cid)["id"]
 
 
 def _live_matches(url: str, local: Path) -> bool:
@@ -125,8 +138,12 @@ def save_token():
     token = env.get("INSTAGRAM_TOKEN", "").strip()
     if not token:
         sys.exit("Paste the token after INSTAGRAM_TOKEN= in .env first.")
-    me = _call("GET", "me", token, fields="user_id,username,account_type")
-    print(f"Token works for @{me.get('username')} ({me.get('account_type')})")
+    acct = _api(token)[1]
+    me = _call("GET", acct, token, fields="username" if acct != "me" else "user_id,username,account_type")
+    print(f"Token works for @{me.get('username')}" + (f" ({me['account_type']})" if me.get("account_type") else ""))
+    if acct != "me":
+        lim = _call("GET", f"{acct}/content_publishing_limit", token)
+        print(f"Publishing allowed (used today: {(lim.get('data') or [{}])[0].get('quota_usage', 0)} of 50)")
     with psycopg.connect(migrate.db_url(), autocommit=True) as conn:
         _vault(conn, refresh(token))
     print("Saved to the Supabase Vault. You can now delete INSTAGRAM_TOKEN from .env.")
