@@ -111,7 +111,8 @@
         <span class="wm-px">{% if m.price %}<span class="co-price">${{ '%.2f'|format(m.price) }}</span>{% endif %}
           <span class="chg {{ 'up' if up else 'down' }}"><span aria-hidden="true">{{ '▲' if up else '▼' }}</span> {{ '%+.1f'|format(m.change_pct) }}%</span></span>
       </div>
-      <div class="wm-vs small">{% if m.vs_market is not none %}{% if m.vs_market|abs < 0.5 %}In line with the S&amp;P 500{% else %}{{ '%.1f'|format(m.vs_market|abs) }} points {{ 'better' if m.vs_market > 0 else 'worse' }} than the S&amp;P 500{% endif %}{% endif %}{% if stock_slug.get(m.symbol) %} · <a class="wm-hist" href="{{ prefix }}stocks/{{ stock_slug[m.symbol] }}.html">{{ m.symbol }} history →</a>{% endif %}</div>
+      <div class="wm-vs small">{% if m.vs_market is not none %}{% if m.vs_market|abs < 0.5 %}In line with the S&amp;P 500{% else %}{{ '%.1f'|format(m.vs_market|abs) }} points {{ 'better' if m.vs_market > 0 else 'worse' }} than the S&amp;P 500{% endif %}{% endif %}{% if stock_slug.get(m.symbol) %} · <a class="wm-hist" href="{{ prefix }}stocks/{{ stock_slug[m.symbol] }}.html">{{ m.symbol }} history →</a>{% endif %}
+        <button class="wm-follow" type="button" data-star="{{ m.symbol }}" data-star-label>☆ Follow</button></div>
       <p class="wm-what"><span class="wm-k">What happened</span>{{ r.title }}{% if r.text and r.text != r.title %}. {{ r.text }}{% endif %}</p>
       {% if r.why %}<p class="wm-why"><span class="wm-k">Why it matters</span>{{ r.why }}</p>{% endif %}
       <div class="wm-foot">
@@ -124,6 +125,7 @@
   {% if moves|length > 4 %}<button class="side-link wm-more" type="button" data-wm-more>Show {{ moves|length - 4 }} more moves</button>{% endif %}
 </section>
 {% endif %}
+{% with compact = true %}{% include "_mail.html" %}{% endwith %}
 
 {% if hot and hot.topics %}
 {% set lead = hot.topics[0] %}
@@ -381,18 +383,6 @@
 </section>
 {% endif %}
 
-<section class="card daily-mail" data-daily-mail aria-labelledby="dm-h">
-  <div class="dm-ic" aria-hidden="true">☀️</div>
-  <div class="dm-body">
-    <h2 id="dm-h">Get this in your inbox every weekday</h2>
-    <p class="muted small">Why your ☆ starred stocks moved, plus the day’s biggest moves and top stories, before the market opens. Free, one email a day, unsubscribe in one tap.</p>
-    <form class="dm-form" data-dm-form>
-      <input type="email" required placeholder="you@example.com" autocomplete="email" aria-label="Your email" data-dm-email>
-      <button class="btn" type="submit">Send it to me</button>
-    </form>
-    <p class="dm-msg small" data-dm-msg hidden></p>
-  </div>
-</section>
 
 {% set skipped = items|rejectattr("summary.worth_reading")|list %}
 {% if skipped %}

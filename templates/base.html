@@ -76,6 +76,18 @@
   <a href="{{ prefix }}play.html" {% if group == 'play' %}aria-current="page"{% endif %}><span class="tb-ic" aria-hidden="true">🎮</span><span>Play</span></a>
   <button type="button" data-more {% if group in ['about', 'admin'] %}aria-current="page"{% endif %}><span class="tb-ic" aria-hidden="true">☰</span><span>More</span></button>
 </nav>
+<dialog class="sheet follow-sheet" id="follow-sheet" aria-labelledby="fs-h">
+  <div class="ep">
+    <div class="sheet-grab" aria-hidden="true"></div>
+    <h2 id="fs-h">★ Following <span data-fs-sym></span></h2>
+    <p class="muted">Want to know why it moves? Add your email and every weekday morning you'll get why your followed stocks moved, in plain English. Free, unsubscribe in one tap.</p>
+    <div data-daily-mail><form class="dm-form" data-dm-form>
+      <input type="email" required placeholder="you@example.com" autocomplete="email" aria-label="Your email" data-dm-email>
+      <button class="btn" type="submit">Email me</button>
+    </form><p class="dm-msg small" data-dm-msg hidden></p></div>
+    <button class="btn ghost more-close" type="button" data-sheet-close autofocus>Not now</button>
+  </div>
+</dialog>
 <dialog class="sheet more-sheet" id="more" aria-label="More">
   <div class="ep">
     <div class="sheet-grab" aria-hidden="true"></div>

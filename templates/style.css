@@ -1995,3 +1995,30 @@ button.wm-co:hover .wm-name { text-decoration: underline; }
 @media (max-width: 820px) { .adm-post { grid-template-columns: minmax(0, 1fr); } }
 .stk-share { max-width: 760px; margin: 18px 0 6px; padding: 14px 16px; }
 .stk-share summary { cursor: pointer; }
+
+/* ---------- Follow a stock (☆ Follow → "Your stocks" email) ---------- */
+.wm-follow { margin-left: 8px; font: inherit; font-size: .8rem; font-weight: 700; padding: 3px 10px; border-radius: 99px; cursor: pointer;
+  border: 1px solid var(--accent); background: none; color: var(--accent); }
+.wm-follow.on, .stk-follow.on { background: var(--accent); color: var(--on-signal); }
+.stk-follow { margin: 10px 0 4px; }
+.daily-mail.dm-compact { margin: 14px 0 6px; max-width: 760px; }
+.daily-mail.dm-done.dm-compact { display: none; }   /* already subscribed: don't ask again on every page */
+.follow-sheet { width: min(440px, calc(100vw - 24px)); }
+.follow-sheet .ep { padding: 18px 20px 20px; }
+.follow-sheet h2 { font-family: var(--font-display); margin: 4px 0 6px; }
+.follow-sheet .more-close { margin-top: 12px; width: 100%; }
+
+/* ---------- Phone first screen: get to "Why stocks moved" fast ---------- */
+@media (max-width: 600px) {
+  .dayhead .sub, .dayhead .pager { display: none; }
+  .dayhead h1 { font-size: 1.5rem; }
+  .actions { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; margin: 10px 0; }
+  .actions::-webkit-scrollbar { display: none; }
+  .actions .act { flex: none; padding: 8px 12px; min-height: 0; }
+  .actions .act small { display: none; }
+  .actions .act .ring { width: 22px; height: 22px; }
+  p.asof[data-asof] { display: none; }
+  .stale { font-size: .8rem; padding: 8px 10px; }
+  .stale [data-live] { display: none; }
+  .intro { display: none !important; }
+}

@@ -336,7 +336,8 @@
     $$("[data-star]").forEach((b) => {
       const on = stars.includes(b.dataset.star);
       b.setAttribute("aria-pressed", on);
-      b.textContent = on ? "★" : "☆";
+      b.textContent = "starLabel" in b.dataset ? (on ? "★ Following" : `☆ Follow${b.classList.contains("stk-follow") ? " " + b.dataset.star : ""}`) : on ? "★" : "☆";
+      b.classList.toggle("on", on);
       b.setAttribute("aria-label", `${on ? "Remove" : "Add"} ${b.dataset.star} ${on ? "from" : "to"} your watchlist`);
     });
     // starred companies float to the top, in the order they were starred
@@ -359,8 +360,20 @@
     store.set("stars", stars);
     if (i < 0) MD.track("star", { sym: b.dataset.star });
     renderStars();
-    toast(i < 0 ? `★ ${b.dataset.star} added to your watchlist` : `${b.dataset.star} removed from your watchlist`);
+    toast(i < 0 ? `★ Following ${b.dataset.star}` : `Stopped following ${b.dataset.star}`);
+    // First follow and no daily email yet: offer it right there (that's what makes following useful)
+    const fs = $("#follow-sheet");
+    const subscribed = $$("[data-daily-mail]").some((c) => c.classList.contains("dm-done"));
+    let shown = false;
+    try { shown = !!sessionStorage.getItem("fs_shown"); } catch (err) {}
+    if (i < 0 && fs && !subscribed && !shown) {
+      try { sessionStorage.setItem("fs_shown", "1"); } catch (err) {}
+      $$("[data-fs-sym]", fs).forEach((el) => (el.textContent = b.dataset.star));
+      fs.showModal();
+      MD.track("follow_prompt", { sym: b.dataset.star });
+    }
   }, true);
+  { const fs = $("#follow-sheet"); fs && fs.addEventListener("click", (e) => { if (e.target === fs || e.target.closest("[data-sheet-close]")) fs.close(); }); }
   renderStars();
 
   // Redraw everything personal, e.g. after account.js merges in progress from another device.
