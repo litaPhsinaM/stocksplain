@@ -147,7 +147,7 @@ def ig_caption(moves: list[dict], label: str, n: int = 4) -> str:
         lines.append(f"{'📈' if m['change_pct'] >= 0 else '📉'} {m['name']} ({m['symbol']}) {_pct(m['change_pct'])}: {_short(m['reason']['title'], 120)}")
     tags = ["#stocks", "#stockmarket", "#investing", "#investingforbeginners"] + [t.lower() for t in hashtags(rows, 3)]
     lines += ["", "Plain English, no stock tips. Not financial advice.",  # same sign-off as the X post and both bios
-              "Every move explained, free: link in bio 🔗", "", " ".join(dict.fromkeys(tags))]
+              "Every move explained, free: stocksplain.app (link in bio) 🔗", "", " ".join(dict.fromkeys(tags))]
     return "\n".join(lines)[:2100]
 
 
