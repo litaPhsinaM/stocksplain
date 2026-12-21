@@ -33,7 +33,7 @@ jobs:
       - name: Market open?
         id: open
         # Trading days only (weekends, NYSE holidays and 1 pm early closes come from digest/hours.py), from the open
-        # until 15 minutes after the close so the closing price is captured.
+        # until 50 minutes after the close (closing price, then the X and Instagram posts).
         run: |
           if [ "${{ inputs.force }}" = "true" ] || python3 digest/hours.py; then
             echo "run=yes" >> "$GITHUB_OUTPUT"; else echo "Market closed, skipping."; fi

@@ -33,9 +33,10 @@ def is_open(now: dt.datetime | None = None) -> bool:
 
 
 if __name__ == "__main__":
-    # The price job runs from the open until 15 minutes after the close, so the closing price is captured.
+    # The price job runs from the open until 50 minutes after the close: the first run after the close captures the
+    # closing price and posts to X; the later ones let the Instagram post go out once the site serves the final card.
     now = dt.datetime.now(NY)
     s = session(now.date())
-    ok = bool(s) and s[0] <= now <= s[1] + dt.timedelta(minutes=15)
+    ok = bool(s) and s[0] <= now <= s[1] + dt.timedelta(minutes=50)
     print(("open" if ok else "closed") + f" ({now:%a %Y-%m-%d %H:%M} ET)")
     sys.exit(0 if ok else 1)
