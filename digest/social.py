@@ -148,11 +148,27 @@ def hashtags(moves: list[dict], limit: int = 2) -> list[str]:
     return (found or ["#StockMarket"])[:limit]
 
 
-def hook(m: dict, label: str) -> str:
-    """First line: a question about the biggest number, which is what makes people stop scrolling."""
-    verb = ("jump" if m["change_pct"] >= 5 else "rise") if m["change_pct"] >= 0 else ("drop" if m["change_pct"] <= -5 else "fall")
-    when = "today" if label == "today" else label  # e.g. "on Fri, Dec 18"
-    return f"Why did {m['name']} {verb} {abs(m['change_pct']):.0f}% {when}? 👇"
+def hook(m: dict, label: str, moves: list[dict] | None = None) -> str:
+    """First line. Catchy but always true: curiosity about a real number, never promises or tips.
+    Rotates by date (same line in the admin preview and the real post) so the feed doesn't repeat itself."""
+    moves = moves or [m]
+    pct = abs(m["change_pct"])
+    big = pct >= 5
+    verb = ("jump" if big else "rise") if m["change_pct"] >= 0 else ("drop" if big else "fall")
+    past = ("jumped" if big else "rose") if m["change_pct"] >= 0 else ("dropped" if big else "fell")
+    when = "today" if label == "today" else label
+    spx = None if m.get("vs_market") is None else m["change_pct"] - m["vs_market"]
+    options = [
+        f"Why did {m['name']} {verb} {pct:.0f}% {when}? 👇",
+        f"{m['name']} {past} {pct:.0f}% {when}. Here's what actually happened 👇",
+        f"${m['symbol']} {_pct(m['change_pct'])} {when}. No hype, just the news behind it 👇",
+    ]
+    if len(moves) >= 3:
+        options.append(f"The biggest stock moves {when}, and the real reason behind each 👇")
+    if spx is not None and abs(m["change_pct"]) - abs(spx) >= 3:
+        options.append(f"The S&P 500 moved {_pct(spx)} {when}. These stocks moved way more 👇")
+    key = sum(map(ord, str(m.get("date") or label)))
+    return options[key % len(options)]
 
 
 def post_text(moves: list[dict], label: str, n: int = 3) -> str:
@@ -161,7 +177,7 @@ def post_text(moves: list[dict], label: str, n: int = 3) -> str:
     tags = " ".join(hashtags(moves[:n]))
     width = 70
     while True:
-        lines = [hook(rows[0], label), ""]
+        lines = [hook(rows[0], label, rows), ""]
         for m in rows:
             lines.append(f"{'📈' if m['change_pct'] >= 0 else '📉'} ${m['symbol']} {_pct(m['change_pct'])}: {_short(m['reason']['title'], width)}")
         lines += ["", f"Plain English, no stock tips. {tags}"]
