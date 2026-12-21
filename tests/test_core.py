@@ -332,3 +332,12 @@ def test_instagram_caption_has_no_tips_and_points_to_bio():
          "reason": {"title": "Micron earnings and outlook weigh on tech", "text": ""}}
     c = ig_caption([m], "today")
     assert "link in bio" in c and "not financial advice" in c and "−6.2%" in c and len(c) <= 2200
+
+
+def test_x_post_has_at_most_one_cashtag():
+    import re
+    from digest.social import post_text
+    mk = lambda s, n, p: {"symbol": s, "name": n, "change_pct": p, "date": "2026-12-18", "vs_market": None,
+                          "reason": {"title": f"{n} news costs $300 million", "text": ""}}
+    t = post_text([mk("MU", "Micron", -6.2), mk("NVO", "Novo Nordisk", -4.2), mk("DJT", "Trump Media", 4.2)], "today")
+    assert len(re.findall(r"\$[A-Z]{1,6}\b", t)) == 1 and "$300" in t and len(t) <= 280

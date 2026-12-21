@@ -228,6 +228,16 @@ def hook(m: dict, label: str, moves: list[dict] | None = None) -> str:
     return options[key % len(options)]
 
 
+def _one_cashtag(text: str) -> str:
+    """X rejects posts with more than one cashtag: keep the first $SYM, write the rest as plain tickers."""
+    import re
+    seen = []
+    def keep(m):
+        seen.append(m)
+        return m.group(0) if len(seen) == 1 else m.group(1)
+    return re.sub(r"\$([A-Z]{1,6})\b", keep, text)
+
+
 def post_text(moves: list[dict], label: str, n: int = 3) -> str:
     """≤280 characters, no URL (a link makes an X post cost ~13× more). Hook question + cashtags + 1–2 topic hashtags."""
     rows = moves[:n]
@@ -238,7 +248,7 @@ def post_text(moves: list[dict], label: str, n: int = 3) -> str:
         for m in rows:
             lines.append(f"{'📈' if m['change_pct'] >= 0 else '📉'} ${m['symbol']} {_pct(m['change_pct'])}: {_short(m['reason']['title'], width)}")
         lines += ["", f"Plain English, no stock tips. {tags}"]
-        text = "\n".join(lines)
+        text = _one_cashtag("\n".join(lines))
         if len(text) <= 280:
             return text
         if width > 48:      # first shorten the reasons a little, then drop the smallest move

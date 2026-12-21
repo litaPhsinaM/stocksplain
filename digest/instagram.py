@@ -15,7 +15,6 @@ Every skip is quiet and never blocks the price job. Education, never advice: the
 from __future__ import annotations
 
 import datetime as dt
-import hashlib
 import json
 import os
 import sys
@@ -84,11 +83,14 @@ def publish(image_url: str, caption: str, token: str) -> str:
     return _call("POST", f"{acct}/media_publish", token, creation_id=cid)["id"]
 
 
-def _live_matches(url: str, local: Path) -> bool:
+def _live_matches(url: str, info: dict) -> bool:
+    """The live site serves today's card: its latest.json has the same date, image name and caption, and the image loads.
+    (Not a byte compare: the build on GitHub can encode the same JPEG slightly differently.)"""
     import httpx
     try:
-        r = httpx.get(url, timeout=30, follow_redirects=True)
-        return r.status_code == 200 and hashlib.sha256(r.content).digest() == hashlib.sha256(local.read_bytes()).digest()
+        live = httpx.get(SITE + "social/latest.json", timeout=30, follow_redirects=True).json()
+        same = all(live.get(k) == info.get(k) for k in ("date", "ig_image", "ig_caption"))
+        return same and httpx.head(url, timeout=30, follow_redirects=True).status_code == 200
     except Exception:
         return False
 
@@ -107,10 +109,10 @@ def run_post(dry_run: bool = False) -> str:
     info = json.loads(latest.read_text()) if latest.exists() else {}
     if info.get("date") != day or not info.get("ig_image") or not info.get("ig_caption"):
         return "skip: today's Instagram card isn't ready"
-    local, url = ROOT / "site" / info["ig_image"], SITE + info["ig_image"]
+    url = SITE + info["ig_image"]
     if dry_run:
         return f"dry run: would post {url}\n{info['ig_caption']}"
-    if not _live_matches(url, local):
+    if not _live_matches(url, info):
         return "skip: waiting for the site to publish today's final card (next price update tries again)"
     db = os.environ.get("SUPABASE_DB_URL")
     if not db:
