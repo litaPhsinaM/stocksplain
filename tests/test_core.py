@@ -318,3 +318,17 @@ def test_status_email_explains_problems_in_plain_words(tmp_path, monkeypatch):
     m = S.compose("2026-11-30", "am", {"digest": "failure"}, None, None)
     assert m["subject"].startswith(("⚠️", "❌")) and "Morning run" in m["subject"]
     assert "Google's AI (Gemini)" in m["text"] and "didn't finish" in m["text"] and "Audio: MISSING" in m["text"]
+
+
+def test_short_text_never_ends_on_a_number():
+    from digest.social import _short
+    out = _short("Trump Media is merging with TAE, after investing $300 million in the company.", 60)
+    assert out.endswith("…") and "$300" not in out
+
+
+def test_instagram_caption_has_no_tips_and_points_to_bio():
+    from digest.social import ig_caption
+    m = {"symbol": "MU", "name": "Micron", "change_pct": -6.2, "date": "2026-12-18", "vs_market": None,
+         "reason": {"title": "Micron earnings and outlook weigh on tech", "text": ""}}
+    c = ig_caption([m], "today")
+    assert "link in bio" in c and "not financial advice" in c and "−6.2%" in c and len(c) <= 2200

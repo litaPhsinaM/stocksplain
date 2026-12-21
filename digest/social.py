@@ -32,6 +32,12 @@ def _short(text: str, n: int) -> str:
     for w in (" and", " of", " to", " the", " a", " in", " on", " for", " with", " as"):
         if cut.endswith(w):
             cut = cut[: -len(w)]
+    # Never end on a number: "$300 million" cut to "$300…" would state a wrong figure.
+    while " " in cut and any(ch.isdigit() for ch in cut.rsplit(" ", 1)[1]):
+        cut = cut.rsplit(" ", 1)[0].rstrip(" ,.;:–-")
+        for w in (" and", " of", " to", " the", " a", " in", " on", " for", " with", " as", " after", " by"):
+            if cut.endswith(w):
+                cut = cut[: -len(w)]
     return cut + "…"
 
 
@@ -92,6 +98,57 @@ def card(moves: list[dict], label: str, path: Path, n: int = 3) -> bool:
     path.parent.mkdir(parents=True, exist_ok=True)
     im.save(path, "JPEG", quality=84, optimize=True, progressive=True)
     return True
+
+
+def ig_card(moves: list[dict], label: str, path: Path, n: int = 4) -> bool:
+    """The same daily card for Instagram: 1080×1350 portrait (4:5, the biggest a feed post can be), up to n moves,
+    each reason on up to two lines."""
+    if not moves:
+        return False
+    import textwrap
+    from PIL import ImageFont
+    W, H = 1080, 1350
+    im, d, M = _canvas(W, H)
+    bold, med = FONTS / "inter-700.ttf", FONTS / "inter-500.ttf"
+    d.text((M, 172), f"{label.upper()}", font=ImageFont.truetype(str(bold), 26), fill=_ACCENT, anchor="ls")
+    d.text((M, 250), "Why stocks moved", font=ImageFont.truetype(str(FONTS / "fraunces-800.ttf"), 76), fill=(255, 255, 255), anchor="ls")
+    name_f, why_f, sym_f = (ImageFont.truetype(str(FONTS / "fraunces-800.ttf"), 46), ImageFont.truetype(str(med), 30),
+                            ImageFont.truetype(str(med), 28))
+    rows = moves[:n]
+    top, bottom = 310, H - 130
+    step = (bottom - top) // max(1, len(rows))
+    for i, m in enumerate(rows):
+        y = top + i * step
+        if i:
+            d.line([(M, y), (W - M, y)], fill=(44, 44, 42), width=2)
+        name = _short(m["name"], 24)
+        d.text((M, y + 70), name, font=name_f, fill=(255, 255, 255), anchor="ls")
+        d.text((M + d.textlength(name, font=name_f) + 14, y + 70), m["symbol"], font=sym_f, fill=_MUTED, anchor="ls")
+        _chip(d, W - M, y + 56, m["change_pct"], size=30, anchor_right=True)
+        n_chars = 104
+        while len(textwrap.wrap(_short(m["reason"]["title"], n_chars), 50)) > 2:  # end on "…", never mid-thought
+            n_chars -= 6
+        for j, line in enumerate(textwrap.wrap(_short(m["reason"]["title"], n_chars), 50)):
+            d.text((M, y + 122 + j * 42), line, font=why_f, fill=_MUTED, anchor="ls")
+    d.line([(M, H - 110), (W - M, H - 110)], fill=(44, 44, 42), width=2)
+    d.text((M, H - 60), "Context, not advice", font=ImageFont.truetype(str(med), 26), fill=_MUTED, anchor="lm")
+    d.text((W - M, H - 60), "stocksplain.app", font=ImageFont.truetype(str(bold), 32), fill=_INK, anchor="rm")
+    path.parent.mkdir(parents=True, exist_ok=True)
+    im.save(path, "JPEG", quality=86, optimize=True, progressive=True)
+    return True
+
+
+def ig_caption(moves: list[dict], label: str, n: int = 4) -> str:
+    """Instagram caption: links don't work in captions, so 'link in bio'; company names instead of cashtags; a few
+    broad tags plus the day's topics. Same facts as the card, no tips."""
+    rows = moves[:n]
+    lines = [hook(rows[0], label, rows).replace(f"${rows[0]['symbol']}", rows[0]["name"]), ""]
+    for m in rows:
+        lines.append(f"{'📈' if m['change_pct'] >= 0 else '📉'} {m['name']} ({m['symbol']}) {_pct(m['change_pct'])}: {_short(m['reason']['title'], 120)}")
+    tags = ["#stocks", "#stockmarket", "#investing", "#investingforbeginners"] + [t.lower() for t in hashtags(rows, 3)]
+    lines += ["", "Every move explained in plain English, free: link in bio 🔗",
+              "Context, not financial advice.", "", " ".join(dict.fromkeys(tags))]
+    return "\n".join(lines)[:2100]
 
 
 def stock_card(m: dict, path: Path):

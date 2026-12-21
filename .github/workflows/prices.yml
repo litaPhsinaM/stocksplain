@@ -101,6 +101,24 @@ jobs:
               sleep $((i * 5))
             done
           fi
+      - name: Post today's card to Instagram (once, after the close, when the live site has today's final card)
+        if: steps.open.outputs.run == 'yes'
+        continue-on-error: true   # a social post must never block the price update
+        timeout-minutes: 3
+        env:
+          SUPABASE_DB_URL: ${{ secrets.SUPABASE_DB_URL }}   # the Instagram token lives in the Supabase Vault
+        run: |
+          python -m digest.instagram
+          m="data/social/ig-$(TZ=America/New_York date +%F).json"   # "posted today" marker, so it never posts twice
+          if [ -f "$m" ]; then
+            cp "$m" "$RUNNER_TEMP/igmark.json"
+            for i in 1 2 3; do
+              git fetch -q origin main && git reset -q --hard origin/main && mkdir -p data/social && cp "$RUNNER_TEMP/igmark.json" "$m" && git add "$m"
+              git diff --cached --quiet && break
+              git commit -qm "Instagram post $(TZ=America/New_York date +%F) [skip ci]" && git push -q origin HEAD:main && break
+              sleep $((i * 5))
+            done
+          fi
       - uses: actions/upload-pages-artifact@v3
         if: steps.open.outputs.run == 'yes'
         with:

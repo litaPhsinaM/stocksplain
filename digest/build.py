@@ -480,6 +480,10 @@ def build(root: Path):
                 when = "today" if d0 == dt.datetime.now(ZoneInfo("America/New_York")).date().isoformat() else f"on {label}"
                 (out / "social" / "latest.json").write_text(json.dumps({
                     "date": d0, "label": label, "text": social.post_text(today_moves, when),
+                    # Instagram: a portrait card under a dated name (the API fetches it by URL, so it must not change
+                    # under a post) and its caption. digest/instagram.py posts it after the close.
+                    "ig_image": f"social/ig-{d0}.jpg" if social.ig_card(today_moves, label, out / "social" / f"ig-{d0}.jpg") else None,
+                    "ig_caption": social.ig_caption(today_moves, when),
                     "moves": [{"symbol": m["symbol"], "change_pct": round(m["change_pct"], 2), "reason": m["reason"]["title"]}
                               for m in today_moves[:3]]}, indent=1))
         except Exception as e:
