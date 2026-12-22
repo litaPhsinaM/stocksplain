@@ -170,7 +170,7 @@ def ig_caption(moves: list[dict], label: str, n: int = 4) -> str:
     for m in rows:
         lines.append(f"{'📈' if m['change_pct'] >= 0 else '📉'} {m['name']} ({m['symbol']}) {_pct(m['change_pct'])}: {_short(m['reason']['title'], 120)}")
     tags = ["#stocks", "#stockmarket", "#investing", "#investingforbeginners"] + [t.lower() for t in hashtags(rows, 3)]
-    lines += ["", f"📰 {TAGLINE}. Every move + the news behind it, free on stocksplain.app (link in bio) 🔗",
+    lines += ["", f"📰 {TAGLINE}. Every move + the news around it, free on stocksplain.app (link in bio) 🔗",
               "", " ".join(dict.fromkeys(tags))]
     return "\n".join(lines)[:2100]
 
@@ -241,12 +241,12 @@ def hook(m: dict, label: str, moves: list[dict] | None = None) -> str:
     when = "today" if label == "today" else label
     spx = None if m.get("vs_market") is None else m["change_pct"] - m["vs_market"]
     options = [
-        f"Why did {m['name']} {verb} {pct:.0f}% {when}? 👇",
-        f"{m['name']} {past} {pct:.0f}% {when}. Here's what actually happened 👇",
-        f"${m['symbol']} {_pct(m['change_pct'])} {when}. No hype, just the news behind it 👇",
+        f"{m['name']} {past} {pct:.0f}% {when}. Here's what was in the news 👇",
+        f"{m['name']} {past} {pct:.0f}% {when}. The headlines that day 👇",
+        f"${m['symbol']} {_pct(m['change_pct'])} {when}. No hype, just the news around it 👇",
     ]
     if len(moves) >= 3:
-        options.append(f"The biggest stock moves {when}, and the news behind each 👇")
+        options.append(f"The biggest stock moves {when}, and the news around each 👇")
     if spx is not None and abs(m["change_pct"]) - abs(spx) >= 3:
         options.append(f"The S&P 500 moved {_pct(spx)} {when}. These stocks moved way more 👇")
     key = sum(map(ord, str(m.get("date") or label)))

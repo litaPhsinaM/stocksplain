@@ -384,7 +384,7 @@ def slide_end(k: int, n: int, path: Path, n_moves: int):
     _counter(d, k, n)
     _sticker(d, M, 300, TAGLINE, size=30)
     d.text((M, 470), "Every move.", font=F("s", 104), fill=WHITE, anchor="ls")
-    d.text((M, 590), "The news behind it.", font=F("s", 104), fill=WHITE, anchor="ls")
+    d.text((M, 590), "The news around it.", font=F("s", 104), fill=WHITE, anchor="ls")
     d.text((M, 710), "A lesson to go with it.", font=F("s", 104), fill=(92, 192, 162), anchor="ls")
     rows = [("📌", f"{n_moves} moves explained today, free"), ("⭐", "Follow a stock, get its moves by email"),
             ("🎓", "29 short lessons with quizzes")]

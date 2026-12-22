@@ -110,6 +110,40 @@ def publish_carousel(image_urls: list[str], caption: str, token: str) -> str:
     return _call("POST", f"{acct}/media_publish", token, creation_id=parent)["id"]
 
 
+def publish_reel(video: Path, caption: str, token: str, share_to_feed: bool = True) -> str:
+    """Upload a local MP4 as a Reel (resumable upload: no public URL needed), wait for processing, publish."""
+    import httpx
+    acct = _api(token)[1]
+    c = _call("POST", f"{acct}/media", token, media_type="REELS", upload_type="resumable", caption=caption,
+              share_to_feed="true" if share_to_feed else "false")
+    data = Path(video).read_bytes()
+    up = httpx.post(c.get("uri") or f"https://rupload.facebook.com/ig-api-upload/v27.0/{c['id']}",
+                    headers={"Authorization": f"OAuth {token}", "offset": "0", "file_size": str(len(data))},
+                    content=data, timeout=300)
+    if up.status_code >= 400:
+        raise RuntimeError(f"Reel upload {up.status_code}: {up.text[:200]}")
+    for _ in range(60):   # video processing takes longer than an image
+        st = _call("GET", c["id"], token, fields="status_code,status")
+        if st.get("status_code") == "FINISHED":
+            break
+        if st.get("status_code") in ("ERROR", "EXPIRED"):
+            raise RuntimeError(f"Instagram couldn't process the video: {st.get('status')}")
+        time.sleep(5)
+    return _call("POST", f"{acct}/media_publish", token, creation_id=c["id"])["id"]
+
+
+def post_reel_now(video: Path, caption: str) -> str:
+    """Owner-run: post one Reel from this Mac with the Vault token (never printed)."""
+    import psycopg
+    sys.path.insert(0, str(ROOT))
+    import migrate
+    with psycopg.connect(migrate.db_url(), autocommit=True) as conn:
+        token = _vault(conn)
+    if not token:
+        raise RuntimeError("Instagram not connected")
+    return publish_reel(video, caption, token)
+
+
 def _live_matches(url: str, info: dict) -> bool:
     """The live site serves today's card: its latest.json has the same date, image name and caption, and the image loads.
     (Not a byte compare: the build on GitHub can encode the same JPEG slightly differently.)"""

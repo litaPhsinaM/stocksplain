@@ -120,6 +120,10 @@ def main():
     empty = [t for t, c in counts.items() if not c]
     print(f"Art library: {sum(counts.values())} pictures in {len(counts)} topics" + (f" (empty: {', '.join(empty)})" if empty else ""))
 
+    pack = Path.home() / "Desktop" / "Stocksplain Daily" / today
+    vids = sorted(x.name for x in pack.glob("*.mp4")) if pack.exists() else []
+    print(f"{OK if vids else WAIT} Video pack today: {', '.join(vids) if vids else 'not made (scripts/daily_pack.py)'}")
+
     if "--logs" in sys.argv and p:
         tail = [r for r in p if r["createdAt"][11:13] in ("20", "21", "22")][:4]
         errs = set()

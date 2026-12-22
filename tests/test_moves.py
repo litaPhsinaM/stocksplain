@@ -83,3 +83,12 @@ def test_works_with_no_ai_output_at_all():
     fresh = {"topics": [], "headlines": {}, "latest": [{"title": "Micron slides after weak outlook", "source": "X", "url": "u"}]}
     out = why_moved(m, [None, fresh, None], [])
     assert out and out[0]["reason"]["kind"] == "headline"
+
+
+def test_headline_against_the_move_is_skipped():
+    """Dec 16: NVDA +3.4% was paired with 'Nvidia stock plunges…' (another day's news)."""
+    from digest.moves import _contradicts
+    assert _contradicts("Nvidia stock plunges amid CEO scandal", 3.4)
+    assert not _contradicts("Nvidia stock plunges amid CEO scandal", -3.4)
+    assert _contradicts("Oracle shares gain after strong cloud sales", -2.0)
+    assert not _contradicts("Micron secures $8.5 billion memory supply deal with Apple", -6.0)  # no direction word

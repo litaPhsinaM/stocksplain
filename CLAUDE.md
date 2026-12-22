@@ -10,6 +10,14 @@ lesson, with quizzes, lessons, paper trading and a pundit scorecard. Live at htt
   (`--logs` scans after-close post errors, `--tests` runs the suite). One command instead of ten; don't re-check by hand.
 - Previews: `scripts/preview_covers.py` (today's cover in every layout). Art: `scripts/make_art.py` (local image model).
 
+## Daily routine (owner checks in once a day; keep it to ~3 commands)
+
+1. `.venv/bin/python scripts/status.py --logs`: runs, X + Instagram posts, errors (X/IG post themselves after the close).
+2. `.venv/bin/python scripts/daily_pack.py`: today's videos to `~/Desktop/Stocksplain Daily/<date>/` (short.mp4
+   ~20–25 s lead story; long.mp4 30–60 s when 2–3 strong stories; captions.txt; sheet.jpg). Read **only sheet.jpg**
+   to review (one image), not the videos. Owner uploads to TikTok/Reels/Shorts by hand for now.
+3. Fix only what the check shows. Brand + formats: `docs/brand.md`; strategy: `docs/short-video-plan.md`.
+
 ## Rules that matter most
 
 - **Education, never advice.** No buy/sell recommendations, price targets or "you should". Opinions are labelled as

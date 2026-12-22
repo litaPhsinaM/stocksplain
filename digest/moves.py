@@ -91,12 +91,26 @@ def lesson_for(text: str) -> str:
     return "l09"
 
 
-def _reason(symbol: str, names: list[str], hots: list[dict], items: list[dict]) -> dict | None:
+_UPW = re.compile(r"\b(soar|surge|jump|rall(y|ies)|climb|spike|rocket|skyrocket|gain|rise|rises|rose|pop)s?\b", re.I)
+_DOWNW = re.compile(r"\b(plunge|plummet|tumble|sink|sank|slump|crash|drop|fall|falls|fell|slide|slid|sink|dive|tank)s?\b", re.I)
+
+
+def _contradicts(title: str, pct: float | None) -> bool:
+    """A headline about the stock going the other way ("Nvidia stock plunges" on a +3% day) is a different day's news."""
+    if pct is None or "stock" not in title.lower() and "share" not in title.lower():
+        return False
+    up, down = bool(_UPW.search(title)), bool(_DOWNW.search(title))
+    return (pct > 0 and down and not up) or (pct < 0 and up and not down)
+
+
+def _reason(symbol: str, names: list[str], hots: list[dict], items: list[dict], pct: float | None = None) -> dict | None:
     """The best news we have for one company, newest day first: hot topic > headline > podcast point."""
     for hot in hots:
         for n, t in enumerate(hot.get("topics", []), 1):
             tickers = t.get("tickers") or []
             # tagged with this stock, or untagged and naming it up front (a story tagged MU that mentions Apple is about MU)
+            if _contradicts(t.get("title", ""), pct):
+                continue
             if symbol in tickers or (not tickers and _hits(_lead(t.get("title", ""), 6), names, symbol)):
                 links = [hot["headlines"][i] for i in t.get("headline_ids", []) if i in hot.get("headlines", {})]
                 return {"kind": "topic", "title": t["title"], "text": _first_sentence(t.get("explanation", "")),
@@ -104,7 +118,7 @@ def _reason(symbol: str, names: list[str], hots: list[dict], items: list[dict]) 
                         "links": _one_per_source(links)[:3], "strong": True}
     for hot in hots:
         heads = list(hot.get("headlines", {}).values()) + list(hot.get("latest") or [])
-        found = [h for h in heads if not _ROUNDUP.search(h.get("title", "")) and _hits(_lead(h.get("title", ""), 6), names, symbol)]
+        found = [h for h in heads if not _ROUNDUP.search(h.get("title", "")) and not _contradicts(h.get("title", ""), pct) and _hits(_lead(h.get("title", ""), 6), names, symbol)]
         if found:
             h = found[0]
             full = _hits(_lead(h.get("title", ""), 8), [n for n in names if n != _short_alias(names)], symbol)
@@ -148,12 +162,14 @@ def why_moved(market: dict | None, hots: list[dict], items: list[dict], limit: i
         if abs(pct) < min_move and (rel is None or abs(rel) < min_move):
             continue
         names = names_for(s, c.get("name", ""))
-        why = _reason(s, names, [h for h in hots if h], items)
+        why = _reason(s, names, [h for h in hots if h], items, pct)
         if not why:
             continue
         full = [(d_, p) for d_, p in (c.get("history") or []) if p]
         hist = [p for _, p in full][-22:]
-        pool.append({"symbol": s, "name": names[1] if len(names) > 1 and names[0] == s else (names[0] if names else s),
+        nm = names[1] if len(names) > 1 and names[0] == s else (names[0] if names else s)
+        nm = re.sub(r"\s+(N\.?\s?V\.?|S\.?\s?A\.?|p\.?\s?l\.?\s?c\.?|PLC|AG|SE)$", "", nm)  # "Stellantis N V" → "Stellantis"
+        pool.append({"symbol": s, "name": nm,
                      "price": c.get("price"), "change_pct": pct, "vs_market": rel, "date": c.get("date"),
                      "spark": hist, "hist3m": full[-63:], "sector": c.get("sector"), "hi52": max((p for _, p in full[-252:]), default=None), "lesson": lesson_for(f"{why['title']} {why['text']}"), **{"reason": why}})
     pool.sort(key=lambda m: -abs(m["change_pct"]))

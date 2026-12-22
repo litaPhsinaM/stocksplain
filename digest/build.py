@@ -493,6 +493,32 @@ def build(root: Path):
         except Exception as e:
             print(f"! social card failed: {e}")
 
+    # Backfill (owner-run, local): SOCIAL_BACKFILL=N writes past days' cards to assets/social/<date>/ for review and
+    # one-off posting. Committed assets/social is copied into the site so Instagram can fetch the images by URL.
+    nback = int(os.environ.get("SOCIAL_BACKFILL") or 0)
+    for d in dates[1:nback + 1]:
+        try:
+            mv = day_ctx(d)["moves"]
+            if not mv:
+                continue
+            bdir = root / "assets" / "social" / d
+            bdir.mkdir(parents=True, exist_ok=True)
+            lab = dt.date.fromisoformat(d).strftime("%a, %b %-d")
+            slides = carousel.build(mv, lab, bdir, f"ig-{d}")
+            single = social.ig_card(mv, lab, bdir / f"ig-{d}.jpg")
+            (bdir / "moves.json").write_text(json.dumps(mv, default=str))
+            (bdir / "post.json").write_text(json.dumps({
+                "date": d, "label": lab, "text": social.post_text(mv, f"on {lab}"),
+                "ig_slides": [f"social/{d}/{n}" for n in slides], "ig_image": f"social/{d}/ig-{d}.jpg" if single else None,
+                "ig_caption": carousel.caption(mv, lab, f"on {lab}") if slides else social.ig_caption(mv, f"on {lab}"),
+                "moves": [{"symbol": m["symbol"], "change_pct": round(m["change_pct"], 2), "reason": m["reason"]["title"],
+                           "strong": m["reason"].get("strong"), "source": (m["reason"].get("links") or [{}])[0].get("source")}
+                          for m in mv[:5]]}, indent=1, default=str))
+        except Exception as e:
+            print(f"! backfill {d} failed: {e}")
+    if (root / "assets" / "social").exists():
+        shutil.copytree(root / "assets" / "social", out / "social", dirs_exist_ok=True)
+
     # Search engines: sitemap of every public page, and robots.txt pointing to it (admin stays out).
     urls = "".join(f"<url><loc>{u}</loc><lastmod>{m}</lastmod></url>" for u, m in pages)
     (out / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>'
