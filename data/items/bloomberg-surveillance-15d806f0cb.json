@@ -1,0 +1,105 @@
+{
+ "id": "bloomberg-surveillance-15d806f0cb",
+ "source_id": "bloomberg-surveillance",
+ "source_name": "Bloomberg Surveillance",
+ "kind": "podcast",
+ "title": "Bloomberg Surveillance TV: December 21st, 2026",
+ "url": "https://omny.fm/shows/bloomberg-surveillance/bloomberg-surveillance-tv-december-21st-2026",
+ "media_url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8e704079-ca57-4eac-9741-ae27003e2b7f/e1e2e639-8962-4c82-85cd-b52800a4efe0/audio.mp3?utm_source=Podcast&in_playlist=9739700c-72c3-4176-ae55-ae27003e2b96",
+ "published": "2026-12-22",
+ "duration": 1073,
+ "digest_date": "2026-12-22",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "Fed policy and market risk",
+   "Credit market stress and AI",
+   "US economic outlook and K-shaped dynamics",
+   "Inflation data and Fed communication",
+   "AI industry regulation and trust"
+  ],
+  "headline": "Fed policy uncertainty and AI industry regulation",
+  "tldr": "Market experts discuss the risks of sticky inflation and Fed policy uncertainty heading into 2027. Meanwhile, concerns grow regarding the lack of independent oversight in the AI industry and the potential for cybersecurity threats to critical infrastructure.",
+  "key_points": [
+   {
+    "point": "David Levitz (JP Morgan Asset Management) warns that sticky inflation could force the Fed to hike rates more than markets anticipate.",
+    "why_it_matters": "Unexpected rate hikes can lead to a growth slowdown and increase refinancing risks for lower-quality companies."
+   },
+   {
+    "point": "The US economy exhibits a K-shaped dynamic where lower-income cohorts face stress from high interest rates and stagnant wage growth.",
+    "why_it_matters": "This divergence suggests that economic pain is not felt equally, potentially impacting consumer spending and broader growth."
+   },
+   {
+    "point": "Claudia Sahm (New Century Advisors) suggests the Fed should articulate clear tests for inflation to guide market expectations.",
+    "why_it_matters": "Clear communication helps prevent market overreaction to volatile data points like January price resets."
+   },
+   {
+    "point": "Raman Chowdhury (former US science envoy for AI) argues that AI companies are not incentivized to self-regulate.",
+    "why_it_matters": "Reliance on industry-led 'independent' audits may leave critical infrastructure vulnerable to cybersecurity threats."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "5%",
+    "context": "The yield on the 10-year Treasury note."
+   },
+   {
+    "figure": "340",
+    "context": "The current level of high-yield spreads, which tightened from above 380."
+   },
+   {
+    "figure": "2%",
+    "context": "The Federal Reserve's target for underlying inflation."
+   },
+   {
+    "figure": "$3.34",
+    "context": "The AAA national average price for a gallon of gasoline."
+   }
+  ],
+  "lesson": "When a sector like AI is driven by rapid growth and corporate lobbying, independent oversight is often required to protect public infrastructure, as companies are primarily incentivized by speed and market dominance rather than safety.",
+  "opinions_and_predictions": [
+   "David Levitz (JP Morgan) believes the Fed views volatility as a tool to prevent financial conditions from becoming too loose.",
+   "David Levitz (JP Morgan) expects the US debt ceiling negotiations will be resolved without a crisis because political parties avoid the fallout of a late-hour impasse.",
+   "Claudia Sahm (New Century Advisors) predicts January CPI data could show a sizable pop due to seasonal business price resets.",
+   "Raman Chowdhury (former US science envoy for AI) predicts that corporations will increasingly bear the burden of cybersecurity as trust in AI products declines."
+  ],
+  "tickers": [
+   "Nvidia (NVDA)",
+   "Anthropic",
+   "OpenAI",
+   "Google DeepMind"
+  ],
+  "glossary": [
+   {
+    "term": "K-shaped recovery",
+    "definition": "An economic scenario where different sectors or income groups recover at vastly different rates.",
+    "example": "The lower-income cohort feels stress while other parts of the economy remain buoyant."
+   },
+   {
+    "term": "High-yield spreads",
+    "definition": "The difference in interest rates between risky corporate bonds and safer government bonds.",
+    "example": "Spreads tightened from 380 to 340, indicating lower perceived risk in the credit market."
+   },
+   {
+    "term": "Nominal growth",
+    "definition": "Economic growth measured in current prices without adjusting for inflation.",
+    "example": "A hot nominal GDP environment supports profit growth even when inflation is elevated."
+   },
+   {
+    "term": "Maturity wall",
+    "definition": "A period where a large volume of corporate debt comes due and must be refinanced.",
+    "example": "Companies face refinancing challenges as their debt matures toward 2030."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "interest rates",
+   "ai regulation",
+   "inflation",
+   "credit markets"
+  ],
+  "quality_note": "The source features professional analysts and experts providing informed commentary on economic data and policy, though some claims about political motives remain speculative.",
+  "worth_reading": true
+ }
+}

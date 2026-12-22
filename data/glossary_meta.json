@@ -189,6 +189,9 @@
  "autocracy": {
   "topic": "other"
  },
+ "average unit volume": {
+  "topic": "companies"
+ },
  "backers": {
   "topic": "companies"
  },
@@ -219,6 +222,10 @@
  "base effect": {
   "topic": "economy"
  },
+ "base effects": {
+  "topic": "economy",
+  "same_as": "base effect"
+ },
  "basis point": {
   "topic": "bonds"
  },
@@ -235,6 +242,9 @@
  },
  "bear market": {
   "topic": "stocks"
+ },
+ "bearer asset": {
+  "topic": "crypto"
  },
  "behavioral economics": {
   "topic": "economy"
@@ -481,6 +491,9 @@
  "collective bargaining agreement": {
   "topic": "policy"
  },
+ "commissary": {
+  "topic": "companies"
+ },
  "commission": {
   "topic": "trading"
  },
@@ -594,6 +607,9 @@
  "covenant defaults": {
   "topic": "banking"
  },
+ "covered call": {
+  "topic": "trading"
+ },
  "cpi": {
   "topic": "economy",
   "same_as": "consumer price index (cpi)"
@@ -626,6 +642,9 @@
   "topic": "bonds",
   "same_as": "credit spread"
  },
+ "cross-utilization": {
+  "topic": "companies"
+ },
  "cryptography": {
   "topic": "crypto"
  },
@@ -655,6 +674,10 @@
  },
  "cyclical sectors": {
   "topic": "stocks"
+ },
+ "cyclical stocks": {
+  "topic": "stocks",
+  "same_as": "cyclical sectors"
  },
  "cyclicality": {
   "topic": "economy"
@@ -707,6 +730,9 @@
  },
  "defensive briefing": {
   "topic": "other"
+ },
+ "defensive stocks": {
+  "topic": "stocks"
  },
  "deflation": {
   "topic": "economy"
@@ -783,6 +809,10 @@
  },
  "diy investor": {
   "topic": "personal"
+ },
+ "dollar cost averaging": {
+  "topic": "personal",
+  "same_as": "dollar-cost averaging"
  },
  "dollar peg": {
   "topic": "economy"
@@ -1151,6 +1181,9 @@
  "gamma": {
   "topic": "trading"
  },
+ "gatekeeper": {
+  "topic": "policy"
+ },
  "gdp": {
   "topic": "economy",
   "same_as": "gdp (gross domestic product)"
@@ -1255,6 +1288,9 @@
  "hedge fund": {
   "topic": "trading"
  },
+ "hedged equity": {
+  "topic": "stocks"
+ },
  "hedonic adjustment": {
   "topic": "economy"
  },
@@ -1270,6 +1306,10 @@
  },
  "high yield spreads": {
   "topic": "bonds"
+ },
+ "high-yield spreads": {
+  "topic": "bonds",
+  "same_as": "high yield spreads"
  },
  "holding company": {
   "topic": "companies"
@@ -1476,6 +1516,10 @@
  "k-shaped economy": {
   "topic": "economy"
  },
+ "k-shaped recovery": {
+  "topic": "economy",
+  "same_as": "k-shaped economy"
+ },
  "key man risk": {
   "topic": "companies",
   "same_as": "key-person risk"
@@ -1522,6 +1566,10 @@
  },
  "leverage": {
   "topic": "trading"
+ },
+ "leveraged buyout": {
+  "topic": "companies",
+  "same_as": "buyout"
  },
  "leveraged etf": {
   "topic": "stocks"
@@ -1639,8 +1687,15 @@
  "maturity": {
   "topic": "bonds"
  },
+ "maturity wall": {
+  "topic": "bonds"
+ },
  "mean reversion": {
   "topic": "trading"
+ },
+ "mean-reversion": {
+  "topic": "trading",
+  "same_as": "mean reversion"
  },
  "measles elimination status": {
   "topic": "other"
@@ -1687,6 +1742,10 @@
  "modular construction": {
   "topic": "other"
  },
+ "momentum": {
+  "topic": "trading",
+  "same_as": "momentum (factor)"
+ },
  "momentum (factor)": {
   "topic": "trading"
  },
@@ -1730,6 +1789,10 @@
  "multi-strategy fund": {
   "topic": "stocks"
  },
+ "multiple": {
+  "topic": "stocks",
+  "same_as": "valuation multiple"
+ },
  "multiple compression": {
   "topic": "stocks"
  },
@@ -1740,6 +1803,9 @@
  "municipal bond": {
   "topic": "bonds"
  },
+ "munitions": {
+  "topic": "other"
+ },
  "mutual company": {
   "topic": "companies"
  },
@@ -1748,6 +1814,10 @@
  },
  "name, image, and likeness (nil)": {
   "topic": "policy"
+ },
+ "nasdaq 100": {
+  "topic": "stocks",
+  "same_as": "nasdaq 100 index"
  },
  "nasdaq 100 index": {
   "topic": "stocks"
@@ -1795,6 +1865,9 @@
  },
  "net income": {
   "topic": "companies"
+ },
+ "net interest income": {
+  "topic": "banking"
  },
  "neurodevelopmental disorder": {
   "topic": "other"
@@ -1908,6 +1981,10 @@
  },
  "pass-through entity": {
   "topic": "policy"
+ },
+ "pce": {
+  "topic": "economy",
+  "same_as": "pce (personal consumption expenditures)"
  },
  "pce (personal consumption expenditures)": {
   "topic": "economy"
@@ -2193,6 +2270,9 @@
  "reconstitution": {
   "topic": "stocks"
  },
+ "recursive learning": {
+  "topic": "tech"
+ },
  "recursive self-improvement": {
   "topic": "tech"
  },
@@ -2246,6 +2326,12 @@
  },
  "restricted stock units": {
   "topic": "personal"
+ },
+ "retail media": {
+  "topic": "companies"
+ },
+ "retaliatory tariffs": {
+  "topic": "policy"
  },
  "return": {
   "topic": "stocks"
@@ -2338,6 +2424,9 @@
  "sandbox game": {
   "topic": "tech"
  },
+ "santa claus rally": {
+  "topic": "trading"
+ },
  "saving": {
   "topic": "personal"
  },
@@ -2373,6 +2462,9 @@
  },
  "seigniorage": {
   "topic": "economy"
+ },
+ "self-fulfilling prophecy": {
+  "topic": "other"
  },
  "semiconductor": {
   "topic": "tech",
@@ -2787,6 +2879,10 @@
  },
  "veto override": {
   "topic": "policy"
+ },
+ "veto vote": {
+  "topic": "policy",
+  "same_as": "veto"
  },
  "vibe coding": {
   "topic": "tech"

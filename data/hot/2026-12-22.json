@@ -1,0 +1,322 @@
+{
+ "date": "2026-12-22",
+ "edition": "am",
+ "updated": "5:41 am ET",
+ "topics": [
+  {
+   "title": "US Congress passes legislation restricting AI chip exports to China",
+   "explanation": "The US Congress approved a package of export control bills restricting the sale of advanced semiconductor chips and manufacturing equipment to foreign adversaries following a security scandal at Nvidia. The move triggered a pullback in semiconductor stocks and prompted sharp criticism from China's Commerce Ministry, which warned of potential countermeasures.",
+   "why_it_matters": "Strict trade controls on advanced technology can curtail revenues for semiconductor manufacturers and disrupt global supply chains.",
+   "tickers": [
+    "NVDA"
+   ],
+   "beat": "policy",
+   "headline_ids": [
+    "h73718ec6",
+    "hcdf16b51",
+    "h1ee2b4c9",
+    "hb2a136a8",
+    "hf11126a3"
+   ]
+  },
+  {
+   "title": "Microsoft CEO warns AI tools are creating a costly cybersecurity crisis",
+   "explanation": "Microsoft Chief Executive Satya Nadella warned that rapid advancements in artificial intelligence are making cyberattacks cheaper, faster, and more frequent. He admonished AI labs for accelerating security vulnerabilities, stating that defending enterprise systems threatens to impose a permanent financial tax on businesses.",
+   "why_it_matters": "Rising cyber threats force companies across all industries to allocate larger portions of their budgets toward corporate defenses and risk mitigation.",
+   "tickers": [
+    "MSFT"
+   ],
+   "beat": "tech",
+   "headline_ids": [
+    "h70e02b67",
+    "hdb8840d9",
+    "h424ce04d"
+   ]
+  },
+  {
+   "title": "SAP enters exclusive talks to acquire AI enterprise startup Pigment",
+   "explanation": "Enterprise software producer SAP is in exclusive discussions to acquire French artificial intelligence startup Pigment. Sources report the transaction values the enterprise planning software provider at approximately $3 billion as SAP expands its corporate AI capabilities.",
+   "why_it_matters": "Major corporate acquisitions show how legacy tech giants are deploying capital to stay competitive against emerging AI startups.",
+   "tickers": [
+    "SAP"
+   ],
+   "beat": "markets",
+   "headline_ids": [
+    "h3b4c3182",
+    "h6fd43553"
+   ]
+  },
+  {
+   "title": "Strait of Hormuz tanker attacks persist as US sees no near resolution to Iran conflict",
+   "explanation": "Iran's Revolutionary Guard Navy reported that two additional oil tankers were damaged after hitting naval mines in unauthorized transit zones within the Strait of Hormuz. Meanwhile, US Secretary of State Marco Rubio confirmed the US is not close to resolving the ongoing military conflict in the region.",
+   "why_it_matters": "Sustained threats to key maritime shipping corridors risk choking off crude supplies and driving global commodity prices higher.",
+   "tickers": [],
+   "beat": "energy",
+   "headline_ids": [
+    "hbfe132d6",
+    "h4946bfb8"
+   ]
+  },
+  {
+   "title": "UK government records lower-than-expected borrowing figures for November",
+   "explanation": "Official data showed UK public sector borrowing reached \u00a38.7 billion in November, beating forecasts due in part to a freeze on student loan repayment thresholds. The borrowing update offered support to government bond markets even as underlying economic growth forecasts were revised downward.",
+   "why_it_matters": "Public deficit trends directly influence sovereign bond yields, which set baseline interest rates for mortgages and corporate loans.",
+   "tickers": [],
+   "beat": "world",
+   "headline_ids": [
+    "ha4b2bd6d",
+    "h7ce986a8",
+    "h1c290e2a"
+   ]
+  }
+ ],
+ "headlines": {
+  "ha4b2bd6d": {
+   "id": "ha4b2bd6d",
+   "source": "BBC Business",
+   "beat": "world",
+   "title": "UK government borrows less than expected in November",
+   "blurb": "Official data show the government borrowed \u00a38.7bn last month, while economic growth has been revised down.",
+   "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-22T10:32"
+  },
+  "hbfe132d6": {
+   "id": "hbfe132d6",
+   "source": "OilPrice.com",
+   "beat": "energy",
+   "title": "Iran Claims Two More Oil Tankers Hit Naval Mines in Hormuz",
+   "blurb": "Another two tankers have hit naval mines while trying to transit the Strait of Hormuz on routes unauthorized by Iran, the Islamic Revolutionary Guards Corps (IRGC) Navy said on Tuesday. The latest incidents reported by Iran concern two oil tankers, which the IRGC says exploded\u2026",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Two-More-Oil-Tankers-Hit-Naval-Mines-in-Hormuz.html",
+   "published": "2026-12-22T09:45"
+  },
+  "h73718ec6": {
+   "id": "h73718ec6",
+   "source": "The Verge",
+   "beat": "tech",
+   "title": "Nvidia scandal propels Congress to crack down on chip exports",
+   "blurb": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the\u2026",
+   "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+   "published": "2026-12-21T23:05"
+  },
+  "h70e02b67": {
+   "id": "h70e02b67",
+   "source": "TechCrunch",
+   "beat": "tech",
+   "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis \u2014then cashing in on it",
+   "blurb": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+   "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+   "published": "2026-12-21T21:55"
+  },
+  "h4946bfb8": {
+   "id": "h4946bfb8",
+   "source": "CNBC Energy",
+   "beat": "energy",
+   "title": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
+   "blurb": "Speaking in an interview to Fox News, Rubio said \"no\" when asked if the U.S. was any closer to a resolution of the conflict.",
+   "url": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
+   "published": "2026-12-21T16:02"
+  },
+  "hcdf16b51": {
+   "id": "hcdf16b51",
+   "source": "CNBC",
+   "beat": "markets",
+   "title": "Chip stocks fall after House passes bill tightening AI export controls",
+   "blurb": "ASML warned U.S. legislation could limit its ability to service chipmaking tools in China, worsen chip shortages and spur Chinese alternatives.",
+   "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+   "published": "2026-12-22T09:50"
+  },
+  "h3b4c3182": {
+   "id": "h3b4c3182",
+   "source": "Bloomberg Technology",
+   "beat": "tech",
+   "title": "SAP in Exclusive Talks to Buy French Excel Challenger Pigment",
+   "blurb": "SAP SE is in exclusive talks to acquire Pigment, a French startup developing artificial intelligence software for enterprises that was valued at $2.3 billion in an October financing round.",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-22/sap-in-exclusive-talks-to-buy-french-excel-challenger-pigment",
+   "published": "2026-12-22T08:39"
+  },
+  "h1ee2b4c9": {
+   "id": "h1ee2b4c9",
+   "source": "BBC Business",
+   "beat": "world",
+   "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+   "blurb": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
+   "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-22T06:54"
+  },
+  "hb2a136a8": {
+   "id": "hb2a136a8",
+   "source": "NPR Politics",
+   "beat": "policy",
+   "title": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill",
+   "blurb": "The legislation clamps down on selling advanced chips to U.S. adversaries, requires location trackers on those chips and restricts the sale of advanced chipmaking equipment.",
+   "url": "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill",
+   "published": "2026-12-21T22:29"
+  },
+  "h6fd43553": {
+   "id": "h6fd43553",
+   "source": "CNBC",
+   "beat": "markets",
+   "title": "SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion",
+   "blurb": "After spending tens of billions of dollars to build up a cloud portfolio, SAP is now opening its wallet in an attempt to play a bigger role in AI.",
+   "url": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
+   "published": "2026-12-22T08:03"
+  },
+  "hdb8840d9": {
+   "id": "hdb8840d9",
+   "source": "CNBC Tech",
+   "beat": "tech",
+   "title": "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks",
+   "blurb": "Microsoft CEO Satya Nadella warns AI could make cyberattacks faster and more frequent, giving firms less time to respond and raising the cost of staying secure.",
+   "url": "https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html",
+   "published": "2026-12-21T15:16"
+  },
+  "h1c290e2a": {
+   "id": "h1c290e2a",
+   "source": "Bloomberg Markets",
+   "beat": "markets",
+   "title": "UK Borrowing Figures Offer Support for Gilt Market",
+   "blurb": "Plus, a look at what\u2019s in store for homebuilders next year",
+   "url": "https://www.bloomberg.com/news/newsletters/2026-12-22/uk-borrowing-figures-offer-support-for-gilt-market",
+   "published": "2026-12-22T07:57"
+  },
+  "h424ce04d": {
+   "id": "h424ce04d",
+   "source": "BBC Business",
+   "beat": "world",
+   "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+   "blurb": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix.",
+   "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-21T20:46"
+  },
+  "hf11126a3": {
+   "id": "hf11126a3",
+   "source": "Bloomberg Technology",
+   "beat": "tech",
+   "title": "China Slams US \u2018Frenzy\u2019 of Chip Curbs, Vows Countermeasures",
+   "blurb": "China slammed expansive new chip curbs passed by Congress and threatened to retaliate, accusing Washington of coercion and infringing on other nations\u2019 sovereignty.",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-22/china-commerce-ministry-us-ai-overwatch-chip-curbs-countermeasures-sovereignty",
+   "published": "2026-12-22T06:21"
+  },
+  "h7ce986a8": {
+   "id": "h7ce986a8",
+   "source": "Bloomberg Markets",
+   "beat": "markets",
+   "title": "UK Deficit Falls Below Forecast in Year-End Boost for Healey",
+   "blurb": "UK government borrowing came in lower than expected in November, after a decision to freeze the student loan repayment threshold helped lift receipts and put Chancellor of the Exchequer John Healey on track to cut the deficit this year.",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-22/uk-government-borrowed-less-than-forecast-in-november",
+   "published": "2026-12-22T07:08"
+  }
+ },
+ "latest": [
+  {
+   "id": "h79c664bc",
+   "source": "CNBC",
+   "beat": "markets",
+   "title": "SpaceX aims to cap Starship flight with unprecedented rocket recovery",
+   "blurb": "Successful completion of Starship's flight would mark the first time that the entire assembly of an orbital-class spacecraft was recovered in a single mission.",
+   "url": "https://www.cnbc.com/2026/12/21/spacex-launches-starship-in-bid-for-first-full-rocket-recovery.html",
+   "published": "2026-12-22T10:39"
+  },
+  {
+   "id": "ha4b2bd6d",
+   "source": "BBC Business",
+   "beat": "world",
+   "title": "UK government borrows less than expected in November",
+   "blurb": "Official data show the government borrowed \u00a38.7bn last month, while economic growth has been revised down.",
+   "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-22T10:32"
+  },
+  {
+   "id": "h233df9a3",
+   "source": "WSJ Markets",
+   "beat": "markets",
+   "title": "Oracle Says It\u2019s Fully Funded. It Needs OpenAI to Do the Same.",
+   "blurb": "The database giant has the money for its data center build-out, but getting paid back depends on its biggest AI customer.",
+   "url": "https://www.wsj.com/tech/ai/oracle-says-its-fully-funded-it-needs-openai-to-do-the-same-67456bf4?mod=rss_markets_main",
+   "published": "2026-12-22T10:30"
+  },
+  {
+   "id": "h1ce01dd4",
+   "source": "Bloomberg Technology",
+   "beat": "tech",
+   "title": "AI Cyberattacks Are Overwhelming the World's Cyber Defense Firms",
+   "blurb": "New AI tools have changed the speed, scale and cost of cyberattacks.",
+   "url": "https://www.bloomberg.com/news/features/2026-12-22/ai-cyberattacks-are-overwhelming-the-world-s-cyber-defense-firms",
+   "published": "2026-12-22T10:30"
+  },
+  {
+   "id": "h830e1390",
+   "source": "Financial Times",
+   "beat": "world",
+   "title": "Anthropic expects self-improving AI to arrive by next summer",
+   "blurb": "Company believes systems will be able to build and upgrade themselves without human input within the next six months",
+   "url": "https://www.ft.com/content/ae669e4b-efb0-4e74-b0c5-8660ae4796b7?syn-25a6b1a6=1",
+   "published": "2026-12-22T10:29"
+  },
+  {
+   "id": "h16d8aed8",
+   "source": "Financial Times",
+   "beat": "world",
+   "title": "Italy\u2019s left agrees platform to challenge Meloni",
+   "blurb": "Agreement to present united front against PM in next year\u2019s election marks breakthrough for fragmented opposition",
+   "url": "https://www.ft.com/content/281cd93e-bdb0-42d0-b5a6-8c69c3cad9ef?syn-25a6b1a6=1",
+   "published": "2026-12-22T10:21"
+  },
+  {
+   "id": "h6c1ad5a9",
+   "source": "MarketWatch",
+   "beat": "markets",
+   "title": "Goldman\u2019s economics team got more right than wrong \u2014 except the part that mattered most to your wallet",
+   "blurb": "In a year of surprises, Goldman Sachs economists got more right than wrong in predicting how the economy would evolve \u2014 with one notable miss.",
+   "url": "https://www.marketwatch.com/story/goldmans-economics-team-got-more-right-than-wrong-except-the-part-that-mattered-most-to-your-wallet-026dc1c2?mod=mw_rss_topstories",
+   "published": "2026-12-22T10:18"
+  },
+  {
+   "id": "hf0c5592b",
+   "source": "MarketWatch",
+   "beat": "markets",
+   "title": "My friend of 35 years is obsessed with other people\u2019s mortgages and house values. Is it time to end the friendship?",
+   "blurb": "\u201cWe\u2019re both married, and over the decades we\u2019ve raised children.\u201d",
+   "url": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
+   "published": "2026-12-22T10:15"
+  },
+  {
+   "id": "he359da07",
+   "source": "MarketWatch",
+   "beat": "markets",
+   "title": "Why Citi says stocks have room to breathe right now, yet are missing a crucial spark",
+   "blurb": "Earnings revisions have slowed markedly in the last quarter of 2026, removing some of the impetus behind stocks. Good fourth-quarter numbers hitting the tape in January could fuel further gains.",
+   "url": "https://www.marketwatch.com/story/why-citi-says-stocks-have-room-to-breathe-right-now-yet-are-missing-a-crucial-spark-9c095461?mod=mw_rss_topstories",
+   "published": "2026-12-22T10:13"
+  },
+  {
+   "id": "h52c5493d",
+   "source": "BBC Business",
+   "beat": "world",
+   "title": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
+   "blurb": "Reform UK MP Robert Jenrick has demanded HMRC publicly explain \u201cwhy they chose to hide it from the public\u201d.",
+   "url": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-22T10:12"
+  },
+  {
+   "id": "h82f2d829",
+   "source": "Bloomberg Markets",
+   "beat": "markets",
+   "title": "Diageo East African Sale to Asahi Now Seen in First Half of 2027",
+   "blurb": "The transfer of Diageo Plc\u2019s 65% stake in East African Breweries Plc has been delayed to the first of half of 2027 due to ongoing legal proceedings.",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-22/diageo-east-african-sale-to-asahi-now-seen-in-first-half-of-2027",
+   "published": "2026-12-22T10:08"
+  },
+  {
+   "id": "hd22a5dc3",
+   "source": "Bloomberg Politics",
+   "beat": "policy",
+   "title": "Merz Rejects New Effort to Ban Far-Right AfD, Risking Fresh Row",
+   "blurb": "Chancellor Friedrich Merz opposed a new initiative to explore banning the Alternative for Germany, risking a fresh rift in his governing coalition over how to deal with a far-right party whose support has surged.",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-22/merz-rejects-new-effort-to-ban-far-right-afd-risking-fresh-row",
+   "published": "2026-12-22T10:08"
+  }
+ ],
+ "feeds": 27,
+ "scanned": 228
+}

@@ -1,0 +1,100 @@
+{
+ "id": "goldman-exchanges-04fdd60468",
+ "source_id": "goldman-exchanges",
+ "source_name": "Exchanges (Goldman Sachs)",
+ "kind": "podcast",
+ "title": "What Rising Rates and AI Mean for US Banks and Asset Managers in 2027",
+ "url": "https://mgln.ai/e/1720/traffic.megaphone.fm/GLD9097459451.mp3",
+ "media_url": "https://mgln.ai/e/1720/traffic.megaphone.fm/GLD9097459451.mp3",
+ "published": "2026-12-22",
+ "duration": 1910,
+ "digest_date": "2026-12-22",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "Bank executive outlook for 2027",
+   "Asset manager trends and private markets",
+   "Bank interest rate sensitivity",
+   "Capital markets and AI infrastructure",
+   "AI impact on consumer banking",
+   "Cybersecurity and regulatory risks"
+  ],
+  "headline": "Financial sector outlook: Banks and asset managers navigate 2027",
+  "tldr": "Financial leaders remain resilient despite higher interest rates, citing strong consumer spending and corporate demand. While AI infrastructure financing creates new opportunities, firms face risks from potential Fed policy mistakes and evolving cybersecurity threats.",
+  "key_points": [
+   {
+    "point": "US consumer spending is growing at roughly 5% year-on-year, and corporate loan demand is near 10% year-on-year.",
+    "why_it_matters": "This resilience suggests the economy is adapting to higher interest rates and energy prices better than many analysts initially expected."
+   },
+   {
+    "point": "Banks typically pass on only about 50% of Fed rate hikes to depositors, allowing their net interest margins to expand as assets reprice faster than liabilities.",
+    "why_it_matters": "Understanding this mechanism explains why banks often benefit from a rising interest rate environment, provided it does not trigger a recession."
+   },
+   {
+    "point": "Alternative asset managers are increasingly involved in AI infrastructure, with some firms syndicating tens of billions of dollars in chip financing.",
+    "why_it_matters": "This shows how non-bank financial institutions are taking on bank-like roles to capture fees from the massive capital requirements of the AI build-out."
+   },
+   {
+    "point": "AI tools are increasing price transparency for consumers, making it easier to compare savings rates and loan costs across institutions.",
+    "why_it_matters": "Increased competition and price awareness may lead to better deals for consumers, though it also introduces new risks regarding data security."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "5%",
+    "context": "The year-on-year growth rate of US consumer spending as of mid-December."
+   },
+   {
+    "figure": "10%",
+    "context": "The year-on-year growth rate for US corporate loan demand."
+   },
+   {
+    "figure": "50%",
+    "context": "The approximate portion of Fed rate hikes that banks pass on to depositors."
+   }
+  ],
+  "lesson": "When interest rates rise, financial institutions with assets that reprice faster than their liabilities (deposits) typically see margin expansion, provided the rate environment does not stifle economic demand or cause credit defaults.",
+  "opinions_and_predictions": [
+   "Richard Ramsden (Goldman Sachs) believes the biggest risk for 2027 is a policy mistake by the Fed where rates rise more than necessary, causing a recession.",
+   "Richard Ramsden (Goldman Sachs) expects bank stock multiples to remain depressed until the debate over the number of future rate hikes and the yield curve structure is resolved.",
+   "Alex Blostein (Goldman Sachs) predicts a gradual recovery for private equity activity in 2027 rather than a sudden surge.",
+   "Alex Blostein (Goldman Sachs) warns that giving AI agents login details to manage accounts is extremely risky and may void fraud protections."
+  ],
+  "tickers": [
+   "Apollo (APO)",
+   "Blackstone (BX)"
+  ],
+  "glossary": [
+   {
+    "term": "Net interest income",
+    "definition": "The difference between the interest a bank earns on loans and the interest it pays to depositors.",
+    "example": "Banks see this income grow when they raise loan rates faster than they raise savings account rates."
+   },
+   {
+    "term": "Yield curve",
+    "definition": "A graph showing the relationship between interest rates on bonds of different maturities.",
+    "example": "A steepening yield curve generally helps bank profitability by increasing the spread between short-term and long-term rates."
+   },
+   {
+    "term": "Syndication",
+    "definition": "The process where a lead financial institution organizes a group of lenders to share the risk of a large loan.",
+    "example": "Alternative managers are syndicating large chip financing deals to spread the capital commitment across multiple investors."
+   },
+   {
+    "term": "Agentic AI",
+    "definition": "AI systems capable of performing tasks and making decisions on behalf of a user.",
+    "example": "These tools can now help consumers automatically move money between banks to find the best interest rates."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "interest rates",
+   "banking",
+   "ai infrastructure",
+   "private equity"
+  ],
+  "quality_note": "The source features two senior analysts from Goldman Sachs Research providing data-backed observations on the financial sector, though their outlook remains inherently optimistic.",
+  "worth_reading": true
+ }
+}

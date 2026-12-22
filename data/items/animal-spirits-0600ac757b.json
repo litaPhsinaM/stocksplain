@@ -1,0 +1,84 @@
+{
+ "id": "animal-spirits-0600ac757b",
+ "source_id": "animal-spirits",
+ "source_name": "Animal Spirits",
+ "kind": "podcast",
+ "title": "Talk Your Book: How to Improve the 60/40 Portfolio",
+ "url": "https://pdst.fm/e/mgln.ai/e/309/traffic.megaphone.fm/TCP1656910938.mp3",
+ "media_url": "https://pdst.fm/e/mgln.ai/e/309/traffic.megaphone.fm/TCP1656910938.mp3",
+ "published": "2026-12-21",
+ "duration": 1774,
+ "digest_date": "2026-12-22",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "ETF market competition and growth",
+   "Building relationships with financial advisors",
+   "Options-based strategies in ETFs",
+   "Aptis Capital Advisors business model"
+  ],
+  "headline": "Aptis Capital CEO on options-based ETFs and advisor partnerships",
+  "tldr": "J.D. Gardner, CEO of Aptis Capital Advisors, discusses the evolution of the ETF market and the shift toward options-based strategies. He emphasizes that modern asset managers must provide operational support and research to financial advisors to remain competitive.",
+  "key_points": [
+   {
+    "point": "The ETF market has become increasingly crowded, forcing smaller providers to offer more than just investment products to gain traction.",
+    "why_it_matters": "Success for asset managers now often depends on providing operational support, middle-office services, and research to financial advisors rather than just pitching individual funds."
+   },
+   {
+    "point": "Aptis Capital Advisors manages approximately $16 billion in assets using options-based active ETF strategies.",
+    "why_it_matters": "This highlights the growth of niche, active management within the traditionally passive ETF landscape."
+   },
+   {
+    "point": "J.D. Gardner expresses skepticism toward bonds as a source of safety on a real, after-tax basis.",
+    "why_it_matters": "This conviction drives the firm's focus on hedged equity and income-generating strategies as alternatives to traditional bond allocations."
+   },
+   {
+    "point": "Many asset managers now provide operational and trading support to advisors in exchange for investment flow.",
+    "why_it_matters": "This creates a competitive landscape where service-based partnerships are as important as the underlying investment performance."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "$16 billion",
+    "context": "The total assets under management reported by Aptis Capital Advisors."
+   }
+  ],
+  "lesson": "When a market becomes commoditized, providers differentiate themselves by bundling their core products with value-added services that solve operational pain points for their clients.",
+  "opinions_and_predictions": [
+   "J.D. Gardner believes the runway for options-based strategies in the ETF wrapper is very long.",
+   "J.D. Gardner predicts that bonds will continue to struggle on a real after-tax basis."
+  ],
+  "tickers": [],
+  "glossary": [
+   {
+    "term": "Covered call",
+    "definition": "An options strategy where an investor holds a stock and sells call options on it to generate income.",
+    "example": "Aptis uses covered call overlays on core equity holdings to boost returns in flat markets."
+   },
+   {
+    "term": "Basis points",
+    "definition": "A unit of measure equal to one-hundredth of a percentage point (0.01%).",
+    "example": "Large providers often compete on fees as low as two basis points."
+   },
+   {
+    "term": "Hedged equity",
+    "definition": "An investment strategy that uses derivatives to protect a portfolio against significant market declines.",
+    "example": "Aptis offers hedged equity funds to allow clients to stay invested while limiting downside risk."
+   },
+   {
+    "term": "Gatekeeper",
+    "definition": "An individual or department at a financial firm that decides which investment products are approved for use by the firm's advisors.",
+    "example": "Gatekeepers are currently overwhelmed by the high volume of new ETF products entering the market."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "etfs",
+   "portfolio construction",
+   "options strategies"
+  ],
+  "quality_note": "The source features an interview with an industry executive; claims regarding market trends and firm strategy are based on his professional experience.",
+  "worth_reading": true
+ }
+}
