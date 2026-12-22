@@ -350,7 +350,7 @@ def test_carousel_slides_use_real_data_only(tmp_path):
     hist = [(f"2026-{9 + i // 22:02d}-{1 + i % 22:02d}", 100 + i) for i in range(63)]
     mk = lambda s, n, p, t: {"symbol": s, "name": n, "change_pct": p, "price": 162.0, "vs_market": p - 0.4, "date": "2026-12-22",
                              "spark": [p for _, p in hist[-22:]], "hist3m": hist, "hi52": 170.0, "lesson": "l18",
-                             "reason": {"title": t, "text": "", "why": "", "links": [{"source": "CNBC"}]}}
+                             "reason": {"title": t, "text": f"{n} said results would land below forecasts.", "why": "", "links": [{"source": "CNBC"}]}}
     moves = [mk("MU", "Micron", -6.2, "Micron guidance disappoints as memory prices soften"),
              mk("NVO", "Novo Nordisk", -4.2, "Novo trial misses"), mk("DJT", "Trump Media", 4.2, "Trump Media expands"),
              mk("TSLA", "Tesla", 3.1, "Tesla deliveries beat")]
@@ -362,3 +362,39 @@ def test_carousel_slides_use_real_data_only(tmp_path):
     cap = carousel.caption(moves, "Tue, Dec 22", "today")
     assert "Micron (MU) fell 6.2% today" in cap and "link in bio" in cap and len(cap) <= 2200
     assert len(carousel.build(moves[:2], "Tue, Dec 22", tmp_path, "ig-y")) == 4  # no "also moving" slide for one other
+
+
+def test_instagram_carousel_publish_flow(monkeypatch):
+    from digest import instagram as ig
+    calls = []
+
+    def fake(method, path, token, **p):
+        calls.append((method, path, p))
+        if method == "GET":
+            return {"status_code": "FINISHED"}
+        return {"id": f"id{len(calls)}"}
+    monkeypatch.setattr(ig, "_call", fake)
+    mid = ig.publish_carousel(["https://x/1.jpg", "https://x/2.jpg"], "cap", "EAAtoken")
+    posts = [c for c in calls if c[0] == "POST"]
+    assert posts[0][2]["is_carousel_item"] == "true" and posts[1][2]["is_carousel_item"] == "true"
+    assert posts[2][2]["media_type"] == "CAROUSEL" and posts[2][2]["children"].count(",") == 1 and posts[2][2]["caption"] == "cap"
+    assert posts[3][1].endswith("media_publish") and mid.startswith("id")
+
+
+def test_short_name_followed_by_of_is_not_the_company():
+    from digest.moves import _hits, names_for
+    n = names_for("LEGN", "Legend Biotech Corporation")
+    assert not _hits("Live-action Legend of Zelda gets first trailer", n, "LEGN")
+    assert _hits("Legend Biotech shares fall after trial data", n, "LEGN")
+
+
+def test_carousel_needs_enough_content():
+    from digest import carousel
+    hist = [(f"2026-10-{i % 28 + 1:02d}", 100 + i) for i in range(63)]
+    thin = {"symbol": "A", "name": "A Co", "change_pct": -9, "hist3m": hist, "reason": {"title": "A Co falls", "text": "", "why": ""}}
+    weak = {"symbol": "B", "name": "B Co", "change_pct": -8, "hist3m": hist,
+            "reason": {"title": "B of something", "text": "Longer text here.", "strong": False}}
+    good = {"symbol": "C", "name": "C Co", "change_pct": -3, "hist3m": hist,
+            "reason": {"title": "C Co cuts outlook", "text": "C Co lowered its forecast for next year."}}
+    assert carousel.feature([thin, weak, good])[0] is good
+    assert carousel.feature([thin, weak]) == []

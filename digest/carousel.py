@@ -399,12 +399,26 @@ def slide_end(k: int, n: int, path: Path, n_moves: int):
     im.save(path, "JPEG", quality=90, optimize=True, progressive=True)
 
 
+def worth_it(m: dict) -> bool:
+    """Enough real content for a carousel: a strong news match, more than a bare headline, and a price chart."""
+    r = m.get("reason") or {}
+    has_text = bool((r.get("text") or "").strip() and r["text"].strip().rstrip(".") not in r.get("title", "")) or bool(r.get("why"))
+    return bool(r.get("strong", True)) and has_text and len(m.get("hist3m") or []) >= 40
+
+
+def feature(moves: list[dict]) -> list[dict]:
+    """Moves reordered so the biggest one worth a carousel leads; [] if none is (then post the single card)."""
+    best = next((m for m in moves if worth_it(m)), None)
+    return [best] + [m for m in moves if m is not best] if best else []
+
+
 def build(moves: list[dict], label: str, out_dir: Path, stem: str) -> list[str]:
-    """Write the slides as <out_dir>/<stem>-<k>.jpg; returns their file names (empty if there's nothing to post)."""
+    """Write the slides as <out_dir>/<stem>-<k>.jpg; returns their file names (empty = not enough for a carousel)."""
+    moves = feature(moves)
     if not moves:
         return []
     out_dir.mkdir(parents=True, exist_ok=True)
-    m, others = moves[0], moves[1:5]
+    m, others = moves[0], [o for o in moves[1:] if o.get("reason", {}).get("strong", True)][:4]
     lesson = _lessons().get(m.get("lesson") or "l09") or _lessons().get("l09")
     n = 3 + (1 if len(others) >= 3 else 0) + 1
     names = [f"{stem}-{k}.jpg" for k in range(1, n + 1)]
@@ -420,6 +434,7 @@ def build(moves: list[dict], label: str, out_dir: Path, stem: str) -> list[str]:
 def caption(moves: list[dict], label: str, when: str) -> str:
     """Carousel caption: the story in two lines, the other moves, the lesson, a save/follow nudge, a few tags."""
     from digest.social import hashtags
+    moves = feature(moves) or moves
     m = moves[0]
     lesson = _lessons().get(m.get("lesson") or "l09") or {}
     verb = "jumped" if m["change_pct"] >= 0 else "fell"

@@ -17,7 +17,8 @@ _SUFFIX = re.compile(
     r"technologies|technology|platforms|enterprises|international)\b\.?|[,.()&]|\s+de\s+nemours", re.I)
 _GENERIC = {"general", "bank", "american", "first", "united", "global", "national", "new", "royal", "capital",
             "financial", "check", "palo", "eli", "trump", "coca", "goldman", "morgan", "wells", "principal", "apollo",
-            "central", "charter", "fidelity", "best", "target", "booking", "match", "block", "state", "first", "american"}
+            "central", "charter", "fidelity", "best", "target", "booking", "match", "block", "state", "first", "american",
+            "legend", "live", "life", "energy", "digital", "pure", "summit", "frontier", "pioneer", "liberty", "freedom"}
 # Roundups name many stocks without explaining any of them ("Stocks making the biggest moves midday: ...").
 _ROUNDUP = re.compile(r"biggest moves|stocks? (to watch|making)|movers|live updates|market talk|roundup|premarket|what to watch", re.I)
 
@@ -49,6 +50,12 @@ def names_for(symbol: str, name: str) -> list[str]:
     return out
 
 
+def _short_alias(names: list[str]) -> str | None:
+    """The one-word short name names_for() adds ('Micron' for 'Micron Technology'), if any."""
+    full = [n for n in names if " " in n]
+    return next((n for n in names if " " not in n and full and full[0].startswith(n + " ")), None)
+
+
 def _hits(text: str, names: list[str], symbol: str) -> bool:
     for n in names:
         if n == symbol:  # a bare ticker is often a word too (LNG the fuel, not Cheniere): only "(LNG)" or "$LNG" count
@@ -57,8 +64,12 @@ def _hits(text: str, names: list[str], symbol: str) -> bool:
             pat, flags = rf"(?<![\w$-]){re.escape(n)}(?![\w-])", re.I
         for m in re.finditer(pat, text or "", flags):
             # "Binky Chadha of Deutsche Bank" is a person's employer, not news about the company
-            if not re.search(r"\b(of|at|from)\s+$", text[:m.start()], re.I):
-                return True
+            if re.search(r"\b(of|at|from)\s+$", text[:m.start()], re.I):
+                continue
+            # a short name followed by "of" is a different proper noun: "Legend of Zelda" isn't Legend Biotech
+            if " " not in n and n != symbol and re.match(r"\s+of\b", text[m.end():], re.I):
+                continue
+            return True
     return False
 
 
@@ -90,20 +101,21 @@ def _reason(symbol: str, names: list[str], hots: list[dict], items: list[dict]) 
                 links = [hot["headlines"][i] for i in t.get("headline_ids", []) if i in hot.get("headlines", {})]
                 return {"kind": "topic", "title": t["title"], "text": _first_sentence(t.get("explanation", "")),
                         "why": t.get("why_it_matters", ""), "anchor": f"hot-{n}" if hot is hots[0] else None,
-                        "links": _one_per_source(links)[:3]}
+                        "links": _one_per_source(links)[:3], "strong": True}
     for hot in hots:
         heads = list(hot.get("headlines", {}).values()) + list(hot.get("latest") or [])
         found = [h for h in heads if not _ROUNDUP.search(h.get("title", "")) and _hits(_lead(h.get("title", ""), 6), names, symbol)]
         if found:
             h = found[0]
+            full = _hits(_lead(h.get("title", ""), 8), [n for n in names if n != _short_alias(names)], symbol)
             return {"kind": "headline", "title": h["title"], "text": _first_sentence(h.get("blurb", "")),
-                    "why": "", "anchor": None, "links": _one_per_source(found)[:3]}
+                    "why": "", "anchor": None, "links": _one_per_source(found)[:3], "strong": full}
     for it in items:
         for kp in (it.get("summary") or {}).get("key_points", []):
             # the company must be the subject (its name opens the point), not an analyst's employer or a list in passing
             if _hits(_lead(kp.get("point", ""), 4), names, symbol):
                 return {"kind": "podcast", "title": kp["point"], "text": "", "why": kp.get("why_it_matters", ""),
-                        "anchor": it["id"], "source": it.get("source_name"), "links": []}
+                        "anchor": it["id"], "source": it.get("source_name"), "links": [], "strong": True}
     return None
 
 

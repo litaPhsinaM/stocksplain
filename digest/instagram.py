@@ -83,8 +83,8 @@ def publish(image_url: str, caption: str, token: str) -> str:
     return _call("POST", f"{acct}/media_publish", token, creation_id=cid)["id"]
 
 
-# Post the multi-slide carousel (digest/carousel.py) instead of the single card. Off until the owner approves the look.
-USE_CAROUSEL = False
+# Post the multi-slide carousel (digest/carousel.py) instead of the single card (owner approved Dec 22, 2026).
+USE_CAROUSEL = True
 
 
 def _wait(cid: str, token: str):
