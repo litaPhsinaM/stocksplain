@@ -4,6 +4,12 @@ A free app that teaches beginners investing: it turns 15 finance podcasts and 27
 lesson, with quizzes, lessons, paper trading and a pundit scorecard. Live at https://stocksplain.app/ (GitHub Pages custom domain; the old github.io address redirects)
 (web, Android APK, iPhone app via Capacitor). Owner: Manish (GitHub `litaPhsinaM`).
 
+## Start here (saves tokens)
+
+- **Status first:** for "how are we doing / did it post / is it working", run `.venv/bin/python scripts/status.py`
+  (`--logs` scans after-close post errors, `--tests` runs the suite). One command instead of ten; don't re-check by hand.
+- Previews: `scripts/preview_covers.py` (today's cover in every layout). Art: `scripts/make_art.py` (local image model).
+
 ## Rules that matter most
 
 - **Education, never advice.** No buy/sell recommendations, price targets or "you should". Opinions are labelled as
