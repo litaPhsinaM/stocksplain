@@ -121,6 +121,6 @@ def image(story: dict, path: Path, pretty_date: str, moves: dict | None = None):
         d.rounded_rectangle([x, H - 66, x + w, H - 26], 20, fill=(23, 48, 26) if pct >= 0 else (58, 28, 28))
         d.text((x + 14, H - 46), label, font=chip, fill=(76, 201, 76) if pct >= 0 else (240, 112, 112), anchor="lm")
         x += w + 12
-    d.text((W - M, H - 46), "Explained in plain English →", font=ImageFont.truetype(str(med), 26), fill=_INK, anchor="rm")
+    d.text((W - M, H - 46), "Decoded on stocksplain.app →", font=ImageFont.truetype(str(med), 26), fill=_INK, anchor="rm")
     path.parent.mkdir(parents=True, exist_ok=True)
     im.save(path, "JPEG", quality=82, optimize=True, progressive=True)

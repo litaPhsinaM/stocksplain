@@ -41,7 +41,7 @@
 
 <section class="card sp-next" aria-labelledby="sp-next-h">
   <h2 id="sp-next-h">{% if is_latest %}Today in 5 minutes{% else %}The rest of {{ pretty_date }}{% endif %}</h2>
-  <p class="muted">This is 1 of {{ n_day }} stories, explained in plain English for people learning to invest. Free, no account needed.</p>
+  <p class="muted">This is 1 of {{ n_day }} stories, decoded for people learning to invest. Free, no account needed.</p>
   <div class="sp-cta">
     <a class="btn" href="{{ prefix }}{{ day_path }}?ref=story">See all of {{ 'today' if is_latest else 'that day' }}’s stories →</a>
     {% if has_quiz %}<a class="btn ghost" href="{{ prefix }}{{ day_path }}?ref=story#quiz">Take the quiz</a>{% endif %}

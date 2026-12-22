@@ -70,6 +70,29 @@ def _chip(d, x, y, pct, size=26, anchor_right=False):
     return w
 
 
+TAGLINE = "The market, decoded"
+
+
+def _sticker(d, x, y, text, size=22, fill=None, ink=(17, 17, 16), anchor_right=False, tilt=False):
+    """Newsroom-style label: solid pill, caps, tight. Returns its width."""
+    from PIL import ImageFont
+    f = ImageFont.truetype(str(FONTS / "inter-700.ttf"), size)
+    t = text.upper()
+    w = d.textlength(t, font=f) + size * 1.2
+    h = size * 1.7
+    x0 = x - w if anchor_right else x
+    d.rounded_rectangle([x0, y - h / 2, x0 + w, y + h / 2], 6, fill=fill or _ACCENT)
+    d.text((x0 + size * .6, y), t, font=f, fill=ink, anchor="lm")
+    return w
+
+
+def _footer(d, W, H, M, y, size=24):
+    """Bottom strip on every card: DECODED sticker + tagline, site on the right."""
+    from PIL import ImageFont
+    _sticker(d, M, y, TAGLINE, size=size - 4)
+    d.text((W - M, y), "stocksplain.app", font=ImageFont.truetype(str(FONTS / "inter-700.ttf"), size + 6), fill=_INK, anchor="rm")
+
+
 def card(moves: list[dict], label: str, path: Path, n: int = 3) -> bool:
     """The daily 'Why stocks moved' card, 1200×675 (X's 16:9), top n moves with their one-line reason."""
     if not moves:
@@ -78,7 +101,8 @@ def card(moves: list[dict], label: str, path: Path, n: int = 3) -> bool:
     W, H = 1200, 675
     im, d, M = _canvas(W, H)
     bold, med = FONTS / "inter-700.ttf", FONTS / "inter-500.ttf"
-    d.text((M, 150), f"WHY STOCKS MOVED  ·  {label.upper()}", font=ImageFont.truetype(str(bold), 24), fill=_ACCENT, anchor="ls")
+    w = _sticker(d, M, 142, "Market movers", size=22, fill=_DOWN if moves[0]["change_pct"] < 0 else _UP)
+    d.text((M + w + 16, 142), label.upper(), font=ImageFont.truetype(str(bold), 22), fill=_MUTED, anchor="lm")
     name_f, why_f = ImageFont.truetype(str(FONTS / "fraunces-800.ttf"), 40), ImageFont.truetype(str(med), 26)
     rows = moves[:n]
     top, step = 190, (H - 190 - 90) // max(1, len(rows))
@@ -92,9 +116,7 @@ def card(moves: list[dict], label: str, path: Path, n: int = 3) -> bool:
         _chip(d, W - M, y + 12, m["change_pct"], anchor_right=True)
         d.text((M, y + 70), _short(m["reason"]["title"], 72), font=why_f, fill=_MUTED, anchor="ls")
     d.line([(M, H - 78), (W - M, H - 78)], fill=(44, 44, 42), width=2)
-    d.text((M, H - 40), "Context, not advice · each move explained in plain English", font=ImageFont.truetype(str(med), 22),
-           fill=_MUTED, anchor="lm")
-    d.text((W - M, H - 40), "stocksplain.app", font=ImageFont.truetype(str(bold), 28), fill=_INK, anchor="rm")
+    _footer(d, W, H, M, H - 40, size=22)
     path.parent.mkdir(parents=True, exist_ok=True)
     im.save(path, "JPEG", quality=84, optimize=True, progressive=True)
     return True
@@ -110,7 +132,8 @@ def ig_card(moves: list[dict], label: str, path: Path, n: int = 4) -> bool:
     W, H = 1080, 1350
     im, d, M = _canvas(W, H)
     bold, med = FONTS / "inter-700.ttf", FONTS / "inter-500.ttf"
-    d.text((M, 172), f"{label.upper()}", font=ImageFont.truetype(str(bold), 26), fill=_ACCENT, anchor="ls")
+    w = _sticker(d, M, 162, "Market movers", size=24, fill=_DOWN if moves[0]["change_pct"] < 0 else _UP)
+    d.text((M + w + 16, 162), label.upper(), font=ImageFont.truetype(str(bold), 24), fill=_MUTED, anchor="lm")
     d.text((M, 250), "Why stocks moved", font=ImageFont.truetype(str(FONTS / "fraunces-800.ttf"), 76), fill=(255, 255, 255), anchor="ls")
     name_f, why_f, sym_f = (ImageFont.truetype(str(FONTS / "fraunces-800.ttf"), 46), ImageFont.truetype(str(med), 30),
                             ImageFont.truetype(str(med), 28))
@@ -122,6 +145,8 @@ def ig_card(moves: list[dict], label: str, path: Path, n: int = 4) -> bool:
         if i:
             d.line([(M, y), (W - M, y)], fill=(44, 44, 42), width=2)
         name = _short(m["name"], 24)
+        if i == 0 and len(rows) > 1:
+            _sticker(d, W - M, y + 104, "Biggest move", size=18, fill=(44, 44, 42), ink=_INK, anchor_right=True)
         d.text((M, y + 70), name, font=name_f, fill=(255, 255, 255), anchor="ls")
         d.text((M + d.textlength(name, font=name_f) + 14, y + 70), m["symbol"], font=sym_f, fill=_MUTED, anchor="ls")
         _chip(d, W - M, y + 56, m["change_pct"], size=30, anchor_right=True)
@@ -131,8 +156,7 @@ def ig_card(moves: list[dict], label: str, path: Path, n: int = 4) -> bool:
         for j, line in enumerate(textwrap.wrap(_short(m["reason"]["title"], n_chars), 50)):
             d.text((M, y + 122 + j * 42), line, font=why_f, fill=_MUTED, anchor="ls")
     d.line([(M, H - 110), (W - M, H - 110)], fill=(44, 44, 42), width=2)
-    d.text((M, H - 60), "Context, not advice", font=ImageFont.truetype(str(med), 26), fill=_MUTED, anchor="lm")
-    d.text((W - M, H - 60), "stocksplain.app", font=ImageFont.truetype(str(bold), 32), fill=_INK, anchor="rm")
+    _footer(d, W, H, M, H - 60, size=26)
     path.parent.mkdir(parents=True, exist_ok=True)
     im.save(path, "JPEG", quality=86, optimize=True, progressive=True)
     return True
@@ -146,8 +170,8 @@ def ig_caption(moves: list[dict], label: str, n: int = 4) -> str:
     for m in rows:
         lines.append(f"{'📈' if m['change_pct'] >= 0 else '📉'} {m['name']} ({m['symbol']}) {_pct(m['change_pct'])}: {_short(m['reason']['title'], 120)}")
     tags = ["#stocks", "#stockmarket", "#investing", "#investingforbeginners"] + [t.lower() for t in hashtags(rows, 3)]
-    lines += ["", "Plain English, no stock tips. Not financial advice.",  # same sign-off as the X post and both bios
-              "Every move explained, free: stocksplain.app (link in bio) 🔗", "", " ".join(dict.fromkeys(tags))]
+    lines += ["", f"📰 {TAGLINE}. Every move + the news behind it, free on stocksplain.app (link in bio) 🔗",
+              "", " ".join(dict.fromkeys(tags))]
     return "\n".join(lines)[:2100]
 
 
@@ -158,7 +182,8 @@ def stock_card(m: dict, path: Path):
     W, H = 1200, 630
     im, d, M = _canvas(W, H)
     up = m["change_pct"] >= 0
-    d.text((M, 160), f"WHY IT MOVED  ·  {m['symbol']}", font=ImageFont.truetype(str(FONTS / "inter-700.ttf"), 24), fill=_ACCENT, anchor="ls")
+    w = _sticker(d, M, 150, "Why it moved", size=22, fill=_UP if up else _DOWN)
+    d.text((M + w + 16, 150), m["symbol"], font=ImageFont.truetype(str(FONTS / "inter-700.ttf"), 24), fill=_MUTED, anchor="lm")
     font, lines = _fit(d, f"Why did {m['name']} stock {'rise' if up else 'fall'}?", FONTS / "fraunces-800.ttf", W - 2 * M, 2, (64, 58, 52))
     y = 190
     for l in lines:
@@ -171,7 +196,7 @@ def stock_card(m: dict, path: Path):
         y += int(sub.size * 1.4)
     d.line([(M, H - 92), (W - M, H - 92)], fill=(44, 44, 42), width=2)
     _chip(d, M, H - 46, m["change_pct"])
-    d.text((W - M, H - 46), "Explained in plain English →", font=ImageFont.truetype(str(FONTS / "inter-500.ttf"), 26), fill=_INK, anchor="rm")
+    d.text((W - M, H - 46), "Decoded on stocksplain.app →", font=ImageFont.truetype(str(FONTS / "inter-500.ttf"), 26), fill=_INK, anchor="rm")
     path.parent.mkdir(parents=True, exist_ok=True)
     im.save(path, "JPEG", quality=82, optimize=True, progressive=True)
 
@@ -221,7 +246,7 @@ def hook(m: dict, label: str, moves: list[dict] | None = None) -> str:
         f"${m['symbol']} {_pct(m['change_pct'])} {when}. No hype, just the news behind it 👇",
     ]
     if len(moves) >= 3:
-        options.append(f"The biggest stock moves {when}, and the real reason behind each 👇")
+        options.append(f"The biggest stock moves {when}, and the news behind each 👇")
     if spx is not None and abs(m["change_pct"]) - abs(spx) >= 3:
         options.append(f"The S&P 500 moved {_pct(spx)} {when}. These stocks moved way more 👇")
     key = sum(map(ord, str(m.get("date") or label)))
@@ -247,7 +272,7 @@ def post_text(moves: list[dict], label: str, n: int = 3) -> str:
         lines = [hook(rows[0], label, rows), ""]
         for m in rows:
             lines.append(f"{'📈' if m['change_pct'] >= 0 else '📉'} ${m['symbol']} {_pct(m['change_pct'])}: {_short(m['reason']['title'], width)}")
-        lines += ["", f"Plain English, no stock tips. {tags}"]
+        lines += ["", f"{TAGLINE}. {tags}"]
         text = _one_cashtag("\n".join(lines))
         if len(text) <= 280:
             return text
@@ -272,7 +297,7 @@ def reddit_reply(m: dict, url: str, date_label: str) -> str:
     srcs = [h.get("source") for h in r.get("links", []) if h.get("source")]
     if srcs:
         lines += ["", "Sources: " + ", ".join(srcs[:3])]
-    lines += ["", f"I keep a plain-English log of every {m['symbol']} move here: {url}", "(Context, not advice.)"]
+    lines += ["", f"I keep a log of every {m['symbol']} move and the news around it here: {url}", "(Context, not advice.)"]
     return "\n".join(lines)
 
 

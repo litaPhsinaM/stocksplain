@@ -1,8 +1,8 @@
 # Stocksplain
 
-**Learn the market in 5 minutes a day.** Every morning Stocksplain listens to 15 trusted finance podcasts and scans
-27 newsrooms, then explains what matters in plain English: the key points, the numbers, the jargon and the lesson
-behind the news. It's built for people who are new to investing.
+**The market, decoded.** Stocksplain shows why stocks moved today, matched to the news reported around each move
+(27 newsrooms, refreshed hourly, plus 15 finance podcasts every morning). Every number is checked against its source,
+and every move links to a short lesson, so readers learn the market one real move at a time.
 
 - **Website:** https://stocksplain.app/
 - **Android app:** [download the latest APK](https://github.com/litaPhsinaM/stocksplain/releases/latest)

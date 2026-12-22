@@ -574,7 +574,7 @@
     x.fillStyle = "#c3c2b7"; x.font = `400 38px ${font}`; y += 30;
     for (const l of wrap(x, text, W - 160, 8)) { x.fillText(l, 80, y); y += 54; }
     x.fillStyle = "#2c2c2a"; x.fillRect(80, H - 170, W - 160, 2);
-    x.fillStyle = "#f0efec"; x.font = `700 32px ${font}`; x.fillText("Learn the market in 5 minutes a day", 80, H - 105);
+    x.fillStyle = "#f0efec"; x.font = `700 32px ${font}`; x.fillText("The market, decoded.", 80, H - 105);
     x.fillStyle = "#8f8e86"; x.font = `400 28px ${font}`; x.fillText(location.host || "stocksplain.app", 80, H - 62);
     const blob = await new Promise((r) => c.toBlob(r, "image/png"));
     const file = new File([blob], "stocksplain.png", { type: "image/png" });

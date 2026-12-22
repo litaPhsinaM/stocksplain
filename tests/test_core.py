@@ -331,7 +331,9 @@ def test_instagram_caption_has_no_tips_and_points_to_bio():
     m = {"symbol": "MU", "name": "Micron", "change_pct": -6.2, "date": "2026-12-18", "vs_market": None,
          "reason": {"title": "Micron earnings and outlook weigh on tech", "text": ""}}
     c = ig_caption([m], "today")
-    assert "link in bio" in c and "no stock tips" in c and "Not financial advice" in c and "−6.2%" in c and len(c) <= 2200
+    import re
+    assert "link in bio" in c and "The market, decoded" in c and "−6.2%" in c and len(c) <= 2200
+    assert not re.search(r"\b(buy|sell|should|target price)\b", c, re.I)  # facts only, never a tip
 
 
 def test_x_post_has_at_most_one_cashtag():

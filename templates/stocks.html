@@ -1,12 +1,12 @@
 {% extends "base.html" %}
 {% set active = 'today' %}
-{% block title %}Why stocks moved today, explained in plain English · Stocksplain{% endblock %}
+{% block title %}Why stocks moved today, decoded · Stocksplain{% endblock %}
 {% block description %}Why did that stock go up or down? Every notable US stock move next to the news behind it, explained for beginners and updated through the trading day.{% endblock %}
 {% block content %}
 <header class="stk-head">
   <div class="eyebrow">Why stocks moved</div>
   <h1>Every stock move we’ve explained</h1>
-  <p class="lede">Notable moves next to the news reported around them, in plain English. Updated through the trading day.</p>
+  <p class="lede">Notable moves next to the news reported around them. Updated through the trading day.</p>
 </header>
 <ol class="lx-list stk-index">
 {% for r in rows %}{% set u = r.last.change_pct >= 0 %}

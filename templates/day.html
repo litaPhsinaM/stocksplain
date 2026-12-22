@@ -6,7 +6,7 @@
 {% block jsonld %}<script type="application/ld+json">{{ {
   "@context": "https://schema.org", "@type": "NewsArticle",
   "headline": ("Stocksplain · " ~ pretty_date),
-  "description": (brief.big_picture if brief and brief.big_picture else "Why stocks moved today, in plain English."),
+  "description": (brief.big_picture if brief and brief.big_picture else "Why stocks moved today, decoded."),
   "datePublished": date, "dateModified": date, "inLanguage": "en",
   "isAccessibleForFree": true,
   "mainEntityOfPage": canonical,
@@ -15,7 +15,7 @@
   "publisher": {"@type": "Organization", "name": "Stocksplain", "logo": {"@type": "ImageObject", "url": site_url ~ "icons/icon-512.png"}}
 }|tojson }}</script>{% if is_home %}
 <script type="application/ld+json">{{ {"@context": "https://schema.org", "@type": "WebSite", "name": "Stocksplain", "alternateName": ["Stocksplain app", "stocksplain.app"], "url": site_url,
-  "description": "Learn investing in 5 minutes a day: free plain-English summaries of trusted finance podcasts and news, a beginner course and paper trading.",
+  "description": "The market, decoded: why stocks moved today and the news behind every move, plus free lessons, a glossary and paper trading on real prices.",
   "potentialAction": {"@type": "SearchAction", "target": site_url ~ "archive.html?q={search_term_string}", "query-input": "required name=search_term_string"}}|tojson }}</script>
 <script type="application/ld+json">{{ {"@context": "https://schema.org", "@type": "Organization", "name": "Stocksplain", "url": site_url,
   "logo": site_url ~ "icons/icon-512.png", "sameAs": ["https://github.com/litaPhsinaM/stocksplain"]}|tojson }}</script>{% endif %}{% endblock %}
@@ -83,8 +83,8 @@
 <div class="stale" id="stale" data-date="{{ date }}" hidden>🕗 You're seeing <b>{{ pretty_date }}</b>'s stories. Today's digest is on its way. <span data-live>Prices, games and lessons are live.</span></div>
 <section class="intro" id="intro" hidden>
   <div>
-    <strong>New here? Learn the market in 5 minutes a day.</strong>
-    We listen to {{ n_podcasts }} trusted finance podcasts and scan {{ n_feeds }} newsrooms every morning, then explain what matters in plain English.
+    <strong>New here? The market, decoded.</strong>
+    We listen to {{ n_podcasts }} trusted finance podcasts and scan {{ n_feeds }} newsrooms every morning, then decode what moved and why, in words anyone can follow.
   </div>
   <div class="intro-acts"><a class="btn" href="{{ prefix }}learn.html">Start lesson 1 →</a><a class="btn ghost" href="{{ prefix }}about.html">How it works</a>
     <button class="close" type="button" data-dismiss-intro aria-label="Hide this">×</button></div>
