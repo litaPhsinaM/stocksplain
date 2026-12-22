@@ -575,14 +575,14 @@
     for (const l of wrap(x, text, W - 160, 8)) { x.fillText(l, 80, y); y += 54; }
     x.fillStyle = "#2c2c2a"; x.fillRect(80, H - 170, W - 160, 2);
     x.fillStyle = "#f0efec"; x.font = `700 32px ${font}`; x.fillText("Learn the market in 5 minutes a day", 80, H - 105);
-    x.fillStyle = "#8f8e86"; x.font = `400 28px ${font}`; x.fillText(location.host || "market digest", 80, H - 62);
+    x.fillStyle = "#8f8e86"; x.font = `400 28px ${font}`; x.fillText(location.host || "stocksplain.app", 80, H - 62);
     const blob = await new Promise((r) => c.toBlob(r, "image/png"));
-    const file = new File([blob], "market-digest.png", { type: "image/png" });
+    const file = new File([blob], "stocksplain.png", { type: "image/png" });
     if (navigator.canShare && navigator.canShare({ files: [file] })) {
       try { await navigator.share({ files: [file], title, text: `${title}, via Stocksplain` }); return; } catch (e) { if (e.name === "AbortError") return; }
     }
     const a = document.createElement("a");
-    a.href = URL.createObjectURL(blob); a.download = "market-digest.png"; a.click();
+    a.href = URL.createObjectURL(blob); a.download = "stocksplain.png"; a.click();
     setTimeout(() => URL.revokeObjectURL(a.href), 2000);
     toast("Image saved, ready to post");
   }

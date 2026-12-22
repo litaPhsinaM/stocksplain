@@ -6,7 +6,7 @@
 {% block jsonld %}<script type="application/ld+json">{{ {
   "@context": "https://schema.org", "@type": "NewsArticle",
   "headline": ("Stocksplain · " ~ pretty_date),
-  "description": (brief.big_picture if brief and brief.big_picture else "Daily plain-English market digest."),
+  "description": (brief.big_picture if brief and brief.big_picture else "Why stocks moved today, in plain English."),
   "datePublished": date, "dateModified": date, "inLanguage": "en",
   "isAccessibleForFree": true,
   "mainEntityOfPage": canonical,

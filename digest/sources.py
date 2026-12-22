@@ -10,7 +10,7 @@ from pathlib import Path
 
 import feedparser
 
-UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) market-digest/0.1"
+UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) stocksplain/0.1 (+https://stocksplain.app)"
 YTDLP = [sys.executable, "-m", "yt_dlp", "--quiet", "--no-warnings"]
 
 

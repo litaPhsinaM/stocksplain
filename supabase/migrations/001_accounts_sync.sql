@@ -1,4 +1,4 @@
--- Market Digest: account sync + anonymous usage events.
+-- Stocksplain: account sync + anonymous usage events.
 -- Run once in Supabase → SQL Editor. Safe to re-run.
 
 -- One row per signed-in user holding their progress (stories read, quiz answers, streak days, watchlist, theme).

@@ -63,8 +63,8 @@ jobs:
         # The Mac's daily run may have pushed meanwhile, and it writes today's snapshot too, so a rebase can conflict.
         # Instead start from the latest main and lay this run's fresher snapshot on top; retry if someone beat us.
         run: |
-          git config user.name "market-digest-bot"
-          git config user.email "market-digest-bot@users.noreply.github.com"
+          git config user.name "stocksplain-bot"
+          git config user.email "stocksplain-bot@users.noreply.github.com"
           f="data/market/$(TZ=America/New_York date +%F).json"
           h="data/headlines/$(TZ=America/New_York date +%F).json"   # refreshed about hourly by run.py (no AI)
           [ -f "$f" ] || { echo "No snapshot written, nothing to save."; exit 0; }

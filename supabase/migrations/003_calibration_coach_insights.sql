@@ -1,4 +1,4 @@
--- Market Digest: calibrated predictions (Brier score), behavioural coach, and private insights for the team.
+-- Stocksplain: calibrated predictions (Brier score), behavioural coach, and private insights for the team.
 -- Run after 002_social.sql in Supabase → SQL Editor. Safe to re-run.
 
 -- ============ calibrated predictions ============

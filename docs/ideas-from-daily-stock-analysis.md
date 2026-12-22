@@ -5,7 +5,7 @@ What it is: an LLM "decision dashboard" for traders. It analyses a watchlist eve
 writes buy/sell/watch calls with scores and entry/exit levels, and pushes them to Telegram, Discord, Slack, email or WeChat.
 It runs free on GitHub Actions, like ours, and has a web workspace, a strategy chat agent, backtests and alerts.
 
-**Big difference:** it gives trading signals. Market Digest teaches beginners and never gives advice. Borrow the
+**Big difference:** it gives trading signals. Stocksplain teaches beginners and never gives advice. Borrow the
 engineering and the engagement ideas, not the "Buy / Sell, score 65" core.
 
 Status key: [ ] not started · [~] in progress · [x] done
@@ -113,7 +113,7 @@ and Futu (broker accounts). Alpha Vantage only as a last-resort backup (25 reque
 - Sponsor and affiliate model-reseller setups.
 - Docker, desktop app, image-to-watchlist import: no need at our size.
 
-## Already similar in Market Digest
+## Already similar in Stocksplain
 
 - Free scheduled runs on GitHub Actions, trading-day checks (ours: NYSE calendar + database timer).
 - Model fallback chain with timeouts (ours: Gemini models in order, then Qwen locally).

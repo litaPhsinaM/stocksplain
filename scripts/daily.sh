@@ -36,7 +36,7 @@ run() {
   git pull --rebase --autostash --quiet origin main || { git rebase --abort 2>/dev/null; echo "! couldn't update from GitHub first"; }
   .venv/bin/python -u run.py --limit 2                             # new episodes, brief, top stories, prices, quiz, audio
   .venv/bin/python -u run.py --claims                              # Scorecard: log new forecasts, score due ones
-  publish && echo "Published: https://litaphsinam.github.io/market-digest/"
+  publish && echo "Published: https://stocksplain.app/"
   osascript -e 'quit app "Ollama"' 2>/dev/null                     # free the memory again
   echo "=== done $(date) ==="
 }

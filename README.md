@@ -150,7 +150,7 @@ of Whisper) so the quality checks and forecast quotes are still verified against
 the audio briefing uses the same Kokoro voice on CPU (`kokoro-onnx`). Models are tried in order (`GEMINI_MODEL`,
 then `GEMINI_FALLBACKS`) when one is unavailable, out of quota or slow; requests are paced to `GEMINI_RPM` (8/min).
 The free tier allows about 20 requests a day per Flash model, so later episodes are often written by the lite models.
-It commits `data/` as market-digest-bot and publishes the site. Transcripts are kept 30 days as a run artifact, not
+It commits `data/` as stocksplain-bot and publishes the site. Transcripts are kept 30 days as a run artifact, not
 in the repo.
 
 To turn it on:

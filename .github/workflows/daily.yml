@@ -114,8 +114,8 @@ jobs:
         # on top (its copy wins) and retry if someone beat us to it. Also saved after a failed step, so finished
         # episodes aren't summarized again (that would spend the day's free quota twice).
         run: |
-          git config user.name "market-digest-bot"
-          git config user.email "market-digest-bot@users.noreply.github.com"
+          git config user.name "stocksplain-bot"
+          git config user.email "stocksplain-bot@users.noreply.github.com"
           git add -A data
           git diff --cached --quiet && { echo "Nothing new to save."; exit 0; }
           out="$RUNNER_TEMP/out"; mkdir -p "$out"

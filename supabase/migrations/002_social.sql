@@ -1,4 +1,4 @@
--- Market Digest: profiles, friends, leaderboards, prediction game and paper trading.
+-- Stocksplain: profiles, friends, leaderboards, prediction game and paper trading.
 -- Run once in Supabase → SQL Editor after 001_accounts_sync.sql. Safe to re-run.
 --
 -- Fairness: prices are written only by our pipeline (secret key), never by browsers. Orders and predictions are
