@@ -143,7 +143,7 @@ def why_moved(market: dict | None, hots: list[dict], items: list[dict], limit: i
         hist = [p for _, p in full][-22:]
         pool.append({"symbol": s, "name": names[1] if len(names) > 1 and names[0] == s else (names[0] if names else s),
                      "price": c.get("price"), "change_pct": pct, "vs_market": rel, "date": c.get("date"),
-                     "spark": hist, "hist3m": full[-63:], "hi52": max((p for _, p in full[-252:]), default=None), "lesson": lesson_for(f"{why['title']} {why['text']}"), **{"reason": why}})
+                     "spark": hist, "hist3m": full[-63:], "sector": c.get("sector"), "hi52": max((p for _, p in full[-252:]), default=None), "lesson": lesson_for(f"{why['title']} {why['text']}"), **{"reason": why}})
     pool.sort(key=lambda m: -abs(m["change_pct"]))
     return pool[:limit]
 

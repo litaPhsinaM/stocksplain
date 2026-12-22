@@ -489,6 +489,7 @@ def build(root: Path):
                     "ig_carousel_caption": carousel.caption(today_moves, label, when),
                     "moves": [{"symbol": m["symbol"], "change_pct": round(m["change_pct"], 2), "reason": m["reason"]["title"]}
                               for m in today_moves[:3]]}, indent=1))
+            (out / "social" / "moves.json").write_text(json.dumps(today_moves, default=str))  # for previews/debugging
         except Exception as e:
             print(f"! social card failed: {e}")
 

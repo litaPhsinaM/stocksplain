@@ -133,8 +133,39 @@ def _sources(r: dict) -> list[str]:
     return list(dict.fromkeys(s))
 
 
-def slide_move(m: dict, label: str, n: int, path: Path):
+def _picture(m: dict, th: dict, size: tuple[int, int], seed: str):
+    """The story's picture with the retro print filter: library art, else a Pexels photo, else the drawn motif."""
+    from PIL import Image
+    from digest import themes
+    src = themes.art(th, seed)
+    credit = "Illustration"
+    if src is None:
+        src, credit = themes.photo(th, seed, size)
+    if src is not None:
+        return themes.retro(src, th["accent"], size, seed), credit
+    im = Image.new("RGB", size, (12, 26, 22))
+    themes.motif(im, (0, 0) + size, th["motif"], th["accent"], seed, alpha=120)
+    return im, None
+
+
+def _fade_bottom(im, box, to=(17, 25, 22)):
+    from PIL import Image
+    x0, y0, x1, y1 = box
+    w, h = x1 - x0, y1 - y0
+    grad = Image.linear_gradient("L").resize((w, h)).point(lambda v: max(0, (v - 110) * 2))
+    im.paste(Image.new("RGB", (w, h), to), (x0, y0), grad)
+
+
+def _source_line(m: dict, label: str, credit: str | None = None) -> str:
+    src = _sources(m["reason"])
+    t = ("News: " + ", ".join(src[:3]) + " · " if src else "") + f"Prices: Yahoo Finance, close {label}"
+    return t + (f" · {credit}" if credit else "")
+
+
+def cover_chart(m, label, n, path, th, seed):
     im, d, M = _canvas(W, H)
+    from digest import themes
+    themes.motif(im, (0, 110, W, 560), th["motif"], th["accent"], seed, alpha=38)
     _counter(d, 1, n, swipe=True)
     up = m["change_pct"] >= 0
     w = _sticker(d, M, 170, "Move of the day", size=24, fill=_UP if up else _DOWN)
@@ -144,15 +175,105 @@ def slide_move(m: dict, label: str, n: int, path: Path):
     d.text((M - 6, 530), _pct(m["change_pct"]), font=F("b", 190), fill=_UP if up else _DOWN, anchor="ls")
     y = _text(d, (M, 610), m["reason"]["title"], F("m", 40), _INK, W - 2 * M, 3, gap=1.28)
     chart(im, d, m, (M, max(y + 40, 780), W - M, 1150))
-    src = _sources(m["reason"])
-    _footer(d, ("News: " + ", ".join(src[:3]) + " · " if src else "") + f"Prices: Yahoo Finance, close {label}")
+    _footer(d, _source_line(m, label))
     im.save(path, "JPEG", quality=90, optimize=True, progressive=True)
+
+
+def cover_poster(m, label, n, path, th, seed):
+    """Big picture on top, the number and the headline underneath, a small real chart at the bottom."""
+    im, d, M = _canvas(W, H)
+    pic, credit = _picture(m, th, (W, 640), seed)
+    im.paste(pic, (0, 0))
+    _fade_bottom(im, (0, 300, W, 640))
+    d.rounded_rectangle([M - 14, 36, M + 250, 108], 16, fill=(12, 20, 18))
+    d.rounded_rectangle([M, 48, M + 48, 96], 12, fill=(31, 111, 92))
+    d.line([(M + 12, 81), (M + 22, 71), (M + 29, 78), (M + 37, 65)], fill=WHITE, width=6, joint="curve")
+    d.text((M + 62, 72), "Stocksplain", font=F("b", 32), fill=_INK, anchor="lm")
+    d.rounded_rectangle([W - 64 - 230, 44, W - 64 + 10, 100], 14, fill=(12, 20, 18))
+    _counter(d, 1, n, swipe=True)
+    up = m["change_pct"] >= 0
+    w = _sticker(d, M, 600, th["name"] if th["name"] != "markets" else "Move of the day", size=24, fill=th["accent"])
+    d.text((M + w + 16, 600), label.upper(), font=F("b", 24), fill=_INK, anchor="lm")
+    d.text((M, 730), _short(m["name"], 18), font=F("s", 86), fill=WHITE, anchor="ls")
+    nw = d.textlength(_short(m["name"], 18), font=F("s", 86))
+    d.text((M + nw + 18, 730), m["symbol"], font=F("b", 30), fill=_MUTED, anchor="ls")
+    d.text((M - 6, 900), _pct(m["change_pct"]), font=F("b", 168), fill=_UP if up else _DOWN, anchor="ls")
+    y = _text(d, (M, 975), m["reason"]["title"], F("m", 38), _INK, W - 2 * M, 2, gap=1.28)
+    _mini(d, m, (M, max(y + 20, 1060), W - M, 1190))
+    _footer(d, _source_line(m, label, credit))
+    im.save(path, "JPEG", quality=90, optimize=True, progressive=True)
+
+
+def _mini(d, m, box):
+    """Compact real 3-month line with its start and end prices."""
+    pts = [p for _, p in (m.get("hist3m") or []) if p]
+    if len(pts) < 10:
+        return
+    x0, y0, x1, y1 = box
+    lo, hi = min(pts), max(pts)
+    rng = (hi - lo) or 1
+    xy = [(x0 + 170 + (x1 - x0 - 340) * i / (len(pts) - 1), y1 - (y1 - y0) * (p - lo) / rng) for i, p in enumerate(pts)]
+    col = _UP if m["change_pct"] >= 0 else _DOWN
+    d.line(xy, fill=col, width=5, joint="curve")
+    d.ellipse([xy[-1][0] - 9, xy[-1][1] - 9, xy[-1][0] + 9, xy[-1][1] + 9], fill=col)
+    d.text((x0, (y0 + y1) / 2 - 16), "3 MONTHS", font=F("b", 20), fill=_MUTED, anchor="lm")
+    d.text((x0, (y0 + y1) / 2 + 16), f"${pts[0]:,.0f} → ${pts[-1]:,.0f}", font=F("b", 26), fill=_INK, anchor="lm")
+    chg = (pts[-1] / pts[0] - 1) * 100
+    d.text((x1, (y0 + y1) / 2), _pct(chg), font=F("b", 34), fill=_UP if chg >= 0 else _DOWN, anchor="rm")
+
+
+def cover_frontpage(m, label, n, path, th, seed):
+    """Newspaper front page: masthead, big serif headline, a printed picture with the move stamped on it."""
+    from PIL import Image, ImageDraw
+    im = Image.new("RGB", (W, H), (236, 230, 214))  # warm newsprint
+    d = ImageDraw.Draw(im)
+    ink, soft = (20, 22, 20), (92, 88, 80)
+    M = 64
+    d.text((M, 70), "Stocksplain", font=F("b", 30), fill=ink, anchor="lm")
+    d.text((W - M, 70), f"{1}/{n}   SWIPE →", font=F("b", 24), fill=soft, anchor="rm")
+    d.line([(M, 110), (W - M, 110)], fill=ink, width=4)
+    d.text((W // 2, 168), "The Market, Decoded", font=F("s", 64), fill=ink, anchor="mm")
+    d.line([(M, 222), (W - M, 222)], fill=ink, width=2)
+    d.text((M, 246), label.upper(), font=F("b", 22), fill=soft, anchor="lm")
+    d.text((W - M, 246), f"{th['name'].upper()} · MOVE OF THE DAY", font=F("b", 22), fill=soft, anchor="rm")
+    d.line([(M, 270), (W - M, 270)], fill=ink, width=2)
+    y = _text(d, (M, 370), m["reason"]["title"], F("s", 66), ink, W - 2 * M, 4, gap=1.1)
+    pic, credit = _picture(m, th, (W - 2 * M, 520), seed)
+    py = y + 10
+    ph = min(520, H - 150 - py - 20)
+    if ph > 240:
+        im.paste(pic.crop((0, 0, W - 2 * M, ph)), (M, py))
+        # the move, stamped on the picture
+        up = m["change_pct"] >= 0
+        stamp = Image.new("RGBA", (380, 170), (0, 0, 0, 0))
+        sd = ImageDraw.Draw(stamp)
+        col = (30, 140, 70) if up else (200, 50, 45)
+        sd.rounded_rectangle([4, 4, 375, 165], 18, fill=(236, 230, 214, 235), outline=col + (255,), width=7)
+        sd.text((190, 58), m["symbol"], font=F("b", 40), fill=ink + (255,), anchor="mm")
+        sd.text((190, 118), _pct(m["change_pct"]), font=F("b", 66), fill=col + (255,), anchor="mm")
+        stamp = stamp.rotate(-5, expand=True, resample=Image.BICUBIC)
+        im.paste(stamp, (W - M - stamp.width + 16, py + ph - stamp.height + 30), stamp)
+    d.line([(M, H - 112), (W - M, H - 112)], fill=ink, width=2)
+    _text(d, (M, H - 70), _source_line(m, label, credit), F("m", 22), soft, W - 2 * M - 260, 2, gap=1.3)
+    d.text((W - M, H - 62), "stocksplain.app", font=F("b", 28), fill=ink, anchor="rm")
+    im.save(path, "JPEG", quality=90, optimize=True, progressive=True)
+
+
+def slide_move(m: dict, label: str, n: int, path: Path, layout: str | None = None):
+    from digest import themes
+    th = themes.theme_for(m)
+    seed = f"{m.get('date')}-{m['symbol']}"
+    layout = layout or themes.layout_for(m.get("date") or "2026-01-01")
+    {"chart": cover_chart, "poster": cover_poster, "frontpage": cover_frontpage}[layout](m, label, n, path, th, seed)
 
 
 def slide_what(m: dict, n: int, path: Path):
     im, d, M = _canvas(W, H)
     _counter(d, 2, n)
-    _sticker(d, M, 170, "What happened", size=24)
+    from digest import themes
+    th = themes.theme_for(m)
+    themes.motif(im, (0, 110, W, 420), th["motif"], th["accent"], f"{m['symbol']}-2", alpha=30)
+    _sticker(d, M, 170, "What happened", size=24, fill=th["accent"])
     r = m["reason"]
     y = _text(d, (M, 270), r["title"], F("s", 58), WHITE, W - 2 * M, 4, gap=1.15)
     if r.get("text") and r["text"].strip().rstrip(".") not in r["title"]:
@@ -195,7 +316,9 @@ def _term(lesson: dict, m: dict) -> dict | None:
 def slide_lesson(m: dict, lesson: dict, n: int, path: Path):
     im, d, M = _canvas(W, H)
     _counter(d, 3, n)
-    w = _sticker(d, M, 170, "The lesson", size=24)
+    from digest import themes
+    th = themes.theme_for(m)
+    w = _sticker(d, M, 170, "The lesson", size=24, fill=th["accent"])
     d.text((M + w + 16, 170), f"LESSON {lesson['n']} · {lesson.get('minutes', 5)} MIN", font=F("b", 24), fill=_MUTED, anchor="lm")
     y = _text(d, (M, 280), lesson["title"], F("s", 62), WHITE, W - 2 * M, 3, gap=1.12)
     y = _text(d, (M, y + 26), lesson.get("hook", ""), F("m", 34), _MUTED, W - 2 * M, 3, gap=1.35)
