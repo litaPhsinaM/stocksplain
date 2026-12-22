@@ -118,7 +118,9 @@ def run_post(dry_run: bool = False) -> str:
     if not db:
         return "skip: no SUPABASE_DB_URL"
     import psycopg
-    with psycopg.connect(db, autocommit=True) as conn:
+    sys.path.insert(0, str(ROOT))
+    import migrate  # percent-encodes special characters in the password (a raw "@" broke the host)
+    with psycopg.connect(migrate.db_url(), autocommit=True) as conn:
         token = _vault(conn)
         if not token:
             return "skip: Instagram not connected yet (python -m digest.instagram --save-token)"
