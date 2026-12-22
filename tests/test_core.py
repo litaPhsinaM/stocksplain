@@ -345,6 +345,16 @@ def test_x_post_has_at_most_one_cashtag():
     assert len(re.findall(r"\$[A-Z]{1,6}\b", t)) == 1 and "$300" in t and len(t) <= 280
 
 
+def test_x_post_fits_x_weighted_limit():
+    """Dec 22 regression: emoji count 2 on X, so a 278-char post (by len) was rejected as >280."""
+    from digest.social import post_text, x_len
+    long = "US Congress passes legislation restricting AI chip exports to several countries over security"
+    mk = lambda s, n, p: {"symbol": s, "name": n, "change_pct": p, "date": "2026-12-22", "vs_market": None,
+                          "reason": {"title": f"{n}: {long}", "text": ""}}
+    t = post_text([mk("NVDA", "NVIDIA", -4.6), mk("ORCL", "Oracle", -2.4), mk("CAKE", "The Cheesecake Factory", 1.3)], "today")
+    assert x_len("📉👇a") == 5 and x_len(t) <= 280
+
+
 def test_carousel_slides_use_real_data_only(tmp_path):
     from digest import carousel
     hist = [(f"2026-{9 + i // 22:02d}-{1 + i % 22:02d}", 100 + i) for i in range(63)]

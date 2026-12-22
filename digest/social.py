@@ -263,6 +263,13 @@ def _one_cashtag(text: str) -> str:
     return re.sub(r"\$([A-Z]{1,6})\b", keep, text)
 
 
+def x_len(text: str) -> int:
+    """Length as X counts it: most Latin text and punctuation weigh 1, everything else (emoji, CJK…) weighs 2."""
+    import unicodedata
+    light = ((0, 4351), (8192, 8205), (8208, 8223), (8242, 8247))
+    return sum(1 if any(a <= ord(c) <= b for a, b in light) else 2 for c in unicodedata.normalize("NFC", text))
+
+
 def post_text(moves: list[dict], label: str, n: int = 3) -> str:
     """≤280 characters, no URL (a link makes an X post cost ~13× more). Hook question + cashtags + 1–2 topic hashtags."""
     rows = moves[:n]
@@ -274,14 +281,16 @@ def post_text(moves: list[dict], label: str, n: int = 3) -> str:
             lines.append(f"{'📈' if m['change_pct'] >= 0 else '📉'} ${m['symbol']} {_pct(m['change_pct'])}: {_short(m['reason']['title'], width)}")
         lines += ["", f"{TAGLINE}. {tags}"]
         text = _one_cashtag("\n".join(lines))
-        if len(text) <= 280:
+        if x_len(text) <= 280:
             return text
         if width > 48:      # first shorten the reasons a little, then drop the smallest move
             width -= 11
         elif len(rows) > 1:
             rows, width = rows[:-1], 70
         else:
-            return text[:279] + "…"
+            while x_len(text) > 279:
+                text = text[:-1]
+            return text + "…"
 
 
 def reddit_reply(m: dict, url: str, date_label: str) -> str:
