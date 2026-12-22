@@ -343,3 +343,22 @@ def test_x_post_has_at_most_one_cashtag():
                           "reason": {"title": f"{n} news costs $300 million", "text": ""}}
     t = post_text([mk("MU", "Micron", -6.2), mk("NVO", "Novo Nordisk", -4.2), mk("DJT", "Trump Media", 4.2)], "today")
     assert len(re.findall(r"\$[A-Z]{1,6}\b", t)) == 1 and "$300" in t and len(t) <= 280
+
+
+def test_carousel_slides_use_real_data_only(tmp_path):
+    from digest import carousel
+    hist = [(f"2026-{9 + i // 22:02d}-{1 + i % 22:02d}", 100 + i) for i in range(63)]
+    mk = lambda s, n, p, t: {"symbol": s, "name": n, "change_pct": p, "price": 162.0, "vs_market": p - 0.4, "date": "2026-12-22",
+                             "spark": [p for _, p in hist[-22:]], "hist3m": hist, "hi52": 170.0, "lesson": "l18",
+                             "reason": {"title": t, "text": "", "why": "", "links": [{"source": "CNBC"}]}}
+    moves = [mk("MU", "Micron", -6.2, "Micron guidance disappoints as memory prices soften"),
+             mk("NVO", "Novo Nordisk", -4.2, "Novo trial misses"), mk("DJT", "Trump Media", 4.2, "Trump Media expands"),
+             mk("TSLA", "Tesla", 3.1, "Tesla deliveries beat")]
+    names = carousel.build(moves, "Tue, Dec 22", tmp_path, "ig-x")
+    assert len(names) == 5 and all((tmp_path / n).stat().st_size > 20_000 for n in names)
+    assert carousel._term(carousel._lessons()["l18"], moves[0])["term"] == "Guidance"
+    tiles = dict((a, b) for a, b, _ in carousel.stats(moves[0]))
+    assert tiles["Today"] == "−6.2%" and tiles["3 months"] == "+62.0%" and tiles["From 1-yr high"] == "−4.7%"
+    cap = carousel.caption(moves, "Tue, Dec 22", "today")
+    assert "Micron (MU) fell 6.2% today" in cap and "link in bio" in cap and len(cap) <= 2200
+    assert len(carousel.build(moves[:2], "Tue, Dec 22", tmp_path, "ig-y")) == 4  # no "also moving" slide for one other

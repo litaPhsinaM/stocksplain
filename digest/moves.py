@@ -27,7 +27,8 @@ LESSON_RULES = [
     (r"dividend|buyback", "l15"),
     (r"inflation|prices rose|cpi", "l03"),
     (r"rates?\b|fed\b|federal reserve|yield|bond|central bank", "l13"),
-    (r"tariff|export|sanction|regulat|fine|lawsuit|court|antitrust|ban|war|oil|election|government|congress", "l28"),
+    (r"downgrade|upgrade|price target|analyst", "l09"),
+    (r"tariff|export|sanction|regulat|fine|lawsuit|court|antitrust|ban|war|oil|election|government|congress", "l24"),
     (r"etf|index", "l11"),
 ]
 
@@ -138,10 +139,11 @@ def why_moved(market: dict | None, hots: list[dict], items: list[dict], limit: i
         why = _reason(s, names, [h for h in hots if h], items)
         if not why:
             continue
-        hist = [p for _, p in (c.get("history") or [])][-22:]
+        full = [(d_, p) for d_, p in (c.get("history") or []) if p]
+        hist = [p for _, p in full][-22:]
         pool.append({"symbol": s, "name": names[1] if len(names) > 1 and names[0] == s else (names[0] if names else s),
                      "price": c.get("price"), "change_pct": pct, "vs_market": rel, "date": c.get("date"),
-                     "spark": hist, "lesson": lesson_for(f"{why['title']} {why['text']}"), **{"reason": why}})
+                     "spark": hist, "hist3m": full[-63:], "hi52": max((p for _, p in full[-252:]), default=None), "lesson": lesson_for(f"{why['title']} {why['text']}"), **{"reason": why}})
     pool.sort(key=lambda m: -abs(m["change_pct"]))
     return pool[:limit]
 

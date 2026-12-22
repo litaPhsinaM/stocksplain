@@ -12,7 +12,7 @@ from jinja2 import Environment, FileSystemLoader, select_autoescape
 
 from zoneinfo import ZoneInfo
 
-from digest import social
+from digest import carousel, social
 from digest.moves import spark_path, why_moved
 
 
@@ -484,6 +484,9 @@ def build(root: Path):
                     # under a post) and its caption. digest/instagram.py posts it after the close.
                     "ig_image": f"social/ig-{d0}.jpg" if social.ig_card(today_moves, label, out / "social" / f"ig-{d0}.jpg") else None,
                     "ig_caption": social.ig_caption(today_moves, when),
+                    # The carousel (real chart, what happened, the lesson, other movers); instagram.py prefers it.
+                    "ig_slides": [f"social/{n}" for n in carousel.build(today_moves, label, out / "social", f"ig-{d0}")],
+                    "ig_carousel_caption": carousel.caption(today_moves, label, when),
                     "moves": [{"symbol": m["symbol"], "change_pct": round(m["change_pct"], 2), "reason": m["reason"]["title"]}
                               for m in today_moves[:3]]}, indent=1))
         except Exception as e:

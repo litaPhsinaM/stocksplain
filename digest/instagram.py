@@ -83,6 +83,33 @@ def publish(image_url: str, caption: str, token: str) -> str:
     return _call("POST", f"{acct}/media_publish", token, creation_id=cid)["id"]
 
 
+# Post the multi-slide carousel (digest/carousel.py) instead of the single card. Off until the owner approves the look.
+USE_CAROUSEL = False
+
+
+def _wait(cid: str, token: str):
+    for _ in range(20):
+        status = _call("GET", cid, token, fields="status_code").get("status_code")
+        if status == "FINISHED":
+            return
+        if status in ("ERROR", "EXPIRED"):
+            raise RuntimeError(f"Instagram couldn't process the image ({status})")
+        time.sleep(3)
+
+
+def publish_carousel(image_urls: list[str], caption: str, token: str) -> str:
+    """One container per slide (is_carousel_item), then the CAROUSEL container with the caption, then publish."""
+    acct = _api(token)[1]
+    kids = []
+    for u in image_urls:
+        cid = _call("POST", f"{acct}/media", token, image_url=u, is_carousel_item="true")["id"]
+        _wait(cid, token)
+        kids.append(cid)
+    parent = _call("POST", f"{acct}/media", token, media_type="CAROUSEL", children=",".join(kids), caption=caption)["id"]
+    _wait(parent, token)
+    return _call("POST", f"{acct}/media_publish", token, creation_id=parent)["id"]
+
+
 def _live_matches(url: str, info: dict) -> bool:
     """The live site serves today's card: its latest.json has the same date, image name and caption, and the image loads.
     (Not a byte compare: the build on GitHub can encode the same JPEG slightly differently.)"""
@@ -110,8 +137,10 @@ def run_post(dry_run: bool = False) -> str:
     if info.get("date") != day or not info.get("ig_image") or not info.get("ig_caption"):
         return "skip: today's Instagram card isn't ready"
     url = SITE + info["ig_image"]
+    slides = [SITE + p for p in info.get("ig_slides") or []] if USE_CAROUSEL else []
+    caption = info.get("ig_carousel_caption") if slides else info["ig_caption"]
     if dry_run:
-        return f"dry run: would post {url}\n{info['ig_caption']}"
+        return f"dry run: would post {slides or url}\n{caption}"
     if not _live_matches(url, info):
         return "skip: waiting for the site to publish today's final card (next price update tries again)"
     db = os.environ.get("SUPABASE_DB_URL")
@@ -127,9 +156,10 @@ def run_post(dry_run: bool = False) -> str:
         fresh = refresh(token)
         if fresh != token:
             _vault(conn, fresh)
-    media_id = publish(url, info["ig_caption"], fresh)
+    media_id = publish_carousel(slides, caption, fresh) if len(slides) >= 2 else publish(url, info["ig_caption"], fresh)
     MARKS.mkdir(parents=True, exist_ok=True)
-    mark.write_text(json.dumps({"date": day, "instagram_media_id": media_id, "caption": info["ig_caption"]}, indent=1))
+    mark.write_text(json.dumps({"date": day, "instagram_media_id": media_id, "caption": caption,
+                                "slides": len(slides) if len(slides) >= 2 else 1}, indent=1))
     return f"posted to Instagram: {media_id}"
 
 
