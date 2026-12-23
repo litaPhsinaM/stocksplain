@@ -345,7 +345,7 @@ def slide_lesson(m: dict, lesson: dict, n: int, path: Path):
         d.text((M, ey + 56), m["symbol"], font=F("b", 34), fill=WHITE, anchor="ls")
         _chip(d, M + w + 6, ey + 44, m["change_pct"], size=26)
         _text(d, (M, ey + 112), m["reason"]["title"], F("m", 30), _MUTED, W - 2 * M, 2, gap=1.3)
-    _footer(d, f"Free {lesson.get('minutes', 5)}-minute lesson with a quiz on stocksplain.app")
+    _footer(d, f"{lesson.get('minutes', 5)}-minute lesson with a quiz on stocksplain.app")
     im.save(path, "JPEG", quality=90, optimize=True, progressive=True)
 
 
@@ -386,7 +386,7 @@ def slide_end(k: int, n: int, path: Path, n_moves: int):
     d.text((M, 470), "Every move.", font=F("s", 104), fill=WHITE, anchor="ls")
     d.text((M, 590), "The news around it.", font=F("s", 104), fill=WHITE, anchor="ls")
     d.text((M, 710), "A lesson to go with it.", font=F("s", 104), fill=(92, 192, 162), anchor="ls")
-    rows = [("📌", f"{n_moves} moves explained today, free"), ("⭐", "Follow a stock, get its moves by email"),
+    rows = [("📌", f"{n_moves} moves decoded today"), ("⭐", "Follow a stock, get its moves by email"),
             ("🎓", "29 short lessons with quizzes")]
     y = 840
     for _, t in rows:
@@ -448,5 +448,5 @@ def caption(moves: list[dict], label: str, when: str) -> str:
     tags = ["#stocks", "#stockmarket", "#investing", "#learninvesting", f"#{re.sub(r'[^A-Za-z0-9]', '', m['name']).lower()}"]
     tags += [t.lower() for t in hashtags(moves[:4], 2)]
     lines += ["", f"📰 {TAGLINE}. Save this for the lesson, follow for tomorrow's movers.",
-              "Every move, free: stocksplain.app (link in bio) 🔗", "", " ".join(dict.fromkeys(tags))]
+              "Every move, decoded: stocksplain.app (link in bio) 🔗", "", " ".join(dict.fromkeys(tags))]
     return "\n".join(lines)[:2100]

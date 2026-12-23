@@ -99,7 +99,7 @@
       const right = quizRight(L), after = lessons[lessons.indexOf(L) + 1];
       const reward = MD.user
         ? `<div class="lx-reward">+$500 <span>play money added to your portfolio</span></div><a class="lx-link" href="play.html">Use it on Play →</a>`
-        : `<div class="lx-reward pending">+$500 waiting <span>Sign in free to claim it and unlock ${lessons.length - 1} more lessons and paper trading.</span></div>
+        : `<div class="lx-reward pending">+$500 waiting <span>Sign in to claim it and unlock ${lessons.length - 1} more lessons and paper trading.</span></div>
            <button class="btn" type="button" data-signin-now>Sign in to claim →</button>`;
       html = `<div class="eyebrow">Lesson ${n} complete · ${right}/${L.quiz.length} right</div><h2>🎓 Nice work</h2>
         ${reward}

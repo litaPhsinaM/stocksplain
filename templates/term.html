@@ -28,7 +28,7 @@
 
   {% if t.lessons %}<h2>Learn it properly</h2>
   <ul class="sp-more">{% for l in t.lessons[:3] %}
-    <li><a href="{{ prefix }}learn.html#{{ l.id }}"><span class="muted small">Free lesson</span>{{ l.title }}</a></li>
+    <li><a href="{{ prefix }}learn.html#{{ l.id }}"><span class="muted small">Lesson</span>{{ l.title }}</a></li>
   {% endfor %}</ul>{% endif %}
 
   {% if related %}<h2>Related words</h2>
@@ -37,7 +37,7 @@
 </article>
 <section class="card sp-next">
   <h2>The market, decoded</h2>
-  <p class="muted">Stocksplain decodes today's market news, with a quiz and free beginner lessons. No account needed.</p>
+  <p class="muted">Stocksplain decodes today's market news, with a quiz and beginner lessons. No account needed.</p>
   <div class="sp-cta"><a class="btn" href="{{ prefix }}index.html?ref=glossary">See today's stories →</a><a class="btn ghost" href="{{ prefix }}glossary.html">All {{ n_terms }} words</a></div>
 </section>
 {% endblock %}

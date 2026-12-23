@@ -546,7 +546,7 @@ def build(root: Path):
     (out / f"{INDEXNOW_KEY}.txt").write_text(INDEXNOW_KEY)
     # llms.txt: a plain map of the site for AI assistants and AI search.
     (out / "llms.txt").write_text(
-        "# Stocksplain\n\n> The market, decoded: why stocks moved today, matched to the news around each move, plus free "
+        "# Stocksplain\n\n> The market, decoded: why stocks moved today, matched to the news around each move, plus "
         "lessons and a glossary. Every number is checked against its source. Education, not financial advice.\n\n"
         f"- [Today's market news explained]({site_url}): top stories, podcast summaries, quiz, audio briefing\n"
         f"- [Archive of every day]({site_url}archive.html)\n"

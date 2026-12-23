@@ -33,7 +33,7 @@ def caption(sm: list[dict], when: str) -> str:
     for m in sm:
         lines.append(f"{'📈' if m['change_pct'] >= 0 else '📉'} {m['symbol']} {m['change_pct']:+.1f}%: {m['reason']['title']}")
     lines += ["", "Context, not proof of the cause. Not investment advice.",
-              "The market, decoded: every move + the news around it, free on stocksplain.app (link in bio)"]
+              "The market, decoded: every move + the news around it on stocksplain.app (link in bio)"]
     tags = list(dict.fromkeys([f"#{m['symbol']}" for m in sm] + list(social.hashtags(sm)) + BASE_TAGS))[:7]
     return "\n".join(lines) + "\n\n" + " ".join(tags)
 

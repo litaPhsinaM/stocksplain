@@ -38,7 +38,7 @@
   <p class="muted small">Last 3 months of closing prices.</p>{% endif %}{% endif %}
 </header>
 {{ move_card(last, true) }}
-{% with compact = true, mail_title = "Get an email when " ~ sym ~ " moves, and why", mail_text = "Tap ☆ Follow above, then add your email. Each weekday morning: why your stocks moved, decoded. Free, unsubscribe in one tap." %}{% include "_mail.html" %}{% endwith %}
+{% with compact = true, mail_title = "Get an email when " ~ sym ~ " moves, and why", mail_text = "Tap ☆ Follow above, then add your email. Each weekday morning: why your stocks moved, decoded. Unsubscribe in one tap." %}{% include "_mail.html" %}{% endwith %}
 {% if hist|length > 1 %}
 <h2 class="section-title">Earlier {{ sym }} moves, explained</h2>
 <div class="wm-list stk-hist">{% for m in hist[1:] %}{{ move_card(m) }}{% endfor %}</div>

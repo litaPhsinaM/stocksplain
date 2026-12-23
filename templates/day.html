@@ -15,7 +15,7 @@
   "publisher": {"@type": "Organization", "name": "Stocksplain", "logo": {"@type": "ImageObject", "url": site_url ~ "icons/icon-512.png"}}
 }|tojson }}</script>{% if is_home %}
 <script type="application/ld+json">{{ {"@context": "https://schema.org", "@type": "WebSite", "name": "Stocksplain", "alternateName": ["Stocksplain app", "stocksplain.app"], "url": site_url,
-  "description": "The market, decoded: why stocks moved today and the news behind every move, plus free lessons, a glossary and paper trading on real prices.",
+  "description": "The market, decoded: why stocks moved today and the news behind every move, plus bite-size lessons, a glossary and paper trading on real prices.",
   "potentialAction": {"@type": "SearchAction", "target": site_url ~ "archive.html?q={search_term_string}", "query-input": "required name=search_term_string"}}|tojson }}</script>
 <script type="application/ld+json">{{ {"@context": "https://schema.org", "@type": "Organization", "name": "Stocksplain", "url": site_url,
   "logo": site_url ~ "icons/icon-512.png", "sameAs": ["https://github.com/litaPhsinaM/stocksplain"]}|tojson }}</script>{% endif %}{% endblock %}
@@ -503,7 +503,7 @@
   </dl>
 
   <div class="dlg-sec practice">
-    <h3>Practice <button class="info" type="button" data-tip="Free games with no real money. Predictions are scored at tomorrow's price update. Paper trades use the $10,000 of play money in your Play portfolio and fill at the next price update, like a real order placed after hours." aria-label="About practice games">i</button></h3>
+    <h3>Practice <button class="info" type="button" data-tip="Games with play money only, never real money. Predictions are scored at tomorrow's price update. Paper trades use the $10,000 of play money in your Play portfolio and fill at the next price update, like a real order placed after hours." aria-label="About practice games">i</button></h3>
     <div class="practice-grid">
       <div class="predict">
         <div class="pr-q">Where will {{ c.symbol }} be at tomorrow’s update?</div>

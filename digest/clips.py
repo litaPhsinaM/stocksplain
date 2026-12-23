@@ -386,7 +386,7 @@ def scene_end() -> Scene:
     s = _layer(lambda d, im: d.text((cx, 1250), "stocksplain.app", font=F("b", 64), fill=_INK, anchor="ms"))
     s.t0 = 0.45
     sc.sprites.append(s)
-    s = _layer(lambda d, im: d.text((cx, 1330), "Every move, the news around it. Free.", font=F("m", 36), fill=_MUTED, anchor="ms"))
+    s = _layer(lambda d, im: d.text((cx, 1330), "Every move, the news around it.", font=F("m", 36), fill=_MUTED, anchor="ms"))
     s.t0 = 0.6
     sc.sprites.append(s)
     return sc
@@ -616,7 +616,7 @@ def story(moves: list[dict], label: str, when: str) -> tuple[list[tuple[Scene, s
                  else f"Today's lesson: {lesson['title']}." if lesson else "")
     if term_line:
         pairs.append((scene_term(lead, lesson), term_line))
-    pairs.append((scene_end(), "The market, decoded. On stocksplain dot app." if brief else "The market, decoded. Free, on stocksplain dot app."))
+    pairs.append((scene_end(), "The market, decoded. On stocksplain dot app." if brief else "The market, decoded. On stocksplain dot app."))
     return pairs, _header(label)
 
 

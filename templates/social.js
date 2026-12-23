@@ -16,7 +16,7 @@
     $("#acct-btn") && $("#acct-btn").click();
   };
   async function ready() {
-    if (!MD.user) { needAccount("Sign in to play: it's free and takes 10 seconds"); return false; }
+    if (!MD.user) { needAccount("Sign in to play: it takes 10 seconds"); return false; }
     if (!profile || !profile.username) { openUsername(); return false; }
     return true;
   }
@@ -174,7 +174,7 @@
   // Empty boards say exactly how to get on them, with a button that does it.
   function emptyBoard() {
     const base = location.pathname.replace(/[^/]*$/, "");
-    if (!MD.user) return `<div class="lb-empty"><b>Be the first on the board 🏆</b><span>Sign in (free, no password) to start your streak, take quizzes, make calls and trade.</span><button class="btn" type="button" data-signin-now>Sign in</button></div>`;
+    if (!MD.user) return `<div class="lb-empty"><b>Be the first on the board 🏆</b><span>Sign in (no password) to start your streak, take quizzes, make calls and trade.</span><button class="btn" type="button" data-signin-now>Sign in</button></div>`;
     if (!profile || !profile.username) return `<div class="lb-empty"><b>You're not on the board yet</b><span>Leaderboards show usernames only. Pick one and you'll appear here.</span><button class="btn" type="button" data-edit-username>Pick a username</button></div>`;
     if (scope === "friends" && !friendCount) return `<div class="lb-empty"><b>No friends here yet 👥</b><span>Copy your invite link above and send it to a friend: they'll follow you as soon as they open it.</span></div>`;
     return {

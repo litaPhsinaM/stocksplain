@@ -50,7 +50,14 @@ def _vault(conn, value: str | None = None) -> str | None:
 
 def _call(method: str, path: str, token: str, **params) -> dict:
     import httpx
-    r = httpx.request(method, f"{_api(token)[0]}/{path}", params={**params, "access_token": token}, timeout=60)
+    for attempt in range(4):   # ride out brief network drops (DNS/connection), not API errors
+        try:
+            r = httpx.request(method, f"{_api(token)[0]}/{path}", params={**params, "access_token": token}, timeout=60)
+            break
+        except (httpx.ConnectError, httpx.ReadTimeout, httpx.RemoteProtocolError):
+            if attempt == 3:
+                raise
+            time.sleep(5 * (attempt + 1))
     body = r.json() if r.headers.get("content-type", "").startswith("application/json") else {}
     if r.status_code >= 400 or "error" in body:
         err = body.get("error", {})

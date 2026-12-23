@@ -170,7 +170,7 @@ def ig_caption(moves: list[dict], label: str, n: int = 4) -> str:
     for m in rows:
         lines.append(f"{'📈' if m['change_pct'] >= 0 else '📉'} {m['name']} ({m['symbol']}) {_pct(m['change_pct'])}: {_short(m['reason']['title'], 120)}")
     tags = ["#stocks", "#stockmarket", "#investing", "#investingforbeginners"] + [t.lower() for t in hashtags(rows, 3)]
-    lines += ["", f"📰 {TAGLINE}. Every move + the news around it, free on stocksplain.app (link in bio) 🔗",
+    lines += ["", f"📰 {TAGLINE}. Every move + the news around it on stocksplain.app (link in bio) 🔗",
               "", " ".join(dict.fromkeys(tags))]
     return "\n".join(lines)[:2100]
 
