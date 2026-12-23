@@ -16,7 +16,7 @@ from email.message import EmailMessage
 from email.utils import formataddr, make_msgid
 from pathlib import Path
 
-from digest.moves import why_moved
+from digest.moves import clean_name, why_moved
 
 SITE = "https://stocksplain.app/"
 DATA = Path(__file__).resolve().parent.parent / "data"
@@ -53,7 +53,7 @@ def _watch(day: str, market: dict | None, stars: list[str]) -> list[dict]:
         if not q or q.get("change_pct") is None:
             continue
         m = found.get(sym)
-        rows.append({"symbol": sym, "name": (m or {}).get("name") or q.get("name") or sym, "change_pct": q["change_pct"],
+        rows.append({"symbol": sym, "name": clean_name((m or {}).get("name") or q.get("name") or sym), "change_pct": q["change_pct"],
                      "reason": m["reason"]["title"] if m else None})
     return rows
 
@@ -144,7 +144,7 @@ def compose(day: str, stars: list[str] | None = None) -> dict | None:
         text += [f"Answer it (right answers earn +$100 play money): {link('#quiz')}", ""]
     if concept:
         text += [f"CONCEPT OF THE DAY: {concept.get('concept', '')}", _first_sentence(concept.get("explanation", "")),
-                 f"Learn it in 60 seconds: {link()}", ""]
+                 f"Read the lesson: {link()}", ""]
     text += ["For learning only, not financial advice. Summaries are written by AI and can contain mistakes.",
              "Unsubscribe: {UNSUB}"]
 
@@ -183,7 +183,7 @@ def compose(day: str, stars: list[str] | None = None) -> dict | None:
 <div style="font:800 12px/1 {F};color:#17714f;letter-spacing:.08em">CONCEPT OF THE DAY</div>
 <div style="font:700 18px/1.35 Georgia,serif;color:#1b1b19;margin:8px 0 6px">{e(concept.get('concept', ''))}</div>
 <div style="font:15px/1.5 {F};color:#33332f">{e(_first_sentence(concept.get('explanation', '')))}</div>
-<a href="{link()}" style="display:inline-block;margin-top:8px;font:700 14px {F};color:#17714f;text-decoration:none">Learn it in 60 seconds →</a></td></tr>
+<a href="{link()}" style="display:inline-block;margin-top:8px;font:700 14px {F};color:#17714f;text-decoration:none">Read the lesson →</a></td></tr>
 <tr><td height="18"></td></tr>"""
     body = f"""<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light only"></head>
 <body style="margin:0;background:#f4f3ef">
@@ -191,8 +191,9 @@ def compose(day: str, stars: list[str] | None = None) -> dict | None:
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#f4f3ef"><tr><td align="center" style="padding:18px 10px">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:600px;background:#fff;border-radius:18px"><tr><td style="padding:22px">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
-<tr><td><a href="{link()}" style="font:800 21px Georgia,serif;color:#1b1b19;text-decoration:none">📈 Stocksplain</a>
-<div style="font:13px {F};color:#6b6a64;margin-top:4px">{e(_long_date(day))} · 3-minute read</div></td></tr>
+<tr><td><a href="{link()}" style="font:800 22px Georgia,serif;color:#1b1b19;text-decoration:none"><span style="display:inline-block;background:#1f7a5e;color:#fff;border-radius:7px;padding:1px 7px;font:800 15px {F};vertical-align:3px">↗</span> Stocksplain</a>
+<div style="font:600 11px {F};letter-spacing:.08em;text-transform:uppercase;color:#17714f;margin-top:6px">The market, decoded</div>
+<div style="font:13px {F};color:#6b6a64;margin-top:2px">{e(_long_date(day))} · 3-minute read</div></td></tr>
 {f'<tr><td style="padding:14px 0 4px">{mk_html}<div style="font:12px {F};color:#8a8983;margin-top:5px">Previous close</div></td></tr>' if mk_html else ''}
 {watch_html}
 {moves_html}
@@ -203,6 +204,7 @@ def compose(day: str, stars: list[str] | None = None) -> dict | None:
 <tr><td align="center" style="padding:2px 0 10px"><a href="{link()}" style="display:inline-block;background:#3fbf8f;color:#0d2b20;font:800 16px {F};padding:14px 24px;border-radius:999px;text-decoration:none">Open today's lesson →</a></td></tr>
 <tr><td style="padding-top:16px;border-top:1px solid #ecebe6;font:12px/1.5 {F};color:#8a8983">
 For learning only, not financial advice. Summaries are written by AI from public podcasts and news and can contain mistakes; every story links to its sources on the site.<br>
+<div style="margin:12px 0 10px"><a href="https://stocksplain.app/" style="color:#17714f;font-weight:700;text-decoration:none">stocksplain.app</a> &nbsp;·&nbsp; <a href="https://x.com/stocksplainapp" style="color:#17714f;text-decoration:none">X @stocksplainapp</a> &nbsp;·&nbsp; <a href="https://www.instagram.com/stocksplain.app/" style="color:#17714f;text-decoration:none">Instagram @stocksplain.app</a></div>
 You get this because you turned on the daily email at stocksplain.app. <a href="{{UNSUB}}" style="color:#8a8983">Unsubscribe in one tap</a>.</td></tr>
 </table></td></tr></table></td></tr></table></body></html>"""
     return {"subject": subject, "preview": preview, "text": "\n".join(text), "html": body}

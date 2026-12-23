@@ -95,6 +95,12 @@ _UPW = re.compile(r"\b(soar|surge|jump|rall(y|ies)|climb|spike|rocket|skyrocket|
 _DOWNW = re.compile(r"\b(plunge|plummet|tumble|sink|sank|slump|crash|drop|fall|falls|fell|slide|slid|sink|dive|tank)s?\b", re.I)
 
 
+def clean_name(nm: str) -> str:
+    """Display name without listing/legal suffixes: "ASML N V - New York Re…" → "ASML", "BP p l c" → "BP"."""
+    nm = re.sub(r"\s+-\s+New York Re.*$|\s+\(ADR\)$|\s+ADR$", "", nm or "")
+    return re.sub(r"\s+(N\.?\s?V\.?|S\.?\s?A\.?|p\.?\s?l\.?\s?c\.?|PLC|AG|SE)$", "", nm)
+
+
 def _contradicts(title: str, pct: float | None) -> bool:
     """A headline about the stock going the other way ("Nvidia stock plunges" on a +3% day) is a different day's news."""
     if pct is None or "stock" not in title.lower() and "share" not in title.lower():
@@ -168,8 +174,7 @@ def why_moved(market: dict | None, hots: list[dict], items: list[dict], limit: i
         full = [(d_, p) for d_, p in (c.get("history") or []) if p]
         hist = [p for _, p in full][-22:]
         nm = names[1] if len(names) > 1 and names[0] == s else (names[0] if names else s)
-        nm = re.sub(r"\s+-\s+New York Regist.*$|\s+\(ADR\)$|\s+ADR$", "", nm)  # "ASML N V - New York Registry Shares"
-        nm = re.sub(r"\s+(N\.?\s?V\.?|S\.?\s?A\.?|p\.?\s?l\.?\s?c\.?|PLC|AG|SE)$", "", nm)  # "Stellantis N V" → "Stellantis"
+        nm = clean_name(nm)
         pool.append({"symbol": s, "name": nm,
                      "price": c.get("price"), "change_pct": pct, "vs_market": rel, "date": c.get("date"),
                      "spark": hist, "hist3m": full[-63:], "sector": c.get("sector"), "hi52": max((p for _, p in full[-252:]), default=None), "lesson": lesson_for(f"{why['title']} {why['text']}"), **{"reason": why}})
