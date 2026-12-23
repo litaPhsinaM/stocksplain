@@ -43,7 +43,14 @@
     src = localStorage.getItem("src");
   } catch (e) {}
   try {
-    if (localStorage.getItem("opened") !== MD.todayLocal()) { localStorage.setItem("opened", MD.todayLocal()); MD.track("open", src ? { src } : {}); }
+    // Which site sent this visit (reddit.com, google.com…): the referrer's host only, never the full URL.
+    let rh = null;
+    try { const h = document.referrer ? new URL(document.referrer).hostname.replace(/^www\.|^old\.|^out\./, "") : "";
+          if (h && h !== location.hostname) rh = h.slice(0, 40); } catch (e) {}
+    if (localStorage.getItem("opened") !== MD.todayLocal()) {
+      localStorage.setItem("opened", MD.todayLocal());
+      MD.track("open", Object.assign({}, src ? { src } : {}, rh ? { from: rh } : {}));
+    }
   } catch (e) {}
 
   // ---------- progress document ----------
