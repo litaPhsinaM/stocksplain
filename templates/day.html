@@ -1,7 +1,7 @@
 {% extends "base.html" %}
 {% set active = 'today' if is_home else 'archive' %}
-{% block title %}{% if is_home %}Stocksplain: Learn Investing With Today’s Market News{% else %}{{ pretty_date }}: Market News Explained · Stocksplain{% endif %}{% endblock %}
-{% block description %}{% if brief and brief.big_picture %}{{ brief.big_picture|truncate(158, false, '…') }}{% else %}Stocksplain for {{ pretty_date }}: plain-English summaries of today's finance podcasts and market news, for people learning to invest.{% endif %}{% endblock %}
+{% block title %}{% if is_home %}Stocksplain · Why stocks moved today, decoded{% else %}{{ pretty_date }}: Market News Explained · Stocksplain{% endif %}{% endblock %}
+{% block description %}{% if brief and brief.big_picture %}{{ brief.big_picture|truncate(158, false, '…') }}{% else %}Stocksplain for {{ pretty_date }}: summaries of today's finance podcasts and market news, for people learning to invest.{% endif %}{% endblock %}
 {% block og_type %}article{% endblock %}
 {% block jsonld %}<script type="application/ld+json">{{ {
   "@context": "https://schema.org", "@type": "NewsArticle",
@@ -15,7 +15,7 @@
   "publisher": {"@type": "Organization", "name": "Stocksplain", "logo": {"@type": "ImageObject", "url": site_url ~ "icons/icon-512.png"}}
 }|tojson }}</script>{% if is_home %}
 <script type="application/ld+json">{{ {"@context": "https://schema.org", "@type": "WebSite", "name": "Stocksplain", "alternateName": ["Stocksplain app", "stocksplain.app"], "url": site_url,
-  "description": "The market, decoded: why stocks moved today and the news behind every move, plus bite-size lessons, a glossary and paper trading on real prices.",
+  "description": "The market, decoded: why stocks moved today and the news around every move, plus bite-size lessons, a glossary and paper trading on real prices.",
   "potentialAction": {"@type": "SearchAction", "target": site_url ~ "archive.html?q={search_term_string}", "query-input": "required name=search_term_string"}}|tojson }}</script>
 <script type="application/ld+json">{{ {"@context": "https://schema.org", "@type": "Organization", "name": "Stocksplain", "url": site_url,
   "logo": site_url ~ "icons/icon-512.png", "sameAs": ["https://github.com/litaPhsinaM/stocksplain"]}|tojson }}</script>{% endif %}{% endblock %}
