@@ -168,6 +168,7 @@ def why_moved(market: dict | None, hots: list[dict], items: list[dict], limit: i
         full = [(d_, p) for d_, p in (c.get("history") or []) if p]
         hist = [p for _, p in full][-22:]
         nm = names[1] if len(names) > 1 and names[0] == s else (names[0] if names else s)
+        nm = re.sub(r"\s+-\s+New York Regist.*$|\s+\(ADR\)$|\s+ADR$", "", nm)  # "ASML N V - New York Registry Shares"
         nm = re.sub(r"\s+(N\.?\s?V\.?|S\.?\s?A\.?|p\.?\s?l\.?\s?c\.?|PLC|AG|SE)$", "", nm)  # "Stellantis N V" → "Stellantis"
         pool.append({"symbol": s, "name": nm,
                      "price": c.get("price"), "change_pct": pct, "vs_market": rel, "date": c.get("date"),

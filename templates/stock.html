@@ -32,7 +32,7 @@
   <div class="eyebrow">Why it moved · {{ sym }}</div>
   <h1>Why is {{ coname }} stock {{ dirword }}{{ ' today' if is_today }}?</h1>
   <button class="btn stk-follow" type="button" data-star="{{ sym }}" data-star-label>☆ Follow {{ sym }}</button>
-  <p class="lede">{{ coname }} ({{ sym }}) {{ 'rose' if up else 'fell' }} <b class="{{ 'pos' if up else 'neg' }}">{{ '%+.1f'|format(last.change_pct) }}%</b> on {{ pretty(last.date) }}. Here’s the news reported around the move, in plain English.</p>
+  <p class="lede">{{ coname }} ({{ sym }}) {{ 'rose' if up else 'fell' }} <b class="{{ 'pos' if up else 'neg' }}">{{ '%+.1f'|format(last.change_pct) }}%</b> on {{ pretty(last.date) }}. Here’s the news reported around the move, decoded.</p>
   {% if co.history %}{% set path = co.history[-60:]|map(attribute=1)|list|spark(320, 60) %}{% if path %}
   <svg class="stk-chart {{ 'up' if (co.history[-1][1] >= co.history[-60:][0][1]) else 'down' }}" viewBox="-2 -2 324 64" aria-label="{{ sym }} price, last 3 months"><path d="{{ path }}"/></svg>
   <p class="muted small">Last 3 months of closing prices.</p>{% endif %}{% endif %}
