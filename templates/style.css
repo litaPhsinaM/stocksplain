@@ -2022,3 +2022,22 @@ button.wm-co:hover .wm-name { text-decoration: underline; }
   .stale [data-live] { display: none; }
   .intro { display: none !important; }
 }
+
+/* footer: brand + socials + link columns, then the small print */
+.ft-top { display: flex; justify-content: space-between; gap: 32px; flex-wrap: wrap; padding-bottom: 22px; margin-bottom: 18px; border-bottom: 1px solid var(--line); }
+.ft-brand .brand { display: inline-flex; align-items: center; gap: 10px; font-family: var(--font-display); font-size: 1.35rem; font-weight: 800; color: var(--text); text-decoration: none; }
+.ft-brand .brand-mark { width: 30px; height: 30px; }
+.ft-tag { margin: 6px 0 14px; font-size: .95rem; color: var(--text-2); }
+.ft-social { display: flex; gap: 10px; flex-wrap: wrap; }
+.ft-social a { display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px; border: 1px solid var(--line); border-radius: 999px;
+  color: var(--text); text-decoration: none; font-size: .85rem; font-weight: 600; transition: border-color .15s, transform .15s; }
+.ft-social a:hover { border-color: #3fbf8f; transform: translateY(-1px); }
+.ft-social svg { width: 16px; height: 16px; fill: currentColor; }
+.ft-cols { display: grid; grid-template-columns: repeat(3, minmax(120px, auto)); gap: 12px 40px; }
+.ft-cols div { display: flex; flex-direction: column; gap: 8px; }
+.ft-cols b { color: var(--text); font-size: .8rem; letter-spacing: .06em; text-transform: uppercase; }
+.ft-cols a { color: var(--text-2); text-decoration: none; font-size: .9rem; }
+.ft-cols a:hover { color: var(--text); }
+.ft-legal { font-size: .78rem; }
+@media (max-width: 640px) { .ft-cols { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (prefers-reduced-motion: reduce) { .ft-social a { transition: none; } .ft-social a:hover { transform: none; } }
