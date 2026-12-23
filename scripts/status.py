@@ -120,6 +120,22 @@ def main():
     empty = [t for t, c in counts.items() if not c]
     print(f"Art library: {sum(counts.values())} pictures in {len(counts)} topics" + (f" (empty: {', '.join(empty)})" if empty else ""))
 
+    # visitors (site's own events table): unique devices today vs the last 7 days, and where they came from
+    try:
+        import psycopg
+        sys.path.insert(0, str(ROOT))
+        import migrate
+        with psycopg.connect(migrate.db_url(), connect_timeout=10) as c:
+            q = "select count(distinct device) from public.events where event='open' and day {}"
+            t = c.execute(q.format("= %s"), (today,)).fetchone()[0]
+            wk = c.execute("select round(avg(n)) from (select count(distinct device) n from public.events where event='open'"
+                           " and day >= %s::date - 7 and day < %s::date group by day) x", (today, today)).fetchone()[0]
+            src = c.execute("select coalesce(props->>'from', props->>'src', 'direct/unknown') s, count(distinct device) from public.events"
+                            " where event='open' and day = %s group by 1 order by 2 desc limit 4", (today,)).fetchall()
+        print(f"Visitors today: {t} (7-day avg {wk or 0}/day) · from: " + (", ".join(f"{a} {b}" for a, b in src) or "none yet"))
+    except Exception as e:
+        print(f"Visitors: unavailable ({type(e).__name__})")
+
     pack = Path.home() / "Desktop" / "Stocksplain Daily" / today
     vids = sorted(x.name for x in pack.glob("*.mp4")) if pack.exists() else []
     print(f"{OK if vids else WAIT} Video pack today: {', '.join(vids) if vids else 'not made (scripts/daily_pack.py)'}")
