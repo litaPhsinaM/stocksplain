@@ -102,6 +102,9 @@
  "aigc": {
   "topic": "tech"
  },
+ "air pocket": {
+  "topic": "trading"
+ },
  "all-stock agreement": {
   "topic": "companies",
   "same_as": "all-stock deal"
@@ -527,6 +530,10 @@
  "compound growth": {
   "topic": "personal"
  },
+ "compound interest": {
+  "topic": "personal",
+  "same_as": "compounding"
+ },
  "compounding": {
   "topic": "personal",
   "same_as": "compound growth"
@@ -542,6 +549,9 @@
  },
  "conglomerate discount": {
   "topic": "companies"
+ },
+ "conscious spending plan": {
+  "topic": "personal"
  },
  "consolidated volume": {
   "topic": "trading"
@@ -691,6 +701,9 @@
  "dais": {
   "topic": "other"
  },
+ "data center": {
+  "topic": "tech"
+ },
  "data diode": {
   "topic": "tech"
  },
@@ -709,6 +722,9 @@
  },
  "debt limit": {
   "topic": "policy"
+ },
+ "debt rating": {
+  "topic": "bonds"
  },
  "debt-to-asset ratio": {
   "topic": "companies"
@@ -749,6 +765,9 @@
  "delivery service partners (dsps)": {
   "topic": "companies"
  },
+ "demand destruction": {
+  "topic": "economy"
+ },
  "demilitarization": {
   "topic": "other"
  },
@@ -773,6 +792,10 @@
  },
  "direct indexing": {
   "topic": "stocks"
+ },
+ "direct-to-consumer": {
+  "topic": "companies",
+  "same_as": "dtc"
  },
  "disaggregate": {
   "topic": "other"
@@ -878,6 +901,9 @@
  },
  "duration": {
   "topic": "bonds"
+ },
+ "duty-free": {
+  "topic": "policy"
  },
  "earnings": {
   "topic": "companies"
@@ -1023,6 +1049,9 @@
  "expropriation": {
   "topic": "policy"
  },
+ "extraterritorial laws": {
+  "topic": "policy"
+ },
  "factor": {
   "topic": "stocks"
  },
@@ -1078,11 +1107,17 @@
  "fintech": {
   "topic": "tech"
  },
+ "fire hardening": {
+  "topic": "other"
+ },
  "first-mover advantage": {
   "topic": "companies"
  },
  "fix and flip loan": {
   "topic": "banking"
+ },
+ "fixed income": {
+  "topic": "bonds"
  },
  "flat structure": {
   "topic": "companies"
@@ -1209,6 +1244,10 @@
  "golden cross / death cross": {
   "topic": "trading"
  },
+ "governance": {
+  "topic": "companies",
+  "same_as": "corporate governance"
+ },
  "gpu": {
   "topic": "tech"
  },
@@ -1220,6 +1259,9 @@
   "same_as": "subpoena"
  },
  "grid": {
+  "topic": "energy"
+ },
+ "grid operator": {
   "topic": "energy"
  },
  "gridlock": {
@@ -1263,6 +1305,9 @@
  },
  "hard fork": {
   "topic": "crypto"
+ },
+ "harmonized tariff schedule": {
+  "topic": "policy"
  },
  "hawkish": {
   "topic": "economy"
@@ -1536,6 +1581,10 @@
  },
  "know your customer (kyc)": {
   "topic": "banking"
+ },
+ "kyc (know your customer)": {
+  "topic": "banking",
+  "same_as": "know your customer (kyc)"
  },
  "labor force participation rate": {
   "topic": "economy"
@@ -1908,6 +1957,10 @@
  },
  "open source": {
   "topic": "tech"
+ },
+ "open weight models": {
+  "topic": "tech",
+  "same_as": "open-weight model"
  },
  "open-source": {
   "topic": "tech",
@@ -2288,6 +2341,9 @@
  "refinance": {
   "topic": "banking"
  },
+ "refined products": {
+  "topic": "energy"
+ },
  "refining capacity": {
   "topic": "energy"
  },
@@ -2447,6 +2503,9 @@
  },
  "section 301 investigation": {
   "topic": "policy"
+ },
+ "sector rotation": {
+  "topic": "trading"
  },
  "sectoral bargaining": {
   "topic": "policy"
@@ -2677,6 +2736,9 @@
  "tail risk": {
   "topic": "trading"
  },
+ "take-home pay": {
+  "topic": "personal"
+ },
  "take-or-pay commitment": {
   "topic": "companies"
  },
@@ -2684,6 +2746,9 @@
   "topic": "personal"
  },
  "tariff": {
+  "topic": "policy"
+ },
+ "tariff engineering": {
   "topic": "policy"
  },
  "tariffs": {
@@ -2786,6 +2851,9 @@
   "topic": "trading"
  },
  "tunneling": {
+  "topic": "companies"
+ },
+ "turnaround season": {
   "topic": "companies"
  },
  "turnaround time": {

@@ -1,0 +1,108 @@
+{
+ "id": "wsj-whats-news-4f2d2bbad7",
+ "source_id": "wsj-whats-news",
+ "source_name": "WSJ What's News",
+ "kind": "podcast",
+ "title": "Why Data Centers Are Going to Canada Now",
+ "url": "https://www.wsj.com/podcasts/whats-news",
+ "media_url": "https://dowjones.simplecastaudio.com/3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b/episodes/d96e8d66-22c5-408c-ac00-66912ec70e4d/audio/128/default.mp3?aid=rss_feed&awCollectionId=3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b&awEpisodeId=d96e8d66-22c5-408c-ac00-66912ec70e4d&feed=BA5QWI2p",
+ "published": "2026-12-22",
+ "duration": 683,
+ "digest_date": "2026-12-23",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "New US chip export controls",
+   "Nvidia CEO on business model shift",
+   "Market reaction to chip crackdown",
+   "Trump Foundation buys Red Cross building",
+   "Data centers expanding into Canada",
+   "Empty Google phone boxes delivered"
+  ],
+  "headline": "US chip export curbs spark global tension; data centers shift to Canada",
+  "tldr": "New US legislation restricting AI chip exports to adversaries is straining international relations and impacting tech stocks. Meanwhile, data center developers are moving operations to Canada to bypass US power constraints and regulatory hurdles.",
+  "key_points": [
+   {
+    "point": "Congress passed the Export Controls Modernization Act to prevent adversaries from accessing advanced AI chips.",
+    "why_it_matters": "This policy forces allies to align with US export rules within 150 days or face penalties, creating friction with partners like the Netherlands."
+   },
+   {
+    "point": "Nvidia CEO Jensen Huang announced a shift toward renting out chips rather than selling them.",
+    "why_it_matters": "This model allows Nvidia to maintain physical and digital control over its assets for national security purposes while extending the monetization period for shareholders."
+   },
+   {
+    "point": "Data center developers are expanding into Canada due to land availability, energy access, and cooler climates.",
+    "why_it_matters": "As power becomes scarce and local opposition grows in the US, Canada offers an alternative, though some Canadian municipalities are now implementing their own restrictions."
+   },
+   {
+    "point": "S&P Global Ratings downgraded Nvidia's debt by one notch due to management and governance turmoil.",
+    "why_it_matters": "Credit rating changes reflect institutional concerns about company stability, which can influence borrowing costs and investor sentiment."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "8 gigawatts",
+    "context": "The amount of data center capacity currently under construction or planned for Canada."
+   },
+   {
+    "figure": "-4.6%",
+    "context": "The decline in Nvidia shares following the debt rating downgrade and market pressure."
+   },
+   {
+    "figure": "$25 million",
+    "context": "The price the Trump Presidential Library Foundation agreed to pay for the Red Cross headquarters."
+   },
+   {
+    "figure": "+3%",
+    "context": "The increase in Brent crude prices amid regional supply disruption fears."
+   }
+  ],
+  "lesson": "When a company shifts from selling products to a rental or subscription model, it trades immediate revenue for long-term control and recurring cash flow, which changes how the business is valued and monitored.",
+  "opinions_and_predictions": [
+   "China's Ministry of Commerce claims the US bill will hurt US companies and disrupt global chip industry operations.",
+   "European officials characterize US export laws as hypocritical and an overreach of extraterritorial power.",
+   "Chuck Schumer called the Red Cross building sale illegal and blatantly corrupt.",
+   "Will Parker (WSJ) predicts more Canadian municipalities will require data centers to build their own power sources rather than connecting to the public grid."
+  ],
+  "tickers": [
+   "Nvidia (NVDA)",
+   "ASML (ASML)",
+   "Meta (META)",
+   "OpenAI",
+   "Alphabet (GOOGL)",
+   "FedEx (FDX)"
+  ],
+  "glossary": [
+   {
+    "term": "Hyperscalers",
+    "definition": "Large companies that provide cloud computing and data storage services at a massive scale.",
+    "example": "Companies like Meta are building large data center campuses to support their AI infrastructure."
+   },
+   {
+    "term": "Extraterritorial laws",
+    "definition": "Laws that a country applies to entities or activities occurring outside its own borders.",
+    "example": "European countries are angry that the US is using its laws to control how Dutch company ASML exports its machines."
+   },
+   {
+    "term": "Debt rating",
+    "definition": "An assessment of a company's ability to pay back its borrowed money, issued by agencies like S&P.",
+    "example": "S&P Global Ratings cut Nvidia's debt rating by one notch due to internal turmoil."
+   },
+   {
+    "term": "Governance",
+    "definition": "The system of rules and processes by which a company is directed and controlled.",
+    "example": "Nvidia's debt rating was cut partly due to concerns regarding its management and governance."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "geopolitics",
+   "semiconductors",
+   "ai infrastructure",
+   "energy"
+  ],
+  "quality_note": "The report relies on a mix of official government statements, corporate announcements, and reporter analysis, with some speculation regarding internal company motives.",
+  "worth_reading": true
+ }
+}

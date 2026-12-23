@@ -1,0 +1,40 @@
+{
+ "date": "2026-12-23",
+ "big_picture": "Today's news covers a mix of geopolitical tensions, infrastructure strain from AI, and personal finance strategies. Major themes include the impact of new US export controls on chip manufacturers and the challenges of managing energy demand for data centers.",
+ "themes": [
+  {
+   "title": "AI infrastructure and regulation",
+   "explanation": "The US House passed legislation to restrict AI chip exports to China, while Nvidia is shifting toward a rental model to maintain asset control. Meanwhile, data centers are facing power grid constraints in the US, leading developers to expand into Canada.",
+   "item_ids": [
+    "wsj-whats-news-1afbeac25b",
+    "squawk-pod-1047f3888b",
+    "wsj-whats-news-4f2d2bbad7"
+   ]
+  },
+  {
+   "title": "Economic indicators and market outlook",
+   "explanation": "Market analysts are monitoring the impact of Fed policy and AI sector growth on 2026-2027 performance. Concerns persist regarding S&P 500 concentration risk, rising Treasury yields, and energy market volatility.",
+   "item_ids": [
+    "marketplace-13d6f049fe",
+    "bloomberg-surveillance-46f5d6d8a4",
+    "indicator-cc8e90f21f"
+   ]
+  },
+  {
+   "title": "Personal finance and corporate governance",
+   "explanation": "Ramit Sethi advocates for automated, conscious spending plans to build wealth, while corporate news highlights Nike ending its partnership with Kevin Durant and legal battles over tariff classifications for Santa suits.",
+   "item_ids": [
+    "prof-g-markets-b3595c9be8",
+    "squawk-pod-1047f3888b",
+    "planet-money-41bc87646c"
+   ]
+  }
+ ],
+ "concept_of_the_day": {
+  "concept": "Concentration risk",
+  "explanation": "Concentration risk occurs when a portfolio or index is heavily weighted toward a small number of assets or sectors, making it highly sensitive to the performance of those specific entities. In today's news, this was highlighted by the fact that just 23 companies now account for the majority of the S&P 500's value. If the AI-driven growth of these firms falters, the entire index\u2014and the retirement savings tied to it\u2014could experience disproportionate volatility. This serves as a reminder that broad market indices may not always provide the diversification investors expect."
+ },
+ "watch_for": [
+  "Allies must align with US AI chip export rules within 150 days of the Export Controls Modernization Act passage"
+ ]
+}

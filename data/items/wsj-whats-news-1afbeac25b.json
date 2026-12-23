@@ -1,0 +1,101 @@
+{
+ "id": "wsj-whats-news-1afbeac25b",
+ "source_id": "wsj-whats-news",
+ "source_name": "WSJ What's News",
+ "kind": "podcast",
+ "title": "What Turns Americans Into Entrepreneurs",
+ "url": "https://www.wsj.com/podcasts/whats-news",
+ "media_url": "https://dowjones.simplecastaudio.com/3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b/episodes/9b283389-cccd-446a-af3e-61aa368f63d5/audio/128/default.mp3?aid=rss_feed&awCollectionId=3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b&awEpisodeId=9b283389-cccd-446a-af3e-61aa368f63d5&feed=BA5QWI2p",
+ "published": "2026-12-22",
+ "duration": 737,
+ "digest_date": "2026-12-23",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "Israeli PM meets Trump",
+   "US data center power grid strain",
+   "US entrepreneurship research",
+   "Alaska Senate race lawsuit",
+   "Biden presidential library funding",
+   "Chinese automakers in Europe"
+  ],
+  "headline": "Israeli PM meets Trump; US data centers strain power grids; Research on US entrepreneurship",
+  "tldr": "Israeli Prime Minister Benjamin Netanyahu met with Donald Trump to discuss regional security and Iran. Meanwhile, US power grids face potential outages due to rising data center demand, and new research explores the regional factors that drive American entrepreneurship.",
+  "key_points": [
+   {
+    "point": "Israeli Prime Minister Benjamin Netanyahu met with Donald Trump to discuss Iran, Gaza, and regional security.",
+    "why_it_matters": "The meeting signals a potential shift in diplomatic relations and strategy between the two countries."
+   },
+   {
+    "point": "PJM Interconnection warned that data center growth in Maryland, DC, and Northern Virginia could cause power outages by next summer.",
+    "why_it_matters": "Rapid expansion of AI and cloud infrastructure is placing unprecedented stress on existing electrical grids."
+   },
+   {
+    "point": "Research from Opportunity Insights suggests that regional environments significantly influence entrepreneurship rates.",
+    "why_it_matters": "Understanding these factors helps explain why some areas foster more business creation than others."
+   },
+   {
+    "point": "A federal appeals court dismissed a lawsuit attempting to block the certification of Alaska Senator Mary Peltola's victory.",
+    "why_it_matters": "The ruling confirms the legitimacy of the election results despite challenges regarding candidate names."
+   },
+   {
+    "point": "Chinese automakers like BYD and Leapmotor are rapidly increasing their European market share.",
+    "why_it_matters": "This competition is forcing established European manufacturers to explore new revenue streams like direct-to-consumer sales."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "67 million",
+    "context": "The number of people served by the PJM Interconnection power grid."
+   },
+   {
+    "figure": "6,500 MW",
+    "context": "The amount PJM is currently short of its reliability target for next summer."
+   },
+   {
+    "figure": "$25 million",
+    "context": "The amount raised by the Joe and Jill Biden Foundation in 2026."
+   },
+   {
+    "figure": "$224 million",
+    "context": "The net assets of the Obama Foundation at the end of 2017."
+   }
+  ],
+  "lesson": "When a company's growth relies on a single, massive infrastructure demand, it faces operational risks that require strategic investment in alternative power or supply chain solutions to maintain stability.",
+  "opinions_and_predictions": [
+   "Yousef Khan (Journalist) notes that data centers are increasingly building off-grid power solutions to manage demand.",
+   "Stephen Wilmot (Autos Reporter) suggests that Volkswagen is facing legal challenges because its dealers are restricted from selling the Scout brand."
+  ],
+  "tickers": [
+   "Volkswagen (VWAGY)",
+   "Tesla (TSLA)"
+  ],
+  "glossary": [
+   {
+    "term": "Data center",
+    "definition": "A facility used to house computer systems and associated components, such as telecommunications and storage systems.",
+    "example": "The surge in data center construction is straining local power grids."
+   },
+   {
+    "term": "Grid operator",
+    "definition": "An entity responsible for managing the transmission of electricity across a region to ensure supply meets demand.",
+    "example": "PJM Interconnection is the grid operator for parts of the US East Coast."
+   },
+   {
+    "term": "Direct-to-consumer",
+    "definition": "A business model where a company sells its products directly to customers, bypassing third-party retailers or dealers.",
+    "example": "Volkswagen is exploring direct-to-consumer sales in the US to grow revenue."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "geopolitics",
+   "energy",
+   "entrepreneurship",
+   "automotive"
+  ],
+  "quality_note": "The report features journalists and analysts providing updates on geopolitical, economic, and industrial developments backed by industry data.",
+  "worth_reading": true
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "id": "indicator-cc8e90f21f",
+ "source_id": "indicator",
+ "source_name": "The Indicator from Planet Money",
+ "kind": "podcast",
+ "title": "Oil, the S&P or 10-Year Treasury? You pick the Indicator of the Year!",
+ "url": "https://www.npr.org/2026/12/23/nx-s1-6081278/oil-the-s-p-or-10-year-treasury-you-pick-the-indicator-of-the-year",
+ "media_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/d9704d14-6c47-4261-99b7-64e45d1c0592/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=d9704d14-6c47-4261-99b7-64e45d1c0592&feed=IFy3imsg&t=podcast&e=nx-s1-6081278&p=510325&d=491&size=7862735",
+ "published": "2026-12-23",
+ "duration": 491,
+ "digest_date": "2026-12-23",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "Oil prices as economic indicator",
+   "AI boom and S&P 500 concentration",
+   "10-year Treasury yield as economic indicator"
+  ],
+  "headline": "Oil prices, AI market concentration, and Treasury yields as 2026 economic indicators",
+  "tldr": "The hosts of The Indicator debate which metric best defined the 2026 economy. They argue for the impact of oil prices, the concentration of the S&P 500 in AI-linked companies, and the rising cost of borrowing reflected in the 10-year Treasury yield.",
+  "key_points": [
+   {
+    "point": "Oil prices significantly influence consumer sentiment and industrial inflation.",
+    "why_it_matters": "Fluctuations in fuel costs ripple through the entire economy, affecting everything from travel to the cost of goods."
+   },
+   {
+    "point": "A small group of 23 companies now makes up the majority of the S&P 500's value.",
+    "why_it_matters": "This concentration means that if the AI-driven growth of these specific companies falters, it could disproportionately impact retirement savings and the broader market."
+   },
+   {
+    "point": "The 10-year Treasury yield rose above 5% in 2026.",
+    "why_it_matters": "This yield serves as a benchmark for borrowing costs globally, signaling a shift toward a more expensive environment for debt."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "10%",
+    "context": "The decline in consumer sentiment following spikes in fuel prices."
+   },
+   {
+    "figure": "23",
+    "context": "The number of companies that make up the majority of the S&P 500's value."
+   },
+   {
+    "figure": "3%",
+    "context": "The jump in Walmart's stock price after announcing an AI shopping tool expansion."
+   },
+   {
+    "figure": "5%",
+    "context": "The level the 10-year Treasury yield surpassed in 2026."
+   }
+  ],
+  "lesson": "When a market index becomes heavily concentrated in a few companies, the overall performance of that index becomes highly sensitive to the specific risks and growth prospects of those few firms (concentration risk).",
+  "opinions_and_predictions": [
+   "Nick Fountain argues that oil prices are the primary driver of the economy and were the deciding factor in November's election.",
+   "Kenny Malone believes the concentration of AI-linked companies in the S&P 500 is the most critical indicator of the year.",
+   "Wayland Wong contends that the 10-year Treasury yield is the most important indicator because it reflects the cost of borrowing for the entire global economy."
+  ],
+  "tickers": [
+   "Apple (AAPL)",
+   "Nvidia (NVDA)",
+   "Microsoft (MSFT)",
+   "Micron Technology (MU)",
+   "Advanced Micro Devices (AMD)",
+   "Walmart (WMT)"
+  ],
+  "glossary": [
+   {
+    "term": "10-year Treasury yield",
+    "definition": "The interest rate the U.S. government pays to borrow money for ten years, often used as a benchmark for other interest rates like mortgages.",
+    "example": "Wayland Wong argues this yield is the most important indicator because it influences borrowing costs globally."
+   },
+   {
+    "term": "S&P 500",
+    "definition": "A stock market index tracking the performance of 500 of the largest companies listed on stock exchanges in the United States.",
+    "example": "Kenny Malone notes that 23 companies now make up the majority of this index's value."
+   },
+   {
+    "term": "Concentration risk",
+    "definition": "The danger of having too much money invested in a small number of assets or sectors, which increases the impact of a single failure.",
+    "example": "Kenny Malone warns that the AI boom has created significant concentration risk in the S&P 500."
+   },
+   {
+    "term": "Demand destruction",
+    "definition": "A permanent or long-term reduction in the demand for a commodity, often caused by sustained high prices.",
+    "example": "Nick Fountain suggests that high oil prices led to demand destruction in the economy."
+   }
+  ],
+  "level": "beginner",
+  "topics": [
+   "economy",
+   "stock market",
+   "interest rates",
+   "oil"
+  ],
+  "quality_note": "The episode features journalists debating economic indicators; the arguments are based on market observations and economic theory rather than formal analysis.",
+  "worth_reading": true
+ }
+}
