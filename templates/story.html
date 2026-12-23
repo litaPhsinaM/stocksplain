@@ -3,11 +3,11 @@
 {% block title %}{{ s.title }} · Stocksplain{% endblock %}
 {% block description %}{{ s.text|truncate(180, false, '…') }}{% endblock %}
 {% block og_type %}article{% endblock %}
-{% block og_image %}{% if og_image %}{{ og_image }}{% else %}{{ site_url }}icons/og.jpg{% endif %}{% endblock %}
+{% block og_image %}{% if og_image %}{{ og_image }}{% else %}{{ site_url }}icons/og-decoded.jpg{% endif %}{% endblock %}
 {% block jsonld %}<script type="application/ld+json">{{ {
   "@context": "https://schema.org", "@type": "NewsArticle", "headline": s.title[:110], "description": s.text,
   "datePublished": s.date, "url": canonical, "isAccessibleForFree": true, "inLanguage": "en",
-  "image": og_image or (site_url ~ "icons/og.jpg"),
+  "image": og_image or (site_url ~ "icons/og-decoded.jpg"),
   "publisher": {"@type": "Organization", "name": "Stocksplain", "url": site_url, "logo": {"@type": "ImageObject", "url": site_url ~ "icons/icon-512.png"}}
 }|tojson }}</script>{% endblock %}
 {% block content %}

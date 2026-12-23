@@ -4,7 +4,7 @@
 {% set dirword = 'up' if up else 'down' %}
 {% block title %}Why is {{ coname }} ({{ sym }}) stock {{ dirword }}{{ ' today' if is_today }}? · Stocksplain{% endblock %}
 {% block description %}{{ coname }} ({{ sym }}) {{ '%+.1f'|format(last.change_pct) }}% on {{ pretty(last.date) }}: {{ last.reason.title|truncate(120, false, '…') }} Every {{ sym }} move we've decoded.{% endblock %}
-{% block og_image %}{% if og_image %}{{ og_image }}{% else %}{{ site_url }}icons/og.jpg{% endif %}{% endblock %}
+{% block og_image %}{% if og_image %}{{ og_image }}{% else %}{{ site_url }}icons/og-decoded.jpg{% endif %}{% endblock %}
 {% block jsonld %}<script type="application/ld+json">{{ {
   "@context": "https://schema.org", "@type": "Article", "headline": ("Why is " ~ coname ~ " (" ~ sym ~ ") stock " ~ dirword ~ "?")[:110],
   "description": last.reason.title, "dateModified": last.date, "url": canonical, "isAccessibleForFree": true, "inLanguage": "en",
