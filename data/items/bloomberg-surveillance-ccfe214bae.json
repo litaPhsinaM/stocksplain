@@ -1,0 +1,102 @@
+{
+ "id": "bloomberg-surveillance-ccfe214bae",
+ "source_id": "bloomberg-surveillance",
+ "source_name": "Bloomberg Surveillance",
+ "kind": "podcast",
+ "title": "PCE Inflation Affirms Outlook for Fed Hikes",
+ "url": "https://omny.fm/shows/bloomberg-surveillance/pce-inflation-affirms-outlook-for-fed-hikes",
+ "media_url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8e704079-ca57-4eac-9741-ae27003e2b7f/caf76bdb-787f-4398-bef9-b52900f11f48/audio.mp3?utm_source=Podcast&in_playlist=9739700c-72c3-4176-ae55-ae27003e2b96",
+ "published": "2026-12-23",
+ "duration": 1695,
+ "digest_date": "2026-12-24",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "Market sentiment and AI investment outlook",
+   "Psychology of professional money managers",
+   "Consumer spending and inflation outlook",
+   "Rising costs of family healthcare"
+  ],
+  "headline": "Market sentiment struggles as PNC warns of sticky inflation",
+  "tldr": "Market participants are struggling to find catalysts for growth while institutional focus shifts toward high-quality AI stocks. Meanwhile, economists warn that consumer demand is keeping inflation high, suggesting the Fed may need to continue hiking rates.",
+  "key_points": [
+   {
+    "point": "Stewart Kaiser (Citigroup) notes that institutional investors are shifting toward a 'best in breed' strategy for AI, favoring companies with strong balance sheets that can fund massive capital expenditures.",
+    "why_it_matters": "This shift indicates that the broad-based buying of AI stocks seen earlier in the year is over, forcing investors to be more selective."
+   },
+   {
+    "point": "Brian LeBlanc (PNC) argues that inflation is largely demand-driven and warns that the Fed may need to hike rates further in 2026 than markets currently anticipate.",
+    "why_it_matters": "If inflation remains sticky due to consumer spending, interest rates may stay higher for longer, impacting borrowing costs for all companies."
+   },
+   {
+    "point": "Brian LeBlanc explains that current auto loan and credit card delinquency data is often misinterpreted because reporting methods for charged-off debt have changed since the financial crisis.",
+    "why_it_matters": "Understanding this data adjustment helps clarify that the consumer is in better financial health than raw delinquency numbers might suggest."
+   },
+   {
+    "point": "Zack Cooper (Yale Healthcare Affordability Lab) reports that the average cost for family healthcare has risen to approximately $30,000 per year.",
+    "why_it_matters": "Rising healthcare costs act as a significant drag on household finances, especially since many families have less than $10,000 in liquid assets."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "$30,000",
+    "context": "The estimated annual cost for family healthcare in the U.S. for a family of four."
+   },
+   {
+    "figure": "3.0%",
+    "context": "The unemployment rate in Pittsburgh, cited as an example of a strong local economy."
+   },
+   {
+    "figure": "6%",
+    "context": "The percentage of households currently paying for an AI subscription, which is doubling every 11 months."
+   },
+   {
+    "figure": "4.1%",
+    "context": "The current national unemployment rate used to contextualize delinquency data."
+   }
+  ],
+  "lesson": "When a market segment experiences a surge in capital expenditure, the companies that can successfully raise and deploy that capital while maintaining strong balance sheets tend to outperform, while others face increased borrowing costs.",
+  "opinions_and_predictions": [
+   "Stewart Kaiser (Citigroup) expects trillion in capital expenditure spending next year.",
+   "Brian LeBlanc (PNC) believes the Fed will likely need to hike rates past the first quarter of 2026.",
+   "Brian LeBlanc (PNC) predicts that inflation will remain sticky and that cuts in the second half of the year are not realistic.",
+   "Zack Cooper (Yale Healthcare Affordability Lab) believes healthcare costs will continue to rise because the burden is hidden from consumers through employer-provided plans."
+  ],
+  "tickers": [
+   "MasterCard (MA)",
+   "Philip Morris (PM)"
+  ],
+  "glossary": [
+   {
+    "term": "CAPEX",
+    "definition": "Capital expenditure; money a company spends to buy, maintain, or improve its fixed assets like buildings, vehicles, or equipment.",
+    "example": "The house view is that AI CAPEX spending will continue to rise next year."
+   },
+   {
+    "term": "Core PCE",
+    "definition": "Personal Consumption Expenditures price index excluding food and energy; a key measure of inflation used by the Federal Reserve.",
+    "example": "The core PCE print is currently above where the Fed would like to see it."
+   },
+   {
+    "term": "Beta",
+    "definition": "A measure of a stock's volatility in relation to the overall market.",
+    "example": "Retail investors were previously engaged in a positive grab for beta flow."
+   },
+   {
+    "term": "Delinquency",
+    "definition": "The failure to make a required debt payment on time.",
+    "example": "Car loan delinquencies are often compared to pre-pandemic levels to gauge consumer health."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "inflation",
+   "ai stocks",
+   "consumer spending",
+   "healthcare costs"
+  ],
+  "quality_note": "The source features professional analysts and economists providing data-backed insights alongside market commentary; some predictions are speculative.",
+  "worth_reading": true
+ }
+}

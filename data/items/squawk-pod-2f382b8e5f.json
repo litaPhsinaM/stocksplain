@@ -1,0 +1,109 @@
+{
+ "id": "squawk-pod-2f382b8e5f",
+ "source_id": "squawk-pod",
+ "source_name": "Squawk Pod (CNBC)",
+ "kind": "podcast",
+ "title": "The Most Important Shopping Day of the Year",
+ "url": "https://www.cnbc.com",
+ "media_url": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/2abef7ca-625f-4c74-9157-968d7da67c81/episodes/4506873e-b19c-4c84-ab96-58ba13d41ef3/audio/128/default.mp3?aid=rss_feed&awCollectionId=2abef7ca-625f-4c74-9157-968d7da67c81&awEpisodeId=4506873e-b19c-4c84-ab96-58ba13d41ef3&feed=VHAcgaw_",
+ "published": "2026-12-23",
+ "duration": 2307,
+ "digest_date": "2026-12-24",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "Bitcoin price and quantum computing threats",
+   "Nvidia credit rating cut and succession plans",
+   "Trump chip export control legislation",
+   "Nike terminates Kevin Durant lifetime deal",
+   "Trump Red Cross headquarters purchase plan",
+   "AI versus human influencers in retail"
+  ],
+  "headline": "Nvidia credit rating cut; Trump weighs chip export bill",
+  "tldr": "S&P Global Ratings downgraded Nvidia's credit rating amid export control concerns and governance questions. Meanwhile, President Trump remains noncommittal on signing a congressional bill restricting chip exports to China, citing potential economic damage.",
+  "key_points": [
+   {
+    "point": "S&P Global Ratings downgraded Nvidia from AA to AA- citing export control violations and executive oversight concerns.",
+    "why_it_matters": "Credit downgrades can increase borrowing costs and signal underlying operational or governance risks to the market."
+   },
+   {
+    "point": "President Trump expressed hesitation to sign a bipartisan bill restricting chip exports to China, warning of a potential trade war.",
+    "why_it_matters": "Government export restrictions directly impact the revenue and global supply chains of major semiconductor companies."
+   },
+   {
+    "point": "Nike terminated Kevin Durant's lifetime endorsement deal, sparking a legal dispute over contract terms.",
+    "why_it_matters": "High-profile athlete endorsements are significant marketing assets, and legal conflicts can impact brand reputation and financial liabilities."
+   },
+   {
+    "point": "Retailers are increasingly blending AI tools with human influencers to drive holiday sales.",
+    "why_it_matters": "Companies are shifting marketing strategies to balance the efficiency of AI with the trust consumers place in human recommendations."
+   },
+   {
+    "point": "Anthropic research suggesting quantum computing could threaten Bitcoin encryption helped stabilize the cryptocurrency's price.",
+    "why_it_matters": "Market sentiment for digital assets is highly sensitive to technological developments that could undermine security protocols."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "-4.6%",
+    "context": "The decline in Nvidia shares following the S&P credit rating downgrade."
+   },
+   {
+    "figure": "10%",
+    "context": "The percentage of people using AI for holiday shopping, up from 6% last year."
+   },
+   {
+    "figure": "67%",
+    "context": "The increased likelihood of shoppers adding items to carts when using AI on Cyber Monday."
+   },
+   {
+    "figure": "$25M",
+    "context": "The reported purchase price for the Red Cross headquarters, noted as being below assessed value."
+   }
+  ],
+  "lesson": "When a company's leadership and strategic direction are heavily concentrated in one individual, governance lapses or succession uncertainty can lead to credit downgrades and increased stock volatility.",
+  "opinions_and_predictions": [
+   "Andrew Ross Sorkin (CNBC) believes the President will face a difficult position because Congress may have the votes to override a veto on the chip export bill.",
+   "Jan Kniffen (Retail watcher) predicts retailers will avoid raising prices unless forced by cost increases and will use AI to reduce operational expenses.",
+   "Alex Spiro (Attorney) claims Nike improperly terminated Kevin Durant's lifetime deal while the company's stock is down 80%."
+  ],
+  "tickers": [
+   "Nvidia (NVDA)",
+   "Nike (NKE)",
+   "Gap Inc.",
+   "Tapestry (TPR)"
+  ],
+  "glossary": [
+   {
+    "term": "Credit rating",
+    "definition": "An assessment of a company's ability to pay back debt, provided by agencies like S&P.",
+    "example": "S&P cut Nvidia's rating from AA to AA-."
+   },
+   {
+    "term": "Pocket veto",
+    "definition": "An indirect veto of a legislative bill by the president or a governor by retaining the bill unsigned until it is too late for it to be dealt with during the legislative session.",
+    "example": "The President cannot use a pocket veto if Congress is in session."
+   },
+   {
+    "term": "Quantum computing",
+    "definition": "A type of computing that uses quantum mechanics to solve complex problems much faster than classical computers.",
+    "example": "Research suggests quantum computing could threaten current Bitcoin encryption."
+   },
+   {
+    "term": "Succession planning",
+    "definition": "A process for identifying and developing new leaders who can replace old leaders when they leave, retire, or die.",
+    "example": "Nvidia was criticized for lacking a robust succession plan."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "semiconductors",
+   "retail",
+   "geopolitics",
+   "cryptocurrency"
+  ],
+  "quality_note": "The source features CNBC journalists reporting on market events, with commentary from industry analysts and legal experts; claims regarding corporate actions are based on company statements and public filings.",
+  "worth_reading": true
+ }
+}

@@ -1,0 +1,101 @@
+{
+ "id": "bloomberg-surveillance-10a9d07700",
+ "source_id": "bloomberg-surveillance",
+ "source_name": "Bloomberg Surveillance",
+ "kind": "podcast",
+ "title": "Bloomberg Surveillance TV: December 23rd, 2026",
+ "url": "https://omny.fm/shows/bloomberg-surveillance/bloomberg-surveillance-tv-december-23rd-2026",
+ "media_url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8e704079-ca57-4eac-9741-ae27003e2b7f/fe27ac0c-2c2e-417b-a76d-b5290105c3e0/audio.mp3?utm_source=Podcast&in_playlist=9739700c-72c3-4176-ae55-ae27003e2b96",
+ "published": "2026-12-23",
+ "duration": 1507,
+ "digest_date": "2026-12-24",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "Inflation data and Fed policy outlook",
+   "Former Fed President Bostic on policy",
+   "Durable goods and consumer spending trends",
+   "Market positioning and 2027 outlook"
+  ],
+  "headline": "Inflation data pressures Fed; market debates 2027 outlook",
+  "tldr": "Recent inflation data came in higher than expected, reinforcing the Federal Reserve's need to maintain a restrictive policy stance. While the market anticipates rate cuts, Fed officials and strategists warn that persistent inflation and economic resilience may necessitate further rate hikes.",
+  "key_points": [
+   {
+    "point": "Headline PCE inflation rose 0.1% month-over-month and 3.8% year-over-year.",
+    "why_it_matters": "Higher-than-expected inflation readings suggest the Federal Reserve has not yet gained control over price stability, keeping the pressure on to maintain high interest rates."
+   },
+   {
+    "point": "Former Atlanta Fed President Raphael Bostic suggested the Fed needs two to three more rate increases.",
+    "why_it_matters": "This indicates that despite market hopes for cuts, former policymakers believe the current policy is not yet sufficiently restrictive to combat resilient inflation."
+   },
+   {
+    "point": "The U.S. consumer savings rate fell to 4.2% from 4.3% in the prior month.",
+    "why_it_matters": "Declining savings rates suggest consumers are increasingly dipping into reserves to maintain spending, which may eventually lead to a consumption slowdown."
+   },
+   {
+    "point": "HSBC strategist Max Cantor warns that market positioning is currently crowded and overly optimistic.",
+    "why_it_matters": "When consensus expectations for growth and disinflation become too uniform, markets are vulnerable to sharp reversals if incoming data surprises to the upside."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "3.8%",
+    "context": "The year-over-year headline PCE inflation rate, which came in higher than the 3.7% expected."
+   },
+   {
+    "figure": "4.2%",
+    "context": "The current personal savings rate, down from 5.7% at the beginning of the year."
+   },
+   {
+    "figure": "1.5T",
+    "context": "The total expected debt issuance for AI-related infrastructure over the next few years."
+   }
+  ],
+  "lesson": "When a central bank faces persistent supply-side shocks, it must maintain tighter policy for longer than historical models suggest to prevent higher inflation from becoming embedded in public expectations.",
+  "opinions_and_predictions": [
+   "Raphael Bostic (Former Atlanta Fed President) expects the Fed will need two to three more rate increases to reach a sufficiently restrictive stance.",
+   "Max Cantor (HSBC) predicts that 10-year Treasury yields could rise.",
+   "Max Cantor (HSBC) fears that January and February inflation data could surprise to the upside, disrupting the current market rally."
+  ],
+  "tickers": [
+   "Nasdaq (NDAQ)",
+   "S&P 500"
+  ],
+  "glossary": [
+   {
+    "term": "PCE",
+    "definition": "Personal Consumption Expenditures, a measure of the prices that people living in the U.S. pay for goods and services.",
+    "example": "The headline PCE index came in at 0.1% month-over-month."
+   },
+   {
+    "term": "Restrictive",
+    "definition": "A monetary policy stance where interest rates are high enough to slow down economic growth and reduce inflation.",
+    "example": "Bostic argued the Fed needs to be in a restrictive space to control inflation."
+   },
+   {
+    "term": "Dual mandate",
+    "definition": "The Federal Reserve's two primary goals: maximum employment and stable prices.",
+    "example": "Bostic noted the Fed's attention must focus on the dual mandate."
+   },
+   {
+    "term": "Fiscal impulse",
+    "definition": "The impact of government spending and tax policy on the economy's growth rate.",
+    "example": "Cantor suggested a negative fiscal impulse could slow growth in the first half of next year."
+   },
+   {
+    "term": "Hawkish",
+    "definition": "A preference for higher interest rates to keep inflation low.",
+    "example": "The market is debating when the peak of the Fed's hawkish narrative will occur."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "inflation",
+   "interest rates",
+   "fed policy"
+  ],
+  "quality_note": "The source features professional market strategists and a former Fed official providing analysis based on current economic data releases.",
+  "worth_reading": true
+ }
+}

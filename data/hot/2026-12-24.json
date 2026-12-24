@@ -1,0 +1,379 @@
+{
+ "date": "2026-12-24",
+ "edition": "am",
+ "updated": "5:46 am ET",
+ "topics": [
+  {
+   "title": "U.S. and China agree to extend trade truce by six months",
+   "explanation": "The United States and China have agreed to extend their existing trade truce for another six months, keeping tariff rates low and easing export restrictions on key materials. The extension comes as U.S. lawmakers consider new legislation that could restrict advanced artificial intelligence chip exports to China.",
+   "why_it_matters": "Trade stability between the world's two largest economies helps reduce supply chain disruption risks and market volatility for international businesses.",
+   "tickers": [],
+   "beat": "policy",
+   "headline_ids": [
+    "hb01d6445",
+    "ha0be0a94",
+    "h08ea7ecc",
+    "h8fcbcb14"
+   ]
+  },
+  {
+   "title": "U.S. core inflation accelerates to a three-year high despite steady consumer spending",
+   "explanation": "The Federal Reserve's preferred measure of core inflation accelerated to a three-year high in November, putting upward pressure on U.S. Treasury yields. At the same time, consumer spending picked up during the holiday season, helping the overall economy maintain momentum.",
+   "why_it_matters": "Higher underlying inflation makes central banks more likely to keep interest rates elevated, which increases borrowing costs across the economy.",
+   "tickers": [],
+   "beat": "economy",
+   "headline_ids": [
+    "h3271ebba",
+    "h16fdb6bc",
+    "h982310cc"
+   ]
+  },
+  {
+   "title": "Imperial Brands board inclined to recommend 30 billion pound takeover bid",
+   "explanation": "Tobacco giant Imperial Brands indicated it is minded to back a 30 billion pound takeover proposal from Altria and Japan Tobacco. The announcement drove Imperial shares higher on the FTSE 100, though at least one major shareholder voiced concern that the offer is too low.",
+   "why_it_matters": "Consolidation deals of this scale can alter competitive dynamics across global markets and deliver immediate gains to shareholders.",
+   "tickers": [
+    "MO"
+   ],
+   "beat": "markets",
+   "headline_ids": [
+    "h9a46dd1e",
+    "hed801454",
+    "hdf489c8e",
+    "hc247813e"
+   ]
+  },
+  {
+   "title": "Tesla delivers its first driverless Cybercab to a private customer",
+   "explanation": "Tesla completed its first delivery of a Cybercab robotaxi\u2014which lacks a steering wheel or foot pedals\u2014to a private buyer in Texas. The autonomous vehicle drove itself to the owner's home even as federal regulators continue investigating its compliance with safety standards.",
+   "why_it_matters": "Commercial deliveries of driverless vehicles mark a key operational benchmark in the race to bring autonomous transportation to mainstream consumers.",
+   "tickers": [
+    "TSLA"
+   ],
+   "beat": "tech",
+   "headline_ids": [
+    "h7d2d7bf0",
+    "h01bbcf16"
+   ]
+  },
+  {
+   "title": "Chile orders open-ended halt at Anglo American's Los Bronces mine",
+   "explanation": "Regulators in Chile ordered an open-ended shutdown of Anglo American's Los Bronces copper mine following power supply failures and environmental spills. Local prosecutors have questioned executive leadership as authorities evaluate potential compensation for nearby farming communities.",
+   "why_it_matters": "Unplanned shutdowns at major mining sites can tighten global supplies of industrial metals like copper, putting upward pressure on commodity prices.",
+   "tickers": [],
+   "beat": "energy",
+   "headline_ids": [
+    "h70a0c589",
+    "hefe2a292",
+    "h5c42782a"
+   ]
+  },
+  {
+   "title": "SpaceX confirms deliberate slowdown of Starlink satellite connections in Ukraine",
+   "explanation": "SpaceX acknowledged for the first time that it intentionally throttled its Starlink service in Ukraine to prevent unauthorized military drone usage. The revelation has spurred inquiries from U.S. lawmakers concerning how private satellite networks are managed during armed conflicts.",
+   "why_it_matters": "Heavy reliance on private commercial infrastructure for national security creates operational uncertainties for governments during crisis situations.",
+   "tickers": [],
+   "beat": "world",
+   "headline_ids": [
+    "hc777b280",
+    "h70d1a57d",
+    "h5086b8a2",
+    "h5189437c"
+   ]
+  }
+ ],
+ "headlines": {
+  "h9a46dd1e": {
+   "id": "h9a46dd1e",
+   "source": "Financial Times",
+   "beat": "world",
+   "title": "Imperial Brands board \u2018minded\u2019 to back \u00a330bn takeover bid",
+   "blurb": "Company says it is inclined to recommend latest offer of \u00a340 per share from Altria and Japan Tobacco",
+   "url": "https://www.ft.com/content/a7a10082-3669-4037-9181-2cedf0919c1b?syn-25a6b1a6=1",
+   "published": "2026-12-24T07:17"
+  },
+  "h70a0c589": {
+   "id": "h70a0c589",
+   "source": "MINING.COM",
+   "beat": "energy",
+   "title": "Chile orders open-ended halt of Anglo\u2019s Los Bronces mine",
+   "blurb": "Regulators gave no restart date as prosecutors question CEO Duncan Wanblad and officials weigh compensation for farmers.",
+   "url": "https://www.mining.com/chile-orders-open-ended-halt-of-anglos-los-bronces-mine/",
+   "published": "2026-12-24T00:44"
+  },
+  "hc777b280": {
+   "id": "hc777b280",
+   "source": "The Verge",
+   "beat": "tech",
+   "title": "SpaceX says it deliberately slowed Starlink in Ukraine \u2018to prevent misuse\u2019",
+   "blurb": "Without providing answers about whether it was Elon Musk, who tweeted that \"Truth is the first casualty in war,\" or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX has provided some clarification about the October slowdown that limited connections\u2026",
+   "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+   "published": "2026-12-23T21:40"
+  },
+  "hefe2a292": {
+   "id": "hefe2a292",
+   "source": "MINING.COM",
+   "beat": "energy",
+   "title": "TIMELINE: Los Bronces spill \u2014 from power failure to mine shutdown",
+   "blurb": "The spills from Los Bronces mine exemplify Murphy's Law: \"Anything that can go wrong, will go wrong.\"",
+   "url": "https://www.mining.com/los-bronces-spill-from-power-failure-to-mine-shutdown/",
+   "published": "2026-12-23T23:48"
+  },
+  "h70d1a57d": {
+   "id": "h70d1a57d",
+   "source": "Ars Technica",
+   "beat": "tech",
+   "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+   "blurb": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
+   "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
+   "published": "2026-12-23T21:00"
+  },
+  "h7d2d7bf0": {
+   "id": "h7d2d7bf0",
+   "source": "TechCrunch",
+   "beat": "tech",
+   "title": "Tesla delivers its first Cybercab to a private customer",
+   "blurb": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standards.",
+   "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+   "published": "2026-12-23T19:27"
+  },
+  "h01bbcf16": {
+   "id": "h01bbcf16",
+   "source": "The Verge",
+   "beat": "tech",
+   "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
+   "blurb": "A Tesla Cybercab drove itself to real estate agent Matt Holm's home in Austin, Texas today, in what the company is calling the first delivery of a fully driverless vehicle to a private buyer. By driving itself from the Gigafactory to its owner's home, the Cybercab is only the\u2026",
+   "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+   "published": "2026-12-23T21:09"
+  },
+  "hb01d6445": {
+   "id": "hb01d6445",
+   "source": "NPR Politics",
+   "beat": "policy",
+   "title": "U.S. and China agree to extend their trade truce for 6 months",
+   "blurb": "The world's two largest economies agreed to keep tariff rates low and ease export restrictions, such as on China's rare earth elements that are essential to the manufacturing of products ranging from electric vehicles to fighter jets and missiles.",
+   "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
+   "published": "2026-12-24T06:33"
+  },
+  "ha0be0a94": {
+   "id": "ha0be0a94",
+   "source": "MarketWatch",
+   "beat": "markets",
+   "title": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
+   "blurb": "China is reportedly threatening to curb its rare-earth sales in the wake of Washington\u2019s move to restrict chip exports.",
+   "url": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
+   "published": "2026-12-24T08:03"
+  },
+  "hed801454": {
+   "id": "hed801454",
+   "source": "Bloomberg Markets",
+   "beat": "markets",
+   "title": "Imperial Investor: Takeover Bid Too Low",
+   "blurb": "\"Great deal for Altria and JT. Terrible deal for Imperial,\" Framtiden Holdings Co-Founder Dan Juran tells Bloomberg's Valerie Tytel and Tom Mackenzie on \"The Opening Trade.\" Shareholder Framtiden, which said it holds 1.4 million shares, published a letter Monday, pushing for a\u2026",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-24/imperial-investor-takeover-bid-too-low-video",
+   "published": "2026-12-24T09:46"
+  },
+  "hdf489c8e": {
+   "id": "hdf489c8e",
+   "source": "WSJ Markets",
+   "beat": "markets",
+   "title": "Imperial Brands Shares Top FTSE 100 Risers as Altria, Japan Tobacco Takeover Nears",
+   "blurb": "Shares rose after the U.K. company said it was prepared to recommend Altria and Japan Tobacco\u2019s latest proposal\u2014should a formal offer be made.",
+   "url": "https://www.wsj.com/business/imperial-brands-signals-support-for-altria-japan-tobaccos-38-5-billion-bid-proposal-2cf83c7e?mod=rss_markets_main",
+   "published": "2026-12-24T09:44"
+  },
+  "h08ea7ecc": {
+   "id": "h08ea7ecc",
+   "source": "CNBC",
+   "beat": "markets",
+   "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+   "blurb": "The U.S. and China agreed to extend their trade truce through July 10, as President Donald Trump weighs legislation tightening AI chip export controls.",
+   "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+   "published": "2026-12-23T22:12"
+  },
+  "h5086b8a2": {
+   "id": "h5086b8a2",
+   "source": "Financial Times",
+   "beat": "world",
+   "title": "SpaceX confirms it slowed satellite communication system in Ukraine",
+   "blurb": "Elon Musk\u2019s group acknowledges for the first time that it restricted the war-torn country\u2019s use of its Starshield system",
+   "url": "https://www.ft.com/content/c4f5faf4-5e77-45b3-b4d5-8db4944d8f69?syn-25a6b1a6=1",
+   "published": "2026-12-23T23:40"
+  },
+  "h5c42782a": {
+   "id": "h5c42782a",
+   "source": "MINING.COM",
+   "beat": "energy",
+   "title": "Anglo American CEO faces Chile prosecutors over Los Bronces",
+   "blurb": "Chile\u2019s president called on the state oil company\u2019s chair to resign after he accompanied Duncan Wanblad for questioning.",
+   "url": "https://www.mining.com/anglo-american-ceo-faces-prosecutors-over-los-bronces/",
+   "published": "2026-12-23T11:45"
+  },
+  "h16fdb6bc": {
+   "id": "h16fdb6bc",
+   "source": "WSJ Markets",
+   "beat": "markets",
+   "title": "Treasury, European Bond Yields Climb After U.S. PCE Data",
+   "blurb": "Ten-year Treasury yields rose to 5.032% after the data before retreating, and ten-year German Bund yields rose to 3.260% from 3.252% beforehand.",
+   "url": "https://www.wsj.com/economy/trade/treasurys-steady-european-bond-yields-mostly-higher-ahead-of-u-s-data-367be91a?mod=rss_markets_main",
+   "published": "2026-12-23T15:03"
+  },
+  "h5189437c": {
+   "id": "h5189437c",
+   "source": "Bloomberg Technology",
+   "beat": "tech",
+   "title": "SpaceX Acknowledges Slowing Starlink Over Ukraine Drone Use",
+   "blurb": "SpaceX acknowledged for the first time that it deliberately throttled its Starlink service in Ukraine late this year, opening the Elon Musk-led company up to further criticism for impeding the country\u2019s ability to defend and fight back against Russian attacks.",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-23/spacex-offers-more-details-on-ukraine-starlink-controversy",
+   "published": "2026-12-23T18:40"
+  },
+  "hc247813e": {
+   "id": "hc247813e",
+   "source": "Bloomberg Markets",
+   "beat": "markets",
+   "title": "\u00a330 Billion Imperial Brands Bid Brings FTSE 100\u2019s Biggest Deal Since 2018 Closer",
+   "blurb": "Plus, a look back at the year for the pound, gilts and stocks",
+   "url": "https://www.bloomberg.com/news/newsletters/2026-12-24/-30-billion-imperial-brands-bid-brings-ftse-100-s-biggest-deal-since-2018-closer",
+   "published": "2026-12-24T07:35"
+  },
+  "h3271ebba": {
+   "id": "h3271ebba",
+   "source": "CNBC",
+   "beat": "markets",
+   "title": "Core inflation accelerated to a three-year high, Fed\u2019s preferred measure shows",
+   "blurb": "Economists polled by Dow Jones expected November PCE inflation to be flat month over month but rise 3.7% year over year.",
+   "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+   "published": "2026-12-23T15:16"
+  },
+  "h982310cc": {
+   "id": "h982310cc",
+   "source": "Bloomberg Economics",
+   "beat": "economy",
+   "title": "US Consumer Spending Picks Up as Key Inflation Gauge Slows",
+   "blurb": "US consumer spending picked up in November and a gauge of underlying inflation cooled, suggesting a solid holiday shopping season helped the economy maintain momentum into the final weeks of the year.",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-23/us-consumer-spending-picks-up-core-pce-inflation-rises-0-2",
+   "published": "2026-12-23T13:32"
+  },
+  "h8fcbcb14": {
+   "id": "h8fcbcb14",
+   "source": "Bloomberg Politics",
+   "beat": "policy",
+   "title": "US and China Agree to Extend Trade Truce by Another Six Months",
+   "blurb": "The US and China agreed to extend their trade truce by six more months, giving the two sides additional time to negotiate thorny disagreements over tariffs even as the ongoing Nvidia Corp. scandal and a Congressional move to impose new export controls threaten to inflame\u2026",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-23/us-china-to-extend-trade-truce-by-six-months-bessent-says",
+   "published": "2026-12-23T21:00"
+  }
+ },
+ "latest": [
+  {
+   "id": "h07423bb6",
+   "source": "MarketWatch",
+   "beat": "markets",
+   "title": "This bullish set-up for gold and silver has only occurred twice in 27 years. Here\u2019s what could trigger it.",
+   "blurb": "The Federal Reserve will lean dovish sooner than markets think. That\u2019s bullish for precious metals",
+   "url": "https://www.marketwatch.com/story/this-bullish-set-up-for-gold-and-silver-has-only-occurred-twice-in-27-years-heres-what-could-trigger-it-349e1d49?mod=mw_rss_topstories",
+   "published": "2026-12-24T10:37"
+  },
+  {
+   "id": "h02259184",
+   "source": "Bloomberg Markets",
+   "beat": "markets",
+   "title": "Big Short\u2019s Michael Burry Places a Bet on British Housing Market",
+   "blurb": "Michael Burry, the investor who made his name betting against the US housing market ahead of the 2008 financial crisis, is now wagering on a recovery in British homebuilding.",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-24/big-short-s-michael-burry-places-a-bet-on-british-housing-market",
+   "published": "2026-12-24T10:32"
+  },
+  {
+   "id": "h7fe85858",
+   "source": "Bloomberg Markets",
+   "beat": "markets",
+   "title": "Odd Lots: Why Sports Fans Tell Pablo Torre to Leave Their Team Alone",
+   "blurb": "Why are sports fans asking Pablo Torre to leave their team alone? The host of the Pablo Torre Finds Out vodcast joins Joe Weisenthal and Tracy Alloway to discuss his Pulitzer Prize-winning investigation into financial malfeasance committed by the NBA\u2019s Los Angeles Clippers. They\u2026",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-24/odd-lots-why-sports-fans-tell-pablo-torre-to-leave-their-team-alone",
+   "published": "2026-12-24T10:31"
+  },
+  {
+   "id": "hab001549",
+   "source": "WSJ Markets",
+   "beat": "markets",
+   "title": "Why This Year\u2019s Blockbuster IPOs Weren\u2019t a Win for Public Markets",
+   "blurb": "The number of public companies continues to shrink, as the biggest companies crowd out everyone else.",
+   "url": "https://www.wsj.com/finance/investing/why-this-years-blockbuster-ipos-werent-a-win-for-public-markets-5663b844?mod=rss_markets_main",
+   "published": "2026-12-24T10:30"
+  },
+  {
+   "id": "h68b6f4d6",
+   "source": "WSJ Markets",
+   "beat": "markets",
+   "title": "Your $1,000-a-Night Hotel Bill Is the Stock Market\u2019s New Winning Trade",
+   "blurb": "Rich travelers have handed rare pricing power to the lesser-known owners of American hotels.",
+   "url": "https://www.wsj.com/real-estate/commercial/your-1-000-a-night-hotel-bill-is-the-stock-markets-new-winning-trade-ddb653b9?mod=rss_markets_main",
+   "published": "2026-12-24T10:30"
+  },
+  {
+   "id": "h0fbdb05e",
+   "source": "CNBC",
+   "beat": "markets",
+   "title": "SK Hynix says it will invest $10 billion in AI, semiconductors",
+   "blurb": "SK Hynix will invest $10 billion through a managed fund in 2027 to pursue AI and semiconductor opportunities beyond its core chip business.",
+   "url": "https://www.cnbc.com/2026/12/24/sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors.html",
+   "published": "2026-12-24T10:21"
+  },
+  {
+   "id": "h0ee966f1",
+   "source": "WSJ Markets",
+   "beat": "markets",
+   "title": "Basic Materials Roundup: Market Talk",
+   "blurb": "Find insight on gold, coal and more in the latest Market Talks covering Basic Materials.",
+   "url": "https://www.wsj.com/business/basic-materials-roundup-market-talk-0797332b?mod=rss_markets_main",
+   "published": "2026-12-24T10:18"
+  },
+  {
+   "id": "h4f573a4b",
+   "source": "Bloomberg Markets",
+   "beat": "markets",
+   "title": "Pablo Torre: How Investigative Reporting is an Investment",
+   "blurb": "On this episode of the Odd Lots podcast recorded live at New York\u2019s City Winery, Pablo Torre joins Joe Weisenthal and Tracy Alloway to discuss his Pulitzer Prize-winning podcast Pablo Torre Finds Out, his process for investigative reporting and how the documents his team\u2026",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-24/pablo-torre-how-investigative-reporting-is-an-investment",
+   "published": "2026-12-24T10:06"
+  },
+  {
+   "id": "hc4f26c33",
+   "source": "MarketWatch",
+   "beat": "markets",
+   "title": "Hockey star Artemi Panarin sells $6.8 million mansion in Connecticut",
+   "blurb": "NHL star Artemi Panarin has scored 13 goals this season, but he\u2019s also making impressive moves off the ice, selling his Greenwich, Conn. home for $6.8 million.",
+   "url": "https://www.marketwatch.com/story/hockey-star-artemi-panarin-sells-6-8-million-mansion-in-connecticut-83310604?mod=mw_rss_topstories",
+   "published": "2026-12-24T10:01"
+  },
+  {
+   "id": "h04d4fdc4",
+   "source": "BBC Business",
+   "beat": "world",
+   "title": "Chris Mason: How a chart about disposable income helps explain politics now",
+   "blurb": "A chart from the Institute for Fiscal Studies (IFS) depicting disposable income over the past seven decades has lessons for politics in the coming years.",
+   "url": "https://www.bbc.co.uk/news/articles/crz66w6djndjo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-24T10:01"
+  },
+  {
+   "id": "hdc3faf22",
+   "source": "NPR Politics",
+   "beat": "policy",
+   "title": "AI threatens security online, but these secret Cold War broadcasts remain uncrackable",
+   "blurb": "Number stations, which broadcast coded signals over short wave radio, cannot be broken, experts say.",
+   "url": "https://www.npr.org/2026/12/24/nx-s1-6080118/ai-encryption-security-buzzer-russia-uvb76-number-stations",
+   "published": "2026-12-24T10:00"
+  },
+  {
+   "id": "hc639eabb",
+   "source": "MarketWatch",
+   "beat": "markets",
+   "title": "Kourtney Kardashian and Travis Barker\u2019s $43 million property portfolio",
+   "blurb": "Kourtney Kardashian is gearing up to sell her vitamin and supplement brand, Lemme, in a deal reportedly worth $1 billion.",
+   "url": "https://www.marketwatch.com/story/kourtney-kardashian-and-travis-barkers-43-million-property-portfolio-2f63f125?mod=mw_rss_topstories",
+   "published": "2026-12-24T09:59"
+  }
+ ],
+ "feeds": 27,
+ "scanned": 207
+}

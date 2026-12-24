@@ -1,0 +1,101 @@
+{
+ "id": "wsj-whats-news-1d0a1753a3",
+ "source_id": "wsj-whats-news",
+ "source_name": "WSJ What's News",
+ "kind": "podcast",
+ "title": "SpaceX Acknowledges Throttling Ukrainian Drones",
+ "url": "https://www.wsj.com/podcasts/whats-news",
+ "media_url": "https://dowjones.simplecastaudio.com/3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b/episodes/02b092db-ec39-44af-904e-a5105e90ba86/audio/128/default.mp3?aid=rss_feed&awCollectionId=3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b&awEpisodeId=02b092db-ec39-44af-904e-a5105e90ba86&feed=BA5QWI2p",
+ "published": "2026-12-23",
+ "duration": 767,
+ "digest_date": "2026-12-24",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "SpaceX throttles Starlink in Ukraine",
+   "US inflation and GDP data",
+   "Cybersecurity risks to markets",
+   "Anthropic AI automation reports",
+   "Affordable housing policy shifts",
+   "Traditional grocery store struggles"
+  ],
+  "headline": "SpaceX throttles Ukraine drone service; cybersecurity risks weigh on financial markets",
+  "tldr": "SpaceX admitted to limiting Starlink speeds for Ukrainian drones to prevent misuse, while rising cybersecurity threats are impacting financial firm profitability. Meanwhile, traditional grocery stores are losing market share as consumers shift to discount retailers to combat high food prices.",
+  "key_points": [
+   {
+    "point": "SpaceX capped Starlink speeds in Ukraine after discovering the service was being used for drone warfare, which it claims violates its contract.",
+    "why_it_matters": "This highlights the geopolitical complexities and operational limitations companies face when their commercial technology is repurposed for military conflict."
+   },
+   {
+    "point": "Financial firms are increasing cybersecurity spending, with Bank of America adding $200 million per quarter in costs, pressuring profit margins.",
+    "why_it_matters": "Rising cyber threats are becoming a significant macro risk that can disrupt financial systems and force companies to divert capital from growth to defense."
+   },
+   {
+    "point": "Traditional grocery chains are losing market share as consumers visit an average of five different stores per month to find better deals.",
+    "why_it_matters": "The shift toward discounters like Aldi and wholesalers like Costco forces traditional grocers to cut labor and expand private-label offerings to survive on slim margins."
+   },
+   {
+    "point": "Cities like San Francisco and Portland are scaling back inclusionary zoning requirements because high construction costs make affordable housing projects unfeasible for developers.",
+    "why_it_matters": "Economic realities like high interest rates and labor costs can render well-intentioned social policies ineffective, forcing local governments to adjust their strategies."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "3.8%",
+    "context": "The year-over-year increase in the personal consumption expenditures price index, remaining well above the Fed's 2% target."
+   },
+   {
+    "figure": "4.3%",
+    "context": "The third-quarter GDP growth rate, marking the strongest economic performance since the third quarter of 2023."
+   },
+   {
+    "figure": "$200 million",
+    "context": "The additional amount Bank of America is spending per quarter on cybersecurity compared to the start of the year."
+   }
+  ],
+  "lesson": "When a company's business model relies on a specific consumer behavior, shifts in that behavior\u2014such as price-sensitive shoppers fragmenting their visits across multiple retailers\u2014can force a structural decline in profitability and necessitate cost-cutting or consolidation.",
+  "opinions_and_predictions": [
+   "Jack Pitcher (WSJ) notes that cybersecurity issues are viewed by institutional investors as the number one risk to market stability for next year.",
+   "Jack Pitcher (WSJ) suggests that the market is in a transition period regarding cyber threats, as current defenses may not be sufficient against AI-driven attacks.",
+   "Rebecca Cadenhead (WSJ) predicts that smaller traditional grocery stores may face closures if current consumer shopping trends persist."
+  ],
+  "tickers": [
+   "Kroger (KR)",
+   "Albertsons (ACI)",
+   "Ahold Delhaize",
+   "Costco (COST)"
+  ],
+  "glossary": [
+   {
+    "term": "Inclusionary zoning",
+    "definition": "A local government policy that requires developers to set aside a certain percentage of new housing units for low-to-moderate income residents.",
+    "example": "Cities used this to force private developers to provide affordable housing instead of using public funds."
+   },
+   {
+    "term": "Private label",
+    "definition": "Products manufactured by a third party but sold under a retailer's own brand name, typically at a lower price than national brands.",
+    "example": "Grocery stores are expanding these offerings to compete with low-cost discounters."
+   },
+   {
+    "term": "Macro risk",
+    "definition": "A large-scale economic or political event that can affect the entire market or economy rather than just a single company.",
+    "example": "Cybersecurity is now being treated as a macro risk that could cause widespread economic disruption."
+   },
+   {
+    "term": "Personal consumption expenditures price index",
+    "definition": "A measure of the prices that people living in the US pay for goods and services, used by the Federal Reserve to track inflation.",
+    "example": "This index rose 0.1% between October and November."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "economy",
+   "cybersecurity",
+   "retail",
+   "housing"
+  ],
+  "quality_note": "The report relies on interviews with WSJ reporters and cited data from government agencies and industry groups, providing a balanced view of business and economic trends.",
+  "worth_reading": true
+ }
+}

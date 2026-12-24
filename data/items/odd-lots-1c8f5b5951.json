@@ -1,0 +1,93 @@
+{
+ "id": "odd-lots-1c8f5b5951",
+ "source_id": "odd-lots",
+ "source_name": "Odd Lots (Bloomberg)",
+ "kind": "podcast",
+ "title": "How Pablo Torre Transformed Sports Media",
+ "url": "https://omny.fm/shows/odd-lots/how-pablo-torre-transformed-sports-media",
+ "media_url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/24bffb37-1230-4bf7-b34b-b529013285e3/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83",
+ "published": "2026-12-24",
+ "duration": 1749,
+ "digest_date": "2026-12-24",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "Sports finance and media complexity",
+   "Mark Walter and insurance-backed sports deals",
+   "Dodgers acquisition and TV rights financing",
+   "Investigative reporting process",
+   "NBA salary caps and Clippers investigation",
+   "European sports fan activism",
+   "Media innovation and audience engagement"
+  ],
+  "headline": "Sports finance and the mechanics of ownership",
+  "tldr": "Sports journalism is increasingly intersecting with complex financial structures like insurance-backed private credit. Investigative reporting reveals how owners use opaque affiliated transactions to finance team acquisitions and circumvent league salary caps.",
+  "key_points": [
+   {
+    "point": "Owners of life insurance companies can use policyholder retirement funds to finance sports team acquisitions through complex, often undisclosed, affiliated transactions.",
+    "why_it_matters": "This practice allows billionaires to leverage massive pools of other people's money to purchase assets while potentially masking the true source of capital from regulators."
+   },
+   {
+    "point": "The Los Angeles Clippers were purchased using a strategy that simultaneously borrowed against a record $8.35 billion local TV rights deal that only existed because the team was acquired.",
+    "why_it_matters": "It illustrates how sophisticated financial engineering can create circular dependencies where the asset being bought provides the collateral for the debt used to buy it."
+   },
+   {
+    "point": "NBA salary caps are designed to restrict spending and create a level playing field, but enforcement relies on league oversight and, at times, investigative journalism to uncover circumvention.",
+    "why_it_matters": "When owners find ways to bypass these rules, it undermines the integrity of the league and the competitive balance that fans expect."
+   },
+   {
+    "point": "European soccer fans have successfully blocked attempts by owners to form a breakaway 'Super League' by engaging in direct protests and stadium occupations.",
+    "why_it_matters": "This highlights the power of fan culture to act as a check on corporate financialization when it threatens traditional sports structures."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "$2 billion",
+    "context": "The record price paid for the acquisition of the Los Angeles Clippers."
+   },
+   {
+    "figure": "$8.35 billion",
+    "context": "The value of the local television rights deal for the Dodgers and SportsNet LA."
+   }
+  ],
+  "lesson": "When a company or asset is financed through complex, affiliated party transactions, the lack of transparency often hides significant risks and conflicts of interest that regulators may eventually scrutinize.",
+  "opinions_and_predictions": [
+   "Pablo Torre believes sports is a vital lens for understanding capitalism and the state of culture.",
+   "Pablo Torre suggests that the Clippers' financial investigation is a reflection of how important sports integrity is to the general public.",
+   "Matt Maley (Miller Tabak) warns that significant rises in bond yields and oil prices could eventually lead to a stock market downturn."
+  ],
+  "tickers": [],
+  "glossary": [
+   {
+    "term": "Affiliated transaction",
+    "definition": "A business deal between two parties that are connected, such as a company and its own owner or subsidiary.",
+    "example": "An owner lending money from their own insurance company to their own sports team."
+   },
+   {
+    "term": "Private credit",
+    "definition": "Loans provided by non-bank financial institutions, such as private equity firms or insurance companies, rather than traditional banks.",
+    "example": "Insurers like Athene providing capital that fuels private equity growth."
+   },
+   {
+    "term": "Salary cap",
+    "definition": "A league-mandated limit on the total amount of money a team can spend on player salaries.",
+    "example": "NBA rules preventing one team from hiring all the best players."
+   },
+   {
+    "term": "Annuity",
+    "definition": "A financial product where an individual makes payments to an insurer in exchange for regular future payments, often used for retirement.",
+    "example": "Policyholders trusting insurers with their retirement funds."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "sports finance",
+   "investigative journalism",
+   "private credit",
+   "market regulation"
+  ],
+  "quality_note": "The source features an investigative journalist discussing his reporting methods and findings, which are presented as based on documents and interviews with anonymous sources.",
+  "worth_reading": true
+ }
+}

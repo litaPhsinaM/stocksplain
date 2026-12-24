@@ -1,0 +1,101 @@
+{
+ "id": "indicator-ba518c7121",
+ "source_id": "indicator",
+ "source_name": "The Indicator from Planet Money",
+ "kind": "podcast",
+ "title": "Consumers are mad as hell and aren't going to take it anymore (Encore)",
+ "url": "https://www.npr.org/2026/12/24/nx-s1-6081630/consumers-are-mad-as-hell-and-arent-going-to-take-it-anymore-encore",
+ "media_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/431434e4-6c1d-4b8b-98ba-5d9cdef0ac97/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=431434e4-6c1d-4b8b-98ba-5d9cdef0ac97&feed=IFy3imsg&t=podcast&e=nx-s1-6081630&p=510325&d=584&size=9360262",
+ "published": "2026-12-24",
+ "duration": 584,
+ "digest_date": "2026-12-24",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "Consumer rage reaching record highs",
+   "Why consumer satisfaction is declining",
+   "Corporate profit-taking and industry consolidation",
+   "Government and media roles in consumer protection"
+  ],
+  "headline": "Consumer satisfaction hits record lows as complaints surge",
+  "tldr": "Consumer satisfaction has declined for two years, with complaints reaching record highs. This trend is driven by complex technology, a shift toward services, and corporate profit-taking, leading to increased consumer frustration.",
+  "key_points": [
+   {
+    "point": "Consumer complaints have reached record highs, according to the University of Michigan's American Customer Satisfaction Index.",
+    "why_it_matters": "Since consumer spending accounts for two-thirds of GDP, widespread dissatisfaction could lead to reduced spending and economic slowdown."
+   },
+   {
+    "point": "Corporate profits as a share of national income have risen from 13% before the pandemic to 17% today.",
+    "why_it_matters": "This shift suggests companies are prioritizing profit-taking over customer experience, often through tactics like sneaky fees and skimpflation."
+   },
+   {
+    "point": "Modern products rely on complex technology that is difficult to repair, and the economy has shifted toward services, which are more prone to subjective quality issues.",
+    "why_it_matters": "These changes make it harder for consumers to resolve problems, increasing the likelihood of frustration compared to simpler goods of the past."
+   },
+   {
+    "point": "State-level regulations, such as New York and California's rules against junk fees and subscription traps, are forcing companies to adapt.",
+    "why_it_matters": "When large states implement consumer protections, companies often adjust their practices nationwide due to the scale of those markets."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "2/3",
+    "context": "Consumer spending makes up this portion of the total GDP."
+   },
+   {
+    "figure": "77%",
+    "context": "The percentage of people who experienced a problem with a product or service in the past year."
+   },
+   {
+    "figure": "13%",
+    "context": "The share of national income represented by corporate profits before the pandemic."
+   },
+   {
+    "figure": "17%",
+    "context": "The current share of national income represented by corporate profits, a record high."
+   }
+  ],
+  "lesson": "When an economy shifts toward complex services and consolidated industries, the lack of competition and difficulty in troubleshooting products naturally leads to higher consumer friction and lower satisfaction.",
+  "opinions_and_predictions": [
+   "Heather Timmons (The Guardian) believes the Federal Trade Commission is currently too small to effectively battle large companies and their lobbyists.",
+   "Heather Timmons (The Guardian) argues that media coverage of business should shift focus from purely investor-centric reporting to how companies treat their customers."
+  ],
+  "tickers": [
+   "Facebook",
+   "StubHub",
+   "Instacart",
+   "Walmart"
+  ],
+  "glossary": [
+   {
+    "term": "GDP",
+    "definition": "The total value of all goods and services produced within a country in a specific time period.",
+    "example": "Consumer spending is a major component of GDP."
+   },
+   {
+    "term": "Skimpflation",
+    "definition": "A situation where companies provide lower quality service or smaller portions for the same or higher price.",
+    "example": "Companies may use skimpflation to maintain profit margins during inflationary periods."
+   },
+   {
+    "term": "Junk fees",
+    "definition": "Hidden or unnecessary charges added to the price of a product or service.",
+    "example": "New York City has proposed a ban on certain junk fees to protect consumers."
+   },
+   {
+    "term": "Consolidation",
+    "definition": "The process where fewer companies control a larger share of an industry, often reducing competition.",
+    "example": "Consolidation in the airline industry leaves consumers with fewer choices."
+   }
+  ],
+  "level": "beginner",
+  "topics": [
+   "consumer behavior",
+   "economy",
+   "corporate profits"
+  ],
+  "quality_note": "The source features interviews with consumer research experts and journalists, providing data-backed trends alongside qualitative analysis of market shifts.",
+  "worth_reading": true
+ }
+}

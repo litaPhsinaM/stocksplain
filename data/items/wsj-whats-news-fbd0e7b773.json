@@ -1,0 +1,109 @@
+{
+ "id": "wsj-whats-news-fbd0e7b773",
+ "source_id": "wsj-whats-news",
+ "source_name": "WSJ What's News",
+ "kind": "podcast",
+ "title": "Commerce Delayed Blacklisting Dozens of Flagged Firms",
+ "url": "https://www.wsj.com/podcasts/whats-news",
+ "media_url": "https://dowjones.simplecastaudio.com/3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b/episodes/bab0b9ec-6768-4913-9ecd-869a62ae9398/audio/128/default.mp3?aid=rss_feed&awCollectionId=3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b&awEpisodeId=bab0b9ec-6768-4913-9ecd-869a62ae9398&feed=BA5QWI2p",
+ "published": "2026-12-23",
+ "duration": 693,
+ "digest_date": "2026-12-24",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "Commerce Department export control blacklist delays",
+   "UAE royal exits World Liberty Financial",
+   "Trump and Israeli PM meeting on Iran",
+   "US economic data and dollar strength",
+   "Japan announces record budget",
+   "BP settles oil spill obligations",
+   "Gold's poor performance in 2026",
+   "Death of Clint Eastwood"
+  ],
+  "headline": "Commerce Department export blacklist delays; UAE royal exits Trump-linked crypto firm",
+  "tldr": "The Commerce Department faced scrutiny for delaying the blacklisting of firms violating export controls. Meanwhile, a UAE royal divested from a crypto firm linked to President Trump, and gold prices suffered a significant decline throughout 2026.",
+  "key_points": [
+   {
+    "point": "The Commerce Department delayed blacklisting over 100 firms suspected of violating export laws to protect trade talks with China.",
+    "why_it_matters": "Export controls are a key tool in US-China relations, and delays in enforcement can impact the competitive landscape for sensitive technologies like AI chips."
+   },
+   {
+    "point": "Sheikh Tahnoon of the UAE divested from World Liberty Financial, a crypto firm co-owned by President Trump.",
+    "why_it_matters": "The exit highlights the political sensitivity of foreign investments in businesses associated with high-ranking US officials."
+   },
+   {
+    "point": "Gold prices dropped over 30% in 2026, trading at around 3,700 after hitting record highs in January.",
+    "why_it_matters": "Gold is often viewed as a safe haven, but its performance is heavily influenced by interest rates, the strength of the dollar, and broader market liquidity needs."
+   },
+   {
+    "point": "BP completed payments totaling approximately $62 billion for the Deepwater Horizon oil spill.",
+    "why_it_matters": "This marks the end of one of the most expensive industrial accidents in history, demonstrating the long-term financial liabilities associated with environmental disasters."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "3700",
+    "context": "The current trading price of gold, down from record highs earlier in the year."
+   },
+   {
+    "figure": "$500 million",
+    "context": "The size of the investment made by Sheikh Tahnoon in World Liberty Financial."
+   },
+   {
+    "figure": "$939 billion",
+    "context": "The size of Japan's budget for the next fiscal year aimed at tackling inflation."
+   },
+   {
+    "figure": "$62 billion",
+    "context": "The total amount paid by BP to cover obligations related to the Deepwater Horizon oil spill."
+   },
+   {
+    "figure": "$41 trillion",
+    "context": "The approximate level of US federal debt, which influences long-term interest in gold."
+   }
+  ],
+  "lesson": "When a commodity like gold does not pay interest, its value often falls as interest rates rise because cash and bonds become more attractive alternatives for capital.",
+  "opinions_and_predictions": [
+   "President Trump expressed skepticism that the bipartisan export control bill could hurt the US chip industry and trigger a trade war with China.",
+   "Reporter Elliot Brown suggests the UAE royal's exit from the crypto firm is an attempt to distance himself from the investment ahead of scrutiny from the incoming Democratic Congress.",
+   "Giulia Petrone (Commodities reporter) predicts gold may regain value in the second quarter of next year if energy prices fall and inflation pressure eases."
+  ],
+  "tickers": [
+   "Nvidia (NVDA)",
+   "BP (BP)"
+  ],
+  "glossary": [
+   {
+    "term": "Export control",
+    "definition": "Government regulations that restrict the shipment of certain goods or technologies to other countries for national security or foreign policy reasons.",
+    "example": "The Commerce Department failed to blacklist firms violating export controls on AI chips."
+   },
+   {
+    "term": "Safe haven",
+    "definition": "An asset that is expected to retain or increase in value during periods of market turbulence or economic uncertainty.",
+    "example": "Gold is traditionally considered a safe haven, though it struggled in 2026."
+   },
+   {
+    "term": "Bond yield",
+    "definition": "The return an investor realizes on a bond, which moves inversely to the bond's price.",
+    "example": "Rising bond yields made gold less attractive compared to interest-bearing assets."
+   },
+   {
+    "term": "Core inflation",
+    "definition": "A measure of inflation that excludes volatile items like food and energy to show the underlying trend in price changes.",
+    "example": "The Fed's preferred metric for inflation is expected to show core inflation at 3.3%."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "geopolitics",
+   "commodities",
+   "trade policy",
+   "macroeconomics"
+  ],
+  "quality_note": "The report combines verified financial data with political analysis from journalists and reporters, though some predictions regarding future market performance remain speculative.",
+  "worth_reading": true
+ }
+}

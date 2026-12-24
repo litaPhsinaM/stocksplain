@@ -1,0 +1,84 @@
+{
+ "id": "animal-spirits-87c327e065",
+ "source_id": "animal-spirits",
+ "source_name": "Animal Spirits",
+ "kind": "podcast",
+ "title": "Should Credit Card Rates Be Capped? (EP. 496)",
+ "url": "https://pdst.fm/e/mgln.ai/e/309/traffic.megaphone.fm/TCP5611124314.mp3",
+ "media_url": "https://pdst.fm/e/mgln.ai/e/309/traffic.megaphone.fm/TCP5611124314.mp3",
+ "published": "2026-12-23",
+ "duration": 4847,
+ "digest_date": "2026-12-24",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "Reflecting on 2026 market volatility",
+   "Debating the AI data center bubble",
+   "Analyzing potential economic impact of an AI bust"
+  ],
+  "headline": "Evaluating the risks of an AI data center bubble",
+  "tldr": "The hosts discuss whether the massive investment in AI data centers is a sustainable build-out or a bubble. They analyze a paper by Harvard professor Jason Furman, which estimates the economic impact if such a bubble were to burst.",
+  "key_points": [
+   {
+    "point": "The hosts identify the AI data center build-out as the most critical economic factor for the remainder of the decade.",
+    "why_it_matters": "If these massive investments fail to generate returns, it could have significant consequences for the broader economy, as hyperscalers are central to current market performance."
+   },
+   {
+    "point": "Jason Furman estimates that if the AI investment bubble bursts, it could reduce GDP by one percentage point through combined effects like lower investment, a 25% stock market decline, and higher borrowing costs.",
+    "why_it_matters": "This provides a framework for understanding how a sector-specific crash could ripple through the entire economy."
+   },
+   {
+    "point": "The hosts note that historical 'shock absorbers,' such as falling interest rates and housing market resurgences, have previously helped the economy recover from bubbles like the dot-com crash.",
+    "why_it_matters": "Understanding these mechanisms helps in assessing whether future economic downturns might be mitigated by policy or market shifts."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "25%",
+    "context": "The estimated decline in the stock market used in Jason Furman's model to calculate potential GDP impact."
+   },
+   {
+    "figure": "1%",
+    "context": "The estimated total percentage point reduction in GDP if all four negative factors in the model occur."
+   }
+  ],
+  "lesson": "When a large portion of economic growth becomes concentrated in a single sector, the entire economy gains exposure to that sector's specific risks (concentration risk); if that sector fails, the resulting damage is often unpredictable due to complex, secondary knock-on effects.",
+  "opinions_and_predictions": [
+   "Michael believes that if the AI bubble bursts, it will likely cause at least a shallow recession.",
+   "Jason Furman (Harvard professor) concludes that a bust would be painful but would likely not cause a recession.",
+   "Michael argues that it is impossible to accurately quantify the knock-on effects of a bubble bursting, citing the subprime crisis as an example of how contained risks can spread."
+  ],
+  "tickers": [],
+  "glossary": [
+   {
+    "term": "Hyperscalers",
+    "definition": "Large cloud computing companies that provide massive-scale data and computing services.",
+    "example": "The hosts discuss whether hyperscalers will see a return on their massive AI data center investments."
+   },
+   {
+    "term": "Drawdown",
+    "definition": "The peak-to-trough decline of an investment or market index during a specific period.",
+    "example": "The hosts mention that 2026 did not experience a 35% drawdown in the stock market."
+   },
+   {
+    "term": "Wealth effect",
+    "definition": "An economic theory suggesting that when people feel wealthier due to rising asset prices, they tend to spend more.",
+    "example": "The hosts discuss how a stock market decline could impact the economy through the wealth effect."
+   },
+   {
+    "term": "Contrarian",
+    "definition": "An approach that goes against the prevailing market sentiment or popular opinion.",
+    "example": "Michael describes Jason Furman's view that a bust might not cause a recession as a contrarian opinion."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "ai",
+   "macroeconomics",
+   "market bubbles"
+  ],
+  "quality_note": "The source is a conversational podcast between two hosts who provide personal analysis and discuss academic research; claims are speculative and based on economic theory rather than definitive data.",
+  "worth_reading": true
+ }
+}
