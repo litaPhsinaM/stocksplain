@@ -1,0 +1,91 @@
+{
+ "id": "squawk-pod-a07cea5e95",
+ "source_id": "squawk-pod",
+ "source_name": "Squawk Pod (CNBC)",
+ "kind": "podcast",
+ "title": "NORAD\u2019s Santa Tracker",
+ "url": "https://www.cnbc.com",
+ "media_url": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/2abef7ca-625f-4c74-9157-968d7da67c81/episodes/dec4f844-fb81-46d9-bc2f-10154f9d462b/audio/128/default.mp3?aid=rss_feed&awCollectionId=2abef7ca-625f-4c74-9157-968d7da67c81&awEpisodeId=dec4f844-fb81-46d9-bc2f-10154f9d462b&feed=VHAcgaw_",
+ "published": "2026-12-24",
+ "duration": 1881,
+ "digest_date": "2026-12-25",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "AI in antibiotic discovery",
+   "US-China trade truce extension",
+   "Christmas Eve market update",
+   "AI regulation and safety",
+   "NORAD Santa Tracker"
+  ],
+  "headline": "US-China trade truce extended; AI safety debate intensifies",
+  "tldr": "The US and China have extended their trade truce until July 10, 2027, to avoid economic disruption. Meanwhile, the debate over AI safety and regulation continues, with calls for a new federal agency to oversee the technology.",
+  "key_points": [
+   {
+    "point": "Researchers are using AI, including Open AI tools, to identify new antibiotic molecules in hours rather than years.",
+    "why_it_matters": "This could significantly accelerate the development of life-saving drugs."
+   },
+   {
+    "point": "The US and China have agreed to a six-month extension of their trade truce, now set to expire on July 10, 2027.",
+    "why_it_matters": "This extension aims to prevent unnecessary economic disruption while the countries continue to work on critical industries."
+   },
+   {
+    "point": "OpenAI CEO Sam Altman has called for the creation of a new federal agency to oversee AI safety and protect against potential harms.",
+    "why_it_matters": "As AI capabilities grow, there is increasing concern about the need for regulation to ensure the technology is developed safely."
+   },
+   {
+    "point": "NORAD is continuing its annual tradition of tracking Santa Claus's journey around the globe.",
+    "why_it_matters": "This tradition highlights the use of advanced aerospace and defense technology for public engagement."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "July 10, 2027",
+    "context": "The new expiration date for the US-China trade truce."
+   },
+   {
+    "figure": "11,000",
+    "context": "The number of US flights delayed on December 23."
+   },
+   {
+    "figure": "500",
+    "context": "The number of US flights canceled on December 23."
+   }
+  ],
+  "lesson": "When a new, powerful technology emerges, the debate over its regulation often centers on balancing innovation with safety, and the need for a framework to manage potential risks.",
+  "opinions_and_predictions": [
+   "Sam Altman (OpenAI CEO) believes there is a need for a federal agency to oversee AI safety and protect against potential harms.",
+   "Gary Gensler (former SEC Chair) believes that AI safety risks are real and not a hoax."
+  ],
+  "tickers": [
+   "OpenAI",
+   "SpaceX"
+  ],
+  "glossary": [
+   {
+    "term": "Trade truce",
+    "definition": "A temporary suspension of hostilities or trade barriers between two countries.",
+    "example": "The US and China extended their trade truce to July 10, 2027."
+   },
+   {
+    "term": "AI safety",
+    "definition": "The field of research aimed at ensuring that artificial intelligence systems are developed and used in a way that is safe and beneficial to humanity.",
+    "example": "Sam Altman called for a new federal agency to oversee AI safety."
+   },
+   {
+    "term": "NORAD",
+    "definition": "The North American Aerospace Defense Command, a joint organization of the United States and Canada that provides aerospace warning and defense for North America.",
+    "example": "NORAD is tracking Santa Claus's journey."
+   }
+  ],
+  "level": "beginner",
+  "topics": [
+   "ai",
+   "trade",
+   "regulation"
+  ],
+  "quality_note": "The source features interviews with industry experts and government officials, providing a mix of factual updates and expert opinion.",
+  "worth_reading": true
+ }
+}

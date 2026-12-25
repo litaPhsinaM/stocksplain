@@ -96,6 +96,9 @@
  "ai ecosystem": {
   "topic": "tech"
  },
+ "ai safety": {
+  "topic": "tech"
+ },
  "ai swing states": {
   "topic": "other"
  },
@@ -375,6 +378,10 @@
  },
  "capital controls": {
   "topic": "policy"
+ },
+ "capital expenditure (capex)": {
+  "topic": "companies",
+  "same_as": "capex"
  },
  "capital expenditures (capex)": {
   "topic": "companies"
@@ -731,6 +738,9 @@
  "de-grossing": {
   "topic": "trading"
  },
+ "de-rated": {
+  "topic": "stocks"
+ },
  "debt ceiling": {
   "topic": "policy",
   "same_as": "debt limit"
@@ -920,6 +930,9 @@
  "due process": {
   "topic": "policy"
  },
+ "dumping": {
+  "topic": "policy"
+ },
  "durable goods": {
   "topic": "economy"
  },
@@ -992,6 +1005,10 @@
  },
  "eps": {
   "topic": "companies"
+ },
+ "eps (earnings per share)": {
+  "topic": "companies",
+  "same_as": "eps"
  },
  "eps estimates": {
   "topic": "companies"
@@ -1888,6 +1905,9 @@
   "topic": "stocks",
   "same_as": "multiple compression"
  },
+ "multiple expansion": {
+  "topic": "stocks"
+ },
  "municipal bond": {
   "topic": "bonds"
  },
@@ -1970,6 +1990,9 @@
  "nimby": {
   "topic": "policy"
  },
+ "nominal gdp": {
+  "topic": "economy"
+ },
  "nominal growth": {
   "topic": "economy"
  },
@@ -1978,6 +2001,9 @@
  },
  "nonfarm payrolls": {
   "topic": "economy"
+ },
+ "norad": {
+  "topic": "other"
  },
  "nuclear fusion": {
   "topic": "energy"
@@ -2142,6 +2168,9 @@
  },
  "physical ai": {
   "topic": "tech"
+ },
+ "placemaker": {
+  "topic": "other"
  },
  "plaintiff": {
   "topic": "other"
@@ -2391,6 +2420,9 @@
   "topic": "banking"
  },
  "refined products": {
+  "topic": "energy"
+ },
+ "refinery utilization": {
   "topic": "energy"
  },
  "refining capacity": {
@@ -2800,6 +2832,9 @@
  "tail risk": {
   "topic": "trading"
  },
+ "tailwinds": {
+  "topic": "economy"
+ },
  "take-home pay": {
   "topic": "personal"
  },
@@ -2871,6 +2906,9 @@
   "topic": "crypto",
   "same_as": "token"
  },
+ "total factor productivity": {
+  "topic": "economy"
+ },
  "total return": {
   "topic": "stocks"
  },
@@ -2882,6 +2920,9 @@
  },
  "trade surplus": {
   "topic": "economy"
+ },
+ "trade truce": {
+  "topic": "policy"
  },
  "transcriptome": {
   "topic": "other"
@@ -3021,6 +3062,9 @@
  },
  "virtual economy": {
   "topic": "tech"
+ },
+ "virtuous cycle": {
+  "topic": "economy"
  },
  "vix": {
   "topic": "trading"

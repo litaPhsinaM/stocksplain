@@ -1,0 +1,98 @@
+{
+ "id": "wsj-whats-news-d59cb43c3d",
+ "source_id": "wsj-whats-news",
+ "source_name": "WSJ What's News",
+ "kind": "podcast",
+ "title": "Trump Is Weighing Strikes on Cuba",
+ "url": "https://www.wsj.com/podcasts/whats-news",
+ "media_url": "https://dowjones.simplecastaudio.com/3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b/episodes/e8915bca-55ac-4be5-bcdd-1d599b200caa/audio/128/default.mp3?aid=rss_feed&awCollectionId=3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b&awEpisodeId=e8915bca-55ac-4be5-bcdd-1d599b200caa&feed=BA5QWI2p",
+ "published": "2026-12-24",
+ "duration": 792,
+ "digest_date": "2026-12-25",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "Trump weighs military options for Cuba",
+   "US and China extend trade truce",
+   "Singapore charges Mega Speed over chip smuggling",
+   "Ukraine ceasefire begins",
+   "US foreign policy outlook for 2027",
+   "Venezuela political transition progress"
+  ],
+  "headline": "Trump considers Cuba action; US-China trade truce extended",
+  "tldr": "President Trump is exploring military and political options to force regime change in Cuba while simultaneously extending a trade truce with China for six months. Meanwhile, the administration faces ongoing geopolitical challenges in Ukraine, Iran, and Venezuela as it enters the new year.",
+  "key_points": [
+   {
+    "point": "The Trump administration is drafting military and political proposals to force regime change in Cuba, though no final decision has been made.",
+    "why_it_matters": "Military action against a sovereign nation carries significant geopolitical and economic risks that could disrupt regional stability."
+   },
+   {
+    "point": "The US and China agreed to a six-month extension of their trade truce, avoiding further escalation of tariffs.",
+    "why_it_matters": "Maintaining trade stability between the world's two largest economies is critical for global market sentiment and supply chain predictability."
+   },
+   {
+    "point": "Singapore authorities charged Mega Speed with handling proceeds of criminal conduct, while the US investigates the firm for smuggling Nvidia chips to China.",
+    "why_it_matters": "Enforcement of export controls on advanced technology is a central pillar of US-China trade tensions and corporate compliance."
+   },
+   {
+    "point": "US foreign policy in Ukraine has shifted to a secondary role, with the administration providing minimal aid and pressuring Kyiv to make concessions.",
+    "why_it_matters": "The reduction of US involvement changes the strategic landscape for European allies and the duration of the conflict."
+   },
+   {
+    "point": "Negotiations to transition Venezuela to a democratic system following the removal of Nicolas Maduro remain slow and complex.",
+    "why_it_matters": "The stability of Venezuela is tied to global oil supply and the success of US-led institutional building efforts."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "6 months",
+    "context": "The duration of the extended trade truce between the US and China."
+   },
+   {
+    "figure": "7,000",
+    "context": "The reported number of people killed in Iran during a crackdown on dissent."
+   }
+  ],
+  "lesson": "When a government uses economic or military pressure to force regime change, the outcome is often unpredictable and prolonged, creating significant uncertainty for international trade and regional stability.",
+  "opinions_and_predictions": [
+   "Marcus Walker (WSJ) believes the US has become a second-tier player in the Ukraine conflict due to the cancellation of nearly all US assistance.",
+   "John Gambrell (WSJ) expects economic pressure on Iran to intensify, potentially leading to further internal instability.",
+   "Juan Forero (WSJ) predicts that negotiations to reshape Venezuela's political system will move slowly throughout the coming year."
+  ],
+  "tickers": [
+   "Nvidia (NVDA)"
+  ],
+  "glossary": [
+   {
+    "term": "Export controls",
+    "definition": "Government-imposed restrictions on the sale or transfer of certain goods, services, or technology to other countries.",
+    "example": "The US is investigating Mega Speed for violating export controls on Nvidia chips."
+   },
+   {
+    "term": "Trade truce",
+    "definition": "A temporary agreement between countries to stop or pause the escalation of trade barriers like tariffs.",
+    "example": "The US and China extended their trade truce to avoid further tariff increases."
+   },
+   {
+    "term": "Power of the purse",
+    "definition": "The constitutional authority of a legislative body to control public spending and allocate funds.",
+    "example": "Congress may use its power of the purse to attempt to restore aid to Ukraine."
+   },
+   {
+    "term": "Lame duck",
+    "definition": "An elected official who is continuing to hold office during the period between an election and the inauguration of their successor.",
+    "example": "The administration's approach to Ukraine is a focus for Congress, especially with a lame duck president."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "geopolitics",
+   "trade policy",
+   "foreign aid",
+   "sanctions"
+  ],
+  "quality_note": "The report relies on interviews with WSJ editors and reporters covering foreign policy, providing a mix of factual updates and expert analysis on international relations.",
+  "worth_reading": true
+ }
+}

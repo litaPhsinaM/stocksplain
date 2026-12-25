@@ -760,7 +760,7 @@
   "symbol": null,
   "target": null,
   "deadline": "2026-12-24",
-  "status": "open"
+  "status": "awaiting_check"
  },
  {
   "id": "odd-lots-be56133c6e-0",
@@ -3494,6 +3494,60 @@
   "symbol": null,
   "target": null,
   "deadline": "2027-12-31",
+  "status": "open"
+ },
+ {
+  "id": "wsj-whats-news-d59cb43c3d-0",
+  "item_id": "wsj-whats-news-d59cb43c3d",
+  "source": "WSJ What's News",
+  "episode": "Trump Is Weighing Strikes on Cuba",
+  "url": "https://www.wsj.com/podcasts/whats-news",
+  "said_on": "2026-12-24",
+  "speaker": "John Gambrell",
+  "role": "Deputy Middle East editor",
+  "quote": "We have started to see effects on Iran's ability to provide natural gas for heating, to run steel mills, to run petrochemical plants. All these things are just going to continue to press down.",
+  "claim": "The economic pressure on Iran's ability to provide natural gas and run industrial plants will continue to increase in the coming year.",
+  "kind": "other",
+  "subject": "economic pressure on Iran",
+  "symbol": null,
+  "target": null,
+  "deadline": "2027-12-31",
+  "status": "open"
+ },
+ {
+  "id": "wsj-whats-news-d59cb43c3d-1",
+  "item_id": "wsj-whats-news-d59cb43c3d",
+  "source": "WSJ What's News",
+  "episode": "Trump Is Weighing Strikes on Cuba",
+  "url": "https://www.wsj.com/podcasts/whats-news",
+  "said_on": "2026-12-24",
+  "speaker": "Juan Forero",
+  "role": "South American Bureau Chief",
+  "quote": "So, this issue could take up the whole year, negotiations, working toward elections that maybe could happen if things go incredibly well toward the end of next year or into 2028.",
+  "claim": "Elections in Venezuela might occur by the end of 2027 if negotiations go well.",
+  "kind": "other",
+  "subject": "Venezuelan elections",
+  "symbol": null,
+  "target": null,
+  "deadline": "2027-12-31",
+  "status": "open"
+ },
+ {
+  "id": "bloomberg-surveillance-55c670979f-0",
+  "item_id": "bloomberg-surveillance-55c670979f",
+  "source": "Bloomberg Surveillance",
+  "episode": "Markets Gain on AI Recovery; Santa Rally Momentum",
+  "url": "https://omny.fm/shows/bloomberg-surveillance/markets-gain-on-ai-recovery-santa-rally-momentum",
+  "said_on": "2026-12-24",
+  "speaker": "Troy Gayeski",
+  "role": "CIO at New Edge Wealth",
+  "quote": "and Q4 it will probably be a net new issuance.",
+  "claim": "The fourth quarter will see net new equity issuance.",
+  "kind": "other",
+  "subject": "net equity issuance",
+  "symbol": null,
+  "target": null,
+  "deadline": "2026-12-31",
   "status": "open"
  }
 ]
