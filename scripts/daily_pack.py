@@ -78,7 +78,12 @@ def main():
     for name, short in jobs:
         r = clips.render_story(moves, label, out / f"{name}.mp4", music=music, cover=out / f"cover-{name}.jpg", short=short)
         made.append(f"{name}.mp4 {r['seconds']}s ({', '.join(r['stories'])}; music: {r['music']})")
-        scripts.append(f"--- {name} ({r['seconds']} s)\n" + "\n".join(r["script"]))
+        from digest.say import lint, spoken
+        said = [spoken(x) for x in r["script"]]
+        issues = [f"  ⚠ {name}: {i}  ← {x}" for x in r["script"] for i in lint(x)]
+        if issues:
+            print("Pronunciation check: fix in digest/say.py before posting\n" + "\n".join(issues))
+        scripts.append(f"--- {name} ({r['seconds']} s, as spoken)\n" + "\n".join(said))
         sheets.append(stills(out / f"{name}.mp4", out / "sheet.jpg"))
     when = clips.when_label(sm_long[0])
     title = f"{clips.hook_text(sm_long[0], when)[:80]} What was in the news #shorts"

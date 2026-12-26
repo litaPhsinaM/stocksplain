@@ -97,8 +97,8 @@ _DOWNW = re.compile(r"\b(plunge|plummet|tumble|sink|sank|slump|crash|drop|fall|f
 
 def clean_name(nm: str) -> str:
     """Display name without listing/legal suffixes: "ASML N V - New York Re…" → "ASML", "BP p l c" → "BP"."""
-    nm = re.sub(r"\s+-\s+New York Re.*$|\s+\(ADR\)$|\s+ADR$", "", nm or "")
-    return re.sub(r"\s+(N\.?\s?V\.?|S\.?\s?A\.?|p\.?\s?l\.?\s?c\.?|PLC|AG|SE)$", "", nm)
+    nm = re.sub(r"\s+-\s+(?:New York Re|American|Ordinary|Sponsored).*$|\s+\(ADR\)$|\s+ADR$", "", nm or "")
+    return re.sub(r"\s+(N\.?\s?V\.?|S\.?\s?A\.?|p\.?\s?l\.?\s?c\.?|PLC|PBC|AG|SE)$", "", nm)
 
 
 def _contradicts(title: str, pct: float | None) -> bool:

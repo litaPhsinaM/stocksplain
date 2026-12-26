@@ -16,6 +16,9 @@ lesson, with quizzes, lessons, paper trading and a pundit scorecard. Live at htt
 2. `.venv/bin/python scripts/daily_pack.py`: today's videos to `~/Desktop/Stocksplain Daily/<date>/` (short.mp4
    ~20–25 s lead story; long.mp4 30–60 s when 2–3 strong stories; captions.txt; sheet.jpg). Read **only sheet.jpg**
    to review (one image), not the videos. Owner uploads to TikTok/Reels/Shorts by hand for now.
+   It prints a **Pronunciation check** if any voice line is risky; fix it in `digest/say.py` (rule + test case in
+   `tests/test_say.py`) and re-run before posting. All voice text goes through `say.spoken()` (dates → "December 23rd",
+   %, $, S&P, Q3, unknown short acronyms spelled out), so never hand-write spoken forms in scripts.
 3. Fix only what the check shows. Brand + formats: `docs/brand.md`; strategy: `docs/short-video-plan.md`.
 
 ## Rules that matter most

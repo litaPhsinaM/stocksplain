@@ -42,6 +42,8 @@ def _mp3(src_args: list[str], dest: Path, stdin: bytes | None = None):
 
 
 def speak(text: str, dest: Path) -> Path:
+    from digest.say import spoken
+    text = spoken(text)                      # pronunciation rules (dates, %, $, S&P, tickers): digest/say.py
     if backend() == "onnx":
         from kokoro_onnx import Kokoro
         samples, rate = Kokoro(*map(str, ONNX_FILES)).create(text, voice=VOICE, speed=1.0, lang="en-us")
