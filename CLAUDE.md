@@ -8,6 +8,7 @@ lesson, with quizzes, lessons, paper trading and a pundit scorecard. Live at htt
 
 - **Status first:** for "how are we doing / did it post / is it working", run `.venv/bin/python scripts/status.py`
   (`--logs` scans after-close post errors, `--tests` runs the suite). One command instead of ten; don't re-check by hand.
+- **Insights:** `.venv/bin/python scripts/insights.py` (Instagram + X + site in one table; `--no-x` skips paid X reads).
 - Previews: `scripts/preview_covers.py` (today's cover in every layout). Art: `scripts/make_art.py` (local image model).
 
 ## Daily routine (owner checks in once a day; keep it to ~3 commands)
