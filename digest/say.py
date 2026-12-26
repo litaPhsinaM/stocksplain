@@ -59,7 +59,8 @@ def spoken(text: str) -> str:
     # Dates: "Dec 23", "Dec. 23", "December 23" → "December 23rd" (not "deck twenty-three").
     s = re.sub(rf"\b({_MONTH_RE})\.?\s+(\d{{1,2}})(?:st|nd|rd|th)?\b(?!\s*(?:%|percent|,\d))", _date, s, flags=re.I)
     # Money: "$1.2B" → "1.2 billion dollars", "$1,365.01" → "1,365 dollars".
-    s = re.sub(r"\$(\d[\d,]*(?:\.\d+)?)\s?(bn|mn|tn|[kKmMbBtT])?\b", _money, s)
+    s = re.sub(r"\$(\d[\d,]*(?:\.\d+)?)\s+(thousand|million|billion|trillion)\b", r"\1 \2 dollars", s)
+    s = re.sub(r"\$(\d[\d,]*(?:\.\d+)?)(?:\s?(bn|mn|tn|[kKmMbBtT])\b)?", _money, s)
     # Percent: "3.1%" → "3.1 percent"; "+3%" / "−3%" → "up/down 3 percent" is left to copy, sign dropped.
     s = re.sub(r"[+−-]?(\d+(?:\.\d+)?)\s?%", r"\1 percent", s)
     # Ranges and arrows: "10-20" → "10 to 20", "→" → "to".
