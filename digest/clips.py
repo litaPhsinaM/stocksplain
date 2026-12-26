@@ -587,7 +587,7 @@ def story(moves: list[dict], label: str, when: str) -> tuple[list[tuple[Scene, s
         lessons = _lessons()
     except Exception:
         pass
-    sm = story_moves(moves)
+    sm = story_moves(moves, cap=4)
     lead = sm[0]
     up = lead["change_pct"] >= 0
     vs = lead.get("vs_market")
@@ -605,6 +605,8 @@ def story(moves: list[dict], label: str, when: str) -> tuple[list[tuple[Scene, s
                     else "Here's the recent trend.")
         else:
             line = f"{'Also moving' if i == 1 else 'And'}: {m['name']}, {'up' if m['change_pct'] >= 0 else 'down'} {_say_pct(m['change_pct'])}."
+            if chg is not None:
+                line += f" Over three months, {'up' if chg >= 0 else 'down'} {_say_pct(chg)}."
         pairs.append((scene_chart(m), line))
         news = f"In the news: {m['reason']['title'].rstrip('.')}."
         if i == 0 and not brief:
@@ -614,9 +616,12 @@ def story(moves: list[dict], label: str, when: str) -> tuple[list[tuple[Scene, s
     t = _term(lesson, lead) if lesson else None
     term_line = (f"Today's term: {t['term']}." + ("" if brief else f" {t.get('definition') or t.get('def') or ''}").rstrip() if t
                  else f"Today's lesson: {lesson['title']}." if lesson else "")
+    if term_line and lesson and not brief:
+        term_line += f" It's in today's lesson: {lesson['title'].rstrip('.')}."
     if term_line:
         pairs.append((scene_term(lead, lesson), term_line))
-    pairs.append((scene_end(), "The market, decoded. On stocksplain dot app." if brief else "The market, decoded. On stocksplain dot app."))
+    pairs.append((scene_end(), "The market, decoded. On stocksplain dot app." if brief else
+                  "The market, decoded. Get it every morning by email, at stocksplain dot app."))
     return pairs, _header(label)
 
 
@@ -631,6 +636,10 @@ def _voice(lines: list[str], tmp: Path) -> list[tuple[Path, float]]:
     return out
 
 
+LONG_MIN = 61.5     # seconds: TikTok rewards + YouTube watch time count videos of 1 min+
+LONG_PAD_MAX = 12   # spread at most this much extra time across scenes (~1.5 s each); shorter days stay shorter
+
+
 def render_story(moves: list[dict], label: str, out: Path, music: str | None = "auto", fps: int = 30,
                  when: str | None = None, cover: Path | None = None, short: bool = False) -> dict:
     """Voiced clip; each scene lasts as long as its line (+ a beat). short=True: lead story only (~20 s).
@@ -638,7 +647,7 @@ def render_story(moves: list[dict], label: str, out: Path, music: str | None = "
     import shutil
     import tempfile
     from digest import themes
-    sm = story_moves(moves, cap=1 if short else 3)
+    sm = story_moves(moves, cap=1 if short else 4)
     if not sm:
         raise ValueError("no explained move")
     lead = sm[0]
@@ -650,8 +659,13 @@ def render_story(moves: list[dict], label: str, out: Path, music: str | None = "
         # every scene lasts its line + a beat, but never less than its animation needs: nothing gets cut mid-move
         MIN = {"hook": 2.4, "chart": 3.8, "why": 3.6, "term": 2.8, "end": 2.6}
         t, PAD, LEAD = 0.0, 0.5, 0.25
-        for (sc, _), (_, d) in zip(pairs, vo):
-            sc.start, sc.end = t, t + max(MIN.get(sc.name, 3.0), LEAD + d + PAD)
+        need = [max(MIN.get(sc.name, 3.0), LEAD + d + PAD) for (sc, _), (_, d) in zip(pairs, vo)]
+        gap = LONG_MIN - (sum(need) + 1.4)
+        if not short and 0 < gap <= LONG_PAD_MAX:
+            # reach the 1-minute mark by giving every scene a little more room, never by freezing the end card
+            need = [n + gap / len(need) for n in need]
+        for (sc, _), n in zip(pairs, need):
+            sc.start, sc.end = t, t + n
             t = sc.end
         total = t + 1.4            # the end card holds while the music fades: a finish, not a stop
         pairs[-1][0].end = total

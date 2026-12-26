@@ -1,4 +1,4 @@
-"""Daily "Why stocks moved" post to Instagram (@stocksplain.app), through the official Instagram API with Instagram
+"""Daily "Why stocks moved" post to Instagram (@stocksplainapp), through the official Instagram API with Instagram
 Login (free; up to 50 posts a day; Business account).
 
 - build.py writes the portrait card site/social/ig-<date>.jpg and its caption (latest.json "ig_caption").
@@ -25,7 +25,7 @@ ROOT = Path(__file__).resolve().parent.parent
 MARKS = ROOT / "data" / "social"
 SITE = "https://stocksplain.app/"
 VAULT_NAME = "instagram_token"
-IG_USER_ID = os.environ.get("IG_USER_ID", "17841456961866086")  # @stocksplain.app (public id, not a secret)
+IG_USER_ID = os.environ.get("IG_USER_ID", "17841456961866086")  # @stocksplainapp (public id, not a secret)
 
 
 def _api(token: str) -> tuple[str, str]:
