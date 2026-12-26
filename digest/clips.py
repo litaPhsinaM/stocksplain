@@ -468,6 +468,62 @@ def safe_violations(scenes: list[Scene], header: Sprite) -> list[str]:
     return bad
 
 
+# ---------- captions (most people watch muted: every spoken word is on screen, current word highlighted) ----------
+CAP_Y = 1420          # lower third: fills the empty bottom of the frame, above the platforms' caption/buttons zone
+CAP_WORDS = 4
+
+
+def caption_text(line: str) -> str:
+    """Spoken script back to readable text for the screen."""
+    return line.replace("S and P", "S&P").replace("stocksplain dot app", "stocksplain.app").replace(" percent", "%")
+
+
+def caption_chunks(lines: list[tuple[float, float, str]]) -> list[dict]:
+    """[(start, seconds, line)] → chunks of ≤4 words with per-word times (proportional to word length)."""
+    out = []
+    for start, dur, line in lines:
+        words = caption_text(line).split()
+        if not words or dur <= 0:
+            continue
+        weights = [len(w) + 2 for w in words]
+        tot, t, times = sum(weights), start, []
+        for w, wt in zip(words, weights):
+            times.append((t, t + dur * wt / tot, w))
+            t += dur * wt / tot
+        for i in range(0, len(times), CAP_WORDS):
+            part = times[i:i + CAP_WORDS]
+            out.append({"t0": part[0][0], "t1": part[-1][1], "words": part})
+    return out
+
+
+def draw_caption(f, chunks: list[dict], tb: float):
+    from PIL import ImageDraw
+    c = next((c for c in chunks if c["t0"] <= tb < c["t1"] + 0.15), None)
+    if not c:
+        return
+    d = ImageDraw.Draw(f)
+    font = F("b", 66)
+    words = [w for _, _, w in c["words"]]
+    space = d.textlength(" ", font=font)
+    widths = [d.textlength(w, font=font) for w in words]
+    total = sum(widths) + space * (len(words) - 1)
+    lines = [list(range(len(words)))]
+    if total > SAFE[2] - SAFE[0] - 40 and len(words) > 1:      # wrap long chunks onto two lines
+        half = (len(words) + 1) // 2
+        lines = [list(range(half)), list(range(half, len(words)))]
+    for li, idx in enumerate(lines):
+        lw = sum(widths[i] for i in idx) + space * (len(idx) - 1)
+        x, y = W / 2 - lw / 2, CAP_Y - (len(lines) - 1) * 42 + li * 84
+        for i in idx:
+            t0, t1, w = c["words"][i]
+            on = t0 <= tb < t1
+            if on:
+                d.rounded_rectangle([x - 10, y - 6, x + widths[i] + 10, y + 78], 14, fill=_ACCENT)
+            d.text((x + 3, y + 4), w, font=font, fill=(0, 0, 0, 140) if not on else _ACCENT)   # soft shadow
+            d.text((x, y), w, font=font, fill=(12, 28, 22) if on else WHITE)
+            x += widths[i] + space
+
+
 class Renderer:
     def __init__(self, m: dict, label: str, when: str, seed: str):
         import numpy as np
@@ -504,6 +560,8 @@ class Renderer:
             _place(f, s, lt, out)
         if sc.draw:
             sc.draw(f, lt, out)
+        if getattr(self, "captions", None) and sc.name != "end":
+            draw_caption(f, self.captions, tb)
         # progress line along the top of the safe area
         from PIL import ImageDraw
         d = ImageDraw.Draw(f)
@@ -699,6 +757,7 @@ def render_story(moves: list[dict], label: str, out: Path, music: str | None = "
         Renderer.__init__(r, lead, label, when, f"{lead.get('date')}-{lead['symbol']}")
         r.scenes, r.header = [sc for sc, _ in pairs], header
         r.total = total
+        r.captions = caption_chunks([(sc.start + LEAD, d, line) for (sc, line), (_, d) in zip(pairs, vo)])
         silent = tmp / "v.mp4"
         cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
                "-r", str(fps), "-i", "-", "-c:v", "libx264", "-preset", "medium", "-crf", "21", "-pix_fmt", "yuv420p",
