@@ -87,9 +87,23 @@ def main():
         sheets.append(stills(out / f"{name}.mp4", out / "sheet.jpg"))
     when = clips.when_label(sm_long[0])
     title = f"{clips.hook_text(sm_long[0], when)[:80]} What was in the news #shorts"
-    txt = f"SHORT VIDEO (short.mp4): TikTok / Reels / Shorts\n\n{caption(sm_long[:1], when)}\n\nYouTube title: {title}\n"
+    def yt_tags(ms):
+        """YouTube tags box (≤500 chars): the tickers and names, then evergreen learner searches."""
+        t = []
+        for m in ms:
+            t += [m["symbol"], f"{m['symbol']} stock", m["name"]]
+        t += ["stock market news", "why stocks moved", "stocks today", "stock market today", "investing for beginners",
+              "learn investing", "stock market explained", "Stocksplain"]
+        out = ""
+        for x in dict.fromkeys(t):
+            if len(out) + len(x) + 2 > 480:
+                break
+            out += (", " if out else "") + x
+        return out
+
+    txt = f"SHORT VIDEO (short.mp4): TikTok / Reels / Shorts\n\n{caption(sm_long[:1], when)}\n\nYouTube title: {title}\nYouTube tags: {yt_tags(sm_long[:1])}\n"
     if len(jobs) > 1:
-        txt += f"\n\n{'=' * 40}\nLONG VIDEO (long.mp4)\n\n{caption(sm_long, when)}\n\nYouTube title: {title}\n"
+        txt += f"\n\n{'=' * 40}\nLONG VIDEO (long.mp4)\n\n{caption(sm_long, when)}\n\nYouTube title: {title}\nYouTube tags: {yt_tags(sm_long)}\n"
     (out / "captions.txt").write_text(txt)
     (out / "script.txt").write_text("\n\n".join(scripts) + "\n")
     from PIL import Image
