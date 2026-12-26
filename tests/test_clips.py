@@ -15,7 +15,8 @@ MOVE = {"symbol": "MU", "name": "Micron", "change_pct": -6.2, "vs_market": -7.7,
 
 
 def test_hook_uses_real_numbers():
-    assert clips.hook_text(MOVE, "today") == "Micron fell 6.2% today."
+    assert clips.hook_text(MOVE, "today") == "Micron just dropped 6.2%."
+    assert clips.hook_text(MOVE, "on Dec 18") == "Micron dropped 6.2%."
     assert clips.when_label(MOVE, today="2026-12-18") == "today"
     assert clips.when_label(MOVE, today="2026-12-21") == "on Dec 18"
 

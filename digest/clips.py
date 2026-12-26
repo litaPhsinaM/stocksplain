@@ -99,8 +99,10 @@ def when_label(m: dict, today: str | None = None) -> str:
 
 
 def hook_text(m: dict, when: str) -> str:
-    verb = "rose" if m["change_pct"] >= 0 else "fell"
-    return f"{m['name']} {verb} {abs(m['change_pct']):.1f}% {when}."
+    """The first frame's headline: who, which way, how much. Short enough to read before the thumb moves."""
+    verb = ("just jumped" if m["change_pct"] >= 0 else "just dropped") if when == "today" else (
+        "jumped" if m["change_pct"] >= 0 else "dropped")
+    return f"{m['name']} {verb} {abs(m['change_pct']):.1f}%."
 
 
 # ---------- scenes ----------
@@ -122,7 +124,7 @@ def scene_hook(m: dict, when: str, label: str) -> Scene:
     col = _UP if up else _DOWN
     sc = Scene("hook", 0, 2)
     sc.sprites.append(_layer(lambda d, im: _sticker(d, SAFE[0], 600, "Market movers", size=34, fill=col)))
-    sc.sprites[-1].kind, sc.sprites[-1].t0 = "left", 0.0
+    sc.sprites[-1].kind, sc.sprites[-1].t0 = "none", 0.0
     text = hook_text(m, when)
     pct_word = f"{abs(m['change_pct']):.1f}%"
 
@@ -137,18 +139,18 @@ def scene_hook(m: dict, when: str, label: str) -> Scene:
                 x += d.textlength(piece, font=f)
             y += int(f.size * 1.08)
     s = _layer(head)
-    s.kind, s.t0, s.dur = "zoom", 0.12, 0.6
+    s.kind, s.t0 = "none", 0.0
     sc.sprites.append(s)
     hy = s.box[3] + 70
 
     def sub(d, im):
-        bits = [m["symbol"]]
+        bits = [m["symbol"]] + ([when[3:]] if when.startswith("on ") else [])
         if m.get("vs_market") is not None:
             v = m["vs_market"]
             bits.append(f"{abs(v):.1f} pts {'better' if v >= 0 else 'worse'} than the S&P 500")
         d.text((SAFE[0], hy), "  ·  ".join(bits), font=F("m", 38), fill=_MUTED, anchor="ls")
     s = _layer(sub)
-    s.t0 = 0.45
+    s.kind, s.t0 = "none", 0.0
     sc.sprites.append(s)
     return sc
 
@@ -493,6 +495,8 @@ def caption_chunks(lines: list[tuple[float, float, str]]) -> list[dict]:
         for i in range(0, len(times), CAP_WORDS):
             part = times[i:i + CAP_WORDS]
             out.append({"t0": part[0][0], "t1": part[-1][1], "words": part})
+    if out:
+        out[0]["t0"] = 0.0      # words on screen from the very first frame
     return out
 
 
@@ -649,7 +653,8 @@ def story(moves: list[dict], label: str, when: str) -> tuple[list[tuple[Scene, s
     lead = sm[0]
     up = lead["change_pct"] >= 0
     vs = lead.get("vs_market")
-    hook = f"{lead['name']} {'rose' if up else 'fell'} {_say_pct(lead['change_pct'])} {when}."
+    hook = (f"{lead['name']} just {'jumped' if up else 'dropped'} {_say_pct(lead['change_pct'])}." if when == "today" else
+            f"{lead['name']} {'jumped' if up else 'dropped'} {_say_pct(lead['change_pct'])} {when}.") + " Here's the news around it."
     brief = len(sm) == 1           # the short cut: fewer spoken extras (they stay on screen)
     if vs is not None and abs(vs) >= 2 and not brief:
         hook += f" That's {abs(vs):.0f} points {'better' if vs > 0 else 'worse'} than the S and P 500."
