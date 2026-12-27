@@ -320,6 +320,63 @@ def scene_why(m: dict, accent) -> Scene:
     return sc
 
 
+def _detail(r: dict) -> str:
+    """The checked sentence that says what actually happened (hot topic text, else the first outlet's blurb)."""
+    t = (r.get("text") or "").strip()
+    if not t:
+        t = next((l.get("blurb", "").strip() for l in r.get("links") or [] if l.get("blurb")), "")
+    t = t.split(". ")[0].rstrip(".") if len(t) > 230 else t.rstrip(".")
+    return t if len(t) >= 25 else ""
+
+
+def _when_spoken(iso: str) -> str:
+    import datetime as dt
+    d = dt.date.fromisoformat(iso)
+    return f"{d.strftime('%B')} {d.day}"
+
+
+def scene_matters(m: dict, accent) -> Scene | None:
+    """'Why it matters' (the checked explainer) + 'What to watch' (next earnings date) when we have them."""
+    r = m.get("reason") or {}
+    why, nxt = (r.get("why") or "").strip(), m.get("next_earnings")
+    if not why and not nxt:
+        return None
+    sc = Scene("matters", 0, 4)
+    state = {"y": 440}
+    if why:
+        sc.sprites.append(_layer(lambda d, im: _sticker(d, SAFE[0], 440, "Why it matters", size=34, fill=accent)))
+        sc.sprites[-1].kind = "left"
+
+        def body(d, im):
+            f, lines = _fit_lines(d, why, "s", (72, 66, 60, 54), SAFE[2] - SAFE[0], 6)
+            y = 540 + f.size
+            for line in lines:
+                d.text((SAFE[0], y), line, font=f, fill=WHITE, anchor="ls")
+                y += int(f.size * 1.16)
+            state["y"] = y
+        s = _layer(body)
+        s.t0 = 0.12
+        sc.sprites.append(s)
+    if nxt:
+        def watch(d, im):
+            top = min(state["y"] + 50, SAFE[3] - 170)
+            d.rounded_rectangle([SAFE[0], top, SAFE[2], top + 150], 28, fill=PANEL, outline=LINE, width=2)
+            d.text((SAFE[0] + 36, top + 52), "WHAT TO WATCH", font=F("b", 28), fill=_MUTED, anchor="ls")
+            d.text((SAFE[0] + 36, top + 112), f"Next earnings: ~{_when_spoken(nxt)}", font=F("b", 46), fill=_INK, anchor="ls")
+        s = _layer(watch)
+        s.kind, s.t0 = "up", 0.6 if why else 0.1
+        sc.sprites.append(s)
+    return sc
+
+
+def _biggest_in_3m(m: dict) -> bool:
+    ps, _ = _series(m)
+    if len(ps) < 40:
+        return False
+    rets = [abs(b / a - 1) * 100 for a, b in zip(ps[:-2], ps[1:-1]) if a]
+    return bool(rets) and abs(m["change_pct"]) > max(rets)
+
+
 def scene_term(m: dict, lesson: dict | None) -> Scene:
     sc = Scene("term", 10, 13)
     sc.sprites.append(_layer(lambda d, im: _sticker(d, SAFE[0], 440, "Learn the term", size=34, fill=_ACCENT)))
@@ -663,25 +720,41 @@ def story(moves: list[dict], label: str, when: str) -> tuple[list[tuple[Scene, s
         th = themes.theme_for(m)
         chg = _3m(m)
         if i == 0:
-            line = (f"Over three months: {'up' if chg >= 0 else 'down'} {_say_pct(chg)}." if brief and chg is not None else
-                    f"Zoom out: over three months it's {'up' if chg >= 0 else 'down'} {_say_pct(chg)}." if chg is not None
-                    else "Here's the recent trend.")
+            big = _biggest_in_3m(m)
+            if chg is None:
+                line = "Here's the recent trend."
+            elif big and (chg >= 0) != up:
+                line = f"Its biggest one-day move in three months, and it {'comes after' if not up else 'cuts into'} a run: {'down' if chg < 0 else 'up'} {_say_pct(chg)} over that stretch."
+            elif big:
+                line = f"Its biggest one-day move in three months. Zoom out, and it's {'up' if chg >= 0 else 'down'} {_say_pct(chg)} over that stretch."
+            else:
+                line = f"Zoom out: over three months it's {'up' if chg >= 0 else 'down'} {_say_pct(chg)}."
         else:
             line = f"{'Also moving' if i == 1 else 'And'}: {m['name']}, {'up' if m['change_pct'] >= 0 else 'down'} {_say_pct(m['change_pct'])}."
             if chg is not None:
                 line += f" Over three months, {'up' if chg >= 0 else 'down'} {_say_pct(chg)}."
         pairs.append((scene_chart(m), line))
-        news = f"In the news: {m['reason']['title'].rstrip('.')}."
-        if i == 0 and not brief:
+        det = _detail(m["reason"])
+        news = (f"Here's what happened. {det}." if i == 0 and det else
+                f"In the news: {det}." if det else f"In the news: {m['reason']['title'].rstrip('.')}.")
+        if i == 0:
             news += " That's context, not proof of the cause."
         pairs.append((scene_why(m, th["accent"]), news))
+        if i == 0:
+            mt = scene_matters(m, th["accent"])
+            if mt:
+                why = (m["reason"].get("why") or "").strip().rstrip(".")
+                vo = f"Why it matters: {why[0].lower() + why[1:]}." if why else ""
+                if m.get("next_earnings"):
+                    vo += f" What to watch: {lead['name']}'s next earnings, expected around {_when_spoken(m['next_earnings'])}."
+                pairs.append((mt, vo.strip()))
     lesson = lessons.get(lead.get("lesson") or "l09") or lessons.get("l09")
     t = _term(lesson, lead) if lesson else None
     term_line = (f"Today's term: {t['term']}." + ("" if brief else f" {t.get('definition') or t.get('def') or ''}").rstrip() if t
                  else f"Today's lesson: {lesson['title']}." if lesson else "")
     if term_line and lesson and not brief:
         term_line += f" It's in today's lesson: {lesson['title'].rstrip('.')}."
-    if term_line:
+    if term_line and not brief:      # the short spends its time on the story; the term lives in the long cut
         pairs.append((scene_term(lead, lesson), term_line))
     pairs.append((scene_end(), "The market, decoded. On stocksplain dot app." if brief else
                   "The market, decoded. Get it every morning by email, at stocksplain dot app."))
@@ -720,7 +793,7 @@ def render_story(moves: list[dict], label: str, out: Path, music: str | None = "
         tmp = Path(td)
         vo = _voice([l for _, l in pairs], tmp)
         # every scene lasts its line + a beat, but never less than its animation needs: nothing gets cut mid-move
-        MIN = {"hook": 2.4, "chart": 3.8, "why": 3.6, "term": 2.8, "end": 2.6}
+        MIN = {"hook": 2.4, "chart": 3.8, "why": 3.6, "matters": 3.6, "term": 2.8, "end": 2.6}
         t, PAD, LEAD = 0.0, 0.5, 0.25
         need = [max(MIN.get(sc.name, 3.0), LEAD + d + PAD) for (sc, _), (_, d) in zip(pairs, vo)]
         gap = LONG_MIN - (sum(need) + 1.4)

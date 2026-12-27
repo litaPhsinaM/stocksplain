@@ -53,6 +53,24 @@ def stills(mp4: Path, out: Path, n: int = 6):
     return ims
 
 
+def add_next_earnings(moves: list[dict], date: str) -> None:
+    """'What to watch': the lead stories' next earnings date (Yahoo's estimate), only if it's ahead and within ~4 months."""
+    try:
+        import yfinance as yf
+    except Exception:
+        return
+    d0 = dt.date.fromisoformat(date)
+    for m in clips.story_moves(moves, 4):
+        if m.get("next_earnings"):
+            continue
+        try:
+            ds = [d for d in (yf.Ticker(m["symbol"]).calendar or {}).get("Earnings Date") or [] if d0 < d <= d0 + dt.timedelta(days=125)]
+            if ds:
+                m["next_earnings"] = min(ds).isoformat()
+        except Exception:
+            pass
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--data")
@@ -73,6 +91,7 @@ def main():
     music = None if a.music == "none" else a.music
     t0 = time.time()
     made, sheets, scripts = [], [], []
+    add_next_earnings(moves, date)
     sm_long = clips.story_moves(moves, 3)
     jobs = [("short", True)] + ([("long", False)] if len(sm_long) >= 2 else [])
     for name, short in jobs:
