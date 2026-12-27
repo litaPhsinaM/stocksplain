@@ -26,15 +26,27 @@ LIVE = "https://stocksplain.app/social/moves.json"
 BASE_TAGS = ["#stocks", "#stockmarket", "#investing", "#learninvesting"]
 
 
-def caption(sm: list[dict], when: str) -> str:
+def caption(sm: list[dict], when: str, platform: str = "ig") -> str:
+    """Post caption: hook, what happened (checked text), the move list, a question, the follow line."""
     lead = sm[0]
     up = lead["change_pct"] >= 0
-    lines = [f"{lead['name']} {'rose' if up else 'fell'} {abs(lead['change_pct']):.1f}% {when}. Here's what was in the news 📰", ""]
+    verb = ("just jumped" if up else "just dropped") if when == "today" else ("jumped" if up else "dropped")
+    lines = [f"{lead['name']} {verb} {abs(lead['change_pct']):.1f}%{'' if when == 'today' else ' ' + when}. Here's the news around it 📰", ""]
+    det = clips._detail(lead.get("reason") or {})
+    if det:
+        lines += [det + ".", ""]
     for m in sm:
         lines.append(f"{'📈' if m['change_pct'] >= 0 else '📉'} {m['symbol']} {m['change_pct']:+.1f}%: {m['reason']['title']}")
-    lines += ["", "Context, not proof of the cause. Not investment advice.",
-              "The market, decoded: every move + the news around it on stocksplain.app (link in bio)"]
+    if lead.get("next_earnings"):
+        lines.append(f"👀 What to watch: {lead['name']} earnings, expected ~{clips._when_spoken(lead['next_earnings'])}")
+    site = "https://stocksplain.app" if platform == "yt" else "stocksplain.app (link in bio)"
+    lines += ["", f"Did you see this one coming? Which stock should we decode next? 👇",
+              "Follow @stocksplainapp for tomorrow's biggest move.", "",
+              "Context, not proof of the cause. Not investment advice.",
+              f"The market, decoded: every move + the news around it, daily email and lessons at {site}"]
     tags = list(dict.fromkeys([f"#{m['symbol']}" for m in sm] + list(social.hashtags(sm)) + BASE_TAGS))[:7]
+    if platform == "tiktok":
+        tags = tags[:5] + ["#learnontiktok"]
     return "\n".join(lines) + "\n\n" + " ".join(tags)
 
 
@@ -124,6 +136,18 @@ def main():
     if len(jobs) > 1:
         txt += f"\n\n{'=' * 40}\nLONG VIDEO (long.mp4)\n\n{caption(sm_long, when)}\n\nYouTube title: {title}\nYouTube tags: {yt_tags(sm_long)}\n"
     (out / "captions.txt").write_text(txt)
+    lead = sm_long[0]
+    yt_title = f"{clips.hook_text(lead, when).rstrip('.')}: {lead['reason']['title']}"
+    yt_title = (yt_title if len(yt_title) <= 88 else clips.hook_text(lead, when).rstrip('.') + ": what was in the news") + " #shorts"
+    (out / "post.json").write_text(json.dumps({
+        "date": date, "video": "short.mp4", "upload": "short-upload.mp4", "cover": "cover-short.jpg",
+        "ig": caption(sm_long[:1], when, "ig"), "tiktok": caption(sm_long[:1], when, "tiktok"),
+        "yt_title": yt_title[:100], "yt_description": caption(sm_long[:1], when, "yt"),
+        "yt_tags": [t.strip() for t in yt_tags(sm_long[:1]).split(",")],
+    }, ensure_ascii=False, indent=1))
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(out / "short.mp4"), "-c:v", "libx264", "-preset", "slow",
+                    "-b:v", "2900k", "-maxrate", "3200k", "-bufsize", "6000k", "-pix_fmt", "yuv420p", "-c:a", "aac",
+                    "-b:a", "128k", "-movflags", "+faststart", str(out / "short-upload.mp4")], check=False)
     (out / "script.txt").write_text("\n\n".join(scripts) + "\n")
     from PIL import Image
     w, h = sheets[0][0].size

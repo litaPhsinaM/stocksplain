@@ -445,7 +445,7 @@ def scene_end() -> Scene:
     s = _layer(lambda d, im: d.text((cx, 1250), "stocksplain.app", font=F("b", 64), fill=_INK, anchor="ms"))
     s.t0 = 0.45
     sc.sprites.append(s)
-    s = _layer(lambda d, im: d.text((cx, 1330), "Every move, the news around it.", font=F("m", 36), fill=_MUTED, anchor="ms"))
+    s = _layer(lambda d, im: d.text((cx, 1330), "Follow for tomorrow's biggest move", font=F("m", 36), fill=_MUTED, anchor="ms"))
     s.t0 = 0.6
     sc.sprites.append(s)
     return sc
@@ -756,8 +756,8 @@ def story(moves: list[dict], label: str, when: str) -> tuple[list[tuple[Scene, s
         term_line += f" It's in today's lesson: {lesson['title'].rstrip('.')}."
     if term_line and not brief:      # the short spends its time on the story; the term lives in the long cut
         pairs.append((scene_term(lead, lesson), term_line))
-    pairs.append((scene_end(), "The market, decoded. On stocksplain dot app." if brief else
-                  "The market, decoded. Get it every morning by email, at stocksplain dot app."))
+    pairs.append((scene_end(), "Follow for tomorrow's biggest move. The market, decoded." if brief else
+                  "Follow for tomorrow's biggest move, or get it every morning by email at stocksplain dot app."))
     return pairs, _header(label)
 
 

@@ -20,7 +20,13 @@ lesson, with quizzes, lessons, paper trading and a pundit scorecard. Live at htt
    It prints a **Pronunciation check** if any voice line is risky; fix it in `digest/say.py` (rule + test case in
    `tests/test_say.py`) and re-run before posting. All voice text goes through `say.spoken()` (dates → "December 23rd",
    %, $, S&P, Q3, unknown short acronyms spelled out), so never hand-write spoken forms in scripts.
-3. Fix only what the check shows. Brand + formats: `docs/brand.md`; strategy: `docs/short-video-plan.md`.
+3. Fix only what the check shows.
+
+**Auto-post (Dec 27):** launchd `~/Library/LaunchAgents/app.stocksplain.autopost.plist` runs `scripts/auto_post.py`
+weekdays 2:00 pm PT (5 pm ET): waits for today's final moves → daily_pack → Instagram Reel (API) → YouTube Short
+(`digest/youtube.py`, once YT_CLIENT_ID/SECRET are in .env and `python -m digest.youtube auth` was run) → Mac
+notification. TikTok is manual: upload `short-upload.mp4` with `post.json` → `tiktok`. Markers `.posted-ig/.posted-yt`
+in the day folder stop double posts; a Pronunciation-check warning stops posting. Log: `~/Library/Logs/stocksplain-autopost.log`. Brand + formats: `docs/brand.md`; strategy: `docs/short-video-plan.md`.
 
 ## Rules that matter most
 
