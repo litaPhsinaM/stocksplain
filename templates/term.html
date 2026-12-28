@@ -1,6 +1,6 @@
 {% extends "base.html" %}
 {% set active = 'glossary' %}
-{% block title %}What is {{ t.term }}? Meaning in Plain English · Stocksplain{% endblock %}
+{% block title %}What is {{ t.term }}? Meaning and Examples · Stocksplain{% endblock %}
 {% block description %}{{ t.definition|truncate(160, false, '…') }}{% endblock %}
 {% block og_type %}article{% endblock %}
 {% block jsonld %}<script type="application/ld+json">{{ {

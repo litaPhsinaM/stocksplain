@@ -1,7 +1,7 @@
 {% extends "base.html" %}
 {% set active = 'glossary' %}
-{% block title %}Investing Glossary: Finance Terms in Plain English · Stocksplain{% endblock %}
-{% block description %}Plain-English investing glossary: every finance term from the daily digest explained simply, with examples. P/E ratio, basis points, ETFs, MACD, RSI, dilution and more.{% endblock %}
+{% block title %}Investing Glossary: Finance Terms Decoded · Stocksplain{% endblock %}
+{% block description %}Investing glossary: every finance term from the daily digest, decoded, with examples. P/E ratio, basis points, ETFs, MACD, RSI, dilution and more.{% endblock %}
 {% block jsonld %}<script type="application/ld+json">{{ {
   "@context": "https://schema.org", "@type": "DefinedTermSet", "name": "Stocksplain investing glossary", "url": canonical,
   "hasDefinedTerm": terms[:200]|map(attribute='term')|list
@@ -12,7 +12,7 @@
   <div class="dict-title">
     <div class="eyebrow">Glossary</div>
     <h1>The Stocksplain Dictionary</h1>
-    <p class="lede">{{ terms|length }} money and market words from the lessons and the news, in plain English. New words every morning.</p>
+    <p class="lede">{{ terms|length }} money and market words from the lessons and the news, decoded. New words every morning.</p>
   </div>
   {% if word_of_day %}
   <a class="wotd" href="#{{ word_of_day.term|slug }}">

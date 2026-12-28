@@ -7,7 +7,7 @@
   "@context": "https://schema.org", "@type": "LearningResource", "name": l.title, "description": l.hook,
   "learningResourceType": "lesson", "educationalLevel": "beginner", "inLanguage": "en", "isAccessibleForFree": true,
   "timeRequired": "PT" ~ l.minutes ~ "M", "url": canonical,
-  "isPartOf": {"@type": "Course", "name": "Learn the stock market: a free beginner course", "url": site_url ~ "learn.html"},
+  "isPartOf": {"@type": "Course", "name": "Learn the stock market: a beginner course", "url": site_url ~ "learn.html"},
   "teaches": l.key_terms|map(attribute='term')|list,
   "provider": {"@type": "Organization", "name": "Stocksplain", "url": site_url}
 }|tojson }}</script>{% endblock %}
