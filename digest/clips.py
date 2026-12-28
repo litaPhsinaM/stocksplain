@@ -125,7 +125,7 @@ def scene_hook(m: dict, when: str, label: str) -> Scene:
     sc = Scene("hook", 0, 2)
     sc.sprites.append(_layer(lambda d, im: _sticker(d, SAFE[0], 600, "Market movers", size=34, fill=col)))
     sc.sprites[-1].kind, sc.sprites[-1].t0 = "none", 0.0
-    text = hook_text(m, when)
+    text = m.get("_hook_title") or hook_text(m, when)     # themed videos set their own headline
     pct_word = f"{abs(m['change_pct']):.1f}%"
 
     def head(d, im):
@@ -144,6 +144,8 @@ def scene_hook(m: dict, when: str, label: str) -> Scene:
     hy = s.box[3] + 70
 
     def sub(d, im):
+        if m.get("_hook_sub"):
+            return d.text((SAFE[0], hy), m["_hook_sub"], font=F("m", 38), fill=_MUTED, anchor="ls")
         bits = [m["symbol"]] + ([when[3:]] if when.startswith("on ") else [])
         if m.get("vs_market") is not None:
             v = m["vs_market"]
@@ -212,7 +214,8 @@ def scene_chart(m: dict) -> Scene:
         st = Image.new("RGBA", (440, 210), (0, 0, 0, 0))
         sd = ImageDraw.Draw(st)
         sd.rounded_rectangle([6, 6, 434, 204], 22, fill=(_UP_BG if up else _DOWN_BG) + (240,), outline=col + (255,), width=7)
-        sd.text((220, 62), f"{m['symbol']} TODAY", font=stamp_s, fill=_INK + (255,), anchor="mm")
+        sd.text((220, 62), f"{m['symbol']} " + ("TODAY" if when_label(m) == "today" else
+                                                     dt.date.fromisoformat(str(m["date"])[:10]).strftime("%b %-d").upper()), font=stamp_s, fill=_INK + (255,), anchor="mm")
         sd.text((220, 138), _pct(m["change_pct"]), font=stamp_f, fill=col + (255,), anchor="mm")
         stamp = st.rotate(-6, expand=True, resample=Image.BICUBIC)
         # put the stamp in the emptier half of the chart
@@ -698,7 +701,7 @@ def story_moves(moves: list[dict], cap: int = 3) -> list[dict]:
     return out
 
 
-def story(moves: list[dict], label: str, when: str) -> tuple[list[tuple[Scene, str]], Sprite]:
+def story(moves: list[dict], label: str, when: str, ordered: bool = False) -> tuple[list[tuple[Scene, str]], Sprite]:
     """(scene, voice line) pairs. Every spoken number and headline comes from the data."""
     from digest import themes
     lessons = {}
@@ -706,7 +709,7 @@ def story(moves: list[dict], label: str, when: str) -> tuple[list[tuple[Scene, s
         lessons = _lessons()
     except Exception:
         pass
-    sm = story_moves(moves, cap=3)
+    sm = moves if ordered else story_moves(moves, cap=3)
     lead = sm[0]
     up = lead["change_pct"] >= 0
     vs = lead.get("vs_market")
@@ -754,7 +757,7 @@ def story(moves: list[dict], label: str, when: str) -> tuple[list[tuple[Scene, s
                  else f"Today's lesson: {lesson['title']}." if lesson else "")
     if term_line and lesson and not brief:
         term_line += f" It's in today's lesson: {lesson['title'].rstrip('.')}."
-    if term_line and not brief:      # the short spends its time on the story; the term lives in the long cut
+    if term_line and not brief and not lead.get("_no_term"):      # the short spends its time on the story; the term lives in the long cut
         pairs.append((scene_term(lead, lesson), term_line))
     pairs.append((scene_end(), "Follow for tomorrow's biggest move. The market, decoded." if brief else
                   "Follow for tomorrow's biggest move, or get it every morning by email at stocksplain dot app."))
@@ -777,18 +780,23 @@ LONG_PAD_MAX = 12   # spread at most this much extra time across scenes (~1.5 s 
 
 
 def render_story(moves: list[dict], label: str, out: Path, music: str | None = "auto", fps: int = 30,
-                 when: str | None = None, cover: Path | None = None, short: bool = False) -> dict:
+                 when: str | None = None, cover: Path | None = None, short: bool = False,
+                 voice: list[str] | None = None, ordered: bool = False) -> dict:
     """Voiced clip; each scene lasts as long as its line (+ a beat). short=True: lead story only (~20 s).
     Music (assets/music, git-ignored) sits ~26 dB under the voice and ducks while it speaks."""
     import shutil
     import tempfile
     from digest import themes
-    sm = story_moves(moves, cap=1 if short else 4)
+    sm = moves if ordered else story_moves(moves, cap=1 if short else 4)
     if not sm:
         raise ValueError("no explained move")
     lead = sm[0]
     when = when or when_label(lead)
-    pairs, header = story(sm, label, when)
+    pairs, header = story(sm, label, when, ordered)
+    if voice:                      # hand-written / AI-written lines, one per scene (same order as story() builds them)
+        if len(voice) != len(pairs):
+            raise ValueError(f"voice has {len(voice)} lines, the scenes need {len(pairs)}: {[sc.name for sc, _ in pairs]}")
+        pairs = [(sc, v) for (sc, _), v in zip(pairs, voice)]
     with tempfile.TemporaryDirectory() as td:
         tmp = Path(td)
         vo = _voice([l for _, l in pairs], tmp)

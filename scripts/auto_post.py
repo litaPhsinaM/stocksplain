@@ -59,6 +59,11 @@ def main():
         if time.time() > deadline:
             return notify(f"No moves for {today} on the live site yet: no video today (quiet day or site lag).")
         time.sleep(300)
+    try:                                   # insider trades for the daily session's story list (no AI, ~2 min)
+        from digest import insiders
+        insiders.main()
+    except Exception as e:
+        print("insiders skipped:", e)
     out = Path.home() / "Desktop" / "Stocksplain Daily" / today.isoformat()
     data = out / "moves.json"
     out.mkdir(parents=True, exist_ok=True)
