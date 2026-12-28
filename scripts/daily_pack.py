@@ -145,8 +145,11 @@ def main():
         "yt_title": yt_title[:100], "yt_description": caption(sm_long[:1], when, "yt"),
         "yt_tags": [t.strip() for t in yt_tags(sm_long[:1]).split(",")],
     }, ensure_ascii=False, indent=1))
+    dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",
+                                str(out / "short.mp4")], capture_output=True, text=True).stdout or 30)
+    vk = max(1200, min(2900, int(9.2 * 8192 / dur) - 140))    # stay under the 10 MB browser-upload limit
     subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(out / "short.mp4"), "-c:v", "libx264", "-preset", "slow",
-                    "-b:v", "2900k", "-maxrate", "3200k", "-bufsize", "6000k", "-pix_fmt", "yuv420p", "-c:a", "aac",
+                    "-b:v", f"{vk}k", "-maxrate", f"{int(vk * 1.1)}k", "-bufsize", f"{vk * 2}k", "-pix_fmt", "yuv420p", "-c:a", "aac",
                     "-b:a", "128k", "-movflags", "+faststart", str(out / "short-upload.mp4")], check=False)
     (out / "script.txt").write_text("\n\n".join(scripts) + "\n")
     from PIL import Image

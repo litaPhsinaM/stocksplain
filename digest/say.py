@@ -54,11 +54,23 @@ def _money(m: re.Match) -> str:
     return f"{int(num):,} dollars"
 
 
+_ADJ_SCALE = {"k": "thousand", "m": "million", "b": "billion", "t": "trillion"}
+_AN = re.compile(r"8|11(?!\d)|18(?!\d)")
+
+
+def _money_adj(g) -> str:
+    """'a $8.5B deal' → 'an 8.5 billion dollar deal' (money used as an adjective, article fixed)."""
+    art = g[1] + ("n" if _AN.match(g[2]) else "")
+    scale = g[3].lower().rstrip("n") if len(g[3]) <= 2 else g[3]
+    return f"{art} {g[2]} {_ADJ_SCALE.get(scale, scale)} dollar"
+
+
 def spoken(text: str) -> str:
     s = text
     # Dates: "Dec 23", "Dec. 23", "December 23" → "December 23rd" (not "deck twenty-three").
     s = re.sub(rf"\b({_MONTH_RE})\.?\s+(\d{{1,2}})(?:st|nd|rd|th)?\b(?!\s*(?:%|percent|,\d))", _date, s, flags=re.I)
     # Money: "$1.2B" → "1.2 billion dollars", "$1,365.01" → "1,365 dollars".
+    s = re.sub(r"\b([Aa])n?\s+\$(\d[\d,]*(?:\.\d+)?)\s*(thousand|million|billion|trillion|[kKmMbBtT]n?)\b", _money_adj, s)
     s = re.sub(r"\$(\d[\d,]*(?:\.\d+)?)\s+(thousand|million|billion|trillion)\b", r"\1 \2 dollars", s)
     s = re.sub(r"\$(\d[\d,]*(?:\.\d+)?)(?:\s?(bn|mn|tn|[kKmMbBtT])\b)?", _money, s)
     # Percent: "3.1%" → "3.1 percent"; "+3%" / "−3%" → "up/down 3 percent" is left to copy, sign dropped.

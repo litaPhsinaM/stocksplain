@@ -706,7 +706,7 @@ def story(moves: list[dict], label: str, when: str) -> tuple[list[tuple[Scene, s
         lessons = _lessons()
     except Exception:
         pass
-    sm = story_moves(moves, cap=4)
+    sm = story_moves(moves, cap=3)
     lead = sm[0]
     up = lead["change_pct"] >= 0
     vs = lead.get("vs_market")
@@ -728,16 +728,16 @@ def story(moves: list[dict], label: str, when: str) -> tuple[list[tuple[Scene, s
             elif big:
                 line = f"Its biggest one-day move in three months. Zoom out, and it's {'up' if chg >= 0 else 'down'} {_say_pct(chg)} over that stretch."
             else:
-                line = f"Zoom out: over three months it's {'up' if chg >= 0 else 'down'} {_say_pct(chg)}."
+                line = (f"{'Still' if (chg >= 0) != up else 'Now'} {'up' if chg >= 0 else 'down'} {_say_pct(chg)} over three months."
+                        if brief else f"Zoom out: over three months it's {'up' if chg >= 0 else 'down'} {_say_pct(chg)}.")
         else:
             line = f"{'Also moving' if i == 1 else 'And'}: {m['name']}, {'up' if m['change_pct'] >= 0 else 'down'} {_say_pct(m['change_pct'])}."
             if chg is not None:
                 line += f" Over three months, {'up' if chg >= 0 else 'down'} {_say_pct(chg)}."
         pairs.append((scene_chart(m), line))
         det = _detail(m["reason"])
-        news = (f"Here's what happened. {det}." if i == 0 and det else
-                f"In the news: {det}." if det else f"In the news: {m['reason']['title'].rstrip('.')}.")
-        if i == 0:
+        news = (f"{det}." if i == 0 and det else f"In the news: {m['reason']['title'].rstrip('.')}.")
+        if i == 0 and not brief:     # the short shows it on screen (scene_why) instead of saying it
             news += " That's context, not proof of the cause."
         pairs.append((scene_why(m, th["accent"]), news))
         if i == 0:
