@@ -1,0 +1,89 @@
+{
+ "id": "wsj-whats-news-c7e5a2c93d",
+ "source_id": "wsj-whats-news",
+ "source_name": "WSJ What's News",
+ "kind": "podcast",
+ "title": "Why Washington Is Pushing for Regime Change in Cuba",
+ "url": "https://www.wsj.com/podcasts/whats-news",
+ "media_url": "https://dowjones.simplecastaudio.com/3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b/episodes/0090f1c9-c940-4b33-a085-ecf706709af7/audio/128/default.mp3?aid=rss_feed&awCollectionId=3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b&awEpisodeId=0090f1c9-c940-4b33-a085-ecf706709af7&feed=BA5QWI2p",
+ "published": "2026-12-26",
+ "duration": 833,
+ "digest_date": "2026-12-28",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "US pressure on Cuba's government",
+   "Cuba's severe economic crisis",
+   "US strategy vs Venezuela model",
+   "Challenges to Cuban regime change",
+   "Outlook for Cuban stability"
+  ],
+  "headline": "US ramps up pressure on Cuba; officials weigh regime change strategy",
+  "tldr": "The US is increasing diplomatic and economic pressure on Cuba, hoping to force a political transition similar to its efforts in Venezuela. However, analysts note that Cuba's totalitarian structure and lack of organized opposition make a leadership change significantly more difficult to achieve.",
+  "key_points": [
+   {
+    "point": "The US is deploying marine units to Guantanamo Bay for military exercises to pressure the Cuban government.",
+    "why_it_matters": "Military posturing is intended to keep Cuban leadership uncertain while the US pushes for a political transition."
+   },
+   {
+    "point": "Cuba faces its worst economic crisis since 1902, characterized by severe shortages of food, medicine, and electricity.",
+    "why_it_matters": "Economic instability is a primary factor in US intelligence assessments that the Cuban government is currently at its most fragile state."
+   },
+   {
+    "point": "Cuba has a daily oil deficit of roughly 60,000 barrels, previously mitigated by Venezuelan imports that have now ceased.",
+    "why_it_matters": "The loss of energy imports directly impacts Cuba's power sector, exacerbating the country's economic collapse."
+   },
+   {
+    "point": "Unlike Venezuela, Cuba lacks a robust opposition movement and has a government highly skilled at administering repression.",
+    "why_it_matters": "The lack of civil society and the government's ability to suppress dissent make the 'Venezuela model' of regime change difficult to replicate."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "100,000",
+    "context": "The number of barrels of oil per day required by Cuba to meet its energy needs."
+   },
+   {
+    "figure": "60,000",
+    "context": "The daily oil deficit in barrels that Cuba faces after accounting for domestic production."
+   },
+   {
+    "figure": "35,000",
+    "context": "The number of barrels of oil per day that Venezuela previously provided to Cuba."
+   }
+  ],
+  "lesson": "When a government maintains power through total control of political and civil society, external economic pressure often fails to trigger popular uprisings, as the population may prioritize survival or emigration over political activism.",
+  "opinions_and_predictions": [
+   "Vera Bergenruen (WSJ) believes the US administration is attempting to emulate the Venezuela regime change model in Cuba.",
+   "Jos\u00e9 de C\u00f3rdoba (WSJ) predicts that Cuba's allies, Russia and China, are unlikely to provide significant support to the island.",
+   "Jos\u00e9 de C\u00f3rdoba (WSJ) expects the Cuban population to remain passive rather than attempting to overthrow the government."
+  ],
+  "tickers": [],
+  "glossary": [
+   {
+    "term": "Totalitarian",
+    "definition": "A system of government that is centralized and dictatorial and requires complete subservience to the state.",
+    "example": "Cuba is described as a totalitarian state where only one political party is allowed."
+   },
+   {
+    "term": "Hard currency",
+    "definition": "A globally traded currency that is expected to remain stable and is accepted internationally as payment.",
+    "example": "Cuba relies on hard currency earned from overseas medical missions."
+   },
+   {
+    "term": "Regime change",
+    "definition": "The replacement of one government or administration with another, often by external force.",
+    "example": "The US is pushing for regime change in Cuba to force a transition to democracy."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "geopolitics",
+   "economic crisis",
+   "energy markets"
+  ],
+  "quality_note": "The report features WSJ journalists providing analysis based on US intelligence assessments and historical context, though predictions about regime change remain speculative.",
+  "worth_reading": true
+ }
+}

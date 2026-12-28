@@ -1,0 +1,97 @@
+{
+ "id": "planet-money-92c78ac313",
+ "source_id": "planet-money",
+ "source_name": "Planet Money",
+ "kind": "podcast",
+ "title": "The most economic holiday movie (Classic)",
+ "url": "https://www.npr.org/2026/12/25/nx-s1-6090506/wonderful-life-bank-run-movie-club",
+ "media_url": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/80732c8e-ae26-4acd-98b5-0192a41ff5cd/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=80732c8e-ae26-4acd-98b5-0192a41ff5cd&feed=hvWWWzRv&t=podcast&e=nx-s1-6090506&p=510289&d=1446&size=23143720",
+ "published": "2026-12-25",
+ "duration": 1446,
+ "digest_date": "2026-12-28",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "It's a Wonderful Life movie analysis",
+   "Bank run and building and loan mechanics",
+   "Copyright history and public domain status",
+   "Economic themes and historical context"
+  ],
+  "headline": "The economics of It's a Wonderful Life",
+  "tldr": "Planet Money hosts analyze the 1946 film It's a Wonderful Life, focusing on its depiction of bank runs and its unique history in the public domain. The discussion highlights how the film illustrates early community-based lending structures and the long-term economic impact of its copyright expiration.",
+  "key_points": [
+   {
+    "point": "Building and Loan associations functioned as mutual aid groups where members pooled funds to finance home construction.",
+    "why_it_matters": "Understanding these early structures explains why deposits were not immediately liquid and why bank runs occurred when members demanded cash simultaneously."
+   },
+   {
+    "point": "The film entered the public domain in 1974 due to a failure to renew its copyright, leading to its ubiquity on television.",
+    "why_it_matters": "This legal oversight transformed a commercial flop into a holiday staple, demonstrating how copyright status influences cultural longevity."
+   },
+   {
+    "point": "George Bailey's decision to forgo a $20,000 annual salary represents a significant opportunity cost to maintain his community-focused business.",
+    "why_it_matters": "It illustrates the trade-off between personal financial gain and social or ethical commitments."
+   },
+   {
+    "point": "The film's plot involving soybean plastics reflects the real-world industrial importance of the material during World War II.",
+    "why_it_matters": "It shows how specific technologies can be perceived as revolutionary in one era and become cultural punchlines in another."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "$18M",
+    "context": "The inflation-adjusted value of the $1 million George Bailey wished for in 1919."
+   },
+   {
+    "figure": "$420,000",
+    "context": "The inflation-adjusted value of the $20,000 annual salary offer George Bailey rejected in 1938."
+   },
+   {
+    "figure": "50 cents",
+    "context": "The amount on the dollar Mr. Potter offered to pay for Building and Loan shares during the bank run."
+   }
+  ],
+  "lesson": "When a business model relies on illiquid assets to fund long-term loans, it faces systemic risk if all depositors demand their capital simultaneously (a bank run), regardless of the institution's long-term solvency.",
+  "opinions_and_predictions": [
+   "Wayland Wong (Indicator host) notes that the film reads much darker and grimmer when viewed as an adult.",
+   "Kenny Malone (Planet Money host) argues that the film contains significant dead time that can be filled with economic trivia."
+  ],
+  "tickers": [],
+  "glossary": [
+   {
+    "term": "Bank run",
+    "definition": "A situation where many depositors withdraw their money from a bank simultaneously due to fears of insolvency.",
+    "example": "The crowd at the Building and Loan demanding their cash at once is a classic bank run."
+   },
+   {
+    "term": "Fractional reserve banking",
+    "definition": "A system where banks keep only a small portion of deposits as cash on hand, lending out the rest.",
+    "example": "George Bailey explains that the customers' money is not in a safe but is instead tied up in their neighbors' homes."
+   },
+   {
+    "term": "Public domain",
+    "definition": "Creative materials that are not protected by intellectual property laws, allowing anyone to use them freely.",
+    "example": "The film entered the public domain in 1974, allowing TV stations to broadcast it without paying royalties."
+   },
+   {
+    "term": "Opportunity cost",
+    "definition": "The potential benefit lost when choosing one alternative over another.",
+    "example": "George Bailey incurred a massive opportunity cost by turning down a high-paying job to run the Building and Loan."
+   },
+   {
+    "term": "Fiduciary",
+    "definition": "A person or entity legally obligated to act in the best interest of another party.",
+    "example": "The hosts discuss the fiduciary irresponsibility of leaving Uncle Billy in charge of the business."
+   }
+  ],
+  "level": "beginner",
+  "topics": [
+   "economics",
+   "film history",
+   "banking"
+  ],
+  "quality_note": "The hosts are journalists who provide historical context and economic analysis, though some commentary on the film's quality is subjective.",
+  "worth_reading": true
+ }
+}

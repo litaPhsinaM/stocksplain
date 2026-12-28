@@ -1,0 +1,124 @@
+{
+ "id": "wsj-whats-news-0f8208ecdb",
+ "source_id": "wsj-whats-news",
+ "source_name": "WSJ What's News",
+ "kind": "podcast",
+ "title": "The Stock Market Winners and Losers of 2026",
+ "url": "https://www.wsj.com/podcasts/whats-news",
+ "media_url": "https://dowjones.simplecastaudio.com/3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b/episodes/58be0c1c-b11e-4879-855e-ff67f9b20bd0/audio/128/default.mp3?aid=rss_feed&awCollectionId=3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b&awEpisodeId=58be0c1c-b11e-4879-855e-ff67f9b20bd0&feed=BA5QWI2p",
+ "published": "2026-12-27",
+ "duration": 2031,
+ "digest_date": "2026-12-28",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "2026 top and bottom S&P 500 stocks",
+   "Reflecting on 2026 investment mistakes",
+   "2027 market and economic forecasts"
+  ],
+  "headline": "2026 market winners and losers; 2027 economic outlook",
+  "tldr": "The panel reviews the top and bottom performing stocks of 2026, highlighting the volatility of biotech and semiconductor cycles. They also discuss lessons learned from their own failed predictions and offer forecasts for 2027 regarding the Fed, global debt, and private equity.",
+  "key_points": [
+   {
+    "point": "Moderna was the top S&P 500 performer, rising nearly 700% on cancer vaccine optimism.",
+    "why_it_matters": "It illustrates the feast-or-famine nature of biotech, where stock prices react violently to clinical trial news."
+   },
+   {
+    "point": "Semiconductor stocks like Sandisk and Micron saw massive gains but trade at low price-to-earnings (PE) multiples.",
+    "why_it_matters": "Low PE ratios in cyclical industries often signal the peak of a boom, as investors anticipate future profit declines."
+   },
+   {
+    "point": "The 'SASpocalypse' caused temporary sell-offs in software stocks like Intuit, driven by fears that AI would replace their services.",
+    "why_it_matters": "Market panic often creates buying opportunities for enterprise software companies that provide essential, reliable services."
+   },
+   {
+    "point": "Gold fell 15% in 2026, failing as a hedge against geopolitical conflict because interest rate sensitivity dominated market sentiment.",
+    "why_it_matters": "Investors often misjudge assets by applying historical patterns (like the 1970s) to current environments where Fed policy reacts differently."
+   },
+   {
+    "point": "Panelists predict a potential 2027 conflict between President Trump and the Fed over interest rate policy.",
+    "why_it_matters": "Political pressure on central bank independence can create significant market uncertainty and volatility."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "700%",
+    "context": "The approximate share price increase for Moderna in 2026."
+   },
+   {
+    "figure": "183%",
+    "context": "The share price increase for Sandisk in 2026."
+   },
+   {
+    "figure": "-15%",
+    "context": "The performance of gold for the year 2026."
+   },
+   {
+    "figure": "$2.8B",
+    "context": "The breakup fee Netflix received after the Warner Brothers Discovery deal collapsed."
+   }
+  ],
+  "lesson": "When an asset is highly cyclical, a low price-to-earnings multiple often signals the peak of profitability rather than a bargain, because the market expects earnings to revert to a long-term average.",
+  "opinions_and_predictions": [
+   "Aaron Back expects a serious falling out between President Trump and Kevin Warsh if the Fed raises rates twice more.",
+   "Spencer Jacob predicts that global fiscal debt issues will reach a breaking point in 2027, potentially worse than the 2011 crisis.",
+   "Telis Demos believes bonds could outperform stocks in 2027 if an AI correction occurs.",
+   "Miriam Gottfried predicts that private equity firms will continue to 'kick the can down the road' rather than selling portfolio companies in 2027."
+  ],
+  "tickers": [
+   "Moderna (MRNA)",
+   "Seagate (STX)",
+   "Sandisk (WDC)",
+   "Micron (MU)",
+   "Eli Lilly (LLY)",
+   "Palo Alto Networks (PANW)",
+   "Crowdstrike (CRWD)",
+   "Octa (OKTA)",
+   "Adobe (ADBE)",
+   "Intuit (INTU)",
+   "Coinbase (COIN)",
+   "Robinhood (HOOD)",
+   "FIS (FIS)",
+   "Reddit (RDDT)",
+   "Fair Isaac (FICO)",
+   "MSCI (MSCI)",
+   "Visa (V)",
+   "Warner Brothers Discovery",
+   "Netflix (NFLX)",
+   "Blackstone (BX)",
+   "Apollo (APO)"
+  ],
+  "glossary": [
+   {
+    "term": "Cyclical",
+    "definition": "Companies whose performance is tied to the ups and downs of the broader economy.",
+    "example": "Semiconductor companies are notoriously cyclical because they experience extreme booms and busts."
+   },
+   {
+    "term": "Price-to-Earnings (PE) Multiple",
+    "definition": "A ratio comparing a company's stock price to its earnings per share, used to value a stock.",
+    "example": "Sandisk had the cheapest PE multiple in the S&P 500, but panelists warned not to rely on it for chip stocks."
+   },
+   {
+    "term": "Leveraged Buyout (LBO)",
+    "definition": "The acquisition of another company using a significant amount of borrowed money to meet the cost of acquisition.",
+    "example": "The failed Warner Brothers Discovery deal was described as the largest leveraged buyout of all time."
+   },
+   {
+    "term": "Breakup Fee",
+    "definition": "A penalty paid by a company to a potential buyer if a merger or acquisition deal falls through.",
+    "example": "Netflix received a $2.8 billion breakup fee after the Warner Brothers deal collapsed."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "stock market",
+   "ai",
+   "interest rates",
+   "macroeconomics"
+  ],
+  "quality_note": "The source features financial journalists and editors discussing market performance and forecasts; while they provide context for stock moves, their predictions for 2027 are speculative.",
+  "worth_reading": true
+ }
+}

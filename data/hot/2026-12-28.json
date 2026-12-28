@@ -1,0 +1,377 @@
+{
+ "date": "2026-12-28",
+ "edition": "am",
+ "updated": "5:52 am ET",
+ "topics": [
+  {
+   "title": "United States launches precision airstrike on Cuban naval facility",
+   "explanation": "President Donald Trump announced that the U.S. carried out an overnight precision strike against a Cuban naval shipyard, alleging it was being used to build attack drones. The attack escalated geopolitical tensions, leading to drops in U.S. equity futures and boosting demand for the dollar.",
+   "why_it_matters": "Geopolitical escalations can trigger sudden market volatility as investors seek safety in assets like the U.S. dollar.",
+   "tickers": [],
+   "beat": "policy",
+   "headline_ids": [
+    "h6c9d5390",
+    "ha0e11766",
+    "h2cb36526",
+    "h7696787a"
+   ]
+  },
+  {
+   "title": "Singapore files criminal charges against Megaspeed over Nvidia chip transfers",
+   "explanation": "Singapore authorities have charged Megaspeed International with conspiring to fraudulently transfer 576 Nvidia-powered servers worth nearly $162 million. Prosecutors allege the servers were proceeds of crime, marking the first criminal charges related to the alleged illicit diversion of AI chips to China.",
+   "why_it_matters": "Enforcement against illicit hardware diversion can disrupt sales channels and create legal risk for major semiconductor suppliers.",
+   "tickers": [
+    "NVDA"
+   ],
+   "beat": "tech",
+   "headline_ids": [
+    "h99b52f9a",
+    "h1e5e5fc7",
+    "h25449720",
+    "hc3bf17ea"
+   ]
+  },
+  {
+   "title": "President Trump allows U.S. AI chip export controls to become law",
+   "explanation": "President Donald Trump announced he will let legislation restricting AI chip exports to China take effect without his signature. Trump voiced concerns that the bill could harm relations with Beijing, but noted it automatically becomes law within 10 days of receipt.",
+   "why_it_matters": "Export restrictions on advanced technology can heighten trade friction between major world economies and impact global supply networks.",
+   "tickers": [],
+   "beat": "policy",
+   "headline_ids": [
+    "h5fb0a309",
+    "h10510f02",
+    "he843ac42",
+    "h71303c72"
+   ]
+  },
+  {
+   "title": "Middle East tanker attacks push Iraq to revise crude delivery terms",
+   "explanation": "Iran has intensified attacks on commercial ships in the Persian Gulf and Strait of Hormuz, targeting multiple vessels and raising risks of energy market disruptions. In response, Iraq's state oil marketing company shifted to a port-delivery policy that places shipping liability onto buyers.",
+   "why_it_matters": "Risks to critical maritime shipping bottlenecks can elevate transport costs and put upward pressure on global crude oil prices.",
+   "tickers": [],
+   "beat": "energy",
+   "headline_ids": [
+    "h50a2eb83",
+    "hba6bf5f4",
+    "h292ed6f8"
+   ]
+  },
+  {
+   "title": "Wave of cyberattacks targets Asian commercial banks",
+   "explanation": "A series of cybersecurity incidents has hit financial institutions across Asia, including unauthorized account transfers at Maybank in Singapore and attacks on India's Bank of Maharashtra. Regional authorities and the Bank of Japan are urging commercial lenders to strengthen their digital infrastructure.",
+   "why_it_matters": "Increased cyber risks in banking can threaten consumer trust and force institutions to increase operational security spending.",
+   "tickers": [],
+   "beat": "tech",
+   "headline_ids": [
+    "h1bee1025",
+    "hdd3d542a",
+    "hf12bbce5"
+   ]
+  },
+  {
+   "title": "Bank of Japan cites weak yen as factor in rate hike decision",
+   "explanation": "Meeting records reveal that Bank of Japan board members viewed the weakening yen as a major inflation risk factor, contributing to their decision to raise interest rates. Thin year-end trading subsequently saw the Japanese currency slide toward 163 per dollar.",
+   "why_it_matters": "Central bank interest rate decisions and currency movements directly affect cross-border trade costs and international capital flows.",
+   "tickers": [],
+   "beat": "economy",
+   "headline_ids": [
+    "hb3eb1a70",
+    "he0feca08"
+   ]
+  }
+ ],
+ "headlines": {
+  "h6c9d5390": {
+   "id": "h6c9d5390",
+   "source": "Financial Times",
+   "beat": "world",
+   "title": "Trump says US has launched \u2018precision strike\u2019 on Cuba",
+   "blurb": "Cuban government says attack \u2018violates international law\u2019",
+   "url": "https://www.ft.com/content/ea06101e-e5c6-45a7-847b-5936f5a9525e?syn-25a6b1a6=1",
+   "published": "2026-12-28T10:30"
+  },
+  "h99b52f9a": {
+   "id": "h99b52f9a",
+   "source": "Bloomberg Markets",
+   "beat": "markets",
+   "title": "Megaspeed Charged in Singapore Probe of Nvidia Diversion",
+   "blurb": "Singapore has brought criminal charges against Megaspeed and granted the company\u2019s request for an eight-week extension before the next court hearing. (Source: Bloomberg)",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-28/megaspeed-charged-in-singapore-probe-of-nvidia-diversion-video",
+   "published": "2026-12-28T09:37"
+  },
+  "h1bee1025": {
+   "id": "h1bee1025",
+   "source": "Bloomberg Economics",
+   "beat": "economy",
+   "title": "BOJ Is Said to Urge Regional Banks to Ramp Up Cyber Responses",
+   "blurb": "Bank of Japan Governor Kazuo Ueda asked regional bank heads across the country to ramp up their responses to rising cybersecurity risks, according to people familiar with the matter.",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-28/bank-japan-kazuo-ueda-regional-banks-cybersecurity-data-ai",
+   "published": "2026-12-28T06:45"
+  },
+  "ha0e11766": {
+   "id": "ha0e11766",
+   "source": "CNBC",
+   "beat": "markets",
+   "title": "Trump says U.S. launched a \u2018precision strike\u2019 against Cuba",
+   "blurb": "Trump said a military facility in Cuba was used to build attack drones that could threaten the U.S., and warned of a more severe response if Cuba made offensive moves.",
+   "url": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
+   "published": "2026-12-28T10:33"
+  },
+  "h50a2eb83": {
+   "id": "h50a2eb83",
+   "source": "OilPrice.com",
+   "beat": "energy",
+   "title": "Iran Steps Up Attacks on Ships in the Middle East",
+   "blurb": "A total of seven vessels have come under attack in the Persian Gulf, the Strait of Hormuz, and the Gulf of Oman since December 24, as Iran continues to target oil shipments from the Middle East, keeping the market on alert about potential large supply disruptions. As of early\u2026",
+   "url": "https://oilprice.com/Energy/Energy-General/Iran-Steps-Up-Attacks-on-Ships-in-the-Middle-East.html",
+   "published": "2026-12-28T10:25"
+  },
+  "h2cb36526": {
+   "id": "h2cb36526",
+   "source": "Bloomberg Politics",
+   "beat": "policy",
+   "title": "US Launches 'Precision Strike' on Cuba",
+   "blurb": "The US launched airstrikes on a Cuban naval shipyard that officials said was producing attack drones. President Donald Trump said in a social media post the US had destroyed a facility in Havana and warned of \u201ca much more powerful and severe attack\u201d if Cuba makes any move\u2026",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-28/us-launches-precision-strike-on-cuba-video",
+   "published": "2026-12-28T09:12"
+  },
+  "h7696787a": {
+   "id": "h7696787a",
+   "source": "Bloomberg Markets",
+   "beat": "markets",
+   "title": "US Stock Futures Drop as China Curbs, Cuba Strike Hit Sentiment",
+   "blurb": "US equity futures fell after President Donald Trump said he won\u2019t block new legislation that curbs China\u2019s access to AI chips and on news that the US launched an airstrike on military sites in Cuba.",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-28/us-stock-futures-drop-as-china-curbs-cuba-strike-hit-sentiment",
+   "published": "2026-12-28T09:37"
+  },
+  "h5fb0a309": {
+   "id": "h5fb0a309",
+   "source": "BBC Business",
+   "beat": "world",
+   "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+   "blurb": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+   "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-28T08:29"
+  },
+  "hdd3d542a": {
+   "id": "hdd3d542a",
+   "source": "Bloomberg Technology",
+   "beat": "tech",
+   "title": "India Police Arrest Couple After Banks Face Rash of Cyberattacks",
+   "blurb": "Indian police have made arrests in connection with a cyberattack on state-run Bank of Maharashtra, one of several recent cybersecurity incidents at the nation\u2019s lenders that underscore the challenges of securing India\u2019s increasingly digital financial system.",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-28/india-police-arrest-shruti-mayur-bafna-banks-maharashtra-cyberattacks",
+   "published": "2026-12-28T06:19"
+  },
+  "h1e5e5fc7": {
+   "id": "h1e5e5fc7",
+   "source": "NPR Politics",
+   "beat": "policy",
+   "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
+   "blurb": "Megaspeed International, which is at the center of a U.S. investigation involving Nvidia, was charged Monday in Singapore with alleged fraudulent purchases and transfers of servers containing Nvidia chips.",
+   "url": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips",
+   "published": "2026-12-28T06:31"
+  },
+  "h25449720": {
+   "id": "h25449720",
+   "source": "CNBC",
+   "beat": "markets",
+   "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
+   "blurb": "Megaspeed was charged with conspiring to transfer 576 Nvidia-powered servers worth $161.84 million that prosecutors allege were proceeds of crime.",
+   "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+   "published": "2026-12-28T04:04"
+  },
+  "hba6bf5f4": {
+   "id": "hba6bf5f4",
+   "source": "OilPrice.com",
+   "beat": "energy",
+   "title": "Iraq Shifts the Risks of Hormuz Oil Shipments to Buyers",
+   "blurb": "Iraq has changed its oil marketing approach to get its oil to buyers, adopting a port-delivery approach that places more responsibility for the transportation of the fuel on the buyer. Under the new policy, Iraq\u2019s SOMO, the state oil marketing company, will shift the\u2026",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/Iraq-Shifts-the-Risks-of-Hormuz-Oil-Shipments-to-Buyers.html",
+   "published": "2026-12-28T08:50"
+  },
+  "hb3eb1a70": {
+   "id": "hb3eb1a70",
+   "source": "Bloomberg Economics",
+   "beat": "economy",
+   "title": "BOJ Flagged Concerns Over Weak Yen During December Meeting",
+   "blurb": "The Bank of Japan\u2019s brief record of its latest policy meeting indicated several board members saw the weak yen as a risk factor for rising prices, signaling it was one reason the central bank raised rates.",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-28/boj-flagged-concerns-over-weak-yen-during-december-meeting",
+   "published": "2026-12-28T02:16"
+  },
+  "hc3bf17ea": {
+   "id": "hc3bf17ea",
+   "source": "Bloomberg Technology",
+   "beat": "tech",
+   "title": "Megaspeed Charged by Singapore for Smuggling Nvidia Chips",
+   "blurb": "Singapore on Monday became the first country to bring criminal charges against Megaspeed International Pte, signaling the city-state\u2019s resolve to clamp down on the smuggling of Nvidia Corp.\u2019s AI chips to China.",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-28/megaspeed-granted-until-february-to-process-criminal-charges",
+   "published": "2026-12-28T02:29"
+  },
+  "h292ed6f8": {
+   "id": "h292ed6f8",
+   "source": "OilPrice.com",
+   "beat": "energy",
+   "title": "Oil Prices Hold Steady as US Pushes for Direct Talks With Iran",
+   "blurb": "Crude oil prices were little changed on Monday following a Reuters report citing an Iranian government official as saying U.S. Vice President JD Vance had proposed restarting direct peace talks. At the time of writing, Brent crude was trading at $90.75 per barrel, down 0.06%,\u2026",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Hold-Steady-as-US-Pushes-for-Direct-Talks-With-Iran.html",
+   "published": "2026-12-28T05:55"
+  },
+  "hf12bbce5": {
+   "id": "hf12bbce5",
+   "source": "Bloomberg Technology",
+   "beat": "tech",
+   "title": "Maybank Singapore Cyberhack Triggers Unauthorized Transfers",
+   "blurb": "Malayan Banking Bhd\u2019s web banking platform in Singapore suffered a cybersecurity incident that saw unauthorized transfers from customer accounts, the latest in a wave of cyber attacks targeting Asian lenders.",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-27/maybank-singapore-cyberattack-triggers-unauthorized-transfers",
+   "published": "2026-12-27T23:54"
+  },
+  "h10510f02": {
+   "id": "h10510f02",
+   "source": "CNBC",
+   "beat": "markets",
+   "title": "Trump says he will let export-control bill become law without his signature",
+   "blurb": "If Trump neither signs the chip export bill nor vetoes it within 10 days of receiving the legislation, the bill automatically becomes law.",
+   "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+   "published": "2026-12-27T22:58"
+  },
+  "he843ac42": {
+   "id": "he843ac42",
+   "source": "Financial Times",
+   "beat": "world",
+   "title": "Trump will not sign China export controls bill but says it will become law",
+   "blurb": "President reverses pledge to sign legislation, saying it is \u2018bad and dangerous\u2019 for the US",
+   "url": "https://www.ft.com/content/120bf049-ffde-40fb-bb4c-41c19b6a989d?syn-25a6b1a6=1",
+   "published": "2026-12-27T23:35"
+  },
+  "h71303c72": {
+   "id": "h71303c72",
+   "source": "Bloomberg Politics",
+   "beat": "policy",
+   "title": "Trump to Let China Chip Curbs Become Law, Risking Trade Truce",
+   "blurb": "President Donald Trump signaled he\u2019ll allow new restrictions on China\u2019s ability to access artificial intelligence chips to become law, raising the prospect of a new round of trade hostilities between the world\u2019s largest economies.",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-27/trump-signals-he-ll-allow-china-chip-restrictions-to-take-effect",
+   "published": "2026-12-27T21:40"
+  },
+  "he0feca08": {
+   "id": "he0feca08",
+   "source": "Bloomberg Markets",
+   "beat": "markets",
+   "title": "Yen Slides Toward 163 Per Dollar In Thin Trading, Cuba Strike",
+   "blurb": "The yen slid to its weakest level since July, when Japanese and US authorities stepped in to support the currency, as thin year-end liquidity exacerbated moves in the foreign-exchange market and investors stayed on alert for official intervention.",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-28/japanese-yen-slides-to-weakest-since-july-thin-holiday-trading",
+   "published": "2026-12-28T07:02"
+  }
+ },
+ "latest": [
+  {
+   "id": "h2ff42141",
+   "source": "CNBC",
+   "beat": "markets",
+   "title": "Stock futures fall at start of final trading week of 2026 as traders weigh Cuba strike: Live updates",
+   "blurb": "Inflation worries continue to weigh on the U.S. market, while legislation to tighten tech curbs on China could stoke tensions between the top two economies.",
+   "url": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html",
+   "published": "2026-12-28T10:47"
+  },
+  {
+   "id": "ha0e11766",
+   "source": "CNBC",
+   "beat": "markets",
+   "title": "Trump says U.S. launched a \u2018precision strike\u2019 against Cuba",
+   "blurb": "Trump said a military facility in Cuba was used to build attack drones that could threaten the U.S., and warned of a more severe response if Cuba made offensive moves.",
+   "url": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
+   "published": "2026-12-28T10:33"
+  },
+  {
+   "id": "he3ec1d91",
+   "source": "OilPrice.com",
+   "beat": "energy",
+   "title": "Trump Attacks Cuba After Nearly a Year of Oil Blockade",
+   "blurb": "President Donald Trump launched military strikes on Cuba early Monday, nearly a year after Washington cut off the island's access to Venezuelan oil and began pressuring other countries to halt fuel shipments in an effort to force political change in Havana. Trump claimed the\u2026",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/Trump-Attacks-Cuba-After-Nearly-a-Year-of-Oil-Blockade.html",
+   "published": "2026-12-28T10:31"
+  },
+  {
+   "id": "h810c4c16",
+   "source": "WSJ Markets",
+   "beat": "markets",
+   "title": "The Investing Calls I Got Right\u2014and Wrong\u2014and What It Means for the Year Ahead",
+   "blurb": "Three big investment calls mattered in 2026: Recognize the AI bubble, recognize the gold bubble and buy the dollar.",
+   "url": "https://www.wsj.com/finance/stocks/the-investing-calls-i-got-rightand-wrongand-what-it-means-for-the-year-ahead-bbb0361f?mod=rss_markets_main",
+   "published": "2026-12-28T10:30"
+  },
+  {
+   "id": "h82bfa97f",
+   "source": "WSJ Markets",
+   "beat": "markets",
+   "title": "These Chip Stocks Offer AI Rewards Without All the Risk",
+   "blurb": "The use of old-school, analog chips is growing fast in cars, medical devices and smartphones.",
+   "url": "https://www.wsj.com/tech/these-chip-stocks-offer-ai-rewards-without-all-the-risk-d2676836?mod=rss_markets_main",
+   "published": "2026-12-28T10:30"
+  },
+  {
+   "id": "hfa29deab",
+   "source": "WSJ Markets",
+   "beat": "markets",
+   "title": "Munis Are Now Offering Stock-Like Returns\u2014at a Fraction of the Risk",
+   "blurb": "Yields are the highest in nearly 20 years, offering returns rivaling the stock market.",
+   "url": "https://www.wsj.com/finance/investing/munis-are-now-offering-stock-like-returnsat-a-fraction-of-the-risk-ecb7af88?mod=rss_markets_main",
+   "published": "2026-12-28T10:30"
+  },
+  {
+   "id": "habcdc15b",
+   "source": "MarketWatch",
+   "beat": "markets",
+   "title": "My brother took in our father \u2014 now he\u2019s evicting my sisters from our family home. What can I do?",
+   "blurb": "\u201cHe has given them until March 2027 to move out.\u201d",
+   "url": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
+   "published": "2026-12-28T10:30"
+  },
+  {
+   "id": "h6c9d5390",
+   "source": "Financial Times",
+   "beat": "world",
+   "title": "Trump says US has launched \u2018precision strike\u2019 on Cuba",
+   "blurb": "Cuban government says attack \u2018violates international law\u2019",
+   "url": "https://www.ft.com/content/ea06101e-e5c6-45a7-847b-5936f5a9525e?syn-25a6b1a6=1",
+   "published": "2026-12-28T10:30"
+  },
+  {
+   "id": "h50a2eb83",
+   "source": "OilPrice.com",
+   "beat": "energy",
+   "title": "Iran Steps Up Attacks on Ships in the Middle East",
+   "blurb": "A total of seven vessels have come under attack in the Persian Gulf, the Strait of Hormuz, and the Gulf of Oman since December 24, as Iran continues to target oil shipments from the Middle East, keeping the market on alert about potential large supply disruptions. As of early\u2026",
+   "url": "https://oilprice.com/Energy/Energy-General/Iran-Steps-Up-Attacks-on-Ships-in-the-Middle-East.html",
+   "published": "2026-12-28T10:25"
+  },
+  {
+   "id": "h846de689",
+   "source": "Bloomberg Politics",
+   "beat": "policy",
+   "title": "Putin and Slovakia\u2019s Fico Meet in Moscow in Rare EU Leader Visit",
+   "blurb": "Russian President Vladimir Putin met with Slovak Prime Minister Robert Fico in Moscow on Monday, state-run Tass news service reported, marking a rare visit by a European Union leader since the 2022 full-scale invasion of Ukraine.",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-28/putin-and-slovakia-s-fico-meet-in-moscow-in-rare-eu-leader-visit",
+   "published": "2026-12-28T10:15"
+  },
+  {
+   "id": "h3ef41606",
+   "source": "MarketWatch",
+   "beat": "markets",
+   "title": "Check out the holiday decor of Jonathan Scott\u2019s and Zooey Deschanel\u2019s $9.5 million L.A. home",
+   "blurb": "\u201cProperty Brothers\u201d star Jonathan Scott has opened the doors of the Los Angeles home he shares with fianc\u00e9, Zooey Deschanel, to show off the couple\u2019s lavish Christmas decorations.",
+   "url": "https://www.marketwatch.com/story/check-out-the-holiday-decor-of-jonathan-scotts-and-zooey-deschanels-9-5-million-l-a-home-4aa5e4e8?mod=mw_rss_topstories",
+   "published": "2026-12-28T10:02"
+  },
+  {
+   "id": "hcdce88aa",
+   "source": "OilPrice.com",
+   "beat": "energy",
+   "title": "$80 Oil Could Be the New Normal in 2027",
+   "blurb": "Brent Crude prices could remain in the $80 to $90 per barrel range in 2027 if the tense stalemate in the Iran war continues through most of next year, Vandana Hari, founder of Vanda Insights, told CNBC on Monday. If flows normalize, Brent would not dip much lower than current\u2026",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/80-Oil-Could-Be-the-New-Normal-in-2027.html",
+   "published": "2026-12-28T10:00"
+  }
+ ],
+ "feeds": 27,
+ "scanned": 129
+}

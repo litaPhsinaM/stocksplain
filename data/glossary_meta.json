@@ -180,6 +180,12 @@
  "asset allocation etf": {
   "topic": "stocks"
  },
+ "asset class": {
+  "topic": "stocks"
+ },
+ "asset-light": {
+  "topic": "companies"
+ },
  "assets": {
   "topic": "companies"
  },
@@ -226,6 +232,9 @@
   "topic": "companies"
  },
  "balloon payment": {
+  "topic": "banking"
+ },
+ "bank run": {
   "topic": "banking"
  },
  "baroque": {
@@ -297,6 +306,9 @@
  "blockbuster": {
   "topic": "other"
  },
+ "blunt instrument": {
+  "topic": "policy"
+ },
  "board of directors": {
   "topic": "companies"
  },
@@ -323,6 +335,9 @@
  },
  "breakout / false breakout": {
   "topic": "trading"
+ },
+ "breakup fee": {
+  "topic": "companies"
  },
  "brief": {
   "topic": "other"
@@ -843,6 +858,9 @@
  "distillation": {
   "topic": "other"
  },
+ "distressed debt": {
+  "topic": "bonds"
+ },
  "diversification": {
   "topic": "stocks"
  },
@@ -1013,6 +1031,10 @@
  "eps estimates": {
   "topic": "companies"
  },
+ "equal weight s&p": {
+  "topic": "stocks",
+  "same_as": "equal weight s&p 500"
+ },
  "equal weight s&p 500": {
   "topic": "stocks"
  },
@@ -1145,6 +1167,9 @@
  "financial literacy": {
   "topic": "personal"
  },
+ "financial nihilism": {
+  "topic": "other"
+ },
  "fintech": {
   "topic": "tech"
  },
@@ -1210,6 +1235,9 @@
  },
  "forward price-to-earnings ratio": {
   "topic": "companies"
+ },
+ "fractional reserve banking": {
+  "topic": "banking"
  },
  "franchisee": {
   "topic": "companies"
@@ -1302,6 +1330,9 @@
   "topic": "policy",
   "same_as": "subpoena"
  },
+ "greater fool theory": {
+  "topic": "trading"
+ },
  "grid": {
   "topic": "energy"
  },
@@ -1345,6 +1376,9 @@
   "topic": "other"
  },
  "happiness economics": {
+  "topic": "economy"
+ },
+ "hard currency": {
   "topic": "economy"
  },
  "hard fork": {
@@ -1484,6 +1518,9 @@
  },
  "impossible trinity": {
   "topic": "economy"
+ },
+ "impresario": {
+  "topic": "other"
  },
  "inclusionary zoning": {
   "topic": "policy"
@@ -1666,9 +1703,16 @@
  "leverage": {
   "topic": "trading"
  },
+ "leveraged": {
+  "topic": "trading"
+ },
  "leveraged buyout": {
   "topic": "companies",
   "same_as": "buyout"
+ },
+ "leveraged buyout (lbo)": {
+  "topic": "companies",
+  "same_as": "leveraged buyout"
  },
  "leveraged etf": {
   "topic": "stocks"
@@ -1860,6 +1904,9 @@
  "monetary policy": {
   "topic": "economy"
  },
+ "money view": {
+  "topic": "economy"
+ },
  "monoculture": {
   "topic": "other"
  },
@@ -1908,10 +1955,17 @@
  "multiple expansion": {
   "topic": "stocks"
  },
+ "muni bonds": {
+  "topic": "bonds",
+  "same_as": "municipal bond"
+ },
  "municipal bond": {
   "topic": "bonds"
  },
  "munitions": {
+  "topic": "other"
+ },
+ "musicologist": {
   "topic": "other"
  },
  "mutual company": {
@@ -2004,6 +2058,9 @@
  },
  "norad": {
   "topic": "other"
+ },
+ "nowcast": {
+  "topic": "economy"
  },
  "nuclear fusion": {
   "topic": "energy"
@@ -2235,6 +2292,10 @@
  "price target": {
   "topic": "stocks"
  },
+ "price-to-earnings (pe) multiple": {
+  "topic": "stocks",
+  "same_as": "p/e ratio"
+ },
  "price-to-sales ratio": {
   "topic": "stocks"
  },
@@ -2294,6 +2355,9 @@
  },
  "public benefit corporation (pbc)": {
   "topic": "companies"
+ },
+ "public domain": {
+  "topic": "policy"
  },
  "public utility commission": {
   "topic": "policy"
@@ -2427,6 +2491,9 @@
  },
  "refining capacity": {
   "topic": "energy"
+ },
+ "regime change": {
+  "topic": "policy"
  },
  "regulatory capture": {
   "topic": "policy"
@@ -2717,6 +2784,9 @@
  "sortition": {
   "topic": "other"
  },
+ "south sea bubble": {
+  "topic": "trading"
+ },
  "sovereign ai": {
   "topic": "tech"
  },
@@ -2731,6 +2801,9 @@
  },
  "speculative assets": {
   "topic": "stocks"
+ },
+ "speculative boom": {
+  "topic": "trading"
  },
  "speculative selling": {
   "topic": "trading"
@@ -2764,6 +2837,9 @@
  },
  "step-up basis": {
   "topic": "policy"
+ },
+ "sticky inflation": {
+  "topic": "economy"
  },
  "stimulus": {
   "topic": "other"
@@ -2914,6 +2990,9 @@
  },
  "total return swap": {
   "topic": "trading"
+ },
+ "totalitarian": {
+  "topic": "policy"
  },
  "tracking cookie": {
   "topic": "tech"
