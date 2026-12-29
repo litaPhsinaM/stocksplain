@@ -1,0 +1,95 @@
+{
+ "id": "indicator-6150fee091",
+ "source_id": "indicator",
+ "source_name": "The Indicator from Planet Money",
+ "kind": "podcast",
+ "title": "Why are fewer Americans working the night shift? (Encore)",
+ "url": "https://www.npr.org/2026/12/29/nx-s1-6081541/why-are-fewer-americans-working-the-night-shift-encore",
+ "media_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/915c66ea-cf18-407d-968e-18bcc03dadc1/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=915c66ea-cf18-407d-968e-18bcc03dadc1&feed=IFy3imsg&t=podcast&e=nx-s1-6081541&p=510325&d=523&size=8378914",
+ "published": "2026-12-29",
+ "duration": 523,
+ "digest_date": "2026-12-29",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "Decline of US night shift workers",
+   "Economic research on night work trends",
+   "Reasons for night shift pay premiums",
+   "Structural shifts in the US economy",
+   "Worker preferences for daytime schedules"
+  ],
+  "headline": "US night shift work declines as education and economy shift",
+  "tldr": "Over the last 50 years, the share of Americans working night shifts has dropped significantly. Economists attribute this trend to rising education levels, a shift from manufacturing to service jobs, and a general worker preference for daytime hours.",
+  "key_points": [
+   {
+    "point": "There has been a 25% or more decline in night shift workers during the 10:00 p.m. to 5:00 a.m. window over the last 50 years.",
+    "why_it_matters": "This shift reflects broader changes in the American workforce, including higher education levels and a move away from manufacturing."
+   },
+   {
+    "point": "The US economy has transitioned from 27% manufacturing employment in 1973 to 13% today, while college degree attainment rose from 16% to 46%.",
+    "why_it_matters": "Structural economic changes and increased education provide workers with more opportunities, reducing the necessity to accept undesirable night hours."
+   },
+   {
+    "point": "Night shift workers often receive a pay premium of $1 to $2 per hour to compensate for the undesirable schedule.",
+    "why_it_matters": "Employers must pay more to attract workers to night shifts because, as workers get wealthier, their willingness to work non-traditional hours decreases."
+   },
+   {
+    "point": "Dan Hammermesh notes that US night shift pay premiums are smaller than in countries like Poland or Cambodia due to lower unionization rates.",
+    "why_it_matters": "The US labor market relies heavily on supply and demand, where workers often trade higher wages for the benefits of a daytime schedule."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "25%",
+    "context": "The estimated decline in workers during the 10:00 p.m. to 5:00 a.m. time frame over the last 50 years."
+   },
+   {
+    "figure": "27%",
+    "context": "The share of the US workforce employed in manufacturing in 1973."
+   },
+   {
+    "figure": "13%",
+    "context": "The share of the US workforce employed in manufacturing today."
+   },
+   {
+    "figure": "16%",
+    "context": "The percentage of US workers with a college degree in 1973."
+   },
+   {
+    "figure": "46%",
+    "context": "The percentage of US workers with a college degree today."
+   }
+  ],
+  "lesson": "When labor supply for undesirable tasks decreases due to rising wealth or education, employers must increase compensation (the wage premium) to attract workers, unless they can automate the task or shift the work to daytime hours.",
+  "opinions_and_predictions": [
+   "Dan Hammermesh (Economist) believes that night work is generally undesirable, as evidenced by the fact that it is disproportionately performed by low-educated, very young, or very old workers."
+  ],
+  "tickers": [],
+  "glossary": [
+   {
+    "term": "Labor market",
+    "definition": "The arena where workers seek jobs and employers seek to hire people.",
+    "example": "The economists studied the labor market to see how many people work at night."
+   },
+   {
+    "term": "Pay premium",
+    "definition": "Extra money paid to a worker to compensate for difficult or undesirable working conditions.",
+    "example": "Night shift workers often get a $2 per hour pay premium."
+   },
+   {
+    "term": "Unionization rate",
+    "definition": "The percentage of the workforce that belongs to labor unions, which negotiate wages and conditions.",
+    "example": "Lower unionization rates in the US contribute to smaller night shift pay premiums compared to other countries."
+   }
+  ],
+  "level": "beginner",
+  "topics": [
+   "labor market",
+   "economics",
+   "wages"
+  ],
+  "quality_note": "The content is based on historical BLS and census data analyzed by academic economists, supplemented by personal accounts from workers.",
+  "worth_reading": true
+ }
+}

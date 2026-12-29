@@ -36,6 +36,9 @@
  "active management": {
   "topic": "stocks"
  },
+ "active share": {
+  "topic": "stocks"
+ },
  "activist investor": {
   "topic": "stocks"
  },
@@ -159,6 +162,9 @@
  "apec": {
   "topic": "policy"
  },
+ "appropriators": {
+  "topic": "policy"
+ },
  "arbitrage": {
   "topic": "trading"
  },
@@ -212,6 +218,9 @@
  },
  "backers": {
   "topic": "companies"
+ },
+ "backfill": {
+  "topic": "other"
  },
  "backlog": {
   "topic": "companies"
@@ -404,6 +413,9 @@
  "capital gain": {
   "topic": "personal"
  },
+ "capital goods": {
+  "topic": "economy"
+ },
  "capital rules (capex)": {
   "topic": "companies",
   "same_as": "capex"
@@ -463,6 +475,9 @@
  },
  "churn rate": {
   "topic": "companies"
+ },
+ "churning": {
+  "topic": "trading"
  },
  "cigar butt": {
   "topic": "stocks",
@@ -776,6 +791,9 @@
   "topic": "crypto"
  },
  "decumulation": {
+  "topic": "personal"
+ },
+ "deductible": {
   "topic": "personal"
  },
  "deepfake": {
@@ -1313,8 +1331,14 @@
  "glp-1": {
   "topic": "tech"
  },
+ "glp-1 drugs": {
+  "topic": "other"
+ },
  "golden cross / death cross": {
   "topic": "trading"
+ },
+ "goodhart's law": {
+  "topic": "economy"
  },
  "governance": {
   "topic": "companies",
@@ -1332,6 +1356,9 @@
  },
  "greater fool theory": {
   "topic": "trading"
+ },
+ "green hushing": {
+  "topic": "policy"
  },
  "grid": {
   "topic": "energy"
@@ -1676,6 +1703,9 @@
  "labor force participation rate": {
   "topic": "economy"
  },
+ "labor market": {
+  "topic": "economy"
+ },
  "lagging indicator": {
   "topic": "economy"
  },
@@ -1861,6 +1891,9 @@
  "medicare": {
   "topic": "policy"
  },
+ "medicare advantage": {
+  "topic": "personal"
+ },
  "meme stock": {
   "topic": "stocks"
  },
@@ -1876,6 +1909,9 @@
  "microtransactions": {
   "topic": "tech"
  },
+ "mid-term elections": {
+  "topic": "policy"
+ },
  "midstream": {
   "topic": "energy"
  },
@@ -1884,6 +1920,9 @@
  },
  "moat": {
   "topic": "companies"
+ },
+ "model portfolio": {
+  "topic": "stocks"
  },
  "modern monetary theory": {
   "topic": "economy"
@@ -2135,6 +2174,9 @@
  "overfitting": {
   "topic": "trading"
  },
+ "overjustification effect": {
+  "topic": "other"
+ },
  "oversubscribed": {
   "topic": "stocks"
  },
@@ -2156,6 +2198,9 @@
  },
  "pass-through entity": {
   "topic": "policy"
+ },
+ "pay premium": {
+  "topic": "economy"
  },
  "pce": {
   "topic": "economy",
@@ -2416,6 +2461,9 @@
  },
  "ransomware": {
   "topic": "tech"
+ },
+ "rare earth minerals": {
+  "topic": "energy"
  },
  "rare earths": {
   "topic": "energy"
@@ -2850,6 +2898,9 @@
  "stranded capital": {
   "topic": "energy"
  },
+ "strategic ambiguity": {
+  "topic": "policy"
+ },
  "strategic asset allocation": {
   "topic": "stocks"
  },
@@ -2904,6 +2955,10 @@
  },
  "tactical asset allocation": {
   "topic": "stocks"
+ },
+ "tactical asset allocation (taa)": {
+  "topic": "stocks",
+  "same_as": "tactical asset allocation"
  },
  "tail risk": {
   "topic": "trading"
@@ -2997,6 +3052,9 @@
  "tracking cookie": {
   "topic": "tech"
  },
+ "trade deficit": {
+  "topic": "economy"
+ },
  "trade surplus": {
   "topic": "economy"
  },
@@ -3062,6 +3120,9 @@
  "underwriting income": {
   "topic": "banking"
  },
+ "unionization rate": {
+  "topic": "economy"
+ },
  "unit labor costs": {
   "topic": "economy"
  },
@@ -3117,6 +3178,9 @@
  "value premium": {
   "topic": "stocks"
  },
+ "variable ratio reinforcement": {
+  "topic": "other"
+ },
  "vendor financing": {
   "topic": "banking"
  },
@@ -3124,6 +3188,9 @@
   "topic": "stocks"
  },
  "vertical integration": {
+  "topic": "companies"
+ },
+ "vertically integrated": {
   "topic": "companies"
  },
  "veto": {
@@ -3172,6 +3239,9 @@
  },
  "wage-price spiral": {
   "topic": "economy"
+ },
+ "war powers resolution": {
+  "topic": "policy"
  },
  "water rights": {
   "topic": "energy"

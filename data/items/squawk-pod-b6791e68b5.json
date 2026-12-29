@@ -1,0 +1,101 @@
+{
+ "id": "squawk-pod-b6791e68b5",
+ "source_id": "squawk-pod",
+ "source_name": "Squawk Pod (CNBC)",
+ "kind": "podcast",
+ "title": "Precision Strike in Cuba & AI Chip Export Controls",
+ "url": "https://www.cnbc.com",
+ "media_url": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/2abef7ca-625f-4c74-9157-968d7da67c81/episodes/50c88050-4409-4a41-86a1-f412744dc633/audio/128/default.mp3?aid=rss_feed&awCollectionId=2abef7ca-625f-4c74-9157-968d7da67c81&awEpisodeId=50c88050-4409-4a41-86a1-f412744dc633&feed=VHAcgaw_",
+ "published": "2026-12-28",
+ "duration": 2904,
+ "digest_date": "2026-12-29",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "US precision strike on Cuba",
+   "US-China AI chip export controls",
+   "Singapore charges in chip smuggling case",
+   "US industrial policy and rare earths"
+  ],
+  "headline": "US strikes Cuba drone facility; Trump blocks AI chip export bill",
+  "tldr": "President Trump ordered a precision strike on a Cuban naval facility to destroy attack drones, citing national security threats. Simultaneously, a bipartisan bill restricting advanced AI chip exports to China will become law without the President's signature due to his concerns over potential trade retaliation.",
+  "key_points": [
+   {
+    "point": "The US conducted a precision strike in Havana, Cuba, targeting a marine facility and naval shipyard housing attack drones.",
+    "why_it_matters": "The action escalates pressure on the Cuban government, which the US has designated a state sponsor of terrorism."
+   },
+   {
+    "point": "President Trump declined to sign a bipartisan bill restricting advanced AI chip exports to China, though it will become law regardless.",
+    "why_it_matters": "The President fears the legislation could trigger a trade war, specifically regarding China's control over rare earth minerals essential for US manufacturing."
+   },
+   {
+    "point": "Singapore authorities filed the first criminal charges against a company for allegedly smuggling servers to China using falsified end-user certificates.",
+    "why_it_matters": "This highlights the difficulty of enforcing export controls and the ongoing global effort to prevent advanced technology from reaching restricted military programs."
+   },
+   {
+    "point": "Congressman Mario Diaz-Balart stated that current US policy aims to enforce laws requiring democratic reforms in Cuba, including free elections and the release of political prisoners.",
+    "why_it_matters": "This clarifies the long-term political objective behind the increased economic and military pressure on the Cuban regime."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "90 miles",
+    "context": "The distance between the United States and Cuba, cited as a key factor in the national security threat posed by the island."
+   },
+   {
+    "figure": "68 years",
+    "context": "The duration of the current political system in Cuba, which the US government describes as oppressive."
+   },
+   {
+    "figure": "$10,000",
+    "context": "The entry-level price point for certain Chinese electric vehicles, which are currently restricted from the US market."
+   }
+  ],
+  "lesson": "When a nation's supply chain relies on a geopolitical rival for critical raw materials, the rival gains leverage to retaliate against trade restrictions, creating a strategic dependency that limits policy options.",
+  "opinions_and_predictions": [
+   "Michelle Caruso-Cabrera (CNBC contributor) believes the strike is part of a consistent pressure campaign to force market reforms in Cuba.",
+   "Congressman Mario Diaz-Balart (R-FL) argues that the administration is correctly enforcing existing US law regarding regime change in Cuba.",
+   "Stephen Witt (author) predicts that China will eventually develop its own advanced chip-making capabilities despite current US export restrictions.",
+   "Joe Kernen (CNBC host) suggests that the strike may be a distraction from domestic political issues, referencing the 'wag the dog' concept."
+  ],
+  "tickers": [
+   "Nvidia (NVDA)",
+   "Huawei",
+   "BYD",
+   "Ford (F)",
+   "ASML (ASML)"
+  ],
+  "glossary": [
+   {
+    "term": "Export control",
+    "definition": "Government regulations that restrict the shipment of certain goods or technologies to foreign countries for national security or foreign policy reasons.",
+    "example": "The new bill restricts the export of advanced AI chips to China."
+   },
+   {
+    "term": "Rare earth minerals",
+    "definition": "A group of 17 chemical elements essential for high-tech manufacturing, including magnets used in electric vehicles and defense systems.",
+    "example": "China controls the supply of rare earth minerals, which the US needs for manufacturing."
+   },
+   {
+    "term": "Vertically integrated",
+    "definition": "A business model where a company owns or controls its entire supply chain, from raw materials to the final product.",
+    "example": "The debate centers on whether China should have a vertically integrated AI supply chain."
+   },
+   {
+    "term": "Strategic ambiguity",
+    "definition": "A policy of intentionally maintaining uncertainty about a government's intentions or actions to deter adversaries.",
+    "example": "The US has historically maintained strategic ambiguity regarding its defense of Taiwan."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "geopolitics",
+   "trade policy",
+   "semiconductors",
+   "cuba"
+  ],
+  "quality_note": "The source features a mix of reported news, political commentary from a Congressman, and analysis from a journalist, though some segments contain speculative political framing.",
+  "worth_reading": true
+ }
+}

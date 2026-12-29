@@ -1,0 +1,94 @@
+{
+ "id": "wsj-whats-news-e235df4e4b",
+ "source_id": "wsj-whats-news",
+ "source_name": "WSJ What's News",
+ "kind": "podcast",
+ "title": "The U.S. Strikes Cuba. Is There More to Come?",
+ "url": "https://www.wsj.com/podcasts/whats-news",
+ "media_url": "https://dowjones.simplecastaudio.com/3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b/episodes/6959c3b8-b18c-40ff-aaf7-325ba2012174/audio/128/default.mp3?aid=rss_feed&awCollectionId=3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b&awEpisodeId=6959c3b8-b18c-40ff-aaf7-325ba2012174&feed=BA5QWI2p",
+ "published": "2026-12-28",
+ "duration": 984,
+ "digest_date": "2026-12-29",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "US air strike on Cuba",
+   "Singapore charges Mega Speed over chip transfers",
+   "Rising US health insurance costs in 2027"
+  ],
+  "headline": "US strikes Cuban shipyard; health insurance costs surge",
+  "tldr": "The US conducted an air strike on a Cuban naval shipyard, citing threats from drone and missile programs, though officials expressed skepticism about the severity of the threat. Meanwhile, rising healthcare costs are pressuring employers and individuals, prompting political debate over potential reforms.",
+  "key_points": [
+   {
+    "point": "The US military conducted a precision strike on a Cuban naval shipyard to eliminate alleged drone and missile programs.",
+    "why_it_matters": "This marks the first direct military confrontation between the two nations, raising questions about potential escalation or diplomatic fallout."
+   },
+   {
+    "point": "Singapore is charging Mega Speed International with illegally transferring over $160 million in servers containing Nvidia chips.",
+    "why_it_matters": "This highlights the ongoing legal and regulatory challenges surrounding the enforcement of US export controls on advanced AI hardware."
+   },
+   {
+    "point": "Employer-provided health insurance for a family now costs over $28,000 annually, leading businesses to trim workforces or reduce hiring.",
+    "why_it_matters": "Rising healthcare costs act as a drag on corporate hiring and wage growth, creating significant economic pressure for both employers and employees."
+   },
+   {
+    "point": "Individual market enrollment dropped 21% as of September versus a year earlier, partly due to reduced federal subsidies.",
+    "why_it_matters": "Decreased insurance coverage often leads to delayed care and more expensive emergency room visits later, impacting overall public health costs."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "$160 million",
+    "context": "The value of servers with Nvidia chips that Mega Speed is accused of illegally transferring."
+   },
+   {
+    "figure": "$28,000",
+    "context": "The annual cost to cover a family through employer-provided health insurance."
+   },
+   {
+    "figure": "-21%",
+    "context": "The drop in individual market health insurance enrollment as of September versus a year earlier."
+   }
+  ],
+  "lesson": "When healthcare costs rise, businesses often prioritize benefit expenses over wage growth or headcount expansion, illustrating how non-wage compensation impacts labor market dynamics.",
+  "opinions_and_predictions": [
+   "Vera Bergenruen (WSJ) notes that US intelligence officials have publicly presented little evidence that Cuba intended to attack the United States.",
+   "Ana Wilde Matthews (WSJ) suggests that if Medicare for all evolves into a 'Medicare advantage for all' model, it could create new business opportunities for private insurance companies.",
+   "Sabrina Siddiqui (WSJ) predicts that healthcare reform in 2027 may involve 'unlikely bedfellows' in Congress, such as Senators Josh Hawley and Elizabeth Warren, who have co-sponsored legislation to break up healthcare conglomerates."
+  ],
+  "tickers": [
+   "Nvidia (NVDA)"
+  ],
+  "glossary": [
+   {
+    "term": "GLP-1 drugs",
+    "definition": "A class of medications, such as Ozempic, originally for diabetes that are increasingly used for weight loss.",
+    "example": "Rising usage of GLP-1 drugs is a primary driver of increasing healthcare costs."
+   },
+   {
+    "term": "Medicare Advantage",
+    "definition": "A type of Medicare health plan offered by private companies that contract with Medicare to provide benefits.",
+    "example": "Managed care companies often view Medicare Advantage as a significant business opportunity."
+   },
+   {
+    "term": "Single-payer healthcare",
+    "definition": "A system where a single public agency organizes health care financing, while the delivery of care remains largely private.",
+    "example": "Medicare for all is a proposed version of a single-payer system."
+   },
+   {
+    "term": "Deductible",
+    "definition": "The amount an individual must pay for healthcare services before their insurance plan begins to pay.",
+    "example": "Employers are increasingly using higher deductibles to manage rising insurance premiums."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "geopolitics",
+   "healthcare",
+   "semiconductors"
+  ],
+  "quality_note": "The report relies on a mix of official government statements, independent expert analysis, and reporter observations; claims regarding the justification for the strike are presented with skepticism.",
+  "worth_reading": true
+ }
+}

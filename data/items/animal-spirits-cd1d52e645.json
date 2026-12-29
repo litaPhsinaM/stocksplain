@@ -1,0 +1,113 @@
+{
+ "id": "animal-spirits-cd1d52e645",
+ "source_id": "animal-spirits",
+ "source_name": "Animal Spirits",
+ "kind": "podcast",
+ "title": "Talk Your Book: The Asset Allocation Playbook for 2027",
+ "url": "https://pdst.fm/e/mgln.ai/e/309/traffic.megaphone.fm/TCP7859205473.mp3",
+ "media_url": "https://pdst.fm/e/mgln.ai/e/309/traffic.megaphone.fm/TCP7859205473.mp3",
+ "published": "2026-12-28",
+ "duration": 2166,
+ "digest_date": "2026-12-29",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "Evolution of financial advisor model portfolios",
+   "Fed and AI as competing market forces",
+   "Economic outlook and recession risk",
+   "Stock market concentration and broadening out",
+   "Invesco's tactical asset allocation framework"
+  ],
+  "headline": "Invesco CIO on Fed policy, AI spending, and 2027 market outlook",
+  "tldr": "Darby Nielson, CIO of Multi-Asset Strategies at Invesco, discusses how AI infrastructure spending and Federal Reserve policy are shaping the 2027 economic outlook. He suggests that while recession risks have risen, the economy remains in a slowdown rather than a contraction, supporting a cautious but constructive view on equities.",
+  "key_points": [
+   {
+    "point": "The market is currently driven by two competing forces: massive AI infrastructure spending and the Federal Reserve's effort to lower inflation from 3% to 2%.",
+    "why_it_matters": "Understanding this tension helps explain current market volatility and why investors are closely watching both corporate AI revenue and central bank interest rate decisions."
+   },
+   {
+    "point": "Invesco's cycle models currently categorize the economy as being in a 'slowdown' phase rather than an outright contraction or recession.",
+    "why_it_matters": "This classification informs Invesco's tactical asset allocation, which currently favors a slight overweight to equities over fixed income."
+   },
+   {
+    "point": "Financial advisors are increasingly using model portfolios to outsource investment research and construction, allowing them to focus more on client planning.",
+    "why_it_matters": "This shift represents a structural change in the wealth management industry, where institutions provide the research and implementation, freeing up advisor time."
+   },
+   {
+    "point": "There is concern regarding the $3 trillion in revenue required over the coming years to justify the current level of AI infrastructure spending.",
+    "why_it_matters": "If AI companies fail to generate this level of return, it could lead to further market rerating and increased pressure on tech-heavy portfolios."
+   },
+   {
+    "point": "Invesco favors defensive growth sectors like consumer staples and healthcare, and factors like quality and low volatility, to navigate the current slowdown.",
+    "why_it_matters": "These defensive positioning choices highlight how professional managers adjust portfolios when they anticipate slower growth and waning risk appetite."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "3%",
+    "context": "The current level of core inflation that the Federal Reserve is attempting to reduce to its 2% target."
+   },
+   {
+    "figure": "17%",
+    "context": "The expected earnings growth for equity markets forecasted for next year."
+   },
+   {
+    "figure": "$3 trillion",
+    "context": "The estimated revenue needed over the next several years to earn a conventional return on AI infrastructure investments."
+   },
+   {
+    "figure": "1100 bips",
+    "context": "The current spread on triple C rated bonds, which indicates widening stress in lower-rated credit markets."
+   }
+  ],
+  "lesson": "When a single theme like AI drives market concentration, portfolios become vulnerable to that specific trade; diversification into defensive growth sectors acts as a hedge against the uncertainty of future revenue realization.",
+  "opinions_and_predictions": [
+   "Darby Nielson thinks it is possible for the Fed to reduce inflation to 2% without causing a recession.",
+   "Darby Nielson believes AI demand is real, though revenue realization will take time.",
+   "Darby Nielson expects that the market will continue to broaden out beyond the 'Magnificent 7' tech stocks.",
+   "Michael Batnick and Ben Carlson suggest that even without a recession, the stock market can still experience significant drawdowns."
+  ],
+  "tickers": [
+   "Capital One Financial (COF)",
+   "Bank of America (BAC)",
+   "Invesco S&P 500 Equal Weight ETF"
+  ],
+  "glossary": [
+   {
+    "term": "Model Portfolio",
+    "definition": "A pre-set collection of investments (stocks, bonds, ETFs) that financial advisors use to manage client assets.",
+    "example": "An advisor might use an Invesco model portfolio to save time on daily investment research."
+   },
+   {
+    "term": "Tactical Asset Allocation (TAA)",
+    "definition": "An active management strategy that shifts the percentage of assets in a portfolio to take advantage of short-term market conditions.",
+    "example": "Invesco uses TAA to tilt their portfolio toward equities when their cycle models suggest a slowdown."
+   },
+   {
+    "term": "Spread",
+    "definition": "The difference in yield between a risky bond and a risk-free government bond of the same maturity.",
+    "example": "Widening spreads on triple C bonds indicate that the market perceives higher risk of default for those borrowers."
+   },
+   {
+    "term": "Duration",
+    "definition": "A measure of how sensitive a bond's price is to changes in interest rates.",
+    "example": "Increasing duration in a portfolio means the manager is positioning for potential interest rate changes."
+   },
+   {
+    "term": "Active Share",
+    "definition": "A measure of how much a portfolio's holdings differ from its benchmark index.",
+    "example": "Active managers use active share to deviate from the index in hopes of outperforming it."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "asset allocation",
+   "fed policy",
+   "ai stocks",
+   "market outlook"
+  ],
+  "quality_note": "The source features an interview with a Chief Investment Officer at a major asset management firm; claims about market regimes and economic cycles are based on the firm's proprietary models.",
+  "worth_reading": true
+ }
+}
