@@ -22,7 +22,8 @@ SAFE_CAPS = {"AI", "CEO", "CFO", "IPO", "FTC", "SEC", "FDA", "EU", "UK", "US", "
 
 # Whole-word replacements (case-sensitive): things the voice reads wrong.
 WORDS = {
-    "S&P": "S and P", "S&P 500": "S and P 500", "Nasdaq-100": "Nasdaq 100", "U.S.": "U S", "U.K.": "U K",
+    "S&P": "es-and-pee", "S&P 500": "es-and-pee 500", "S and P": "es-and-pee",  # "S and P" left a 0.3 s gap after "S"
+    "Nasdaq-100": "Nasdaq 100", "U.S.": "U S", "U.K.": "U K",
     "vs.": "versus", "vs": "versus", "Inc.": "", "Corp.": "", "Co.": "", "Ltd.": "", "M&A": "M and A",
     "AT&T": "A T and T", "Q1": "first quarter", "Q2": "second quarter", "Q3": "third quarter",
     "Q4": "fourth quarter", "YoY": "year over year", "EPS": "earnings per share", "stocksplain.app": "stocksplain dot app",

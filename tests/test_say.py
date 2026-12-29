@@ -8,7 +8,7 @@ from digest.say import lint, ordinal, spoken
     ("up 3.1%", "up 3.1 percent"), ("−2%", "2 percent"),
     ("$1,365.01", "1,365 dollars"), ("a $8.5 billion deal", "an 8.5 billion dollar deal"), ("a $2B buyback", "a 2 billion dollar buyback"),
     ("$300 million", "300 million dollars"), ("$40", "40 dollars"), ("a $2.5B deal", "a 2.5 billion dollar deal"),
-    ("worse than the S&P 500", "worse than the S and P 500"), ("U.S. tariffs", "U S tariffs"),
+    ("worse than the S&P 500", "worse than the es-and-pee 500"), ("the S and P 500 this year", "the es-and-pee 500 this year"), ("U.S. tariffs", "U S tariffs"),
     ("Q3 earnings", "third quarter earnings"), ("Apple vs. Samsung", "Apple versus Samsung"),
     ("On stocksplain.app", "On stocksplain dot app"), ("NVIDIA rose", "Nvidia rose"),
     ("merger with TAE Technologies", "merger with T A E Technologies"), ("KSM approval", "K S M approval"),
