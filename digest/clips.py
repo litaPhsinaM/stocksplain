@@ -533,6 +533,7 @@ def safe_violations(scenes: list[Scene], header: Sprite) -> list[str]:
 
 # ---------- captions (most people watch muted: every spoken word is on screen, current word highlighted) ----------
 CONTENT_Y1 = 9999    # lowest y scene content may reach; render_story lowers it while the host sits bottom-left
+WHISPER = "mlx-community/whisper-small-mlx"   # word timestamps for captions (Mac only; elsewhere: estimated)
 CAP_Y = 1420          # lower third: fills the empty bottom of the frame, above the platforms' caption/buttons zone
 CAP_WORDS = 4
 
@@ -542,20 +543,99 @@ def caption_text(line: str) -> str:
     return line.replace("S and P", "S&P").replace("stocksplain dot app", "stocksplain.app").replace(" percent", "%")
 
 
-def caption_chunks(lines: list[tuple[float, float, str]]) -> list[dict]:
-    """[(start, seconds, line)] → chunks of ≤4 words with per-word times (proportional to word length)."""
+def _tok(w: str) -> str:
+    import re
+    return re.sub(r"[^a-z0-9]", "", w.lower())
+
+
+def word_times(audio: Path, words: list[str]) -> list[tuple[float, float]] | None:
+    """When each script word is spoken, from Whisper word timestamps (local mlx-whisper). Script words are matched
+    to transcript words by text (difflib), so "25%" vs "25" + "%" or a misheard name doesn't shift the rest;
+    unmatched words get times interpolated between their matched neighbours. None without Whisper (callers estimate)."""
+    import difflib
+    try:
+        import mlx_whisper
+        r = mlx_whisper.transcribe(str(audio), path_or_hf_repo=WHISPER, word_timestamps=True)
+    except Exception:
+        return None
+    ws = [(w["start"], w["end"], _tok(w["word"])) for seg in r.get("segments", []) for w in seg.get("words", [])]
+    ws = [w for w in ws if w[2]]
+    if not ws or not words:
+        return None
+    st = [_tok(w) for w in words]
+    got: list = [None] * len(words)
+    for a, b, size in difflib.SequenceMatcher(None, st, [w[2] for w in ws], autojunk=False).get_matching_blocks():
+        for k in range(size):
+            got[a + k] = (ws[b + k][0], ws[b + k][1])
+    known = [i for i, g in enumerate(got) if g]
+    if not known:
+        return None
+    for i, g in enumerate(got):            # fill gaps: between the previous word's end and the next word's start
+        if g:
+            continue
+        lo = max((j for j in known if j < i), default=None)
+        hi = min((j for j in known if j > i), default=None)
+        t0 = got[lo][1] if lo is not None else ws[0][0]
+        t1 = got[hi][0] if hi is not None else ws[-1][1]
+        a_, b_ = (lo if lo is not None else -1), (hi if hi is not None else len(words))
+        f0, f1 = (i - a_) / (b_ - a_), (i - a_ + 1) / (b_ - a_)
+        got[i] = (t0 + (t1 - t0) * f0, t0 + (t1 - t0) * f1)
+    return got
+
+
+def split_recording(audio: Path, lines: list[str], tmp: Path, tempo: float = 1.0) -> list[tuple[Path, float]]:
+    """One recorded take of the whole script (e.g. ElevenLabs) → one clip per script line, like _voice() returns.
+    Lines are found by matching the script's words to Whisper's transcript; each clip runs from the line's first
+    word to its last (+ a short tail), so the dead air between lines is dropped (the scene beat adds it back)."""
+    import difflib
+    import mlx_whisper
+    r = mlx_whisper.transcribe(str(audio), path_or_hf_repo=WHISPER, word_timestamps=True)
+    ws = [(w["start"], w["end"], _tok(w["word"])) for seg in r.get("segments", []) for w in seg.get("words", [])]
+    ws = [w for w in ws if w[2]]
+    script = [(i, _tok(w)) for i, line in enumerate(lines) for w in caption_text(line).split() if _tok(w)]
+    hit: dict[int, list[int]] = {}
+    sm = difflib.SequenceMatcher(None, [t for _, t in script], [w[2] for w in ws], autojunk=False)
+    for a, b, size in sm.get_matching_blocks():
+        for k in range(size):
+            hit.setdefault(script[a + k][0], []).append(b + k)
+    out, total = [], (ws[-1][1] if ws else 0)
+    for i in range(len(lines)):
+        if not hit.get(i):
+            raise ValueError(f"line {i + 1} not found in the recording: {lines[i][:60]!r}")
+        t0 = max(0.0, ws[min(hit[i])][0] - 0.06)
+        nxt = min((ws[min(hit[j])][0] for j in range(i + 1, len(lines)) if hit.get(j)), default=total + 0.5)
+        t1 = min(ws[max(hit[i])][1] + 0.18, nxt - 0.02)
+        p = tmp / f"rec{i}.wav"
+        af = f"atempo={tempo}," if tempo != 1.0 else ""
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{t0:.3f}", "-to", f"{t1:.3f}", "-i", str(audio),
+                        "-af", f"{af}afade=t=in:d=0.02,afade=t=out:st={max(0, (t1 - t0) / tempo - 0.05):.3f}:d=0.05",
+                        "-ac", "1", "-ar", "24000", str(p)], check=True)
+        out.append((p, (t1 - t0) / tempo))
+    return out
+
+
+def caption_chunks(lines: list, words_per: int | None = None) -> list[dict]:
+    """[(start, seconds, line[, audio])] → caption chunks with per-word times.
+    With the line's audio, times come from Whisper (in sync with the voice); otherwise proportional to word length."""
     out = []
-    for start, dur, line in lines:
+    for item in lines:
+        start, dur, line = item[:3]
+        audio = item[3] if len(item) > 3 else None
         words = caption_text(line).split()
         if not words or dur <= 0:
             continue
-        weights = [len(w) + 2 for w in words]
-        tot, t, times = sum(weights), start, []
-        for w, wt in zip(words, weights):
-            times.append((t, t + dur * wt / tot, w))
-            t += dur * wt / tot
-        for i in range(0, len(times), CAP_WORDS):
-            part = times[i:i + CAP_WORDS]
+        wt = word_times(audio, words) if audio else None
+        if wt:
+            times = [(start + a, start + max(b, a + 0.08), w) for (a, b), w in zip(wt, words)]
+        else:
+            weights = [len(w) + 2 for w in words]
+            tot, t, times = sum(weights), start, []
+            for w, x in zip(words, weights):
+                times.append((t, t + dur * x / tot, w))
+                t += dur * x / tot
+        k = words_per or CAP_WORDS
+        for i in range(0, len(times), k):
+            part = times[i:i + k]
             out.append({"t0": part[0][0], "t1": part[-1][1], "words": part})
     if out:
         out[0]["t0"] = 0.0      # words on screen from the very first frame
@@ -846,7 +926,8 @@ LONG_PAD_MAX = 12   # spread at most this much extra time across scenes (~1.5 s 
 
 def render_story(moves: list[dict], label: str, out: Path, music: str | None = "auto", fps: int = 30,
                  when: str | None = None, cover: Path | None = None, short: bool = False,
-                 voice: list[str] | None = None, ordered: bool = False, host: dict | None = None) -> dict:
+                 voice: list[str] | None = None, ordered: bool = False, host: dict | None = None,
+                 recording: Path | None = None, tempo: float = 1.0) -> dict:
     """Voiced clip; each scene lasts as long as its line (+ a beat). short=True: lead story only (~20 s).
     Music (assets/music, git-ignored) sits ~26 dB under the voice and ducks while it speaks.
     host: the mascot presents (digest/mascot.py), e.g. {"poses": {"chart": "point", "why": "shrug"}, "mood": "up"};
@@ -871,7 +952,10 @@ def render_story(moves: list[dict], label: str, out: Path, music: str | None = "
         pairs = [(sc, v) for (sc, _), v in zip(pairs, voice)]
     with tempfile.TemporaryDirectory() as td:
         tmp = Path(td)
-        vo = _voice([l for _, l in pairs], tmp, (host.get("voice") or HOST_VOICE) if host else None)
+        if recording:              # the owner's own take of the script (ElevenLabs), split per line
+            vo = split_recording(Path(recording), [l for _, l in pairs], tmp, tempo)
+        else:
+            vo = _voice([l for _, l in pairs], tmp, (host.get("voice") or HOST_VOICE) if host else None)
         # every scene lasts its line + a beat, but never less than its animation needs: nothing gets cut mid-move
         MIN = {"hook": 2.4, "chart": 3.8, "why": 3.6, "matters": 3.6, "term": 2.8, "end": 2.6}
         t, PAD, LEAD = 0.0, 0.5, 0.25
@@ -915,7 +999,8 @@ def render_story(moves: list[dict], label: str, out: Path, music: str | None = "
         Renderer.__init__(r, lead, label, when, f"{lead.get('date')}-{lead['symbol']}")
         r.scenes, r.header = [sc for sc, _ in pairs], header
         r.total = total
-        r.captions = caption_chunks([(sc.start + LEAD, d, line) for (sc, line), (_, d) in zip(pairs, vo)])
+        r.captions = caption_chunks([(sc.start + LEAD, d, line, p) for (sc, line), (p, d) in zip(pairs, vo)],
+                                    words_per=6 if host else None)   # host layout: two full lines, fewer flips
         if host:
             r.host = _host_frames(host, lead, pairs, vo, LEAD, total, fps, tmp)
             r.host_end = (host.get("poses") or {}).get("end") == "wave"
