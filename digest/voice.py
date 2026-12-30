@@ -41,24 +41,28 @@ def _mp3(src_args: list[str], dest: Path, stdin: bytes | None = None):
                    input=stdin, check=True)
 
 
-def speak(text: str, dest: Path) -> Path:
+def speak(text: str, dest: Path, voice: str | None = None, speed: float = 1.0, fx: str | None = None) -> Path:
+    """voice/speed/fx: a character voice (e.g. the mascot's blend "am_fenrir,am_fenrir,am_onyx" + an ffmpeg filter).
+    Blends only work on the Mac (mlx) path; the cloud path falls back to the first voice."""
     from digest.say import spoken
     text = spoken(text)                      # pronunciation rules (dates, %, $, S&P, tickers): digest/say.py
+    VOICE_ = voice or VOICE
+    af = ["-af", fx] if fx else []
     if backend() == "onnx":
         from kokoro_onnx import Kokoro
-        samples, rate = Kokoro(*map(str, ONNX_FILES)).create(text, voice=VOICE, speed=1.0, lang="en-us")
-        _mp3(["-f", "f32le", "-ar", str(rate), "-ac", "1", "-i", "pipe:0"], dest, samples.astype("<f4").tobytes())
+        samples, rate = Kokoro(*map(str, ONNX_FILES)).create(text, voice=VOICE_.split(",")[0], speed=speed, lang="en-us")
+        _mp3(["-f", "f32le", "-ar", str(rate), "-ac", "1", "-i", "pipe:0", *af], dest, samples.astype("<f4").tobytes())
         return dest
     with tempfile.TemporaryDirectory() as tmp:
         out = subprocess.run(
-            [str(TTS_PYTHON), "-m", "mlx_audio.tts.generate", "--model", MODEL, "--voice", VOICE, "--lang_code", "a",
+            [str(TTS_PYTHON), "-m", "mlx_audio.tts.generate", "--model", MODEL, "--voice", VOICE_, "--lang_code", "a", "--speed", str(speed),
              "--text", text, "--file_prefix", str(Path(tmp) / "brief"), "--audio_format", "wav", "--join_audio"],
             capture_output=True, text=True, timeout=900,
         )
         wavs = sorted(Path(tmp).glob("brief*.wav"))
         if out.returncode != 0 or not wavs:
             raise RuntimeError(f"TTS failed: {out.stderr.strip()[-300:]}")
-        _mp3(["-i", str(wavs[0])], dest)
+        _mp3(["-i", str(wavs[0]), *af], dest)
     return dest
 
 

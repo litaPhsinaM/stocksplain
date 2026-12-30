@@ -152,8 +152,9 @@ def scene_hook(m: dict, when: str, label: str) -> Scene:
             bits.append(f"{abs(v):.1f} pts {'better' if v >= 0 else 'worse'} than the S&P 500")
         d.text((SAFE[0], hy), "  ·  ".join(bits), font=F("m", 38), fill=_MUTED, anchor="ls")
     s = _layer(sub)
-    s.kind, s.t0 = "none", 0.0
-    sc.sprites.append(s)
+    if s:                      # a blank _hook_sub draws nothing (the host covers that spot)
+        s.kind, s.t0 = "none", 0.0
+        sc.sprites.append(s)
     return sc
 
 
@@ -189,7 +190,7 @@ def scene_chart(m: dict) -> Scene:
     s.t0 = 0.08
     sc.sprites.append(s)
 
-    x0, y0, x1, y1 = SAFE[0], 730, SAFE[2] - 26, 1300  # room for today's dot
+    x0, y0, x1, y1 = SAFE[0], 730, SAFE[2] - 26, min(1300, CONTENT_Y1 - 70)  # room for today's dot (and the host)
     if ps:
         def axes(d, im):
             for g in range(5):
@@ -314,7 +315,7 @@ def scene_why(m: dict, accent) -> Scene:
         t = "Context, not proof of the cause."
         f = F("m", 34)
         w = d.textlength(t, font=f)
-        top = min(y + 40, SAFE[3] - 90)
+        top = min(y + 40, SAFE[3] - 90, CONTENT_Y1 - 90)
         d.rounded_rectangle([SAFE[0], top, SAFE[0] + w + 60, top + 76], 38, fill=PANEL, outline=LINE, width=2)
         d.text((SAFE[0] + 30, top + 38), t, font=f, fill=_INK, anchor="lm")
     s = _layer(note)
@@ -341,7 +342,7 @@ def _when_spoken(iso: str) -> str:
 def scene_matters(m: dict, accent) -> Scene | None:
     """'Why it matters' (the checked explainer) + 'What to watch' (next earnings date) when we have them."""
     r = m.get("reason") or {}
-    why, nxt = (r.get("why") or "").strip(), m.get("next_earnings")
+    why, nxt = (r.get("why") or "").strip(), m.get("_watch") or m.get("next_earnings")
     if not why and not nxt:
         return None
     sc = Scene("matters", 0, 4)
@@ -362,10 +363,10 @@ def scene_matters(m: dict, accent) -> Scene | None:
         sc.sprites.append(s)
     if nxt:
         def watch(d, im):
-            top = min(state["y"] + 50, SAFE[3] - 170)
+            top = min(state["y"] + 50, SAFE[3] - 170, CONTENT_Y1 - 170)
             d.rounded_rectangle([SAFE[0], top, SAFE[2], top + 150], 28, fill=PANEL, outline=LINE, width=2)
             d.text((SAFE[0] + 36, top + 52), "WHAT TO WATCH", font=F("b", 28), fill=_MUTED, anchor="ls")
-            d.text((SAFE[0] + 36, top + 112), f"Next earnings: ~{_when_spoken(nxt)}", font=F("b", 46), fill=_INK, anchor="ls")
+            d.text((SAFE[0] + 36, top + 112), m["_watch"] if m.get("_watch") else f"Next earnings: ~{_when_spoken(nxt)}", font=F("b", 46), fill=_INK, anchor="ls")
         s = _layer(watch)
         s.kind, s.t0 = "up", 0.6 if why else 0.1
         sc.sprites.append(s)
@@ -531,6 +532,7 @@ def safe_violations(scenes: list[Scene], header: Sprite) -> list[str]:
 
 
 # ---------- captions (most people watch muted: every spoken word is on screen, current word highlighted) ----------
+CONTENT_Y1 = 9999    # lowest y scene content may reach; render_story lowers it while the host sits bottom-left
 CAP_Y = 1420          # lower third: fills the empty bottom of the frame, above the platforms' caption/buttons zone
 CAP_WORDS = 4
 
@@ -560,24 +562,26 @@ def caption_chunks(lines: list[tuple[float, float, str]]) -> list[dict]:
     return out
 
 
-def draw_caption(f, chunks: list[dict], tb: float):
+def draw_caption(f, chunks: list[dict], tb: float, cx: int | None = None):
     from PIL import ImageDraw
     c = next((c for c in chunks if c["t0"] <= tb < c["t1"] + 0.15), None)
     if not c:
         return
     d = ImageDraw.Draw(f)
-    font = F("b", 66)
+    font = F("b", 66 if cx is None else 58)
+    span = SAFE[2] - SAFE[0] - 40 if cx is None else 2 * (SAFE[2] - cx) - 20
+    cx = W / 2 if cx is None else cx
     words = [w for _, _, w in c["words"]]
     space = d.textlength(" ", font=font)
     widths = [d.textlength(w, font=font) for w in words]
     total = sum(widths) + space * (len(words) - 1)
     lines = [list(range(len(words)))]
-    if total > SAFE[2] - SAFE[0] - 40 and len(words) > 1:      # wrap long chunks onto two lines
+    if total > span and len(words) > 1:      # wrap long chunks onto two lines
         half = (len(words) + 1) // 2
         lines = [list(range(half)), list(range(half, len(words)))]
     for li, idx in enumerate(lines):
         lw = sum(widths[i] for i in idx) + space * (len(idx) - 1)
-        x, y = W / 2 - lw / 2, CAP_Y - (len(lines) - 1) * 42 + li * 84
+        x, y = cx - lw / 2, CAP_Y - (len(lines) - 1) * 42 + li * 84
         for i in idx:
             t0, t1, w = c["words"][i]
             on = t0 <= tb < t1
@@ -624,8 +628,13 @@ class Renderer:
             _place(f, s, lt, out)
         if sc.draw:
             sc.draw(f, lt, out)
+        host = getattr(self, "host", None)
+        if host and (sc.name != "end" or getattr(self, "host_end", False)):
+            hf = host.at(i)
+            if hf is not None:      # on the end card the host waves from the centre, under the logo and tagline
+                f.paste(hf, HOST_XY if sc.name != "end" else ((W - hf.width) // 2, 1380), hf)
         if getattr(self, "captions", None) and sc.name != "end":
-            draw_caption(f, self.captions, tb)
+            draw_caption(f, self.captions, tb, CAP_X if host else None)
         # progress line along the top of the safe area
         from PIL import ImageDraw
         d = ImageDraw.Draw(f)
@@ -666,6 +675,62 @@ def render(m: dict, label: str, out: Path, duration: float = BASE, fps: int = 30
         cover.parent.mkdir(parents=True, exist_ok=True)
         r.frame(1.6, 0).save(cover, "JPEG", quality=90, optimize=True, progressive=True)
     return out
+
+
+# ---------- the mascot host (optional) ----------
+
+# the Frenchie's voice: Kokoro blend, a touch faster, pitched down + warmed (mascots/voices/VOICES.txt, option 01)
+HOST_VOICE = {"voice": "am_fenrir,am_fenrir,am_onyx", "speed": 1.18,
+              "fx": "rubberband=pitch=0.94,bass=g=3:f=160,equalizer=f=3000:t=q:w=1:g=2,"
+                    "acompressor=threshold=-18dB:ratio=3:attack=8:release=120:makeup=2"}
+# the fox (owner's pick, Dec 29): the same voice family, lighter and slyer (mascots/voices option 02)
+FOX_VOICE = {"voice": "am_fenrir,am_puck", "speed": 1.18,
+             "fx": "rubberband=pitch=0.97,bass=g=2:f=180,equalizer=f=3200:t=q:w=1:g=2,"
+                   "acompressor=threshold=-18dB:ratio=2.5:attack=10:release=150:makeup=2"}
+HOST_SIZE, HOST_XY = 420, (20, 1165)          # bottom-left: under the content, above the platforms' caption zone
+CAP_X = (HOST_XY[0] + int(HOST_SIZE * 0.8) + SAFE[2]) // 2   # captions centre between the host and the safe edge
+
+
+def _host_frames(host, lead, pairs, vo, lead_in, total, fps, tmp, _unused=None):
+    """Pre-rendered list of RGBA host frames (one per video frame), lip-synced per line."""
+    from digest import mascot
+    if host.get("kind") == "fox":
+        from digest import fox as anim
+    else:
+        anim = mascot
+    mood = host.get("mood") or ("up" if lead["change_pct"] >= 0 else "down")
+    cues, poses = [], []
+    for (sc, line), (p, _) in zip(pairs, vo):
+        t0 = sc.start + lead_in
+        cues += [(t0 + t, v) for t, v in mascot.lipsync(p, line)]
+        cues.append((t0 + _ + 0.02, "X"))
+        poses.append((sc.start, (host.get("poses") or {}).get(sc.name, "idle")))
+    cues.sort()
+    # one speech track for the head bob: every line placed at its start
+    wav = tmp / "host.wav"
+    ins, parts = [], []
+    for i, ((sc, _), (p, _)) in enumerate(zip(pairs, vo)):
+        ms = int((sc.start + lead_in) * 1000)
+        ins += ["-i", str(p)]
+        parts.append(f"[{i}:a]adelay={ms}|{ms}[h{i}]")
+    fc = ";".join(parts) + ";" + "".join(f"[h{i}]" for i in range(len(vo))) + f"amix=inputs={len(vo)}:normalize=0,apad"
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *ins, "-filter_complex", fc, "-t", f"{total:.3f}",
+                    "-ac", "1", "-ar", "16000", str(wav)], check=True)
+    return _HostTrack(anim.frames(wav, mood, duration=total, fps=fps, poses=poses, size=HOST_SIZE, cues=cues))
+
+
+class _HostTrack:
+    """Frames are made on demand in order (a 40 s clip held in memory would be ~1 GB); repeats hold the last one."""
+    def __init__(self, gen):
+        self.gen, self.i, self.last = gen, -1, None
+
+    def at(self, i):
+        while self.i < i:
+            nxt = next(self.gen, None)
+            if nxt is None:
+                break
+            self.last, self.i = nxt, self.i + 1
+        return self.last
 
 
 # ---------- story mode: voiced, 1–3 moves, length follows the content ----------
@@ -764,11 +829,11 @@ def story(moves: list[dict], label: str, when: str, ordered: bool = False) -> tu
     return pairs, _header(label)
 
 
-def _voice(lines: list[str], tmp: Path) -> list[tuple[Path, float]]:
+def _voice(lines: list[str], tmp: Path, style: dict | None = None) -> list[tuple[Path, float]]:
     from digest import voice
     out = []
     for i, line in enumerate(lines):
-        p = voice.speak(line, tmp / f"vo{i}.mp3")
+        p = voice.speak(line, tmp / f"vo{i}.mp3", **(style or {}))
         dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(p)],
                                    capture_output=True, text=True).stdout or 0)
         out.append((p, dur))
@@ -781,9 +846,11 @@ LONG_PAD_MAX = 12   # spread at most this much extra time across scenes (~1.5 s 
 
 def render_story(moves: list[dict], label: str, out: Path, music: str | None = "auto", fps: int = 30,
                  when: str | None = None, cover: Path | None = None, short: bool = False,
-                 voice: list[str] | None = None, ordered: bool = False) -> dict:
+                 voice: list[str] | None = None, ordered: bool = False, host: dict | None = None) -> dict:
     """Voiced clip; each scene lasts as long as its line (+ a beat). short=True: lead story only (~20 s).
-    Music (assets/music, git-ignored) sits ~26 dB under the voice and ducks while it speaks."""
+    Music (assets/music, git-ignored) sits ~26 dB under the voice and ducks while it speaks.
+    host: the mascot presents (digest/mascot.py), e.g. {"poses": {"chart": "point", "why": "shrug"}, "mood": "up"};
+    it speaks in HOST_VOICE and sits bottom-left, lip-synced; captions move to its right."""
     import shutil
     import tempfile
     from digest import themes
@@ -792,14 +859,19 @@ def render_story(moves: list[dict], label: str, out: Path, music: str | None = "
         raise ValueError("no explained move")
     lead = sm[0]
     when = when or when_label(lead)
-    pairs, header = story(sm, label, when, ordered)
+    global CONTENT_Y1
+    CONTENT_Y1 = HOST_XY[1] if host else 9999
+    try:
+        pairs, header = story(sm, label, when, ordered)
+    finally:
+        CONTENT_Y1 = 9999
     if voice:                      # hand-written / AI-written lines, one per scene (same order as story() builds them)
         if len(voice) != len(pairs):
             raise ValueError(f"voice has {len(voice)} lines, the scenes need {len(pairs)}: {[sc.name for sc, _ in pairs]}")
         pairs = [(sc, v) for (sc, _), v in zip(pairs, voice)]
     with tempfile.TemporaryDirectory() as td:
         tmp = Path(td)
-        vo = _voice([l for _, l in pairs], tmp)
+        vo = _voice([l for _, l in pairs], tmp, (host.get("voice") or HOST_VOICE) if host else None)
         # every scene lasts its line + a beat, but never less than its animation needs: nothing gets cut mid-move
         MIN = {"hook": 2.4, "chart": 3.8, "why": 3.6, "matters": 3.6, "term": 2.8, "end": 2.6}
         t, PAD, LEAD = 0.0, 0.5, 0.25
@@ -844,6 +916,9 @@ def render_story(moves: list[dict], label: str, out: Path, music: str | None = "
         r.scenes, r.header = [sc for sc, _ in pairs], header
         r.total = total
         r.captions = caption_chunks([(sc.start + LEAD, d, line) for (sc, line), (_, d) in zip(pairs, vo)])
+        if host:
+            r.host = _host_frames(host, lead, pairs, vo, LEAD, total, fps, tmp)
+            r.host_end = (host.get("poses") or {}).get("end") == "wave"
         silent = tmp / "v.mp4"
         cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
                "-r", str(fps), "-i", "-", "-c:v", "libx264", "-preset", "medium", "-crf", "21", "-pix_fmt", "yuv420p",
