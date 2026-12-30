@@ -1,0 +1,105 @@
+{
+ "id": "bloomberg-surveillance-a2f4710b7c",
+ "source_id": "bloomberg-surveillance",
+ "source_name": "Bloomberg Surveillance",
+ "kind": "podcast",
+ "title": "Bloomberg Surveillance TV: December 29th, 2026",
+ "url": "https://omny.fm/shows/bloomberg-surveillance/bloomberg-surveillance-tv-december-29th-2026",
+ "media_url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8e704079-ca57-4eac-9741-ae27003e2b7f/20c90646-6456-4899-b22c-b52f00f5d257/audio.mp3?utm_source=Podcast&in_playlist=9739700c-72c3-4176-ae55-ae27003e2b96",
+ "published": "2026-12-29",
+ "duration": 1207,
+ "digest_date": "2026-12-30",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "Market reaction to credit and Fed policy",
+   "AI financing and corporate earnings outlook",
+   "Google and Samsung smart glasses launch",
+   "Geopolitical escalation between US and Cuba"
+  ],
+  "headline": "Credit spreads drive market sentiment; US-Cuba tensions rise",
+  "tldr": "Markets are prioritizing credit spreads over Treasury yields as a primary indicator of health, while analysts argue that corporate earnings growth is accelerating despite concerns. Meanwhile, rising geopolitical tensions between the US and Cuba threaten to disrupt domestic economic activity.",
+  "key_points": [
+   {
+    "point": "Credit spreads are currently a more reliable short-term market indicator than Treasury yield changes.",
+    "why_it_matters": "Understanding which metrics drive equity reactions helps distinguish between temporary volatility and fundamental shifts in market health."
+   },
+   {
+    "point": "Drew Pettit (Roundhill) projects earnings growth will accelerate to 24-25% in 2027 when excluding non-operating items.",
+    "why_it_matters": "Market participants often misinterpret decelerating earnings growth; identifying accelerating underlying profitability is key to evaluating stock valuations."
+   },
+   {
+    "point": "The AI sector faces a 'show me' phase where companies must prove they can expand margins despite high capital requirements.",
+    "why_it_matters": "High financing costs and capital intensity require companies to demonstrate tangible profitability to sustain investor confidence."
+   },
+   {
+    "point": "Rafael (Signum Global Advisors) warns that potential US-Cuba escalation could trigger a migration crisis and domestic economic disruptions.",
+    "why_it_matters": "Geopolitical events near US territory can cause sudden shocks to domestic sentiment, port operations, and supply chains."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "50 basis points",
+    "context": "The amount credit spreads tightened during last week's relief rally."
+   },
+   {
+    "figure": "24-25%",
+    "context": "The projected earnings growth rate for the S&P 500 in 2027 when excluding investment gains and tariff addbacks."
+   },
+   {
+    "figure": "12-megapixel",
+    "context": "The camera sensor resolution featured in the new Google and Samsung smart glasses."
+   }
+  ],
+  "lesson": "When a company or sector relies on external capital to fund growth, its stock performance becomes highly sensitive to credit market conditions (financing risk), meaning that even strong operational growth can be overshadowed if the cost or availability of capital tightens.",
+  "opinions_and_predictions": [
+   "Drew Pettit (Roundhill) believes incremental Fed hawkishness will likely cause the Russell 2000 to underperform.",
+   "Drew Pettit (Roundhill) expects a rotation toward higher-quality AI names before the back-end of the value chain becomes attractive in 2027.",
+   "Rafael (Signum Global Advisors) predicts that Havana has a strong incentive to prolong the current crisis rather than negotiate a quick deal.",
+   "Rafael (Signum Global Advisors) suggests that an unsuccessful drone attack by Cuba could still be economically disruptive to the US by damaging domestic sentiment."
+  ],
+  "tickers": [
+   "Oracle (ORCL)",
+   "Alphabet (GOOGL)",
+   "Meta Platforms (META)",
+   "Samsung Electronics"
+  ],
+  "glossary": [
+   {
+    "term": "Credit spreads",
+    "definition": "The difference in yield between a corporate bond and a risk-free government bond of the same maturity.",
+    "example": "When credit spreads tighten by 50 basis points, it indicates that investors perceive less risk in lending to corporations."
+   },
+   {
+    "term": "Basis points",
+    "definition": "A common unit of measure for interest rates and other percentages in finance; one basis point equals 0.01%.",
+    "example": "A 50 basis point move is equal to 0.5%."
+   },
+   {
+    "term": "Hawkishness",
+    "definition": "A preference for higher interest rates or tighter monetary policy to combat inflation.",
+    "example": "Incremental hawkishness from the Fed can lead to higher borrowing costs for companies."
+   },
+   {
+    "term": "De-equitization",
+    "definition": "A period where companies buy back their own shares or are taken private, reducing the total supply of public stock.",
+    "example": "The market shifted from a trend of de-equitization to re-equitization as companies began issuing more shares to raise cash."
+   },
+   {
+    "term": "Beta",
+    "definition": "A measure of a stock or asset's volatility in relation to the overall market.",
+    "example": "Triple C rated bonds are described as having 'tons of beta' because they are highly sensitive to market swings."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "market strategy",
+   "ai stocks",
+   "geopolitics",
+   "corporate earnings"
+  ],
+  "quality_note": "The source features professional analysts and strategists providing market commentary; claims regarding earnings and geopolitical risks are based on their interpretation of current data and political trends.",
+  "worth_reading": true
+ }
+}

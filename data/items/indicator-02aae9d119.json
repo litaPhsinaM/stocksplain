@@ -1,0 +1,91 @@
+{
+ "id": "indicator-02aae9d119",
+ "source_id": "indicator",
+ "source_name": "The Indicator from Planet Money",
+ "kind": "podcast",
+ "title": "Can you trust you're getting the same grocery prices as someone else? (Encore)",
+ "url": "https://www.npr.org/2026/12/30/nx-s1-6081334/can-you-trust-youre-getting-the-same-grocery-prices-as-someone-else-encore",
+ "media_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/823557dd-6b97-406f-9965-0399850c2730/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=823557dd-6b97-406f-9965-0399850c2730&feed=IFy3imsg&t=podcast&e=nx-s1-6081334&p=510325&d=551&size=8818587",
+ "published": "2026-12-30",
+ "duration": 551,
+ "digest_date": "2026-12-30",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "Grocery store data collection",
+   "Instacart price testing research",
+   "Instacart experiment results",
+   "Price discrimination vs price testing",
+   "Future of personalized pricing"
+  ],
+  "headline": "Instacart ends price testing after study reveals inconsistent pricing",
+  "tldr": "Researchers found that Instacart users were often shown different prices for the same items at the same store. While Instacart defended the practice as price testing to find optimal pricing, they ended the program following public backlash.",
+  "key_points": [
+   {
+    "point": "A study by Consumer Reports and the Groundwork Collaborative found 75% of items were offered at different prices to different shoppers on Instacart.",
+    "why_it_matters": "It highlights how digital platforms can use AI to fluctuate prices for identical goods, potentially increasing costs for consumers without their knowledge."
+   },
+   {
+    "point": "Instacart used AB testing, a method where companies show different price points to different users to measure how they respond to price changes.",
+    "why_it_matters": "This practice helps companies determine the maximum price they can charge before losing customers, rather than setting a uniform price."
+   },
+   {
+    "point": "Brian Albrecht, chief economist at the International Center for Law and Economics, argues that price testing is a standard market process similar to sales or coupons.",
+    "why_it_matters": "It provides a counter-perspective that price fluctuations are a natural part of firms trying to find market equilibrium."
+   },
+   {
+    "point": "Lindsay Owens of the Groundwork Collaborative warns that such practices could lead to a future of personalized pricing, effectively replacing fixed prices with a digital form of haggling.",
+    "why_it_matters": "It raises concerns about consumer trust and the potential for a shift away from the transparent, uniform pricing models common in modern retail."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "75%",
+    "context": "The percentage of items in the study that were offered at different prices to different shoppers."
+   },
+   {
+    "figure": "23%",
+    "context": "The price difference observed for a box of cornflakes between two different shoppers."
+   },
+   {
+    "figure": "$1,200",
+    "context": "The estimated annual cost increase for a household based on the researchers' extrapolation of the price testing."
+   }
+  ],
+  "lesson": "When companies use AI to dynamically test prices, they shift from a model of fixed pricing to one of variable pricing; this allows firms to capture more consumer surplus by charging what the market will bear rather than a set price.",
+  "opinions_and_predictions": [
+   "Brian Albrecht (International Center for Law and Economics) thinks price discrimination can benefit shoppers by allowing for lower prices for specific groups.",
+   "Lindsay Owens (Groundwork Collaborative) believes that if companies move toward personalized pricing, policymakers will need to intervene to prevent a return to a haggling-based economy.",
+   "Instacart stated that the $1,200 annual cost estimate was outrageous and unfair to extrapolate from a short-term study."
+  ],
+  "tickers": [
+   "Instacart"
+  ],
+  "glossary": [
+   {
+    "term": "Price discrimination",
+    "definition": "Charging different customers different prices for the same product based on their willingness or ability to pay.",
+    "example": "Offering student or senior discounts."
+   },
+   {
+    "term": "AB testing",
+    "definition": "A method of comparing two versions of a variable to see which performs better.",
+    "example": "Showing one shopper a $5 price and another a $6 price to see who still buys the item."
+   },
+   {
+    "term": "Price testing",
+    "definition": "The process of experimenting with different price points to determine the optimal price for a product.",
+    "example": "Instacart adjusting prices on their app to see how many customers they lose or gain."
+   }
+  ],
+  "level": "beginner",
+  "topics": [
+   "pricing strategy",
+   "e-commerce",
+   "data privacy"
+  ],
+  "quality_note": "The episode features a mix of consumer advocacy research and economic analysis, though the researchers and the economist hold fundamentally different views on the fairness of the pricing practices.",
+  "worth_reading": true
+ }
+}

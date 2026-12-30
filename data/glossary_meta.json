@@ -30,6 +30,9 @@
  "aaa games": {
   "topic": "other"
  },
+ "ab testing": {
+  "topic": "tech"
+ },
  "active fund": {
   "topic": "stocks"
  },
@@ -333,6 +336,10 @@
  "bond yield": {
   "topic": "bonds"
  },
+ "bond yields": {
+  "topic": "bonds",
+  "same_as": "bond yield"
+ },
  "bonded warehouse": {
   "topic": "policy"
  },
@@ -350,6 +357,9 @@
  },
  "brief": {
   "topic": "other"
+ },
+ "broadening": {
+  "topic": "trading"
  },
  "buffer etf": {
   "topic": "stocks"
@@ -713,6 +723,9 @@
  "cuda": {
   "topic": "tech"
  },
+ "cultivar": {
+  "topic": "other"
+ },
  "cultural economist": {
   "topic": "other"
  },
@@ -759,8 +772,14 @@
  "data diode": {
   "topic": "tech"
  },
+ "data sleuths": {
+  "topic": "other"
+ },
  "days sales outstanding (dso)": {
   "topic": "companies"
+ },
+ "de-equitization": {
+  "topic": "stocks"
  },
  "de-globalization": {
   "topic": "economy"
@@ -1057,6 +1076,9 @@
   "topic": "stocks"
  },
  "equal-weighted index": {
+  "topic": "stocks"
+ },
+ "equities": {
   "topic": "stocks"
  },
  "equity": {
@@ -1417,6 +1439,10 @@
  "hawkish": {
   "topic": "economy"
  },
+ "hawkishness": {
+  "topic": "economy",
+  "same_as": "hawkish"
+ },
  "hbm": {
   "topic": "tech"
  },
@@ -1753,6 +1779,9 @@
  "liberal arts": {
   "topic": "other"
  },
+ "librettist": {
+  "topic": "other"
+ },
  "libretto": {
   "topic": "other"
  },
@@ -1983,6 +2012,10 @@
  "multiple": {
   "topic": "stocks",
   "same_as": "valuation multiple"
+ },
+ "multiple (p/e ratio)": {
+  "topic": "stocks",
+  "same_as": "p/e ratio"
  },
  "multiple compression": {
   "topic": "stocks"
@@ -2229,6 +2262,9 @@
  "pension": {
   "topic": "personal"
  },
+ "period instruments": {
+  "topic": "other"
+ },
  "permanent portfolio": {
   "topic": "stocks"
  },
@@ -2325,6 +2361,9 @@
  "price discovery": {
   "topic": "trading"
  },
+ "price discrimination": {
+  "topic": "companies"
+ },
  "price gouging": {
   "topic": "economy"
  },
@@ -2336,6 +2375,9 @@
  },
  "price target": {
   "topic": "stocks"
+ },
+ "price testing": {
+  "topic": "companies"
  },
  "price-to-earnings (pe) multiple": {
   "topic": "stocks",
@@ -2743,6 +2785,9 @@
  "senior unsecured debt": {
   "topic": "bonds"
  },
+ "sequence of returns risk": {
+  "topic": "personal"
+ },
  "services inflation": {
   "topic": "economy"
  },
@@ -3048,6 +3093,9 @@
  },
  "totalitarian": {
   "topic": "policy"
+ },
+ "toxic asset": {
+  "topic": "banking"
  },
  "tracking cookie": {
   "topic": "tech"

@@ -1,0 +1,372 @@
+{
+ "date": "2026-12-30",
+ "edition": "am",
+ "updated": "5:38 am ET",
+ "topics": [
+  {
+   "title": "U.S. military strikes on Cuba disrupt LNG shipping routes",
+   "explanation": "President Donald Trump stated U.S. military attacks on Cuban targets were executed following intelligence regarding potential drone threats. In the wake of the strikes, multiple liquefied natural gas carriers diverted from the Florida Straits to alternative shipping routes.",
+   "why_it_matters": "Geopolitical military actions near critical maritime corridors can disrupt energy transportation and create price volatility in global fuel markets.",
+   "tickers": [],
+   "beat": "energy",
+   "headline_ids": [
+    "h5138f338",
+    "ha28108e0",
+    "h978f6012",
+    "h08f0a749"
+   ]
+  },
+  {
+   "title": "Hacker steals source code for Google Gemini AI models",
+   "explanation": "Alphabet's Google disclosed that an attacker used compromised employee credentials to access a cloud-testing environment and steal code for two Gemini AI models. The company confirmed that no customer data or training data was accessed during the security breach.",
+   "why_it_matters": "Cybersecurity breaches targeting key artificial intelligence assets can undermine intellectual property security and affect market sentiment for leading tech firms.",
+   "tickers": [
+    "GOOGL"
+   ],
+   "beat": "tech",
+   "headline_ids": [
+    "he39d2f6c",
+    "h092d4f42",
+    "h552ae6e7",
+    "h7b91e580"
+   ]
+  },
+  {
+   "title": "U.S. House panel calls tech CEOs to testify at AI safety hearing",
+   "explanation": "House Energy and Commerce leadership has called chief executives from major technology and AI firms\u2014including OpenAI, Anthropic, Meta, Alphabet, and SpaceX\u2014to testify at a February hearing. The session will focus on artificial intelligence safety as lawmakers evaluate industry oversight.",
+   "why_it_matters": "Congressional scrutiny can presage new regulatory requirements that impact research spending and business operations for tech companies.",
+   "tickers": [
+    "META",
+    "GOOGL"
+   ],
+   "beat": "policy",
+   "headline_ids": [
+    "hdc7033dc",
+    "h5e3f71ca",
+    "hb13dde6e"
+   ]
+  },
+  {
+   "title": "Treasury yields rise as investors await Federal Reserve meeting minutes",
+   "explanation": "U.S. Treasury yields edged higher while stock futures remained steady as market participants awaited the release of minutes from the Federal Reserve's December policy meeting. Investors are searching the document for indications regarding future interest rate decisions.",
+   "why_it_matters": "Federal Reserve monetary policy expectations directly influence borrowing costs, treasury yields, and stock market valuations.",
+   "tickers": [],
+   "beat": "economy",
+   "headline_ids": [
+    "h135a92db",
+    "h1c688b44",
+    "haea34f4e",
+    "ha75c5472"
+   ]
+  },
+  {
+   "title": "SK Hynix to purchase seven billion dollars in equipment from ASML",
+   "explanation": "South Korean chipmaker SK Hynix announced plans to buy about $7 billion of deep ultraviolet lithography equipment from ASML Holding. The purchase aims to expand memory-chip production capacity to compete with rival manufacturers.",
+   "why_it_matters": "Large equipment orders indicate ongoing capital investment and supply chain activity within the global semiconductor sector.",
+   "tickers": [
+    "ASML"
+   ],
+   "beat": "markets",
+   "headline_ids": [
+    "hef2f99e4",
+    "h11126527"
+   ]
+  },
+  {
+   "title": "Russia strikes Ukrainian infrastructure hours before planned ceasefire",
+   "explanation": "Russia launched an air strike including a Kinzhal ballistic missile against Ukrainian targets shortly before a planned short New Year ceasefire. The missile barrage hit power and water supplies, plunging parts of the country into darkness.",
+   "why_it_matters": "Escalation in regional armed conflicts damages vital infrastructure and maintains high economic uncertainty across European markets.",
+   "tickers": [],
+   "beat": "world",
+   "headline_ids": [
+    "h169e0e71",
+    "hae3318b1"
+   ]
+  }
+ ],
+ "headlines": {
+  "h169e0e71": {
+   "id": "h169e0e71",
+   "source": "Bloomberg Politics",
+   "beat": "policy",
+   "title": "Russia Launches Massive Air Strike on Ukraine Ahead of New Year Truce",
+   "blurb": "Russia fired an air-launched Kinzhal ballistic missile as part of a massive air strike on Ukraine hours before a short New Year ceasefire was set to begin, President Volodymyr Zelenskyy said on Wednesday.",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-30/russia-launches-massive-air-strike-on-ukraine-ahead-of-new-year-truce",
+   "published": "2026-12-30T10:19"
+  },
+  "hae3318b1": {
+   "id": "hae3318b1",
+   "source": "Financial Times",
+   "beat": "world",
+   "title": "Russia hits Ukraine\u2019s power and water supply hours before two-day ceasefire",
+   "blurb": "Missile barrage plunges parts of country into darkness and traps hundreds of miners underground",
+   "url": "https://www.ft.com/content/dbae4c55-6e23-4605-9f81-a8155e555f5e",
+   "published": "2026-12-30T09:39"
+  },
+  "h5138f338": {
+   "id": "h5138f338",
+   "source": "The Verge",
+   "beat": "tech",
+   "title": "Trump\u2019s strikes on Cuba put key energy shipping routes at risk",
+   "blurb": "The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world's biggest exporter of liquefied natural gas (LNG) used for electricity and heating, and nearly all of it\u2026",
+   "url": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
+   "published": "2026-12-29T23:24"
+  },
+  "haea34f4e": {
+   "id": "haea34f4e",
+   "source": "WSJ Markets",
+   "beat": "markets",
+   "title": "Stock Market Today: Nasdaq Futures Edge Up Ahead of Fed Minutes",
+   "blurb": "Investors await clues on interest-rate trajectory next year",
+   "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-30-2026?mod=rss_markets_main",
+   "published": "2026-12-30T10:08"
+  },
+  "ha28108e0": {
+   "id": "ha28108e0",
+   "source": "OilPrice.com",
+   "beat": "energy",
+   "title": "LNG Tankers Change Course After Trump\u2019s Strikes on Cuba",
+   "blurb": "Two liquefied natural gas carriers sailing to the Florida Straits changed course earlier this week, now en route to the Yucatan Channel, according to Kpler data cited by MarineTraffic. The re-routing took place after the United States\u2019 attack on Cuba on Monday, with President\u2026",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/LNG-Tankers-Change-Course-After-Trumps-Strikes-on-Cuba.html",
+   "published": "2026-12-30T08:15"
+  },
+  "hef2f99e4": {
+   "id": "hef2f99e4",
+   "source": "Bloomberg Technology",
+   "beat": "tech",
+   "title": "SK Hynix Plans to Spend $7 Billion on ASML Chipmaking Gear",
+   "blurb": "SK Hynix Inc. will spend about $7 billion on deep ultraviolet lithography equipment from ASML Holding NV, reflecting an expansion of output to compete against homegrown rival Samsung Electronics Co.",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-30/sk-hynix-plans-to-spend-7-billion-on-asml-chipmaking-gear",
+   "published": "2026-12-30T08:21"
+  },
+  "h7b91e580": {
+   "id": "h7b91e580",
+   "source": "BBC Business",
+   "beat": "world",
+   "title": "Google says cutting-edge AI code stolen in Christmas hack",
+   "blurb": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+   "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-30T03:43"
+  },
+  "h135a92db": {
+   "id": "h135a92db",
+   "source": "CNBC",
+   "beat": "markets",
+   "title": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
+   "blurb": "Treasury yields moved higher Wednesday as investors awaited minutes from the Federal Reserve's December meeting.",
+   "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+   "published": "2026-12-30T10:15"
+  },
+  "h1c688b44": {
+   "id": "h1c688b44",
+   "source": "WSJ Markets",
+   "beat": "markets",
+   "title": "Stock Futures Steady as Investors Look to Fed Minutes",
+   "blurb": "U.S. stock futures were little moved and longer-dated Treasury yields rose ahead of the publication of minutes from the Fed\u2019s December policy meeting later Wednesday.",
+   "url": "https://www.wsj.com/finance/stocks/stock-futures-steady-as-investors-look-to-fed-minutes-1e53561c?mod=rss_markets_main",
+   "published": "2026-12-30T09:36"
+  },
+  "h978f6012": {
+   "id": "h978f6012",
+   "source": "CNBC Politics",
+   "beat": "policy",
+   "title": "Cuba posed \u2018direct threat to our homeland\u2019, says Trump after U.S. attacks island",
+   "blurb": "Trump called the strike on Cuba a \"complete success,\" but suggested that further U.S. military action was still on the table.",
+   "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
+   "published": "2026-12-29T13:11"
+  },
+  "h11126527": {
+   "id": "h11126527",
+   "source": "WSJ Markets",
+   "beat": "markets",
+   "title": "SK Hynix to Buy About $7 Billion of Equipment From ASML",
+   "blurb": "SK Hynix said it plans to purchase nearly $7 billion of equipment from ASML Holding to support its memory-chip production.",
+   "url": "https://www.wsj.com/business/deals/sk-hynix-to-buy-about-7-billion-of-equipment-from-asml-ce538762?mod=rss_markets_main",
+   "published": "2026-12-30T09:31"
+  },
+  "ha75c5472": {
+   "id": "ha75c5472",
+   "source": "WSJ Markets",
+   "beat": "markets",
+   "title": "Asian Stocks Mixed Amid Light Trading Ahead of Fed Minutes",
+   "blurb": "Asian stocks were mixed in holiday-thinned trade as investors await the Federal Reserve\u2019s latest meeting minutes for hints about its next move.",
+   "url": "https://www.wsj.com/finance/stocks/asian-stocks-mixed-amid-light-trading-ahead-of-fed-minutes-9a8e16c3?mod=rss_markets_main",
+   "published": "2026-12-30T06:09"
+  },
+  "h08f0a749": {
+   "id": "h08f0a749",
+   "source": "OilPrice.com",
+   "beat": "energy",
+   "title": "Analysts Question Cuba's Threat to U.S. Oil and LNG Exports",
+   "blurb": "The U.S. strikes on Cuba this Monday prompted a brief spike in oil prices due to the potential for escalation. According to President Trump himself, the strikes aimed at eliminating Cuban drone capabilities without presenting proof of those. According to U.S. Ambassador to the\u2026",
+   "url": "https://oilprice.com/Energy/Crude-Oil/Analysts-Question-Cubas-Threat-to-US-Oil-and-LNG-Exports.html",
+   "published": "2026-12-29T22:00"
+  },
+  "hdc7033dc": {
+   "id": "hdc7033dc",
+   "source": "CNBC",
+   "beat": "markets",
+   "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
+   "blurb": "Incoming House Energy and Commerce Chair Frank Pallone, D-N.J., announced Tuesday that leading frontier AI CEOs would testify before his committee in February.",
+   "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
+   "published": "2026-12-29T21:53"
+  },
+  "h092d4f42": {
+   "id": "h092d4f42",
+   "source": "Bloomberg Technology",
+   "beat": "tech",
+   "title": "Hacker Steals Google Gemini AI Code",
+   "blurb": "Alphabet Inc.'s Google says a hacker breached its cloud-testing environment and stole copies of code for Google's Gemini 4 Hydrogen and Gemini 4 Carbon models. No customer or training data was accessed. Bloomberg's Tom Giles reports. (Source: Bloomberg)",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-29/hacker-steals-google-gemini-ai-code-video",
+   "published": "2026-12-29T21:30"
+  },
+  "he39d2f6c": {
+   "id": "he39d2f6c",
+   "source": "CNBC",
+   "beat": "markets",
+   "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+   "blurb": "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.",
+   "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+   "published": "2026-12-29T21:08"
+  },
+  "h5e3f71ca": {
+   "id": "h5e3f71ca",
+   "source": "Bloomberg Politics",
+   "beat": "policy",
+   "title": "Musk, Altman, Amodei to Face House in Unprecedented AI Hearing",
+   "blurb": "Five chief executive officers of tech and artificial intelligence firms, including OpenAI, Anthropic, Alphabet Inc., Meta Platforms Inc. and SpaceX, will testify before a US House committee hearing on Feb. 9 about the safety of their technology. The hearing will include SpaceX\u2019s\u2026",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-29/musk-altman-amodei-to-face-house-in-ai-hearing-video",
+   "published": "2026-12-29T20:55"
+  },
+  "hb13dde6e": {
+   "id": "hb13dde6e",
+   "source": "Bloomberg Technology",
+   "beat": "tech",
+   "title": "Tech CEOs Including Musk, Altman, Pichai to Testify at US House AI Hearing",
+   "blurb": "Five chief executive officers of tech and artificial intelligence firms, including OpenAI, Anthropic, Alphabet Inc., Meta Platforms Inc. and SpaceX, will testify before a US House committee hearing on Feb. 9 about the safety of their technology.",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-29/musk-altman-pichai-and-amodei-to-sit-for-house-ai-hearing",
+   "published": "2026-12-29T16:03"
+  },
+  "h552ae6e7": {
+   "id": "h552ae6e7",
+   "source": "Bloomberg Technology",
+   "beat": "tech",
+   "title": "Google Says Hacker Stole Gemini AI Model Code in Major Breach",
+   "blurb": "A cyberattack that allowed a hacker to steal the code behind some of Google\u2019s most advanced AI models is alarming the security world, with some industry executives warning that the theft may lead to more hacks.",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-29/google-system-breached-by-hacker-who-stole-gemini-ai-model-code",
+   "published": "2026-12-29T15:15"
+  }
+ },
+ "latest": [
+  {
+   "id": "he3fba8dc",
+   "source": "CNBC",
+   "beat": "markets",
+   "title": "Claude Desktop privacy backlash tests Anthropic\u2019s safety pitch",
+   "blurb": "Anthropic's undisclosed Claude Desktop test collected device data, prompting some users to question what else the app could access.",
+   "url": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
+   "published": "2026-12-30T10:31"
+  },
+  {
+   "id": "hb3d54063",
+   "source": "WSJ Markets",
+   "beat": "markets",
+   "title": "How Bitcoin Lost Its Mojo",
+   "blurb": "The biggest and oldest cryptocurrency is about to turn 18. It\u2019s already in midlife crisis.",
+   "url": "https://www.wsj.com/finance/currencies/how-bitcoin-lost-its-mojo-3d0c6bd5?mod=rss_markets_main",
+   "published": "2026-12-30T10:30"
+  },
+  {
+   "id": "h169e0e71",
+   "source": "Bloomberg Politics",
+   "beat": "policy",
+   "title": "Russia Launches Massive Air Strike on Ukraine Ahead of New Year Truce",
+   "blurb": "Russia fired an air-launched Kinzhal ballistic missile as part of a massive air strike on Ukraine hours before a short New Year ceasefire was set to begin, President Volodymyr Zelenskyy said on Wednesday.",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-30/russia-launches-massive-air-strike-on-ukraine-ahead-of-new-year-truce",
+   "published": "2026-12-30T10:19"
+  },
+  {
+   "id": "h722e0bb8",
+   "source": "CNBC",
+   "beat": "markets",
+   "title": "Moderna avoids $1.3 billion payout in Covid vaccine patent case",
+   "blurb": "The U.S. Court of Appeals for the Federal Circuit said a federal law shielded Moderna from owing more money to Arbutus Biopharma and Genevant Sciences.",
+   "url": "https://www.cnbc.com/2026/12/29/moderna-wins-us-appeal-in-arbutus-patent-settlement.html",
+   "published": "2026-12-30T10:17"
+  },
+  {
+   "id": "h135a92db",
+   "source": "CNBC",
+   "beat": "markets",
+   "title": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
+   "blurb": "Treasury yields moved higher Wednesday as investors awaited minutes from the Federal Reserve's December meeting.",
+   "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+   "published": "2026-12-30T10:15"
+  },
+  {
+   "id": "h7c32bc89",
+   "source": "MarketWatch",
+   "beat": "markets",
+   "title": "\u2018I found him researching a trip to Japan\u2019: My husband, 62, wants to retire. Is it selfish to ask him to wait?",
+   "blurb": "\u201cI don\u2019t like the idea of him being retired while I\u2019m still working.\u201d",
+   "url": "https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories",
+   "published": "2026-12-30T10:15"
+  },
+  {
+   "id": "hac365e8f",
+   "source": "CNBC",
+   "beat": "markets",
+   "title": "Stock futures edge higher as Santa rally wavers, traders brace for Fed minutes: Live updates",
+   "blurb": "The Nasdaq Composite gave up its early Santa rally gains on Tuesday, while the Dow Jones Industrial Average and S&P 500 remain in the green for the period.",
+   "url": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
+   "published": "2026-12-30T10:13"
+  },
+  {
+   "id": "h84717588",
+   "source": "CNBC",
+   "beat": "markets",
+   "title": "From diamonds to wine, luxury investments are in a downturn \u2014 but 'emotional dividends' are paying out",
+   "blurb": "A study finds most collectible price indexes lagged comparable portfolios. The researchers say the pleasure of ownership can help explain the gap.",
+   "url": "https://www.cnbc.com/2026/12/30/luxury-collectibles-investment-emotional-yield.html",
+   "published": "2026-12-30T10:13"
+  },
+  {
+   "id": "haea34f4e",
+   "source": "WSJ Markets",
+   "beat": "markets",
+   "title": "Stock Market Today: Nasdaq Futures Edge Up Ahead of Fed Minutes",
+   "blurb": "Investors await clues on interest-rate trajectory next year",
+   "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-30-2026?mod=rss_markets_main",
+   "published": "2026-12-30T10:08"
+  },
+  {
+   "id": "h65bbc458",
+   "source": "MarketWatch",
+   "beat": "markets",
+   "title": "How NFL star Rob Gronkowski built this $13 million real estate portfolio after frugal lifestyle in his rookie years",
+   "blurb": "Rob Gronkowski may be known for his larger-than-life personality, Super Bowl rings, and party-boy reputation, but the NFL legend has revealed that when it comes to money, he has been surprisingly conservative.",
+   "url": "https://www.marketwatch.com/story/how-nfl-star-rob-gronkowski-built-this-13-million-real-estate-portfolio-after-frugal-lifestyle-in-his-rookie-years-8c405eff?mod=mw_rss_topstories",
+   "published": "2026-12-30T10:03"
+  },
+  {
+   "id": "h582e9606",
+   "source": "Bloomberg Markets",
+   "beat": "markets",
+   "title": "Sumitomo Mitsui to Take Control of Yes Bank in $5.7 Billion Deal",
+   "blurb": "Sumitomo Mitsui Financial Group Inc. agreed to acquire a controlling stake in Yes Bank Ltd. in a $5.7 billion deal, marking a major expansion of the Japanese lender\u2019s presence in India and one of the biggest foreign investments in the country\u2019s financial sector.",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-30/sumitomo-mitsui-to-take-control-of-yes-bank-in-5-7-billion-deal",
+   "published": "2026-12-30T10:00"
+  },
+  {
+   "id": "h35a09c6d",
+   "source": "NPR Politics",
+   "beat": "policy",
+   "title": "How the social safety net has shrunk under Trump",
+   "blurb": "Millions fewer people get federal food benefits or Medicaid compared to last year. But Democrats would need support from Republicans and Trump to reverse that.",
+   "url": "https://www.npr.org/2026/12/30/nx-s1-6065802/snap-medicaid-trump-safety-net",
+   "published": "2026-12-30T10:00"
+  }
+ ],
+ "feeds": 27,
+ "scanned": 182
+}

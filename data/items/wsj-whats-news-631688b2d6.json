@@ -1,0 +1,104 @@
+{
+ "id": "wsj-whats-news-631688b2d6",
+ "source_id": "wsj-whats-news",
+ "source_name": "WSJ What's News",
+ "kind": "podcast",
+ "title": "The Strait of Hormuz Is Getting Deadlier",
+ "url": "https://www.wsj.com/podcasts/whats-news",
+ "media_url": "https://dowjones.simplecastaudio.com/3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b/episodes/9556f34a-3c7d-48f9-98ee-a911eef8a3e7/audio/128/default.mp3?aid=rss_feed&awCollectionId=3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b&awEpisodeId=9556f34a-3c7d-48f9-98ee-a911eef8a3e7&feed=BA5QWI2p",
+ "published": "2026-12-29",
+ "duration": 657,
+ "digest_date": "2026-12-30",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "Iran shipping tensions and US diplomacy",
+   "Congressional oversight of Cuba strike",
+   "Starbucks expanding food menu",
+   "Retirees facing market volatility",
+   "Record corporate and Treasury issuance"
+  ],
+  "headline": "Iran shipping attacks escalate; retirees face sequence of returns risk",
+  "tldr": "Iran has increased attacks on vessels in the Strait of Hormuz, marking the deadliest month for sailors since the war began. Simultaneously, Americans nearing retirement are grappling with high stock market exposure and the danger of withdrawing funds during market downturns.",
+  "key_points": [
+   {
+    "point": "December is the deadliest month for seafarers in the Persian Gulf since March, with seven sailors killed and 37 ships attacked.",
+    "why_it_matters": "The escalation aims to disrupt shipping in the Strait of Hormuz to force an end to the US Navy blockade on Iranian oil exports."
+   },
+   {
+    "point": "Retirees aged 60 to 64 now hold over 60% of their portfolios in equities, up from about 50% in 2012.",
+    "why_it_matters": "Higher stock exposure increases vulnerability to market volatility, which can be devastating if withdrawals are required during a downturn."
+   },
+   {
+    "point": "Sequence of returns risk occurs when a retiree must sell assets during a market decline, leaving less capital to benefit from a subsequent recovery.",
+    "why_it_matters": "This timing risk can be the difference between a portfolio lasting until age 94 or growing to millions, depending on when the downturn hits."
+   },
+   {
+    "point": "Starbucks is developing new food options, including snack-size pizzas, to grow its domestic food business.",
+    "why_it_matters": "The company is attempting to boost afternoon sales, building on a food business that has doubled since 2020."
+   },
+   {
+    "point": "US lawmakers are demanding evidence of an imminent threat regarding the recent strike on Cuba.",
+    "why_it_matters": "Congress is seeking a more central role in military decisions, with Democrats planning to advance a war powers resolution."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "60%",
+    "context": "The five-year total return for the S&P 500."
+   },
+   {
+    "figure": "$3.2T",
+    "context": "The record amount of new corporate bonds, stocks, and convertible notes absorbed by markets this year."
+   },
+   {
+    "figure": "$5T",
+    "context": "The amount of US Treasury notes and bonds issued this year."
+   },
+   {
+    "figure": "$189,000",
+    "context": "The cost of an electric RV that a retiree decided not to purchase due to market uncertainty."
+   }
+  ],
+  "lesson": "When a portfolio is heavily weighted toward volatile assets, the timing of withdrawals relative to market performance (sequence of returns risk) significantly impacts long-term sustainability, regardless of the total average return.",
+  "opinions_and_predictions": [
+   "Ben Faw Khan (WSJ) believes the US offer of talks with Iran is intended to control escalation rather than reach a new agreement.",
+   "Hakeem Jeffries (Incoming House Speaker) stated his party intends to limit the president's ability to wage war.",
+   "Oyen Adayan (WSJ) notes that financial advisors have encouraged higher stock allocations due to strong recent market performance."
+  ],
+  "tickers": [
+   "Starbucks (SBUX)"
+  ],
+  "glossary": [
+   {
+    "term": "Sequence of returns risk",
+    "definition": "The danger that the order of investment returns will negatively impact a portfolio, specifically when withdrawals are made during a market drop.",
+    "example": "A retiree who hits a market downturn early in retirement has less money left to grow when the market eventually rebounds."
+   },
+   {
+    "term": "Fixed income",
+    "definition": "Investments that pay a set amount of interest or dividends, such as bonds.",
+    "example": "Retirees often use fixed income accounts to provide stability when the stock market is volatile."
+   },
+   {
+    "term": "Equities",
+    "definition": "Ownership shares in a company, commonly known as stocks.",
+    "example": "Retirees are holding more equities today than they did in 2012."
+   },
+   {
+    "term": "Convertible notes",
+    "definition": "A type of debt that can be converted into shares of the company's stock at a later date.",
+    "example": "Markets absorbed a record amount of convertible notes this year."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "geopolitics",
+   "retirement planning",
+   "market volatility"
+  ],
+  "quality_note": "The report combines on-the-ground geopolitical reporting with financial analysis from WSJ reporters and cited data from Vanguard and financial planners.",
+  "worth_reading": true
+ }
+}
