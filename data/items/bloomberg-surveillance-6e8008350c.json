@@ -1,0 +1,98 @@
+{
+ "id": "bloomberg-surveillance-6e8008350c",
+ "source_id": "bloomberg-surveillance",
+ "source_name": "Bloomberg Surveillance",
+ "kind": "podcast",
+ "title": "Markets, Minutes, and AI Hack Concerns",
+ "url": "https://omny.fm/shows/bloomberg-surveillance/markets-minutes-and-ai-hack-concerns",
+ "media_url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8e704079-ca57-4eac-9741-ae27003e2b7f/aed60978-acac-4f79-9f84-b53000f8c3f7/audio.mp3?utm_source=Podcast&in_playlist=9739700c-72c3-4176-ae55-ae27003e2b96",
+ "published": "2026-12-30",
+ "duration": 1850,
+ "digest_date": "2026-12-31",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "Alphabet AI model code breach",
+   "Cybersecurity market vs chip stocks",
+   "Fed minutes and economic outlook",
+   "Small business trends and banking"
+  ],
+  "headline": "Alphabet AI code breach; Fed outlook and small business trends",
+  "tldr": "Alphabet disclosed a security breach involving its AI model source code, raising concerns about corporate and national security. Meanwhile, economists and bankers discuss the Fed's policy trajectory, labor market dynamics, and the evolving needs of small businesses in 2027.",
+  "key_points": [
+   {
+    "point": "Alphabet disclosed that an attacker used employee credentials to access source code for two AI models, Gemini Hydrogen and Carbon.",
+    "why_it_matters": "This marks the first public disclosure of a frontier AI model breach, highlighting significant risks to proprietary technology and corporate security."
+   },
+   {
+    "point": "The cybersecurity index rose 110% in 2026, significantly outperforming the chip stock index which is up less than 40%.",
+    "why_it_matters": "Market participants are shifting focus toward revenue protection and cybersecurity as AI growth matures."
+   },
+   {
+    "point": "Danielle DiMartino Booth (QI Research) notes that only one in four unemployed Americans currently collects benefits, leading many to seek multiple gig-economy jobs.",
+    "why_it_matters": "Official unemployment data may underrepresent the true state of the labor market and consumer financial stress."
+   },
+   {
+    "point": "Over 90% of small businesses have invested in AI and cybersecurity, according to Rebecca O'Connell (Citizens Bank).",
+    "why_it_matters": "Technology adoption is now a standard cost of doing business, though small firms must balance AI tools with maintaining personal customer connections."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "110%",
+    "context": "The percentage increase in the cybersecurity index during 2026."
+   },
+   {
+    "figure": "4.1%",
+    "context": "The current unemployment rate as referenced in the discussion."
+   },
+   {
+    "figure": "$19B",
+    "context": "The amount spent on small business purchases during the recent small business Saturday."
+   }
+  ],
+  "lesson": "When a sector experiences rapid growth, the focus often shifts from revenue enhancement to revenue protection, increasing the relative value of security and infrastructure services.",
+  "opinions_and_predictions": [
+   "Neil Campling (Bloomberg) believes the Fed is fighting yesterday's war and should focus more on demand given the impact of AI on labor.",
+   "Danielle DiMartino Booth (QI Research) predicts real disinflation in the second half of 2027 due to base effects.",
+   "Danielle DiMartino Booth (QI Research) suggests the Fed has a high tolerance for equity corrections but will act to prevent credit market shutdowns."
+  ],
+  "tickers": [
+   "Alphabet (GOOGL)",
+   "Meta (META)",
+   "Anthropic"
+  ],
+  "glossary": [
+   {
+    "term": "Base effects",
+    "definition": "The impact of the previous year's price levels on current inflation calculations.",
+    "example": "If prices were very high last year, the current year's inflation rate may appear lower simply because the starting point is higher."
+   },
+   {
+    "term": "Disinflation",
+    "definition": "A slowdown in the rate of price increases.",
+    "example": "When inflation drops from 5% to 2%, prices are still rising, but at a much slower pace."
+   },
+   {
+    "term": "Earnings multiples",
+    "definition": "A ratio used to value a company by comparing its stock price to its earnings per share.",
+    "example": "A high multiple suggests the market expects significant future growth from a company."
+   },
+   {
+    "term": "K-shaped economy",
+    "definition": "An economic scenario where different sectors or groups recover at vastly different rates.",
+    "example": "Some industries may thrive while others struggle, creating a divergence in economic outcomes."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "ai",
+   "cybersecurity",
+   "fed policy",
+   "small business"
+  ],
+  "quality_note": "The source features market strategists, former Fed officials, and banking executives providing a mix of reported data and professional analysis.",
+  "worth_reading": true
+ }
+}

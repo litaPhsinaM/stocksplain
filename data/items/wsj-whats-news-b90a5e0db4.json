@@ -1,0 +1,108 @@
+{
+ "id": "wsj-whats-news-b90a5e0db4",
+ "source_id": "wsj-whats-news",
+ "source_name": "WSJ What's News",
+ "kind": "podcast",
+ "title": "Investors Hunt for Clues About 2027\u2019s Rate Hikes",
+ "url": "https://www.wsj.com/podcasts/whats-news",
+ "media_url": "https://dowjones.simplecastaudio.com/3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b/episodes/31dc22c7-47ff-4ff0-8926-325bf5c77e32/audio/128/default.mp3?aid=rss_feed&awCollectionId=3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b&awEpisodeId=31dc22c7-47ff-4ff0-8926-325bf5c77e32&feed=BA5QWI2p",
+ "published": "2026-12-30",
+ "duration": 692,
+ "digest_date": "2026-12-31",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "Fed minutes and future rate hikes",
+   "Snap settlement over minor safety",
+   "SpaceX lunar satellite project",
+   "China EV subsidies boost stocks",
+   "US-China competition in physical AI"
+  ],
+  "headline": "Fed rate outlook in focus; US and China vie for physical AI dominance",
+  "tldr": "Investors are analyzing Fed meeting minutes to gauge the pace of future interest rate hikes. Meanwhile, global competition intensifies as China and the US pursue different strategies to lead in industrial robotics and physical AI.",
+  "key_points": [
+   {
+    "point": "Investors are scrutinizing Fed meeting minutes to determine the timing and frequency of interest rate hikes in 2027.",
+    "why_it_matters": "The pace of monetary policy changes directly influences market outlooks and borrowing costs."
+   },
+   {
+    "point": "Snap agreed to pay to settle claims regarding addictive features and minor safety.",
+    "why_it_matters": "Legal settlements involving major social media platforms can lead to significant operational changes and financial impacts."
+   },
+   {
+    "point": "China is using subsidies to boost EV and hybrid vehicle demand, causing stocks like BYD to rise.",
+    "why_it_matters": "Government intervention in key industrial sectors can create short-term market volatility and influence consumer behavior."
+   },
+   {
+    "point": "China is focusing on low-cost, large-scale industrial AI applications to compensate for a lack of raw computing power.",
+    "why_it_matters": "Different national strategies for AI development may lead to varied competitive advantages in global manufacturing."
+   },
+   {
+    "point": "US manufacturers are utilizing AI-driven 'edge factories' to compete in mid-volume production and reduce supply chain reliance.",
+    "why_it_matters": "Decentralized manufacturing technologies aim to improve domestic production efficiency and national security."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "5%",
+    "context": "The approximate rise in BYD stock following the announcement of new Chinese EV subsidies."
+   },
+   {
+    "figure": "$5 trillion",
+    "context": "The total amount of Chinese industrial spending between 2019 and 2024, according to a recent report."
+   },
+   {
+    "figure": "200,000 square foot",
+    "context": "The size of the factory in Alabama used by Machina Labs to build defense products."
+   }
+  ],
+  "lesson": "When a country or company lacks a specific resource, such as raw computing power, it often pivots to leverage alternative strengths like supply chain integration or rapid R&D feedback loops to maintain competitiveness.",
+  "opinions_and_predictions": [
+   "Kathleen Brooks (XTB) believes the pace of the Fed's rate hikes is the primary concern for investors.",
+   "Tom Lee (Fundstrat Global Advisors) predicts a dovish turn for the Fed, suggesting inflation may ease if oil prices fall and tariff impacts wane.",
+   "Dan Wang (Eurasia Group) warns that physical AI will lead to significant human labor displacement, leaving workers in roles that are either maintenance-focused or economically unnecessary.",
+   "Ed Mayer (Machina Labs) believes robotics and AI provide a unique opportunity for the US to compete with low-labor-cost regions in Southeast Asia."
+  ],
+  "tickers": [
+   "Snap (SNAP)",
+   "Byddy (BYD)"
+  ],
+  "glossary": [
+   {
+    "term": "Hawkish",
+    "definition": "A stance favoring higher interest rates to control inflation.",
+    "example": "The consensus is that the Fed will remain hawkish next year."
+   },
+   {
+    "term": "Dovish",
+    "definition": "A stance favoring lower interest rates to stimulate economic growth.",
+    "example": "A strategist predicted a dovish turn for the Fed."
+   },
+   {
+    "term": "Physical AI",
+    "definition": "Artificial intelligence integrated into hardware, such as robots, to perform physical tasks.",
+    "example": "The next big AI wave is robots, or physical AI."
+   },
+   {
+    "term": "Large Language Model",
+    "definition": "A type of AI trained on massive amounts of text to understand and generate human-like language.",
+    "example": "The US focus is all about large language models."
+   },
+   {
+    "term": "Edge factories",
+    "definition": "Small, modular, or decentralized production facilities that can be deployed near the point of need.",
+    "example": "Machina Labs uses edge factories packaged in shipping containers."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "interest rates",
+   "ai",
+   "manufacturing",
+   "geopolitics"
+  ],
+  "quality_note": "The source features a mix of news reporting, analyst commentary, and executive interviews, with claims about industrial policy supported by cited reports.",
+  "worth_reading": true
+ }
+}

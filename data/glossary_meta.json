@@ -373,6 +373,9 @@
  "bureaucracy": {
   "topic": "other"
  },
+ "burn rate": {
+  "topic": "companies"
+ },
  "business fixed investment": {
   "topic": "economy"
  },
@@ -629,6 +632,9 @@
  },
  "consumer staples": {
   "topic": "stocks"
+ },
+ "consumption curve": {
+  "topic": "economy"
  },
  "containerization": {
   "topic": "other"
@@ -1009,6 +1015,9 @@
  "earnings growth": {
   "topic": "companies"
  },
+ "earnings multiples": {
+  "topic": "stocks"
+ },
  "earnings yield": {
   "topic": "other"
  },
@@ -1020,6 +1029,9 @@
  },
  "economies of scale": {
   "topic": "companies"
+ },
+ "edge factories": {
+  "topic": "tech"
  },
  "effective spread": {
   "topic": "trading"
@@ -1236,6 +1248,9 @@
  },
  "flow state": {
   "topic": "other"
+ },
+ "fomc": {
+  "topic": "economy"
  },
  "fomo": {
   "topic": "personal"
@@ -1591,6 +1606,9 @@
   "topic": "stocks",
   "same_as": "index fund"
  },
+ "indexed": {
+  "topic": "stocks"
+ },
  "indie": {
   "topic": "other"
  },
@@ -1741,6 +1759,10 @@
  "lame duck": {
   "topic": "policy"
  },
+ "large language model": {
+  "topic": "tech",
+  "same_as": "large language model (llm)"
+ },
  "large language model (llm)": {
   "topic": "tech"
  },
@@ -1833,6 +1855,9 @@
  },
  "m&a": {
   "topic": "companies"
+ },
+ "m2": {
+  "topic": "economy"
  },
  "macd": {
   "topic": "trading"
@@ -2235,6 +2260,9 @@
  "pay premium": {
   "topic": "economy"
  },
+ "pay yourself first": {
+  "topic": "personal"
+ },
  "pce": {
   "topic": "economy",
   "same_as": "pce (personal consumption expenditures)"
@@ -2606,6 +2634,9 @@
  "replacement rate": {
   "topic": "personal"
  },
+ "repo market": {
+  "topic": "banking"
+ },
  "reshoring": {
   "topic": "economy"
  },
@@ -2695,6 +2726,9 @@
  },
  "rsi": {
   "topic": "trading"
+ },
+ "rsu": {
+  "topic": "companies"
  },
  "rule of 72": {
   "topic": "personal"
@@ -2909,6 +2943,9 @@
  },
  "spread": {
   "topic": "trading"
+ },
+ "sro (single room occupancy)": {
+  "topic": "policy"
  },
  "ss": {
   "topic": "other"
@@ -3168,6 +3205,9 @@
  "underwriting income": {
   "topic": "banking"
  },
+ "unicorn": {
+  "topic": "stocks"
+ },
  "unionization rate": {
   "topic": "economy"
  },
@@ -3182,6 +3222,9 @@
  },
  "upwelling": {
   "topic": "other"
+ },
+ "urban renewal": {
+  "topic": "policy"
  },
  "usb stick": {
   "topic": "tech"
@@ -3307,6 +3350,9 @@
   "topic": "companies"
  },
  "wholesale electricity price": {
+  "topic": "energy"
+ },
+ "wti": {
   "topic": "energy"
  },
  "yield": {

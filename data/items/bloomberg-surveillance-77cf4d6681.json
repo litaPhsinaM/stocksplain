@@ -1,0 +1,108 @@
+{
+ "id": "bloomberg-surveillance-77cf4d6681",
+ "source_id": "bloomberg-surveillance",
+ "source_name": "Bloomberg Surveillance",
+ "kind": "podcast",
+ "title": "Bloomberg Surveillance TV: December 30th, 2026",
+ "url": "https://omny.fm/shows/bloomberg-surveillance/bloomberg-surveillance-tv-december-30th-2026",
+ "media_url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8e704079-ca57-4eac-9741-ae27003e2b7f/b5d335df-d502-44de-adbc-b53000fd0f76/audio.mp3?utm_source=Podcast&in_playlist=9739700c-72c3-4176-ae55-ae27003e2b96",
+ "published": "2026-12-30",
+ "duration": 1688,
+ "digest_date": "2026-12-31",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "Tech companies face DC scrutiny",
+   "Geopolitical tension in Cuba",
+   "2026 IPO market review and 2027 outlook"
+  ],
+  "headline": "Tech giants face congressional scrutiny; US-Cuba geopolitical tensions rise",
+  "tldr": "Tech leaders are preparing for increased regulatory pressure and congressional hearings in 2027 as concerns over corporate governance and AI economics grow. Meanwhile, geopolitical tensions with Cuba have escalated following targeted US strikes, adding to a complex landscape for the incoming Congress.",
+  "key_points": [
+   {
+    "point": "Top AI leaders are scheduled to testify before the House Energy and Commerce Committee on February 9th.",
+    "why_it_matters": "This hearing marks the first major AI-focused oversight by the new Congress, signaling a shift toward stricter regulatory scrutiny."
+   },
+   {
+    "point": "The 2026 US IPO market raised a record $230 billion, but 80% of those proceeds went to only three companies.",
+    "why_it_matters": "This concentration indicates that while capital is available, the IPO market lacks breadth, leaving many other companies unable to access public funding."
+   },
+   {
+    "point": "The US conducted targeted strikes in Cuba, which the administration frames as a push for regime change or diplomatic talks.",
+    "why_it_matters": "This move increases geopolitical volatility and creates a potential conflict between the President and a Congress seeking to limit executive war powers."
+   },
+   {
+    "point": "Venture capital distributions to investors are currently at about half of their historical average.",
+    "why_it_matters": "This bottleneck prevents capital from being recycled into new ventures, as many private equity assets remain stuck without viable exit paths."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "$230B",
+    "context": "The total amount raised in the US IPO market in 2026, a record high."
+   },
+   {
+    "figure": "5x",
+    "context": "The increase in IPO proceeds in 2026 compared to the previous year."
+   },
+   {
+    "figure": "80%",
+    "context": "The portion of 2026 IPO proceeds captured by the three largest companies."
+   },
+   {
+    "figure": "10%",
+    "context": "The percentage of customers' models where Anthropic reportedly used monitoring tools."
+   }
+  ],
+  "lesson": "When a sector relies on massive capital expenditure to build infrastructure, the market eventually shifts from valuing the technology's potential to demanding proof of sustainable economic returns and profitability.",
+  "opinions_and_predictions": [
+   "Sarah Con (Cleo Capital) expects tech companies to face a difficult transition as they navigate a more adversarial regulatory environment in Washington.",
+   "Sarah Con (Cleo Capital) predicts that Democrats may push for the nationalization of SpaceX due to concerns over Starlink's role in Ukraine.",
+   "Janette Lowe (Baird) believes the US strike on Cuba was a targeted effort to force diplomatic engagement rather than the start of a full-scale assault.",
+   "Isabelle Friedheim (Athena Capital) anticipates that 2027 will see a shift toward smaller, profitable infrastructure companies coming to market as the AI sector matures."
+  ],
+  "tickers": [
+   "Microsoft (MSFT)",
+   "Anthropic",
+   "OpenAI",
+   "SpaceX"
+  ],
+  "glossary": [
+   {
+    "term": "IPO",
+    "definition": "Initial Public Offering: The process by which a private company first sells shares to the public on a stock exchange.",
+    "example": "Anthropic and SpaceX delivered the two largest IPOs in 2026."
+   },
+   {
+    "term": "Burn rate",
+    "definition": "The rate at which a new company spends its available cash while operating at a loss.",
+    "example": "OpenAI's burn rate is described as significantly higher than that of Anthropic."
+   },
+   {
+    "term": "Hyperscalers",
+    "definition": "Large cloud computing companies that provide massive-scale data and computing services.",
+    "example": "Goldman Sachs projects hyperscalers will increase capital expenditures to over $800 billion."
+   },
+   {
+    "term": "War powers resolution",
+    "definition": "A federal law intended to check the U.S. President's power to commit the United States to an armed conflict without the consent of Congress.",
+    "example": "Democrats plan to push for a war powers resolution following strikes on Cuba."
+   },
+   {
+    "term": "Unicorn",
+    "definition": "A privately held startup company valued at over $1 billion.",
+    "example": "There are roughly 1,000 unicorns in the private market currently seeking exits."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "ai stocks",
+   "ipo market",
+   "geopolitics",
+   "regulation"
+  ],
+  "quality_note": "The content features market analysts and strategists providing expert commentary, though their predictions regarding political outcomes and market trends remain speculative.",
+  "worth_reading": true
+ }
+}

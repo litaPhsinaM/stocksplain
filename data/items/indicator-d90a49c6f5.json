@@ -1,0 +1,88 @@
+{
+ "id": "indicator-d90a49c6f5",
+ "source_id": "indicator",
+ "source_name": "The Indicator from Planet Money",
+ "kind": "podcast",
+ "title": "Why boardinghouses could make a comeback",
+ "url": "https://www.npr.org/2026/12/31/nx-s1-6084141/why-boardinghouses-could-make-a-comeback",
+ "media_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/20050a11-57bb-4d85-9ae3-b03edd7d89e8/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=20050a11-57bb-4d85-9ae3-b03edd7d89e8&feed=IFy3imsg&t=podcast&e=nx-s1-6084141&p=510325&d=601&size=9630263",
+ "published": "2026-12-31",
+ "duration": 601,
+ "digest_date": "2026-12-31",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "Vera Hill's life in an SRO",
+   "History of boarding houses",
+   "Destruction of SROs and homelessness",
+   "Modern efforts to revive SROs"
+  ],
+  "headline": "The decline of single room occupancy housing and the push for its return",
+  "tldr": "Single room occupancy (SRO) buildings once provided affordable, low-cost housing for millions of Americans before widespread urban renewal policies led to their destruction. Experts argue that the loss of this housing stock contributed significantly to modern homelessness, prompting new legislative efforts to legalize these units again.",
+  "key_points": [
+   {
+    "point": "In the 1950s, New York City had over 200,000 SRO units, representing more than 10% of its rental housing stock.",
+    "why_it_matters": "This demonstrates how common and essential this form of low-cost housing was for urban residents before it was systematically eliminated."
+   },
+   {
+    "point": "Cities used urban renewal policies and strict zoning regulations to eliminate SROs, viewing them as sources of disease and crime.",
+    "why_it_matters": "It highlights how government intervention and zoning laws can inadvertently remove the most affordable housing options from the market."
+   },
+   {
+    "point": "Research suggests that if SRO construction had kept pace with other housing, there would be 2.5 million more rooms available today.",
+    "why_it_matters": "This figure provides a concrete estimate of the potential housing supply lost to policy changes and its impact on housing availability."
+   },
+   {
+    "point": "Paul Freitag notes that while SROs are inexpensive to build, they present challenges for aging residents, such as limited space for medical equipment and higher risks of communicable diseases.",
+    "why_it_matters": "It balances the economic argument for SROs with the practical realities of long-term living in high-density, shared-facility environments."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "200,000",
+    "context": "The number of SRO units in New York City in the 1950s."
+   },
+   {
+    "figure": "2.5 million",
+    "context": "The estimated number of additional rooms that would exist today if SRO construction had continued."
+   }
+  ],
+  "lesson": "When zoning regulations and urban renewal policies restrict the construction of low-cost, high-density housing, the resulting supply shortage forces low-income individuals into more expensive or unstable living situations, often increasing homelessness.",
+  "opinions_and_predictions": [
+   "Rebecca Bear Reba (reporter) believes the loss of SROs was a major driver of America's growing homelessness.",
+   "Paul Freitag (West Side Federation for Senior and Supportive Housing) thinks SROs could be a viable short-term housing solution for younger people getting established."
+  ],
+  "tickers": [],
+  "glossary": [
+   {
+    "term": "SRO (Single Room Occupancy)",
+    "definition": "A form of housing consisting of a single room that typically shares a bathroom and kitchen with other residents in the building.",
+    "example": "Vera Hill lives in an SRO building where she has her own room but shares bathroom facilities."
+   },
+   {
+    "term": "Urban renewal",
+    "definition": "A program of land redevelopment in areas of moderate to high density, often involving the demolition of older buildings to make way for new projects.",
+    "example": "Cities used urban renewal in the mid-20th century to justify the destruction of many boarding houses."
+   },
+   {
+    "term": "Zoning",
+    "definition": "Laws that dictate how land can be used, such as whether a building can be used for single-family homes, apartments, or commercial purposes.",
+    "example": "Washington State and Oregon have changed zoning laws to make it easier to build new SROs."
+   },
+   {
+    "term": "Deinstitutionalization",
+    "definition": "The process of replacing long-stay psychiatric hospitals with less isolated community mental health services.",
+    "example": "The deinstitutionalization of psychiatric facilities in the 1970s and 80s coincided with the loss of SRO housing."
+   }
+  ],
+  "level": "beginner",
+  "topics": [
+   "housing",
+   "urban planning",
+   "homelessness"
+  ],
+  "quality_note": "The reporting features a mix of historical data, expert analysis from a housing reporter, and perspectives from a nonprofit housing operator, though some claims about the causes of homelessness are presented as expert opinion.",
+  "worth_reading": true
+ }
+}

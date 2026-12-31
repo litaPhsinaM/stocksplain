@@ -1,0 +1,451 @@
+{
+ "date": "2026-12-31",
+ "edition": "am",
+ "updated": "5:46 am ET",
+ "topics": [
+  {
+   "title": "Oil prices surge as US considers new military strikes on Iran",
+   "explanation": "Crude oil futures climbed over 5% following reports that President Donald Trump is considering major new military strikes against Iran. The heightened geopolitical tension lifted Brent and WTI crude prices while triggering sell-offs in US Treasuries due to renewed inflation fears.",
+   "why_it_matters": "Higher oil prices increase energy and transportation costs across the economy, feeding into inflation which can force central banks to raise interest rates.",
+   "tickers": [],
+   "beat": "energy",
+   "headline_ids": [
+    "h3bb5155a",
+    "h19f65ede",
+    "h7bbf0250",
+    "h787f7692",
+    "h5417bb5e"
+   ]
+  },
+  {
+   "title": "Copper prices soar after US imposes 15% tariff on refined metal",
+   "explanation": "Copper prices jumped more than 18% in New York after the Trump administration announced a 15% tariff on imported refined copper set to begin in January. Shares of copper mining companies rallied following the news, while copper-reliant sectors like homebuilding experienced stock declines.",
+   "why_it_matters": "Tariffs are import taxes that can increase revenue for domestic producers while raising input costs for manufacturing and construction companies.",
+   "tickers": [
+    "FCX",
+    "SCCO"
+   ],
+   "beat": "markets",
+   "headline_ids": [
+    "h084aff16",
+    "h9783ce5c",
+    "hde9682ee",
+    "hf60026a1"
+   ]
+  },
+  {
+   "title": "Federal Reserve minutes show unanimous support for rate hikes",
+   "explanation": "Minutes from the Federal Reserve's December meeting revealed that all central bank officials supported raising interest rates to combat elevated US inflation. Nearly all policymakers agreed that further rate increases will be required, causing US stock indexes to decline.",
+   "why_it_matters": "Interest rate hikes increase the cost of borrowing for companies and consumers, which can slow economic growth and reduce corporate profit margins.",
+   "tickers": [],
+   "beat": "economy",
+   "headline_ids": [
+    "h5a7d83ea",
+    "h86555411",
+    "h7db2d67b",
+    "h31e54094",
+    "h5cdc8364"
+   ]
+  },
+  {
+   "title": "Snap agrees to $500 million settlement over teen social media safety",
+   "explanation": "Snap Inc. agreed to pay up to $500 million to resolve child-safety lawsuits brought by a coalition of 38 state attorneys general. As part of the settlement, Snapchat will mandate a 90-minute daily time limit for teenage users alongside stricter nighttime feed restrictions.",
+   "why_it_matters": "Legal settlements and forced product changes can increase compliance costs and potentially lower user engagement, impacting advertising revenue.",
+   "tickers": [
+    "SNAP"
+   ],
+   "beat": "tech",
+   "headline_ids": [
+    "hab8c53c2",
+    "h41f4a66d",
+    "hbb2cab5f"
+   ]
+  },
+  {
+   "title": "FBI investigates theft of Google's Gemini AI source code",
+   "explanation": "The FBI has launched an investigation into a cybersecurity breach at Google where hackers accessed a cloud environment and stole code from two Gemini artificial intelligence models. Alphabet filed a formal disclosure with the SEC noting the incident was material.",
+   "why_it_matters": "Intellectual property theft in core technology areas like AI can harm a company's competitive advantage and trigger reputational and financial risks.",
+   "tickers": [
+    "GOOGL"
+   ],
+   "beat": "tech",
+   "headline_ids": [
+    "hcbb9f8e2",
+    "h62ee50f9",
+    "h7b91e580",
+    "h579d154e"
+   ]
+  },
+  {
+   "title": "Kering boss apologizes after calling top Gucci spenders 'crazy'",
+   "explanation": "Luxury fashion group Kering faced public backlash after leaked video showed its chief executive describing top customers as 'crazies' who are 'milked like cows.' The executive issued an apology claiming the comments were taken out of context, while shares of the Gucci parent company dropped.",
+   "why_it_matters": "Luxury brands rely heavily on customer goodwill, making executive public relations blunders a direct risk to sales performance and share valuation.",
+   "tickers": [],
+   "beat": "world",
+   "headline_ids": [
+    "hc421cd7b",
+    "hd05e1ab8",
+    "h67d904d5"
+   ]
+  },
+  {
+   "title": "President Trump signs legislation banning Chinese vehicles from US market",
+   "explanation": "President Donald Trump signed a major auto industry bill into law that bans Chinese-made cars from entering the US market. Washington cited national security and employment protection as reasons for the action, creating fresh friction in US-China trade relations.",
+   "why_it_matters": "Government trade bans protect domestic automakers from foreign competition but risk retaliatory measures that can hurt broader international trade.",
+   "tickers": [],
+   "beat": "policy",
+   "headline_ids": [
+    "h4cde75a1",
+    "he389bae5"
+   ]
+  }
+ ],
+ "headlines": {
+  "h3bb5155a": {
+   "id": "h3bb5155a",
+   "source": "CNBC",
+   "beat": "markets",
+   "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
+   "blurb": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
+   "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+   "published": "2026-12-31T10:34"
+  },
+  "h084aff16": {
+   "id": "h084aff16",
+   "source": "Financial Times",
+   "beat": "world",
+   "title": "Copper surges after Trump imposes new tariff",
+   "blurb": "15% levy on refined metal to take effect in January",
+   "url": "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b?syn-25a6b1a6=1",
+   "published": "2026-12-31T09:49"
+  },
+  "h9783ce5c": {
+   "id": "h9783ce5c",
+   "source": "MINING.COM",
+   "beat": "energy",
+   "title": "Copper price soars more than 18% in New York as Trump imposes tariff on refined metal",
+   "blurb": "Freeport-McMoRan and Southern Copper surge in overnight trading as Washington also sets the duty to double to 30% in 2028, with a year\u2019s supply of copper already in the US.",
+   "url": "https://www.mining.com/copper-price-soars-17-in-new-york-as-trump-imposes-tariff-on-refined-metal/",
+   "published": "2026-12-31T06:18"
+  },
+  "h5a7d83ea": {
+   "id": "h5a7d83ea",
+   "source": "The Guardian Business",
+   "beat": "world",
+   "title": "Fed officials see further rate hikes amid US inflation concern, minutes show",
+   "blurb": "\u2018Almost all\u2019 policymakers suggest further rate increases to come \u2013 and some open to more than quarter-point rises Nearly all US Federal Reserve officials \u2060at the central bank\u2019s 8-9 December meeting saw the need for further rate hikes in 2027, with inflation stuck at an elevated\u2026",
+   "url": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
+   "published": "2026-12-30T21:20"
+  },
+  "h86555411": {
+   "id": "h86555411",
+   "source": "Federal Reserve",
+   "beat": "economy",
+   "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+   "blurb": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+   "published": "2026-12-30T19:00"
+  },
+  "hde9682ee": {
+   "id": "hde9682ee",
+   "source": "MarketWatch",
+   "beat": "markets",
+   "title": "Copper prices are surging. Here are the winners and losers from Trump\u2019s latest tariff action.",
+   "blurb": "Copper miners rallied following the tariff announcement, while industries sensitive to the spike, including homebuilders, edged lower.",
+   "url": "https://www.marketwatch.com/story/copper-prices-are-surging-here-are-the-winners-and-losers-from-trumps-latest-tariff-action-0bbc7af1?mod=mw_rss_topstories",
+   "published": "2026-12-31T09:59"
+  },
+  "h19f65ede": {
+   "id": "h19f65ede",
+   "source": "Financial Times",
+   "beat": "world",
+   "title": "Oil rises as Trump considers new strikes on Iran",
+   "blurb": "US president is weighing major military strikes but has yet to make a final decision",
+   "url": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893",
+   "published": "2026-12-31T08:45"
+  },
+  "hab8c53c2": {
+   "id": "hab8c53c2",
+   "source": "CNBC Tech",
+   "beat": "tech",
+   "title": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
+   "blurb": "Four months after Meta's landmark agreement with state attorneys general, Snap settled its case with a coalition of 38 AGs.",
+   "url": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
+   "published": "2026-12-30T22:21"
+  },
+  "hc421cd7b": {
+   "id": "hc421cd7b",
+   "source": "The Guardian Business",
+   "beat": "world",
+   "title": "Gucci battles PR disaster after boss says top customers \u2018milked like cows\u2019",
+   "blurb": "Luca de Meo describes high spenders as \u2018crazies\u2019 in leaked video comments that send shares of owner Kering sliding The boss of Gucci is battling to contain a public relations disaster after describing his top customers as \u201ccrazies\u201d whom the luxury fashion house has chosen to\u2026",
+   "url": "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video",
+   "published": "2026-12-30T17:57"
+  },
+  "h7bbf0250": {
+   "id": "h7bbf0250",
+   "source": "OilPrice.com",
+   "beat": "energy",
+   "title": "Oil Prices Jump 5.7% as Trump Weighs New Iran Strikes",
+   "blurb": "Oil prices climbed more than 5% on Thursday, the last trading day of 2026, after reports that President Donald Trump is considering a return to major military strikes on Iran. Brent crude rose $4.70, or 5.57%, to $89.02 a barrel, while West Texas Intermediate gained $4.38, or\u2026",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Jump-45-as-Trump-Weighs-New-Iran-Strikes.html",
+   "published": "2026-12-31T09:28"
+  },
+  "h4cde75a1": {
+   "id": "h4cde75a1",
+   "source": "BBC Business",
+   "beat": "world",
+   "title": "Trump signs legislation to ban Chinese cars from US market",
+   "blurb": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+   "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-31T07:20"
+  },
+  "h41f4a66d": {
+   "id": "h41f4a66d",
+   "source": "The Verge",
+   "beat": "tech",
+   "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
+   "blurb": "Snapchat has agreed to implement a 90-minute daily time limit for teens, nighttime restrictions, and new controls over its algorithmic feed as part of the child safety settlement it reached with states across the US. In an announcement on Wednesday, Snapchat says it will pay\u2026",
+   "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
+   "published": "2026-12-30T15:23"
+  },
+  "hf60026a1": {
+   "id": "hf60026a1",
+   "source": "Bloomberg Economics",
+   "beat": "economy",
+   "title": "Trump Jolts Metal Markets With 15% Tariff on Refined Copper",
+   "blurb": "The Trump administration will impose a 15% tariff on imports of refined copper from Jan. 1, capping a turbulent 18 months for the metal that has seen massive quantities drawn to the US at the expense of supplies elsewhere.",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-31/us-to-impose-15-tariff-on-refined-copper-imports-from-jan-1",
+   "published": "2026-12-31T02:57"
+  },
+  "hcbb9f8e2": {
+   "id": "hcbb9f8e2",
+   "source": "The Verge",
+   "beat": "tech",
+   "title": "Google\u2019s Gemini AI code breach is being investigated by the FBI",
+   "blurb": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the\u2026",
+   "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+   "published": "2026-12-30T14:28"
+  },
+  "hd05e1ab8": {
+   "id": "hd05e1ab8",
+   "source": "BBC Business",
+   "beat": "world",
+   "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+   "blurb": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
+   "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-30T16:27"
+  },
+  "h67d904d5": {
+   "id": "h67d904d5",
+   "source": "MarketWatch",
+   "beat": "markets",
+   "title": "Kering CEO\u2019s remarks about \u2018crazy\u2019 consumers show the luxury industry is losing its way",
+   "blurb": "Comments made by Luca de Meo, CEO of Gucci parent Kering, show the luxury-goods industry doesn\u2019t care so much about its wealthiest customers.",
+   "url": "https://www.marketwatch.com/story/kering-ceos-remarks-about-crazy-consumers-show-the-luxury-industry-is-losing-its-way-2a858124?mod=mw_rss_topstories",
+   "published": "2026-12-31T00:22"
+  },
+  "he389bae5": {
+   "id": "he389bae5",
+   "source": "Bloomberg Politics",
+   "beat": "policy",
+   "title": "Trump Signs Chinese Car Ban Bill in Fresh Risk to Trade Ties",
+   "blurb": "President Donald Trump signed a bill banning Chinese cars from the US market, putting fresh pressure on economic ties with China even after the two economic superpowers agreed to a six-month extension of their trade truce.",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-31/trump-signs-chinese-car-ban-bill-in-fresh-threat-to-trade-ties",
+   "published": "2026-12-31T04:01"
+  },
+  "h62ee50f9": {
+   "id": "h62ee50f9",
+   "source": "Bloomberg Technology",
+   "beat": "tech",
+   "title": "Hacker steals Gemini AI code, alarming security experts",
+   "blurb": "A hacker breached a cloud-testing environment and stole copies of code for versions of Google\u2019s Gemini 4 Hydrogen and Gemini 4 Carbon artificial intelligence models. Lynn Doan reports. (Source: Bloomberg)",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-30/hacker-steals-gemini-ai-code-alarming-security-experts-video",
+   "published": "2026-12-30T20:23"
+  },
+  "h7db2d67b": {
+   "id": "h7db2d67b",
+   "source": "Bloomberg Economics",
+   "beat": "economy",
+   "title": "Fed Minutes Show All Officials Supported December Rate Hike",
+   "blurb": "All Federal Reserve officials supported raising interest rates at their December policy meeting, and almost all agreed that additional increases would be necessary in their base-case outlooks.",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-30/fed-minutes-show-all-officials-supported-december-rate-hike",
+   "published": "2026-12-30T19:00"
+  },
+  "h7b91e580": {
+   "id": "h7b91e580",
+   "source": "BBC Business",
+   "beat": "world",
+   "title": "Google says cutting-edge AI code stolen in Christmas hack",
+   "blurb": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+   "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-30T10:47"
+  },
+  "h31e54094": {
+   "id": "h31e54094",
+   "source": "CNBC",
+   "beat": "markets",
+   "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+   "blurb": "The Federal Reserve on Wednesday released minutes from its Dec. 8-9 meeting.",
+   "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+   "published": "2026-12-30T19:43"
+  },
+  "h787f7692": {
+   "id": "h787f7692",
+   "source": "Bloomberg Politics",
+   "beat": "policy",
+   "title": "Trump Weighs Fresh Round of Major Strikes on Iran, NYT Says",
+   "blurb": "US President Donald Trump is considering a new round of major military strikes against Iran, the New York Times reported, citing unnamed American and Israeli officials.",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-31/trump-weighs-fresh-round-of-major-strikes-on-iran-nyt-says",
+   "published": "2026-12-31T03:33"
+  },
+  "h579d154e": {
+   "id": "h579d154e",
+   "source": "CNBC",
+   "beat": "markets",
+   "title": "Google says the Gemini hack was material. It hasn\u2019t said why",
+   "blurb": "In disclosing a hack related to its Gemini models, Alphabet chose to go the SEC route.",
+   "url": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
+   "published": "2026-12-30T18:24"
+  },
+  "h5cdc8364": {
+   "id": "h5cdc8364",
+   "source": "WSJ Markets",
+   "beat": "markets",
+   "title": "U.S. Stocks Extend Losses as Hopes of Year-End Rally Fade",
+   "blurb": "U.S. stocks fell sharply after the Federal Reserve\u2019s latest meeting minutes confirmed expectations of more interest rate hikes in the new year.",
+   "url": "https://www.wsj.com/finance/investing/u-s-stocks-extend-losses-as-hopes-of-year-end-rally-fade-b7d1531b?mod=rss_markets_main",
+   "published": "2026-12-30T22:01"
+  },
+  "h5417bb5e": {
+   "id": "h5417bb5e",
+   "source": "Bloomberg Markets",
+   "beat": "markets",
+   "title": "Treasuries Drop as Oil Jumps on Report US May Strike Iran",
+   "blurb": "US Treasuries fell as a report that President Donald Trump was weighing renewed military strikes on Iran lifted oil prices and reignited inflation concerns.",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-31/us-bonds-drop-as-oil-jumps-on-report-trump-may-strike-iran-again",
+   "published": "2026-12-31T07:50"
+  },
+  "hbb2cab5f": {
+   "id": "hbb2cab5f",
+   "source": "Bloomberg Technology",
+   "beat": "tech",
+   "title": "Snap Reaches $500 Million Deal With States Over Child Harms",
+   "blurb": "Snap Inc. agreed to pay as much as $500 million and add sweeping new guardrails to its popular Snapchat social-media platform to resolve child-safety claims brought by dozens of state attorneys general.",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-30/snap-agrees-to-pay-as-much-as-500-million-to-settle-with-states",
+   "published": "2026-12-30T14:27"
+  }
+ },
+ "latest": [
+  {
+   "id": "hc220edf3",
+   "source": "OilPrice.com",
+   "beat": "energy",
+   "title": "Europe\u2019s New Russia Sanctions Reveal a Deeper Security Fear",
+   "blurb": "Two key elements form the core view of the leadership of the \u2018Five Eyes\u2019 security collective (U.S., Great Britain, Canada, Australia and New Zealand) and the European Union (EU) of 27 member states regarding Russia. First, that the weak collective security response to Russia\u2019s\u2026",
+   "url": "https://oilprice.com/Geopolitics/Europe/Europes-New-Russia-Sanctions-Reveal-a-Deeper-Security-Fear.html",
+   "published": "2026-12-31T10:36"
+  },
+  {
+   "id": "h3bb5155a",
+   "source": "CNBC",
+   "beat": "markets",
+   "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
+   "blurb": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
+   "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+   "published": "2026-12-31T10:34"
+  },
+  {
+   "id": "h175ad6e9",
+   "source": "CNBC",
+   "beat": "markets",
+   "title": "Judge rejects Google, Meta, TikTok bid to block California youth social media law",
+   "blurb": "A federal judge rejected Google, Meta and TikTok\u2019s bid to block a California law limiting social media addiction risks for children under 16.",
+   "url": "https://www.cnbc.com/2026/12/31/judge-rejects-google-meta-tiktok-bid-to-block-california-youth-social-media-law.html",
+   "published": "2026-12-31T10:33"
+  },
+  {
+   "id": "h5fa2288b",
+   "source": "WSJ Markets",
+   "beat": "markets",
+   "title": "Bitcoin Has Flunked Every Test",
+   "blurb": "A tough year for the cryptocurrency highlights that it has yet to deliver on its many promises.",
+   "url": "https://www.wsj.com/finance/currencies/bitcoin-has-flunked-every-test-a316eaee?mod=rss_markets_main",
+   "published": "2026-12-31T10:30"
+  },
+  {
+   "id": "h9cf9f697",
+   "source": "WSJ Markets",
+   "beat": "markets",
+   "title": "This Simple Step Can Help You Avoid IRA and 401(k) Catastrophes",
+   "blurb": "Check your retirement-beneficiary forms to prevent costly mistakes.",
+   "url": "https://www.wsj.com/personal-finance/retirement/this-simple-step-can-help-you-avoid-ira-and-401-k-catastrophes-1d5b4f78?mod=rss_markets_main",
+   "published": "2026-12-31T10:30"
+  },
+  {
+   "id": "h04aebb65",
+   "source": "Bloomberg Markets",
+   "beat": "markets",
+   "title": "US 10-Year Treasury Yields Set to End Year Above 5% for First Time in 25 Years",
+   "blurb": "The 10-year yield is set to finish the year above 5% for the first time since 2001.",
+   "url": "https://www.bloomberg.com/news/newsletters/2026-12-31/us-10-year-treasury-yields-set-to-end-year-above-5-for-first-time-in-25-years",
+   "published": "2026-12-31T10:27"
+  },
+  {
+   "id": "h92bf4a5c",
+   "source": "WSJ Markets",
+   "beat": "markets",
+   "title": "Stock Market Today: Trump Drives Markets With Oil and Copper Jump",
+   "blurb": "Stocks set to dip on final session of year",
+   "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-31-2026?mod=rss_markets_main",
+   "published": "2026-12-31T10:06"
+  },
+  {
+   "id": "hc371456a",
+   "source": "MarketWatch",
+   "beat": "markets",
+   "title": "7 celebrities who celebrated their success by buying homes for their parents",
+   "blurb": "For some of the world\u2019s biggest celebrities, the most meaningful real estate purchases of their careers haven\u2019t been the multimillion-dollar mansions they bought for themselves\u2014but the properties they gifted to their parents.",
+   "url": "https://www.marketwatch.com/story/7-celebrities-who-celebrated-their-success-by-buying-homes-for-their-parents-0f94b6fc?mod=mw_rss_topstories",
+   "published": "2026-12-31T10:02"
+  },
+  {
+   "id": "h2fa66b88",
+   "source": "Bloomberg Politics",
+   "beat": "policy",
+   "title": "Singapore\u2019s Wong Warns of Rising Cyber Threats, Economic Risks",
+   "blurb": "Singapore Prime Minister Lawrence Wong warned of increasingly sophisticated cyberattacks, a softening job market and mounting global uncertainties as the city-state braces for slower economic growth in 2027.",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-31/singapore-s-wong-warns-of-rising-cyber-threats-economic-risks",
+   "published": "2026-12-31T10:01"
+  },
+  {
+   "id": "hf4aee72d",
+   "source": "Bloomberg Politics",
+   "beat": "policy",
+   "title": "US Ouster of Maduro Reshapes Venezuela But Not Elections People Yearn For",
+   "blurb": "The country is still governed by a Nicol\u00e1s Maduro acolyte people didn\u2019t elect \u2014 and there\u2019s no indication of when they\u2019ll be able to choose their next president.",
+   "url": "https://www.bloomberg.com/news/features/2026-12-31/us-ouster-of-maduro-reshapes-venezuela-but-not-elections-people-yearn-for",
+   "published": "2026-12-31T10:00"
+  },
+  {
+   "id": "h6f4d79ab",
+   "source": "Bloomberg Markets",
+   "beat": "markets",
+   "title": "Europe Is Importing LNG at Record Levels to Ease Supply Concerns",
+   "blurb": "Europe\u2019s liquefied natural gas imports have reached a monthly record so far in December, boosting supply in the middle of a potentially stressed heating season.",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-31/europe-is-importing-lng-at-record-levels-to-ease-supply-concerns",
+   "published": "2026-12-31T09:59"
+  },
+  {
+   "id": "hde9682ee",
+   "source": "MarketWatch",
+   "beat": "markets",
+   "title": "Copper prices are surging. Here are the winners and losers from Trump\u2019s latest tariff action.",
+   "blurb": "Copper miners rallied following the tariff announcement, while industries sensitive to the spike, including homebuilders, edged lower.",
+   "url": "https://www.marketwatch.com/story/copper-prices-are-surging-here-are-the-winners-and-losers-from-trumps-latest-tariff-action-0bbc7af1?mod=mw_rss_topstories",
+   "published": "2026-12-31T09:59"
+  }
+ ],
+ "feeds": 27,
+ "scanned": 187
+}

@@ -1,0 +1,97 @@
+{
+ "id": "squawk-pod-4b37af896c",
+ "source_id": "squawk-pod",
+ "source_name": "Squawk Pod (CNBC)",
+ "kind": "podcast",
+ "title": "AI Warnings & the NHL Winter Classic",
+ "url": "https://www.cnbc.com",
+ "media_url": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/2abef7ca-625f-4c74-9157-968d7da67c81/episodes/788a3e52-2645-470b-b250-550cc0978703/audio/128/default.mp3?aid=rss_feed&awCollectionId=2abef7ca-625f-4c74-9157-968d7da67c81&awEpisodeId=788a3e52-2645-470b-b250-550cc0978703&feed=VHAcgaw_",
+ "published": "2026-12-30",
+ "duration": 2214,
+ "digest_date": "2026-12-31",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "Market update and Santa Claus rally",
+   "US military strikes on Cuba",
+   "NHL Winter Classic and community impact",
+   "Meta AI chief controversy",
+   "Microsoft AI infrastructure warnings"
+  ],
+  "headline": "US strikes Cuba; Meta AI chief apologizes for remarks",
+  "tldr": "Markets show signs of a Santa Claus rally amid geopolitical tension following US military strikes on Cuba. Meanwhile, leaders in the AI sector are facing scrutiny over controversial comments and warnings about potential infrastructure attacks.",
+  "key_points": [
+   {
+    "point": "The US conducted military strikes against Cuba, citing the need to drive out communism and address threats from Iranian-supplied drones.",
+    "why_it_matters": "Geopolitical conflicts can influence market sentiment and government spending, potentially affecting Treasury yields and broader economic stability."
+   },
+   {
+    "point": "Meta AI chief Alexandr Wang apologized after reports surfaced that he used a slur and questioned the value of capitalism while discussing AI's future.",
+    "why_it_matters": "Executive conduct and public statements regarding the societal impact of new technologies can create reputational risk for major tech companies."
+   },
+   {
+    "point": "Microsoft's AI leadership warned that the technology could lead to major infrastructure disruptions in the coming year.",
+    "why_it_matters": "Security vulnerabilities in emerging technologies represent a significant risk factor for critical infrastructure and corporate operations."
+   },
+   {
+    "point": "The S&P is trading slightly more than 5% below its all-time high as the market observes a potential Santa Claus rally.",
+    "why_it_matters": "The Santa Claus rally is a seasonal market phenomenon that traders monitor for end-of-year performance trends."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "-2.3%",
+    "context": "The decline in WTI crude oil prices."
+   },
+   {
+    "figure": "$77.11",
+    "context": "The current price of WTI crude oil per barrel."
+   },
+   {
+    "figure": "5.08%",
+    "context": "The yield on the ten-year Treasury note."
+   }
+  ],
+  "lesson": "When geopolitical events or executive controversies occur, they can cause sudden shifts in market sentiment, highlighting how external shocks and leadership behavior influence asset pricing.",
+  "opinions_and_predictions": [
+   "Joe Kernen (CNBC) believes the Santa Claus rally is currently underway.",
+   "Rick Crawford (House Intel Committee Chair) suggests Cuba has become a platform for foreign adversaries like Russia, China, and Iran due to its proximity to the US.",
+   "Alexandr Wang (Meta AI Chief) stated he remains optimistic about AI technology and believes its risks can be managed."
+  ],
+  "tickers": [
+   "Meta (META)",
+   "Microsoft (MSFT)"
+  ],
+  "glossary": [
+   {
+    "term": "Santa Claus rally",
+    "definition": "A seasonal trend where stock prices tend to increase during the last week of December and the first two trading days of January.",
+    "example": "The hosts noted the rally started on December 24th."
+   },
+   {
+    "term": "WTI",
+    "definition": "West Texas Intermediate, a grade of crude oil used as a benchmark in oil pricing.",
+    "example": "WTI prices were down 2.3% during the broadcast."
+   },
+   {
+    "term": "Treasury yields",
+    "definition": "The interest rate that the US government pays to borrow money for different periods of time.",
+    "example": "The ten-year Treasury yield was reported at 5.08%."
+   },
+   {
+    "term": "FOMC",
+    "definition": "The Federal Open Market Committee, the branch of the Federal Reserve that determines the direction of monetary policy.",
+    "example": "The market was awaiting the minutes from the last FOMC meeting."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "geopolitics",
+   "ai",
+   "markets"
+  ],
+  "quality_note": "The source features news anchors and guests providing a mix of market data and political commentary, with some claims regarding foreign intelligence attributed to government officials and reports.",
+  "worth_reading": true
+ }
+}
