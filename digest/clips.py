@@ -555,7 +555,8 @@ def word_times(audio: Path, words: list[str]) -> list[tuple[float, float]] | Non
     import difflib
     try:
         import mlx_whisper
-        r = mlx_whisper.transcribe(str(audio), path_or_hf_repo=WHISPER, word_timestamps=True)
+        r = mlx_whisper.transcribe(str(audio), path_or_hf_repo=WHISPER, word_timestamps=True,
+                                   condition_on_previous_text=False)   # else it can stop early on long takes
     except Exception:
         return None
     ws = [(w["start"], w["end"], _tok(w["word"])) for seg in r.get("segments", []) for w in seg.get("words", [])]
@@ -589,7 +590,8 @@ def split_recording(audio: Path, lines: list[str], tmp: Path, tempo: float = 1.0
     word to its last (+ a short tail), so the dead air between lines is dropped (the scene beat adds it back)."""
     import difflib
     import mlx_whisper
-    r = mlx_whisper.transcribe(str(audio), path_or_hf_repo=WHISPER, word_timestamps=True)
+    r = mlx_whisper.transcribe(str(audio), path_or_hf_repo=WHISPER, word_timestamps=True,
+                                   condition_on_previous_text=False)   # else it can stop early on long takes
     ws = [(w["start"], w["end"], _tok(w["word"])) for seg in r.get("segments", []) for w in seg.get("words", [])]
     ws = [w for w in ws if w[2]]
     script = [(i, _tok(w)) for i, line in enumerate(lines) for w in caption_text(line).split() if _tok(w)]
