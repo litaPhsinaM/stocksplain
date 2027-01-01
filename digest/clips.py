@@ -173,7 +173,7 @@ def scene_chart(m: dict) -> Scene:
     col = _UP if up else _DOWN
     ps, first = _series(m)
     months = first is not None
-    sc.sprites.append(_layer(lambda d, im: _sticker(d, SAFE[0], 440, "3 months" if months else "Recent days", size=30,
+    sc.sprites.append(_layer(lambda d, im: _sticker(d, SAFE[0], 440, m.get("_chart_label") or ("3 months" if months else "Recent days"), size=30,
                                                     fill=(44, 44, 42), ink=_INK)))
     sc.sprites[-1].kind = "left"
 
@@ -348,7 +348,7 @@ def scene_matters(m: dict, accent) -> Scene | None:
     sc = Scene("matters", 0, 4)
     state = {"y": 440}
     if why:
-        sc.sprites.append(_layer(lambda d, im: _sticker(d, SAFE[0], 440, "Why it matters", size=34, fill=accent)))
+        sc.sprites.append(_layer(lambda d, im: _sticker(d, SAFE[0], 440, m.get("_matters_label") or "Why it matters", size=34, fill=accent)))
         sc.sprites[-1].kind = "left"
 
         def body(d, im):
