@@ -1,0 +1,100 @@
+{
+ "id": "wsj-whats-news-a27a2f12d9",
+ "source_id": "wsj-whats-news",
+ "source_name": "WSJ What's News",
+ "kind": "podcast",
+ "title": "Is Trump About to Dial Up the Iran War?",
+ "url": "https://www.wsj.com/podcasts/whats-news",
+ "media_url": "https://dowjones.simplecastaudio.com/3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b/episodes/144f385b-d487-41c1-a870-835f6240aece/audio/128/default.mp3?aid=rss_feed&awCollectionId=3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b&awEpisodeId=144f385b-d487-41c1-a870-835f6240aece&feed=BA5QWI2p",
+ "published": "2026-12-31",
+ "duration": 869,
+ "digest_date": "2027-01-01",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "Trump weighs new strikes against Iran",
+   "NSA warns of encryption flaws",
+   "Oil and copper market reactions",
+   "AI impact on climate and energy"
+  ],
+  "headline": "Trump weighs Iran strikes; copper prices surge on new US tariffs",
+  "tldr": "President Trump is considering new military action against Iran amid diplomatic frustration, while new US tariffs on refined copper are disrupting global supply chains. Meanwhile, a debate intensifies over whether AI's massive energy demand will accelerate green technology or entrench fossil fuel reliance.",
+  "key_points": [
+   {
+    "point": "President Trump is weighing potential strikes on Iran following stalled diplomatic talks and ongoing attacks on shipping in the Strait of Hormuz.",
+    "why_it_matters": "Geopolitical instability in key shipping lanes often triggers immediate spikes in global energy prices."
+   },
+   {
+    "point": "The US will impose a 15% tariff on refined copper, which will increase to 30% in later years.",
+    "why_it_matters": "Tariffs on industrial metals can force global price adjustments as nations compete for limited non-US supply."
+   },
+   {
+    "point": "The NSA warned companies to move away from specific encryption algorithms due to vulnerabilities exposed by AI developers.",
+    "why_it_matters": "Cybersecurity flaws in core infrastructure like web browsers and cryptocurrencies pose significant risks to digital financial systems."
+   },
+   {
+    "point": "Climate experts are divided on whether AI data centers will drive demand for clean energy innovation or increase reliance on natural gas.",
+    "why_it_matters": "The massive power requirements of AI are becoming a central factor in corporate climate commitments and energy policy."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "6%",
+    "context": "The jump in oil futures following reports of potential US strikes on Iran."
+   },
+   {
+    "figure": "15%",
+    "context": "The tariff rate on refined copper imports starting January 1st."
+   },
+   {
+    "figure": "30%",
+    "context": "The tariff rate on refined copper imports scheduled for 2028."
+   }
+  ],
+  "lesson": "When a nation imposes tariffs on a commodity, it creates a localized price premium that incentivizes global markets to reroute supply, often leading to higher costs for domestic consumers.",
+  "opinions_and_predictions": [
+   "Laura Seligman (WSJ) notes that some administration officials advocate for returning to major combat operations against Iran.",
+   "Adam Whitaker (WSJ) predicts that London and Shanghai copper prices will rise to attract supply away from the US.",
+   "Mike Sretfer (Investor) argues that high power demand from data centers will force companies to pay more and take risks on new clean energy technologies.",
+   "Holly (Climate advocate) argues that AI should be treated as part of the fossil fuel supply chain and subject to mandatory emissions disclosure."
+  ],
+  "tickers": [
+   "Alphabet (GOOGL)",
+   "Amazon (AMZN)",
+   "Microsoft (MSFT)",
+   "Meta (META)"
+  ],
+  "glossary": [
+   {
+    "term": "Tariff",
+    "definition": "A tax imposed by a government on imported goods.",
+    "example": "The US imposed a 15% tariff on refined copper imports."
+   },
+   {
+    "term": "Encryption",
+    "definition": "The process of encoding information so that only authorized parties can access it.",
+    "example": "The NSA warned of flaws in algorithms used to secure mobile apps and cryptocurrencies."
+   },
+   {
+    "term": "Futures",
+    "definition": "Financial contracts obligating the buyer to purchase an asset at a predetermined future date and price.",
+    "example": "Oil futures jumped nearly 6% on news of potential military conflict."
+   },
+   {
+    "term": "Hyperscalers",
+    "definition": "Large cloud computing companies that provide massive-scale data services.",
+    "example": "Hyperscalers are driving demand for new clean energy technologies to power their data centers."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "geopolitics",
+   "commodities",
+   "ai",
+   "energy"
+  ],
+  "quality_note": "The report combines verified government warnings and policy announcements with analysis from journalists and industry experts, though some geopolitical motivations remain speculative.",
+  "worth_reading": true
+ }
+}

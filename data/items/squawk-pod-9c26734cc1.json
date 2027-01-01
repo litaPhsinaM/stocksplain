@@ -1,0 +1,93 @@
+{
+ "id": "squawk-pod-9c26734cc1",
+ "source_id": "squawk-pod",
+ "source_name": "Squawk Pod (CNBC)",
+ "kind": "podcast",
+ "title": "Happy New Year! Ski Season & the 120th Congress",
+ "url": "https://www.cnbc.com",
+ "media_url": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/2abef7ca-625f-4c74-9157-968d7da67c81/episodes/3aa126de-3368-4289-ba08-49d5a509c23f/audio/128/default.mp3?aid=rss_feed&awCollectionId=2abef7ca-625f-4c74-9157-968d7da67c81&awEpisodeId=3aa126de-3368-4289-ba08-49d5a509c23f&feed=VHAcgaw_",
+ "published": "2026-12-31",
+ "duration": 1871,
+ "digest_date": "2027-01-01",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "Washington and Wall Street outlook",
+   "US ski industry weather conditions",
+   "Potential US strikes on Iran",
+   "SpaceX AI chatbot technology dispute",
+   "Market performance and energy prices",
+   "New copper tariffs and crypto prices"
+  ],
+  "headline": "S&P 500 faces fourth month of declines; Trump weighs Iran strike options",
+  "tldr": "Markets are struggling as the S&P 500 tracks toward its fourth consecutive month of declines amid geopolitical tensions. Meanwhile, the Trump administration is considering new strikes on Iran and has announced significant tariffs on imported refined copper.",
+  "key_points": [
+   {
+    "point": "The S&P 500 is on track for its fourth month of declines, currently sitting below all-time highs.",
+    "why_it_matters": "A sustained multi-month decline in major indices often signals broader market weakness and shifting sentiment."
+   },
+   {
+    "point": "The Trump administration announced a 15% tariff on refined copper imports starting tomorrow, rising to 30% in 2028.",
+    "why_it_matters": "Tariffs increase costs for domestic manufacturers and can lead to retaliatory trade measures, impacting global commodity prices."
+   },
+   {
+    "point": "President Trump is weighing potential military strikes on Iran following shipping attacks in the Strait of Hormuz.",
+    "why_it_matters": "Geopolitical conflict in oil-rich regions frequently causes spikes in energy prices and market volatility."
+   },
+   {
+    "point": "Treasury Secretary Scott Bessent warned that potential Iranian retaliation could cause a jump in gas prices.",
+    "why_it_matters": "Rising energy costs act as a tax on consumers, potentially slowing economic growth and increasing inflation."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "$80.98",
+    "context": "The trading price of WTI crude oil."
+   },
+   {
+    "figure": "15%",
+    "context": "The initial tariff rate on imported refined copper starting tomorrow."
+   },
+   {
+    "figure": "50,823",
+    "context": "The price of Bitcoin, which moved back above this level."
+   }
+  ],
+  "lesson": "When geopolitical tensions threaten supply chains in critical regions, commodity prices often rise, which can create inflationary pressure and increase market uncertainty.",
+  "opinions_and_predictions": [
+   "Evercore Policy Analyst Matthew Ax believes the first few months of 2027 represent the primary window for legislative action before the 2028 campaign cycle begins.",
+   "Treasury Secretary Scott Bessent flagged that new attacks and potential retaliation could lead to higher gas prices."
+  ],
+  "tickers": [
+   "S&P 500",
+   "Nasdaq (NDAQ)"
+  ],
+  "glossary": [
+   {
+    "term": "Tariff",
+    "definition": "A tax imposed by a government on goods imported from other countries.",
+    "example": "The administration announced a 15% tariff on refined copper."
+   },
+   {
+    "term": "Short covering",
+    "definition": "Buying back borrowed securities to close out an open short position, often causing the price to rise.",
+    "example": "Bitcoin prices rose, which was attributed to short covering."
+   },
+   {
+    "term": "WTI",
+    "definition": "West Texas Intermediate, a grade of crude oil used as a benchmark in oil pricing.",
+    "example": "WTI was trading at $80.98."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "geopolitics",
+   "tariffs",
+   "energy",
+   "markets"
+  ],
+  "quality_note": "The source provides a mix of market data, reported political developments, and analyst commentary, though some segments contain anecdotal filler.",
+  "worth_reading": true
+ }
+}

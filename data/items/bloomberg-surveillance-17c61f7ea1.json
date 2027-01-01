@@ -1,0 +1,109 @@
+{
+ "id": "bloomberg-surveillance-17c61f7ea1",
+ "source_id": "bloomberg-surveillance",
+ "source_name": "Bloomberg Surveillance",
+ "kind": "podcast",
+ "title": "Markets Wrap 2026",
+ "url": "https://omny.fm/shows/bloomberg-surveillance/markets-wrap-2026",
+ "media_url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8e704079-ca57-4eac-9741-ae27003e2b7f/7a378d08-433d-42f2-ba71-b53100e7ee16/audio.mp3?utm_source=Podcast&in_playlist=9739700c-72c3-4176-ae55-ae27003e2b96",
+ "published": "2026-12-31",
+ "duration": 1665,
+ "digest_date": "2027-01-01",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "2026 market performance and 2027 outlook",
+   "The future of the Magnificent Seven",
+   "Evolution of the AI trade",
+   "Geopolitical risk and oil price forecasts",
+   "Energy sector and infrastructure investment",
+   "Real estate market recovery and outlook"
+  ],
+  "headline": "2026 market wrap; AI infrastructure and energy outlook",
+  "tldr": "Market strategists discuss the shift from tech-heavy growth to broader market performance as 2026 concludes. The conversation highlights the evolving AI trade, energy sector resilience, and pockets of recovery within real estate despite high interest rates.",
+  "key_points": [
+   {
+    "point": "The S&P 500 saw 36% earnings growth in 2026, but market valuations compressed.",
+    "why_it_matters": "This indicates that while companies grew profits, investors became less willing to pay a high premium for those earnings, signaling a shift in market sentiment."
+   },
+   {
+    "point": "The 'Magnificent Seven' tech stocks struggled in the second half of 2026 due to a lack of free cash flow generation.",
+    "why_it_matters": "It challenges the dominance of these companies as market leaders and suggests a need for new benchmarks for evaluating high-growth tech firms."
+   },
+   {
+    "point": "Semiconductors are in a downtrend, down 32% in the second half of 2026 after a 100% return in the first half.",
+    "why_it_matters": "This volatility illustrates the rapid cooling of the initial AI hardware trade and the uncertainty surrounding future leadership in the sector."
+   },
+   {
+    "point": "Rob Thummel (Tortoise Capital) estimates a geopolitical risk premium is currently embedded in oil prices.",
+    "why_it_matters": "If geopolitical tensions ease, the removal of this premium could lead to lower oil prices, which would benefit inflation and consumer spending."
+   },
+   {
+    "point": "Energy infrastructure and AI-related infrastructure, such as data centers and cooling systems, are identified as key investment areas.",
+    "why_it_matters": "It shifts the focus from pure commodity price exposure to the physical assets required to support the AI and energy transition."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "36%",
+    "context": "The extraordinary earnings growth observed in the market over the course of 2026."
+   },
+   {
+    "figure": "$60-$90",
+    "context": "The forecasted trading range for oil per barrel in 2027."
+   },
+   {
+    "figure": "50%",
+    "context": "The expected increase in capital investment in AI infrastructure for the year."
+   }
+  ],
+  "lesson": "When a sector's growth is driven by massive capital expenditure rather than immediate free cash flow, the market eventually demands proof of profitability, causing valuations to compress.",
+  "opinions_and_predictions": [
+   "Cam Dawson (New Edge Wealth) expects valuation expansion in 2027 only if the Fed eases financial conditions.",
+   "Rob Thummel (Tortoise Capital) predicts oil will trade between $60 and $90 a barrel in 2027.",
+   "Rob Thummel (Tortoise Capital) believes electricity will become the 'new oil' due to AI infrastructure demands."
+  ],
+  "tickers": [
+   "Apple (AAPL)",
+   "Amazon (AMZN)",
+   "Meta (META)",
+   "Nvidia (NVDA)",
+   "Micron (MU)",
+   "Exxon (XOM)",
+   "Chevron (CVX)",
+   "Vertiv (VRT)"
+  ],
+  "glossary": [
+   {
+    "term": "Valuation compression",
+    "definition": "A decrease in the price-to-earnings ratio, meaning investors are paying less for every dollar of a company's profit.",
+    "example": "Valuations fell from 22x to 17.5x in 2026."
+   },
+   {
+    "term": "Free cash flow yield",
+    "definition": "A financial ratio that measures the cash a company generates relative to its market value.",
+    "example": "Micron's free cash flow yield is in the double digits."
+   },
+   {
+    "term": "Cap-weighted index",
+    "definition": "A stock market index where companies are weighted by their total market value, meaning larger companies have a bigger impact on the index's performance.",
+    "example": "The S&P 500 is a cap-weighted index where the Mag 7 has significant influence."
+   },
+   {
+    "term": "Equal weight index",
+    "definition": "An index where every company has the same impact on performance, regardless of its size.",
+    "example": "The equal weight index outperformed the cap-weighted index in 2026."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "market outlook",
+   "ai infrastructure",
+   "energy",
+   "real estate"
+  ],
+  "quality_note": "The source features professional CIOs and portfolio managers providing analysis; however, their forecasts regarding 2027 oil prices and market valuations are speculative.",
+  "worth_reading": true
+ }
+}

@@ -210,6 +210,9 @@
  "attrition": {
   "topic": "companies"
  },
+ "austerity": {
+  "topic": "policy"
+ },
  "autocallable": {
   "topic": "stocks"
  },
@@ -258,6 +261,9 @@
  "base effects": {
   "topic": "economy",
   "same_as": "base effect"
+ },
+ "basel iii": {
+  "topic": "banking"
  },
  "basis point": {
   "topic": "bonds"
@@ -397,6 +403,9 @@
  "cap-ex": {
   "topic": "companies",
   "same_as": "capex"
+ },
+ "cap-weighted index": {
+  "topic": "stocks"
  },
  "cape ratio": {
   "topic": "stocks"
@@ -981,6 +990,10 @@
  "dual-class stock": {
   "topic": "stocks"
  },
+ "dual-use": {
+  "topic": "policy",
+  "same_as": "dual-use technology"
+ },
  "dual-use technology": {
   "topic": "tech",
   "same_as": "dual use"
@@ -1079,6 +1092,10 @@
  },
  "eps estimates": {
   "topic": "companies"
+ },
+ "equal weight index": {
+  "topic": "stocks",
+  "same_as": "equal-weighted index"
  },
  "equal weight s&p": {
   "topic": "stocks",
@@ -1211,6 +1228,9 @@
  },
  "final-mile delivery": {
   "topic": "energy"
+ },
+ "financial conditions": {
+  "topic": "economy"
  },
  "financial derivatives": {
   "topic": "trading",
@@ -2855,6 +2875,9 @@
  "shop slop": {
   "topic": "other"
  },
+ "short covering": {
+  "topic": "trading"
+ },
  "short seller": {
   "topic": "trading"
  },
@@ -2901,6 +2924,9 @@
  },
  "smas": {
   "topic": "stocks"
+ },
+ "smelter": {
+  "topic": "energy"
  },
  "solar inverter": {
   "topic": "energy"

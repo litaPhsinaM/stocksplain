@@ -15,7 +15,7 @@
   "symbol": null,
   "target": null,
   "deadline": "2026-12-31",
-  "status": "open"
+  "status": "awaiting_check"
  },
  {
   "id": "goldman-exchanges-f10f947e6f-1",
@@ -33,7 +33,7 @@
   "symbol": null,
   "target": null,
   "deadline": "2026-12-31",
-  "status": "open"
+  "status": "awaiting_check"
  },
  {
   "id": "goldman-exchanges-f10f947e6f-2",
@@ -69,7 +69,7 @@
   "symbol": null,
   "target": null,
   "deadline": "2026-12-31",
-  "status": "open"
+  "status": "awaiting_check"
  },
  {
   "id": "marketplace-74511bbaa8-2",
@@ -215,7 +215,10 @@
   "symbol": "NVDA",
   "target": null,
   "deadline": "2026-12-31",
-  "status": "open"
+  "status": "wrong",
+  "start_price": 155.8908,
+  "end_price": 134.85,
+  "resolved_on": "2027-01-01"
  },
  {
   "id": "prof-g-markets-1dc8b4add5-2",
@@ -341,7 +344,7 @@
   "symbol": null,
   "target": null,
   "deadline": "2026-12-31",
-  "status": "open"
+  "status": "awaiting_check"
  },
  {
   "id": "wsj-whats-news-571345e697-0",
@@ -454,7 +457,7 @@
   "symbol": null,
   "target": null,
   "deadline": "2026-12-31",
-  "status": "open"
+  "status": "awaiting_check"
  },
  {
   "id": "wsj-whats-news-4bb119b410-1",
@@ -490,7 +493,7 @@
   "symbol": null,
   "target": null,
   "deadline": "2026-12-31",
-  "status": "open"
+  "status": "awaiting_check"
  },
  {
   "id": "bloomberg-surveillance-de649861c4-1",
@@ -598,7 +601,7 @@
   "symbol": null,
   "target": null,
   "deadline": "2026-12-31",
-  "status": "open"
+  "status": "awaiting_check"
  },
  {
   "id": "prof-g-markets-f389ca0bf3-0",
@@ -652,7 +655,7 @@
   "symbol": null,
   "target": null,
   "deadline": "2026-12-31",
-  "status": "open"
+  "status": "awaiting_check"
  },
  {
   "id": "bloomberg-surveillance-2f5cd1c318-0",
@@ -850,7 +853,7 @@
   "symbol": null,
   "target": null,
   "deadline": "2026-12-31",
-  "status": "open"
+  "status": "awaiting_check"
  },
  {
   "id": "prof-g-markets-16b8506a66-0",
@@ -868,7 +871,7 @@
   "symbol": null,
   "target": null,
   "deadline": "2026-12-31",
-  "status": "open"
+  "status": "awaiting_check"
  },
  {
   "id": "planet-money-04659a8bc7-0",
@@ -958,7 +961,7 @@
   "symbol": null,
   "target": null,
   "deadline": "2026-12-31",
-  "status": "open"
+  "status": "awaiting_check"
  },
  {
   "id": "animal-spirits-7eb98f41eb-0",
@@ -976,7 +979,10 @@
   "symbol": "^GSPC",
   "target": 6000.0,
   "deadline": "2026-12-31",
-  "status": "open"
+  "status": "wrong",
+  "start_price": 7182.7798,
+  "end_price": 7265.6099,
+  "resolved_on": "2027-01-01"
  },
  {
   "id": "animal-spirits-7eb98f41eb-1",
@@ -1048,7 +1054,10 @@
   "symbol": "NVDA",
   "target": null,
   "deadline": "2026-12-31",
-  "status": "open"
+  "status": "wrong",
+  "start_price": 149.0618,
+  "end_price": 134.85,
+  "resolved_on": "2027-01-01"
  },
  {
   "id": "marketplace-cd1a05ce7c-0",
@@ -1210,7 +1219,7 @@
   "symbol": null,
   "target": 45.0,
   "deadline": "2026-12-31",
-  "status": "open"
+  "status": "awaiting_check"
  },
  {
   "id": "wsj-whats-news-6fdd9718e6-0",
@@ -1264,7 +1273,10 @@
   "symbol": "^GSPC",
   "target": 7100.0,
   "deadline": "2026-12-31",
-  "status": "open"
+  "status": "wrong",
+  "start_price": 7344.73,
+  "end_price": 7265.6099,
+  "resolved_on": "2027-01-01"
  },
  {
   "id": "marketplace-bc3fe9588e-0",
@@ -1462,7 +1474,7 @@
   "symbol": null,
   "target": null,
   "deadline": "2026-12-31",
-  "status": "open"
+  "status": "awaiting_check"
  },
  {
   "id": "bloomberg-surveillance-16b96c87c1-0",
@@ -1552,7 +1564,7 @@
   "symbol": null,
   "target": null,
   "deadline": "2026-12-31",
-  "status": "open"
+  "status": "awaiting_check"
  },
  {
   "id": "wsj-whats-news-a1aaddf8b0-1",
@@ -1927,7 +1939,7 @@
   "symbol": null,
   "target": null,
   "deadline": "2026-12-31",
-  "status": "open"
+  "status": "awaiting_check"
  },
  {
   "id": "wsj-whats-news-dd4eb0806c-0",
@@ -2377,7 +2389,7 @@
   "symbol": null,
   "target": null,
   "deadline": "2026-12-31",
-  "status": "open"
+  "status": "awaiting_check"
  },
  {
   "id": "goldman-exchanges-318420fb62-0",
@@ -2881,7 +2893,7 @@
   "symbol": null,
   "target": null,
   "deadline": "2026-12-31",
-  "status": "open"
+  "status": "awaiting_check"
  },
  {
   "id": "squawk-pod-fa9368d538-0",
@@ -3241,7 +3253,7 @@
   "symbol": null,
   "target": 20000000000.0,
   "deadline": "2026-12-31",
-  "status": "open"
+  "status": "awaiting_check"
  },
  {
   "id": "marketplace-5f09d964f1-0",
@@ -3548,7 +3560,7 @@
   "symbol": null,
   "target": null,
   "deadline": "2026-12-31",
-  "status": "open"
+  "status": "awaiting_check"
  },
  {
   "id": "wsj-whats-news-0f8208ecdb-0",
@@ -3782,7 +3794,7 @@
   "symbol": null,
   "target": null,
   "deadline": "2026-12-31",
-  "status": "open"
+  "status": "awaiting_check"
  },
  {
   "id": "animal-spirits-cd1d52e645-0",
@@ -4088,6 +4100,78 @@
   "symbol": null,
   "target": null,
   "deadline": "2027-01-31",
+  "status": "open"
+ },
+ {
+  "id": "bloomberg-surveillance-17c61f7ea1-0",
+  "item_id": "bloomberg-surveillance-17c61f7ea1",
+  "source": "Bloomberg Surveillance",
+  "episode": "Markets Wrap 2026",
+  "url": "https://omny.fm/shows/bloomberg-surveillance/markets-wrap-2026",
+  "said_on": "2026-12-31",
+  "speaker": "Rob Thummel",
+  "role": "portfolio manager at Tortoise Capital",
+  "quote": "Rob, you're currently forecasting oil to trade between $60 to $90 a barrel in 2027.",
+  "claim": "Oil will trade between $60 and $90 per barrel in 2027.",
+  "kind": "other",
+  "subject": "oil",
+  "symbol": null,
+  "target": null,
+  "deadline": "2027-12-31",
+  "status": "open"
+ },
+ {
+  "id": "bloomberg-surveillance-17c61f7ea1-1",
+  "item_id": "bloomberg-surveillance-17c61f7ea1",
+  "source": "Bloomberg Surveillance",
+  "episode": "Markets Wrap 2026",
+  "url": "https://omny.fm/shows/bloomberg-surveillance/markets-wrap-2026",
+  "said_on": "2026-12-31",
+  "speaker": "Rob Thummel",
+  "role": "portfolio manager at Tortoise Capital",
+  "quote": "we see capital investment in AI, obviously going up. It's probably going to go up 50% this year.",
+  "claim": "Capital investment in AI will increase by 50% in 2027.",
+  "kind": "other",
+  "subject": "capital investment in AI",
+  "symbol": null,
+  "target": null,
+  "deadline": "2027-12-31",
+  "status": "open"
+ },
+ {
+  "id": "squawk-pod-9c26734cc1-0",
+  "item_id": "squawk-pod-9c26734cc1",
+  "source": "Squawk Pod (CNBC)",
+  "episode": "Happy New Year! Ski Season & the 120th Congress",
+  "url": "https://www.cnbc.com",
+  "said_on": "2026-12-31",
+  "speaker": "Matthew Ax",
+  "role": "Evercore Policy Analyst",
+  "quote": "I would watch these first few months of 2027 as really the window for stuff to potentially happen and then I think after that, we are for better or worse kind of back in campaign mode heading into 2028.",
+  "claim": "Legislative or policy activity will be concentrated in the first few months of 2027 before shifting to campaign activities.",
+  "kind": "other",
+  "subject": "US legislative activity",
+  "symbol": null,
+  "target": null,
+  "deadline": "2027-03-31",
+  "status": "open"
+ },
+ {
+  "id": "marketplace-8dda411a04-0",
+  "item_id": "marketplace-8dda411a04",
+  "source": "Marketplace",
+  "episode": "New year, new tariff",
+  "url": "https://www.marketplace.org/episode/2026/12/31/new-year-new-tariff",
+  "said_on": "2026-12-31",
+  "speaker": "Kristen Schwab",
+  "role": "Marketplace host",
+  "quote": "And in just over a year from now, in 2028, the tax rate is set to jump to 30%.",
+  "claim": "The tariff on refined copper imports will increase to 30% in 2028.",
+  "kind": "other",
+  "subject": "refined copper tariff",
+  "symbol": null,
+  "target": 30.0,
+  "deadline": "2028-12-31",
   "status": "open"
  }
 ]

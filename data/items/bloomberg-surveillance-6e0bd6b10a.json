@@ -1,0 +1,100 @@
+{
+ "id": "bloomberg-surveillance-6e0bd6b10a",
+ "source_id": "bloomberg-surveillance",
+ "source_name": "Bloomberg Surveillance",
+ "kind": "podcast",
+ "title": "Bloomberg Surveillance TV: December 31st, 2026",
+ "url": "https://omny.fm/shows/bloomberg-surveillance/bloomberg-surveillance-tv-december-31st-2026",
+ "media_url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8e704079-ca57-4eac-9741-ae27003e2b7f/4cc795c2-81c9-4c5f-8f04-b53101051cf6/audio.mp3?utm_source=Podcast&in_playlist=9739700c-72c3-4176-ae55-ae27003e2b96",
+ "published": "2026-12-31",
+ "duration": 1550,
+ "digest_date": "2027-01-01",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "summary": {
+  "segments": [
+   "Stocks fall on rate hike fears",
+   "Fed policy and financial conditions",
+   "AI trade and earnings outlook",
+   "Holiday travel demand and airfares"
+  ],
+  "headline": "Stocks slide as Fed signals tighter conditions; AI earnings face scrutiny",
+  "tldr": "Markets are declining as investors anticipate further Fed rate hikes to combat persistent inflation. Meanwhile, the AI sector faces potential headwinds as high capital spending meets cooling growth expectations.",
+  "key_points": [
+   {
+    "point": "Cameron Dawson (New Edge Wealth) notes that the Fed may need to tighten financial conditions further, which typically increases equity market volatility.",
+    "why_it_matters": "Tighter financial conditions, including higher yields and lower valuations, are often necessary to curb inflation but create a challenging environment for stock prices."
+   },
+   {
+    "point": "The two-year Treasury yield is nearing 5%, suggesting the market is pricing in three rate hikes rather than two.",
+    "why_it_matters": "Higher short-term yields drain market liquidity and increase the cost of capital for companies, particularly those reliant on external funding."
+   },
+   {
+    "point": "AI infrastructure growth is expected to decelerate in 2027, yet analysts have not cut 2028 revenue forecasts for companies like Nvidia.",
+    "why_it_matters": "A lack of downward revisions in earnings estimates during a slowdown can lead to significant market volatility if reality fails to meet optimistic consensus."
+   },
+   {
+    "point": "Airfare prices in November were up 30% year-over-year, and airlines are attempting to maintain these levels despite fluctuating fuel costs.",
+    "why_it_matters": "Consumer resilience in travel spending is being tested, and the ability of airlines to pass on costs remains a key indicator of economic health."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "30%",
+    "context": "The year-over-year increase in average airfare ticket prices as of November."
+   },
+   {
+    "figure": "4.25%",
+    "context": "The current Fed funds rate, which is lower than the two-year Treasury yield."
+   },
+   {
+    "figure": "13.5x",
+    "context": "The earnings multiple at which semiconductors are currently trading."
+   },
+   {
+    "figure": "$930B",
+    "context": "The current analyst revenue forecast for Nvidia for calendar year 2028."
+   }
+  ],
+  "lesson": "When a sector experiences a massive capital expenditure boom, free cash flow often turns negative, making those companies highly sensitive to the cost of borrowing and liquidity conditions.",
+  "opinions_and_predictions": [
+   "Cameron Dawson (New Edge Wealth) expects further downside to equity valuations if the Fed continues to target tighter financial conditions.",
+   "Cameron Dawson (New Edge Wealth) believes the AI trade would benefit from a 'clearing event' where analysts finally cut earnings estimates.",
+   "Sean Cudi (The Point Skyler) suggests that while consumers have paid higher airfares so far, 2027 could test their willingness to continue doing so."
+  ],
+  "tickers": [
+   "Nvidia (NVDA)"
+  ],
+  "glossary": [
+   {
+    "term": "Financial conditions",
+    "definition": "A broad measure of how easy or difficult it is to borrow money and invest, including interest rates, stock prices, and currency values.",
+    "example": "The Fed targets tighter financial conditions to slow down the economy and reduce inflation."
+   },
+   {
+    "term": "Fed put",
+    "definition": "The belief that the Federal Reserve will intervene to stop a stock market crash by cutting rates or providing liquidity.",
+    "example": "Cameron Dawson notes that the strike price for a potential Fed put is likely much lower than current market levels."
+   },
+   {
+    "term": "Capex",
+    "definition": "Capital expenditure; money a company spends to buy, maintain, or improve its fixed assets like buildings, equipment, or technology.",
+    "example": "The AI sector is currently in a massive capex boom, spending heavily on infrastructure."
+   },
+   {
+    "term": "Valuation compression",
+    "definition": "When the price investors are willing to pay for a company's earnings drops, usually resulting in a lower price-to-earnings ratio.",
+    "example": "The 'Max 7' stocks saw valuation compression as their P/E ratios fell from 32x to 22x."
+   }
+  ],
+  "level": "intermediate",
+  "topics": [
+   "interest rates",
+   "ai stocks",
+   "inflation",
+   "airlines"
+  ],
+  "quality_note": "The source features professional analysts and strategists providing data-backed market analysis alongside forward-looking projections.",
+  "worth_reading": true
+ }
+}
