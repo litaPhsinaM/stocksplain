@@ -158,6 +158,115 @@ def scene_hook(m: dict, when: str, label: str) -> Scene:
     return sc
 
 
+# ---------- v2 opener + closer (Jan 2027): motion in the first half-second, one hook, an open loop ----------
+# Analytics (Jan 1): ~88% swiped away within 1-2 s of a still, text-heavy first frame. So frame 0 now moves:
+# a giant % slams in while the price line races up behind it. _quiz hides the name until the chart scene.
+
+def scene_punch(m: dict, when: str, label: str) -> Scene:
+    from PIL import Image, ImageDraw
+    up = m["change_pct"] >= 0
+    col = _UP if up else _DOWN
+    quiz = bool(m.get("_quiz"))
+    sc = Scene("hook", 0, 2)
+    tag = m.get("_punch_tag") or ("Guess the stock" if quiz else "Market movers")
+    s = _layer(lambda d, im: _sticker(d, SAFE[0], 430, tag, size=34, fill=_ACCENT if quiz else col))
+    s.kind, s.t0, s.dur = "left", 0.05, 0.3
+    sc.sprites.append(s)
+    text = m.get("_hook_title") or (f"Which stock {'jumped' if up else 'dropped'} {abs(m['change_pct']):.1f}% in a day?" if quiz
+                                    else hook_text(m, when))
+
+    def head(d, im):
+        f, lines = _fit_lines(d, text, "s", (92, 84, 76, 68), SAFE[2] - SAFE[0], 3)
+        y = 500 + f.size
+        for line in lines:
+            d.text((SAFE[0], y), line, font=f, fill=WHITE, anchor="ls")
+            y += int(f.size * 1.1)
+    s = _layer(head)
+    s.kind, s.t0, s.dur = "up", 0.1, 0.35
+    sc.sprites.append(s)
+    top = s.box[3] + 30
+    bottom = min(HOST_XY[1] - 40, CONTENT_Y1 - 40) if CONTENT_Y1 < 9999 else 1300
+    if quiz:
+        bottom -= 120
+    # the giant number, pre-drawn once
+    big = m.get("_punch_big") or _pct(m["change_pct"])
+    bf = next((F("b", z) for z in (300, 260, 220, 180) if ImageDraw.Draw(Image.new("L", (1, 1))).textlength(big, font=F("b", z)) <= SAFE[2] - SAFE[0]), F("b", 160))
+    num = Image.new("RGBA", (W, bf.size + 60), (0, 0, 0, 0))
+    nd = ImageDraw.Draw(num)
+    nd.text((W // 2 + 8, num.height // 2 + 10), big, font=bf, fill=(0, 0, 0, 120), anchor="mm")
+    nd.text((W // 2, num.height // 2), big, font=bf, fill=col + (255,), anchor="mm")
+    num = num.crop(num.getbbox())
+    ny = (top + bottom) // 2 - num.height // 2
+    ps, _ = _series(m)
+    ps = ps[-40:] if ps else []
+    mask_t = "?  ?  ?  ?" if quiz else ""
+
+    def draw(frame, lt, alpha):
+        # 1) the price line races across behind the number (0-0.7 s)
+        if len(ps) >= 5:
+            x0, x1, y0, y1 = SAFE[0], SAFE[2], top + 20, bottom - 20
+            lo, hi = min(ps), max(ps)
+            pts = [(x0 + (x1 - x0) * i / (len(ps) - 1), y1 - (y1 - y0) * (p - lo) / ((hi - lo) or 1)) for i, p in enumerate(ps)]
+            k = max(2, int(len(pts) * min(1, ease_out(lt / 0.7))))
+            lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+            ld = ImageDraw.Draw(lay)
+            ld.polygon(pts[:k] + [(pts[k - 1][0], y1), (x0, y1)], fill=col + (28,))
+            ld.line(pts[:k], fill=col + (110,), width=7, joint="curve")
+            _paste(frame, lay, (0, 0), alpha)
+        # 2) the number slams in (overshoots, settles) and keeps a slow breathe so the frame never freezes
+        q = ease_out(lt / 0.28)
+        k = (1.9 - 0.9 * q) if q < 1 else 1 + 0.025 * math.sin((lt - 0.28) * 4)
+        im2 = num.resize((max(1, int(num.width * k)), max(1, int(num.height * k))), Image.BILINEAR)
+        shake = int(10 * math.sin(lt * 90) * max(0, 1 - (lt - 0.28) / 0.18)) if 0.28 <= lt < 0.46 else 0
+        _paste(frame, im2, ((W - im2.width) // 2 + shake, ny - (im2.height - num.height) // 2), alpha * min(1, q * 2))
+        if lt < 0.12:                                    # a single soft flash on the first frames
+            fl = Image.new("RGBA", (W, H), WHITE + (int(70 * (1 - lt / 0.12)),))
+            _paste(frame, fl, (0, 0), alpha)
+        # 3) quiz: the name is a locked pill until the chart scene says it
+        if mask_t:
+            pl = Image.new("RGBA", (560, 110), (0, 0, 0, 0))
+            pd = ImageDraw.Draw(pl)
+            pd.rounded_rectangle([0, 0, 559, 109], 55, fill=(36, 52, 46, 255), outline=_ACCENT + (255,), width=5)
+            pd.text((280, 55), mask_t, font=F("b", 52), fill=_ACCENT + (255,), anchor="mm")
+            wob = 4 * math.sin(lt * 7)
+            _paste(frame, pl, ((W - 560) // 2, ny + num.height + 40 + wob), alpha * ease_out((lt - 0.35) / 0.3))
+    sc.draw = draw
+    return sc
+
+
+def scene_cta(m: dict, question: str | None = None, options: tuple = ("Up", "Down")) -> Scene:
+    """Closer that asks for a comment (the platforms rank comments highly). A question about the audience's guess,
+    never a recommendation. Replaces the logo card: the brand is already in the header and the caption."""
+    sc = Scene("end", 13, 15)
+    q = question or "Your guess for Monday?"
+
+    def head(d, im):
+        f, lines = _fit_lines(d, q, "s", (110, 96, 86, 76), SAFE[2] - SAFE[0], 3)
+        y = 560 + f.size
+        for line in lines:
+            d.text((W // 2, y), line, font=f, fill=WHITE, anchor="ms")
+            y += int(f.size * 1.1)
+    s = _layer(head)
+    s.kind = "pop"
+    sc.sprites.append(s)
+    by = s.box[3] + 80
+    cols = [(_UP, _UP_BG), (_DOWN, _DOWN_BG)] + [(_ACCENT, (36, 52, 46))] * 4
+    bw, gap = 380, 40
+    x = W // 2 - (len(options) * bw + (len(options) - 1) * gap) // 2
+    for i, (opt, (c, bg)) in enumerate(zip(options, cols)):
+        def pill(d, im, x=x, opt=opt, c=c, bg=bg):
+            d.rounded_rectangle([x, by, x + bw, by + 150], 40, fill=bg, outline=c, width=7)
+            d.text((x + bw // 2, by + 75), opt.upper(), font=F("b", 64), fill=c, anchor="mm")
+        s = _layer(pill)
+        s.kind, s.t0 = "pop", 0.25 + 0.15 * i
+        sc.sprites.append(s)
+        x += bw + gap
+    s = _layer(lambda d, im: d.text((W // 2, by + 260), "Comment below", font=F("b", 48), fill=_INK, anchor="ms"))
+    s.t0 = 0.6
+    sc.sprites.append(s)
+    return sc
+
+
 def _series(m: dict) -> tuple[list[float], str | None]:
     pts = [(d, p) for d, p in (m.get("hist3m") or []) if p]
     if len(pts) >= 10:
@@ -188,6 +297,8 @@ def scene_chart(m: dict) -> Scene:
             d.text((SAFE[0] + w, 640), _pct(ch), font=F("b", 40), fill=_UP if ch >= 0 else _DOWN, anchor="ls")
     s = _layer(title)
     s.t0 = 0.08
+    if m.get("_quiz"):            # the reveal: the name the opener hid pops in
+        s.kind, s.dur = "pop", 0.45
     sc.sprites.append(s)
 
     x0, y0, x1, y1 = SAFE[0], 730, SAFE[2] - 26, min(1300, CONTENT_Y1 - 70)  # room for today's dot (and the host)
@@ -658,9 +769,15 @@ def draw_caption(f, chunks: list[dict], tb: float, cx: int | None = None):
     widths = [d.textlength(w, font=font) for w in words]
     total = sum(widths) + space * (len(words) - 1)
     lines = [list(range(len(words)))]
-    if total > span and len(words) > 1:      # wrap long chunks onto two lines
-        half = (len(words) + 1) // 2
-        lines = [list(range(half)), list(range(half, len(words)))]
+    if total > span and len(words) > 1:      # wrap long chunks onto two lines, split where both halves fit best
+        cut = min(range(1, len(words)), key=lambda k: max(sum(widths[:k]) + space * (k - 1),
+                                                          sum(widths[k:]) + space * (len(words) - k - 1)))
+        lines = [list(range(cut)), list(range(cut, len(words)))]
+        widest = max(sum(widths[i] for i in l) + space * (len(l) - 1) for l in lines)
+        if widest > span:                    # a long name ("Freeport-McMoRan,"): shrink this chunk to fit
+            font = F("b", max(40, int(font.size * span / widest)))
+            space = d.textlength(" ", font=font)
+            widths = [d.textlength(w, font=font) for w in words]
     for li, idx in enumerate(lines):
         lw = sum(widths[i] for i in idx) + space * (len(idx) - 1)
         x, y = cx - lw / 2, CAP_Y - (len(lines) - 1) * 42 + li * 84
@@ -721,8 +838,8 @@ class Renderer:
         from PIL import ImageDraw
         d = ImageDraw.Draw(f)
         x1 = SAFE[0] + (SAFE[2] - SAFE[0]) * min(1, tb / getattr(self, 'total', BASE))
-        d.rounded_rectangle([SAFE[0], 256, SAFE[2], 262], 3, fill=(36, 52, 46))
-        d.rounded_rectangle([SAFE[0], 256, max(SAFE[0] + 6, x1), 262], 3, fill=_ACCENT)
+        d.rounded_rectangle([SAFE[0], 254, SAFE[2], 264], 5, fill=(36, 52, 46))
+        d.rounded_rectangle([SAFE[0], 254, max(SAFE[0] + 10, x1), 264], 5, fill=_ACCENT)
         if not grain:
             return f
         arr = np.asarray(f, dtype=np.int16) + self.grain[(i // 3) % len(self.grain)]
