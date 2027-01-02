@@ -1125,6 +1125,7 @@ def render_story(moves: list[dict], label: str, out: Path, music: str | None = "
         r = Renderer.__new__(Renderer)
         Renderer.__init__(r, lead, label, when, f"{lead.get('date')}-{lead['symbol']}")
         r.scenes, r.header = [sc for sc, _ in pairs], header
+        r.grain = r.grain[:1]      # one still grain texture: a cycling pattern flickered every card border ~10x/s
         r.total = total
         r.captions = caption_chunks([(sc.start + LEAD, d, line, p) for (sc, line), (p, d) in zip(pairs, vo)],
                                     words_per=6 if host else None)   # host layout: two full lines, fewer flips
