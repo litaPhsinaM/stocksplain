@@ -418,6 +418,10 @@ def scene_why(m: dict, accent) -> Scene:
     sc.sprites.append(s)
     y = state["y"] + 30
     src = _sources(r)
+    if src and y + 90 + 40 + 76 > min(SAFE[3], CONTENT_Y1):   # no room for both lines: the source joins the note
+        src, note_src = [], "Reported by " + ", ".join(_sources(r)[:2]) + ". "
+    else:
+        note_src = ""
     if src:
         def source(d, im):
             d.text((SAFE[0], y + 40), "Reported by " + ", ".join(src[:2]), font=F("b", 38), fill=_MUTED, anchor="ls")
@@ -427,8 +431,8 @@ def scene_why(m: dict, accent) -> Scene:
         y += 90
 
     def note(d, im):
-        t = "Context, not proof of the cause."
-        f = F("m", 34)
+        t = note_src + "Context, not proof of the cause."
+        f = F("m", 34 if not note_src else 28)
         w = d.textlength(t, font=f)
         top = min(y + 40, SAFE[3] - 90, CONTENT_Y1 - 90)
         d.rounded_rectangle([SAFE[0], top, SAFE[0] + w + 60, top + 76], 38, fill=PANEL, outline=LINE, width=2)
