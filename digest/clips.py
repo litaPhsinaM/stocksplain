@@ -287,14 +287,17 @@ def scene_chart(m: dict) -> Scene:
     sc.sprites[-1].kind = "left"
 
     def title(d, im):
-        t = f"{_short(m['name'], 22)} stock"
+        t = m.get("_chart_title") or f"{_short(m['name'], 22)} stock"
         size = next((s for s in (84, 76, 68, 60, 54) if d.textlength(t, font=F("s", s)) <= SAFE[2] - SAFE[0]), 48)
         d.text((SAFE[0], 570), t, font=F("s", size), fill=WHITE, anchor="ls")
         if ps:
-            ch = (ps[-1] / ps[0] - 1) * 100
-            d.text((SAFE[0], 640), f"${ps[0]:,.2f} → ${ps[-1]:,.2f}", font=F("b", 40), fill=_INK, anchor="ls")
-            w = d.textlength(f"${ps[0]:,.2f} → ${ps[-1]:,.2f}   ", font=F("b", 40))
-            d.text((SAFE[0] + w, 640), _pct(ch), font=F("b", 40), fill=_UP if ch >= 0 else _DOWN, anchor="ls")
+            pct_unit = m.get("_unit") == "%"       # a rate/yield chart: 4.16% → 5.20%  +1.04 pts
+            ch = (ps[-1] - ps[0]) if pct_unit else (ps[-1] / ps[0] - 1) * 100
+            span = f"{ps[0]:.2f}% → {ps[-1]:.2f}%" if pct_unit else f"${ps[0]:,.2f} → ${ps[-1]:,.2f}"
+            d.text((SAFE[0], 640), span, font=F("b", 40), fill=_INK, anchor="ls")
+            w = d.textlength(span + "   ", font=F("b", 40))
+            d.text((SAFE[0] + w, 640), f"{ch:+.2f} pts" if pct_unit else _pct(ch),
+                   font=F("b", 40), fill=col if pct_unit else (_UP if ch >= 0 else _DOWN), anchor="ls")
     s = _layer(title)
     s.t0 = 0.08
     if m.get("_quiz"):            # the reveal: the name the opener hid pops in
@@ -364,11 +367,12 @@ def scene_chart(m: dict) -> Scene:
             if p >= 1:
                 q = ease_out((lt - T1) / 0.35)
                 tl = Image.new("RGBA", (360, 70), (0, 0, 0, 0))
-                ImageDraw.Draw(tl).text((350, 35), f"${ps[-1]:,.2f}", font=price_f, fill=WHITE + (255,), anchor="rm")
+                ImageDraw.Draw(tl).text((350, 35), f"{ps[-1]:.2f}%" if m.get("_unit") == "%" else f"${ps[-1]:,.2f}",
+                                        font=price_f, fill=WHITE + (255,), anchor="rm")
                 ty = y0 + xy[-1][1] + (-60 if up else 30)
                 _paste(frame, tl, (int(x0 + xy[-1][0] - 390), int(min(max(ty, y0 - 30), y1 - 40))), alpha * q)
                 qs = ease_out((lt - T1 - 0.25) / 0.4)
-                if qs > 0:
+                if qs > 0 and not m.get("_no_stamp"):
                     sc_ = 1.5 - 0.5 * qs
                     im2 = stamp.resize((int(stamp.width * sc_), int(stamp.height * sc_)), Image.BILINEAR)
                     _paste(frame, im2, (stamp_x - (im2.width - stamp.width) // 2,
