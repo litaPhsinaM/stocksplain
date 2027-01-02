@@ -218,9 +218,9 @@ def scene_punch(m: dict, when: str, label: str) -> Scene:
         k = (1.9 - 0.9 * q) if q < 1 else 1 + 0.025 * math.sin((lt - 0.28) * 4)
         im2 = num.resize((max(1, int(num.width * k)), max(1, int(num.height * k))), Image.BILINEAR)
         shake = int(10 * math.sin(lt * 90) * max(0, 1 - (lt - 0.28) / 0.18)) if 0.28 <= lt < 0.46 else 0
-        _paste(frame, im2, ((W - im2.width) // 2 + shake, ny - (im2.height - num.height) // 2), alpha * min(1, q * 2))
+        _paste(frame, im2, ((W - im2.width) // 2 + shake, ny - (im2.height - num.height) // 2), alpha)  # visible from frame 0 (it is the default cover)
         if lt < 0.12:                                    # a single soft flash on the first frames
-            fl = Image.new("RGBA", (W, H), WHITE + (int(70 * (1 - lt / 0.12)),))
+            fl = Image.new("RGBA", (W, H), WHITE + (int(40 * (1 - lt / 0.12)),))
             _paste(frame, fl, (0, 0), alpha)
         # 3) quiz: the name is a locked pill until the chart scene says it
         if mask_t:
